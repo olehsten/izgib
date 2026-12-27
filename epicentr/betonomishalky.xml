@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-27 13:59">
+<yml_catalog date="2026-12-27 14:20">
 <offers>
-<offer id="9-120" available="true">
+<offer id="6411" available="true">
 <price>10839</price>
 <price_old>11521.65</price_old>
 <availability>in_stock</availability>
@@ -45,7 +45,7 @@
 <height>700</height>
 <length>780</length>
 </offer>
-<offer id="9-140" available="true">
+<offer id="6412" available="true">
 <price>12554.02</price>
 <price_old>13787.79</price_old>
 <availability>in_stock</availability>
@@ -89,7 +89,7 @@
 <height>700</height>
 <length>780</length>
 </offer>
-<offer id="9-160" available="true">
+<offer id="6413" available="true">
 <price>12704.3</price>
 <price_old>13867.63</price_old>
 <availability>in_stock</availability>
@@ -133,7 +133,7 @@
 <height>720</height>
 <length>800</length>
 </offer>
-<offer id="9-180" available="true">
+<offer id="6414" available="true">
 <price>13508.94</price>
 <price_old>14429.34</price_old>
 <availability>in_stock</availability>
