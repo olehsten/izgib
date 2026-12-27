@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-27 13:22">
+<offers>
+<offer id="9-120" available="true">
+<price>10839</price>
+<price_old>11521.65</price_old>
+<availability>in_stock</availability>
+<category code="2682">Бетономішалки</category>
+<picture>https://images.prom.ua/7965417258_betonosmesitel-120l-.jpg, https://images.prom.ua/7047510334_betonosmesitel-120l-.jpg</picture>
+<name lang="ru">Бетономешалка DETEX 120 л</name>
+<name lang="ua">Бетономішалка DETEX 120 л</name>
+<description lang="ru"><![CDATA[<p><b>Бетономешалка 120 л, DETEX</b></p><p>Бетоносмеситель для частной стройки и ремонта. Готовит бетон, кладочный и штукатурный раствор, сухие строительные смеси.</p><p>Барабан объёмом 120 л сам перемешивает воду, цемент, песок и щебень. Раствор получается однороднее, чем при ручном замесе, а силы и время остаются на саму работу.</p><p><b>Преимущества</b></p><ul><li>Барабан 120 л</li><li>Однородная смесь без комков</li><li>Заметно быстрее ручного замеса</li><li>Подходит для бетона и раствора</li></ul><p><b>Где пригодится</b></p><ul><li>Фундамент, отмостка, дорожки</li><li>Стяжка пола</li><li>Кладка кирпича и блоков</li><li>Штукатурные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бетономешалка (бетоносмеситель)</li><li>Объём барабана: 120 л</li><li>Назначение: бетон и строительные растворы</li><li>Бренд: DETEX</li></ul><p><b>Безопасность:</b> ставьте машину на ровное твёрдое место и включайте через заземлённую розетку. Не опускайте руки и лопату в барабан во время вращения. После работы промойте барабан водой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Бетономішалка 120 л, DETEX</b></p><p>Бетонозмішувач для приватного будівництва та ремонту. Готує бетон, мурувальний і штукатурний розчин, сухі будівельні суміші.</p><p>Барабан об'ємом 120 л сам перемішує воду, цемент, пісок і щебінь. Розчин виходить одноріднішим, ніж під час ручного замісу, а сили й час залишаються на саму роботу.</p><p><b>Переваги</b></p><ul><li>Барабан 120 л</li><li>Однорідна суміш без грудок</li><li>Помітно швидше за ручний заміс</li><li>Підходить для бетону та розчину</li></ul><p><b>Де знадобиться</b></p><ul><li>Фундамент, вимощення, доріжки</li><li>Стяжка підлоги</li><li>Мурування цегли та блоків</li><li>Штукатурні роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: бетономішалка (бетонозмішувач)</li><li>Об'єм барабана: 120 л</li><li>Призначення: бетон і будівельні розчини</li><li>Бренд: DETEX</li></ul><p><b>Безпека:</b> ставте машину на рівне тверде місце й вмикайте через заземлену розетку. Не опускайте руки та лопату в барабан під час обертання. Після роботи промийте барабан водою.</p>]]></description>
+<attribute_set code="2682">Бетономішалки</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="6aec39d9bce647cdb1ae99a5b6950602">DETEX</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="height" name="Висота"><![CDATA[700]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[780]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[48000]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[500]]></param>
+<param paramcode="762" name="Вага"><![CDATA[45.6]]></param>
+<param paramcode="6732" name="Клас" valuecode="c1d8ab4c9b7c05fa5b23cc8e55eccda8">побутова</param>
+<param paramcode="7393" name="Зернистість фракції"><![CDATA[40]]></param>
+<param paramcode="7394" name="Об'єм готової суміші"><![CDATA[85]]></param>
+<param paramcode="8306" name="Потужність двигуна"><![CDATA[550]]></param>
+<param paramcode="7392" name="Вид бетономішалки" valuecode="baeec80074cc4289455fa43bfc6ab6a0">вінцева</param>
+<param paramcode="11664" name="Тип вінця" valuecode="f21efb78942d45d908f60c1728aa0943">чавунний</param>
+<param paramcode="8310" name="Напруга живлення" valuecode="085ca31caf529faef01cfc1720bfdde6">230</param>
+<param paramcode="8312" name="Об'єм бака"><![CDATA[120]]></param>
+<param paramcode="12478" name="Вага" valuecode="06c4c88a49cd0d5ffd04a008beb9fbd8">до 50 кг</param>
+<param paramcode="2129" name="Особливості" valuecode="4ac53988f7d7ce0e07862f5978aaa8e4,71c62f46a64d4bdf3a85bdfe709039cd">мобільні, з транспортувальними колесами</param>
+<param paramcode="7397" name="Спосіб перемішування" valuecode="f4414e4cd7dfaaa4c7db804ddfa98d85">гравітаційний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="7398" name="Тип двигуна" valuecode="678773a3553bca197bf6d20c2d9166f1">електричний</param>
+<param paramcode="7395" name="Принцип дії" valuecode="3df6f364cd23d749813c80a0280df849">періодичний</param>
+<param paramcode="7396" name="Швидкість обертання бака"><![CDATA[30]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бетономешалка DETEX 120 л — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Бетономішалка DETEX 120 л — 1 шт.]]></param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Объём 120 л; Для бетона и растворов; Для частного строительства; Экономия времени на замесе]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Об'єм 120 л; Для бетону та розчинів; Для приватного будівництва; Економія часу на замісі]]></param>
+</offer>
+<offer id="9-140" available="true">
+<price>12554.02</price>
+<price_old>13787.79</price_old>
+<availability>in_stock</availability>
+<category code="2682">Бетономішалки</category>
+<picture>https://images.prom.ua/7965423948_betonosmesitel-140l-.jpg, https://images.prom.ua/7047510335_betonosmesitel-140l-.jpg</picture>
+<name lang="ru">Бетономешалка DETEX 140 л</name>
+<name lang="ua">Бетономішалка DETEX 140 л</name>
+<description lang="ru"><![CDATA[<p><b>Бетономешалка 140 л, DETEX</b></p><p>Бетоносмеситель для частной стройки и ремонта. Готовит бетон, кладочный и штукатурный раствор, сухие строительные смеси.</p><p>Барабан объёмом 140 л сам перемешивает воду, цемент, песок и щебень. Раствор получается однороднее, чем при ручном замесе, а силы и время остаются на саму работу.</p><p><b>Преимущества</b></p><ul><li>Барабан 140 л</li><li>Однородная смесь без комков</li><li>Заметно быстрее ручного замеса</li><li>Подходит для бетона и раствора</li></ul><p><b>Где пригодится</b></p><ul><li>Фундамент, отмостка, дорожки</li><li>Стяжка пола</li><li>Кладка кирпича и блоков</li><li>Штукатурные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бетономешалка (бетоносмеситель)</li><li>Объём барабана: 140 л</li><li>Назначение: бетон и строительные растворы</li><li>Бренд: DETEX</li></ul><p><b>Безопасность:</b> ставьте машину на ровное твёрдое место и включайте через заземлённую розетку. Не опускайте руки и лопату в барабан во время вращения. После работы промойте барабан водой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Бетономішалка 140 л, DETEX</b></p><p>Бетонозмішувач для приватного будівництва та ремонту. Готує бетон, мурувальний і штукатурний розчин, сухі будівельні суміші.</p><p>Барабан об'ємом 140 л сам перемішує воду, цемент, пісок і щебінь. Розчин виходить одноріднішим, ніж під час ручного замісу, а сили й час залишаються на саму роботу.</p><p><b>Переваги</b></p><ul><li>Барабан 140 л</li><li>Однорідна суміш без грудок</li><li>Помітно швидше за ручний заміс</li><li>Підходить для бетону та розчину</li></ul><p><b>Де знадобиться</b></p><ul><li>Фундамент, вимощення, доріжки</li><li>Стяжка підлоги</li><li>Мурування цегли та блоків</li><li>Штукатурні роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: бетономішалка (бетонозмішувач)</li><li>Об'єм барабана: 140 л</li><li>Призначення: бетон і будівельні розчини</li><li>Бренд: DETEX</li></ul><p><b>Безпека:</b> ставте машину на рівне тверде місце й вмикайте через заземлену розетку. Не опускайте руки та лопату в барабан під час обертання. Після роботи промийте барабан водою.</p>]]></description>
+<attribute_set code="2682">Бетономішалки</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="6aec39d9bce647cdb1ae99a5b6950602">DETEX</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="height" name="Висота"><![CDATA[700]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[780]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[50000]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[500]]></param>
+<param paramcode="762" name="Вага"><![CDATA[47.5]]></param>
+<param paramcode="6732" name="Клас" valuecode="c1d8ab4c9b7c05fa5b23cc8e55eccda8">побутова</param>
+<param paramcode="7393" name="Зернистість фракції"><![CDATA[40]]></param>
+<param paramcode="7394" name="Об'єм готової суміші"><![CDATA[100]]></param>
+<param paramcode="8306" name="Потужність двигуна"><![CDATA[650]]></param>
+<param paramcode="7392" name="Вид бетономішалки" valuecode="baeec80074cc4289455fa43bfc6ab6a0">вінцева</param>
+<param paramcode="11664" name="Тип вінця" valuecode="f21efb78942d45d908f60c1728aa0943">чавунний</param>
+<param paramcode="8310" name="Напруга живлення" valuecode="085ca31caf529faef01cfc1720bfdde6">230</param>
+<param paramcode="8312" name="Об'єм бака"><![CDATA[140]]></param>
+<param paramcode="12478" name="Вага" valuecode="06c4c88a49cd0d5ffd04a008beb9fbd8">до 50 кг</param>
+<param paramcode="2129" name="Особливості" valuecode="4ac53988f7d7ce0e07862f5978aaa8e4,71c62f46a64d4bdf3a85bdfe709039cd">мобільні, з транспортувальними колесами</param>
+<param paramcode="7397" name="Спосіб перемішування" valuecode="f4414e4cd7dfaaa4c7db804ddfa98d85">гравітаційний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="7398" name="Тип двигуна" valuecode="678773a3553bca197bf6d20c2d9166f1">електричний</param>
+<param paramcode="7395" name="Принцип дії" valuecode="3df6f364cd23d749813c80a0280df849">періодичний</param>
+<param paramcode="7396" name="Швидкість обертання бака"><![CDATA[30]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бетономешалка DETEX 140 л — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Бетономішалка DETEX 140 л — 1 шт.]]></param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Объём 140 л; Для бетона и растворов; Для частного строительства; Экономия времени на замесе]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Об'єм 140 л; Для бетону та розчинів; Для приватного будівництва; Економія часу на замісі]]></param>
+</offer>
+<offer id="9-160" available="true">
+<price>12704.3</price>
+<price_old>13867.63</price_old>
+<availability>in_stock</availability>
+<category code="2682">Бетономішалки</category>
+<picture>https://images.prom.ua/7965399377_betonosmesitel-160l-.jpg, https://images.prom.ua/7047510336_betonosmesitel-160l-.jpg</picture>
+<name lang="ru">Бетономешалка DETEX 160 л</name>
+<name lang="ua">Бетономішалка DETEX 160 л</name>
+<description lang="ru"><![CDATA[<p><b>Бетономешалка 160 л, DETEX</b></p><p>Бетоносмеситель для частной стройки и ремонта. Готовит бетон, кладочный и штукатурный раствор, сухие строительные смеси.</p><p>Барабан объёмом 160 л сам перемешивает воду, цемент, песок и щебень. Раствор получается однороднее, чем при ручном замесе, а силы и время остаются на саму работу.</p><p><b>Преимущества</b></p><ul><li>Барабан 160 л</li><li>Однородная смесь без комков</li><li>Заметно быстрее ручного замеса</li><li>Подходит для бетона и раствора</li></ul><p><b>Где пригодится</b></p><ul><li>Фундамент, отмостка, дорожки</li><li>Стяжка пола</li><li>Кладка кирпича и блоков</li><li>Штукатурные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бетономешалка (бетоносмеситель)</li><li>Объём барабана: 160 л</li><li>Назначение: бетон и строительные растворы</li><li>Бренд: DETEX</li></ul><p><b>Безопасность:</b> ставьте машину на ровное твёрдое место и включайте через заземлённую розетку. Не опускайте руки и лопату в барабан во время вращения. После работы промойте барабан водой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Бетономішалка 160 л, DETEX</b></p><p>Бетонозмішувач для приватного будівництва та ремонту. Готує бетон, мурувальний і штукатурний розчин, сухі будівельні суміші.</p><p>Барабан об'ємом 160 л сам перемішує воду, цемент, пісок і щебінь. Розчин виходить одноріднішим, ніж під час ручного замісу, а сили й час залишаються на саму роботу.</p><p><b>Переваги</b></p><ul><li>Барабан 160 л</li><li>Однорідна суміш без грудок</li><li>Помітно швидше за ручний заміс</li><li>Підходить для бетону та розчину</li></ul><p><b>Де знадобиться</b></p><ul><li>Фундамент, вимощення, доріжки</li><li>Стяжка підлоги</li><li>Мурування цегли та блоків</li><li>Штукатурні роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: бетономішалка (бетонозмішувач)</li><li>Об'єм барабана: 160 л</li><li>Призначення: бетон і будівельні розчини</li><li>Бренд: DETEX</li></ul><p><b>Безпека:</b> ставте машину на рівне тверде місце й вмикайте через заземлену розетку. Не опускайте руки та лопату в барабан під час обертання. Після роботи промийте барабан водою.</p>]]></description>
+<attribute_set code="2682">Бетономішалки</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="6aec39d9bce647cdb1ae99a5b6950602">DETEX</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="height" name="Висота"><![CDATA[720]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[800]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[56000]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[520]]></param>
+<param paramcode="762" name="Вага"><![CDATA[53.2]]></param>
+<param paramcode="6732" name="Клас" valuecode="c1d8ab4c9b7c05fa5b23cc8e55eccda8">побутова</param>
+<param paramcode="7393" name="Зернистість фракції"><![CDATA[40]]></param>
+<param paramcode="7394" name="Об'єм готової суміші"><![CDATA[115]]></param>
+<param paramcode="8306" name="Потужність двигуна"><![CDATA[700]]></param>
+<param paramcode="7392" name="Вид бетономішалки" valuecode="baeec80074cc4289455fa43bfc6ab6a0">вінцева</param>
+<param paramcode="11664" name="Тип вінця" valuecode="f21efb78942d45d908f60c1728aa0943">чавунний</param>
+<param paramcode="8310" name="Напруга живлення" valuecode="085ca31caf529faef01cfc1720bfdde6">230</param>
+<param paramcode="8312" name="Об'єм бака"><![CDATA[160]]></param>
+<param paramcode="12478" name="Вага" valuecode="0eb155bd34abbb646dfc22184814a3ca">51-70 кг</param>
+<param paramcode="2129" name="Особливості" valuecode="4ac53988f7d7ce0e07862f5978aaa8e4,71c62f46a64d4bdf3a85bdfe709039cd">мобільні, з транспортувальними колесами</param>
+<param paramcode="7397" name="Спосіб перемішування" valuecode="f4414e4cd7dfaaa4c7db804ddfa98d85">гравітаційний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="7398" name="Тип двигуна" valuecode="678773a3553bca197bf6d20c2d9166f1">електричний</param>
+<param paramcode="7395" name="Принцип дії" valuecode="3df6f364cd23d749813c80a0280df849">періодичний</param>
+<param paramcode="7396" name="Швидкість обертання бака"><![CDATA[30]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бетономешалка DETEX 160 л — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Бетономішалка DETEX 160 л — 1 шт.]]></param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Объём 160 л; Для бетона и растворов; Для частного строительства; Экономия времени на замесе]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Об'єм 160 л; Для бетону та розчинів; Для приватного будівництва; Економія часу на замісі]]></param>
+</offer>
+<offer id="9-180" available="true">
+<price>13508.94</price>
+<price_old>14429.34</price_old>
+<availability>in_stock</availability>
+<category code="2682">Бетономішалки</category>
+<picture>https://images.prom.ua/7965405940_betonosmesitel-180l-.jpg, https://images.prom.ua/7047510337_betonosmesitel-180l-.jpg</picture>
+<name lang="ru">Бетономешалка DETEX 180 л</name>
+<name lang="ua">Бетономішалка DETEX 180 л</name>
+<description lang="ru"><![CDATA[<p><b>Бетономешалка 180 л, DETEX</b></p><p>Бетоносмеситель для частной стройки и ремонта. Готовит бетон, кладочный и штукатурный раствор, сухие строительные смеси.</p><p>Барабан объёмом 180 л сам перемешивает воду, цемент, песок и щебень. Раствор получается однороднее, чем при ручном замесе, а силы и время остаются на саму работу.</p><p><b>Преимущества</b></p><ul><li>Барабан 180 л</li><li>Однородная смесь без комков</li><li>Заметно быстрее ручного замеса</li><li>Подходит для бетона и раствора</li></ul><p><b>Где пригодится</b></p><ul><li>Фундамент, отмостка, дорожки</li><li>Стяжка пола</li><li>Кладка кирпича и блоков</li><li>Штукатурные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бетономешалка (бетоносмеситель)</li><li>Объём барабана: 180 л</li><li>Назначение: бетон и строительные растворы</li><li>Бренд: DETEX</li></ul><p><b>Безопасность:</b> ставьте машину на ровное твёрдое место и включайте через заземлённую розетку. Не опускайте руки и лопату в барабан во время вращения. После работы промойте барабан водой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Бетономішалка 180 л, DETEX</b></p><p>Бетонозмішувач для приватного будівництва та ремонту. Готує бетон, мурувальний і штукатурний розчин, сухі будівельні суміші.</p><p>Барабан об'ємом 180 л сам перемішує воду, цемент, пісок і щебінь. Розчин виходить одноріднішим, ніж під час ручного замісу, а сили й час залишаються на саму роботу.</p><p><b>Переваги</b></p><ul><li>Барабан 180 л</li><li>Однорідна суміш без грудок</li><li>Помітно швидше за ручний заміс</li><li>Підходить для бетону та розчину</li></ul><p><b>Де знадобиться</b></p><ul><li>Фундамент, вимощення, доріжки</li><li>Стяжка підлоги</li><li>Мурування цегли та блоків</li><li>Штукатурні роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: бетономішалка (бетонозмішувач)</li><li>Об'єм барабана: 180 л</li><li>Призначення: бетон і будівельні розчини</li><li>Бренд: DETEX</li></ul><p><b>Безпека:</b> ставте машину на рівне тверде місце й вмикайте через заземлену розетку. Не опускайте руки та лопату в барабан під час обертання. Після роботи промийте барабан водою.</p>]]></description>
+<attribute_set code="2682">Бетономішалки</attribute_set>
+<param paramcode="brand" name="Бренд" valuecode="6aec39d9bce647cdb1ae99a5b6950602">DETEX</param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="height" name="Висота"><![CDATA[740]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[820]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[60000]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[540]]></param>
+<param paramcode="762" name="Вага"><![CDATA[57]]></param>
+<param paramcode="6732" name="Клас" valuecode="c1d8ab4c9b7c05fa5b23cc8e55eccda8">побутова</param>
+<param paramcode="7393" name="Зернистість фракції"><![CDATA[40]]></param>
+<param paramcode="7394" name="Об'єм готової суміші"><![CDATA[130]]></param>
+<param paramcode="8306" name="Потужність двигуна"><![CDATA[800]]></param>
+<param paramcode="7392" name="Вид бетономішалки" valuecode="baeec80074cc4289455fa43bfc6ab6a0">вінцева</param>
+<param paramcode="11664" name="Тип вінця" valuecode="f21efb78942d45d908f60c1728aa0943">чавунний</param>
+<param paramcode="8310" name="Напруга живлення" valuecode="085ca31caf529faef01cfc1720bfdde6">230</param>
+<param paramcode="8312" name="Об'єм бака"><![CDATA[180]]></param>
+<param paramcode="12478" name="Вага" valuecode="0eb155bd34abbb646dfc22184814a3ca">51-70 кг</param>
+<param paramcode="2129" name="Особливості" valuecode="4ac53988f7d7ce0e07862f5978aaa8e4,71c62f46a64d4bdf3a85bdfe709039cd">мобільні, з транспортувальними колесами</param>
+<param paramcode="7397" name="Спосіб перемішування" valuecode="f4414e4cd7dfaaa4c7db804ddfa98d85">гравітаційний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="7398" name="Тип двигуна" valuecode="678773a3553bca197bf6d20c2d9166f1">електричний</param>
+<param paramcode="7395" name="Принцип дії" valuecode="3df6f364cd23d749813c80a0280df849">періодичний</param>
+<param paramcode="7396" name="Швидкість обертання бака"><![CDATA[30]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бетономешалка DETEX 180 л — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Бетономішалка DETEX 180 л — 1 шт.]]></param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Объём 180 л; Для бетона и растворов; Для частного строительства; Экономия времени на замесе]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Об'єм 180 л; Для бетону та розчинів; Для приватного будівництва; Економія часу на замісі]]></param>
+</offer>
+</offers>
+</yml_catalog>
