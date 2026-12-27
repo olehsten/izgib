@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-27 13:44">
+<yml_catalog date="2026-12-27 13:59">
 <offers>
 <offer id="9-120" available="true">
 <price>10839</price>
@@ -33,7 +33,9 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="7398" name="Тип двигуна" valuecode="678773a3553bca197bf6d20c2d9166f1">електричний</param>
 <param paramcode="7395" name="Принцип дії" valuecode="3df6f364cd23d749813c80a0280df849">періодичний</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
 <param paramcode="7396" name="Швидкість обертання бака"><![CDATA[30]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
 <param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бетономешалка DETEX 120 л — 1 шт.]]></param>
 <param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Бетономішалка DETEX 120 л — 1 шт.]]></param>
 <param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Объём 120 л; Для бетона и растворов; Для частного строительства; Экономия времени на замесе]]></param>
@@ -75,7 +77,9 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="7398" name="Тип двигуна" valuecode="678773a3553bca197bf6d20c2d9166f1">електричний</param>
 <param paramcode="7395" name="Принцип дії" valuecode="3df6f364cd23d749813c80a0280df849">періодичний</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
 <param paramcode="7396" name="Швидкість обертання бака"><![CDATA[30]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
 <param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бетономешалка DETEX 140 л — 1 шт.]]></param>
 <param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Бетономішалка DETEX 140 л — 1 шт.]]></param>
 <param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Объём 140 л; Для бетона и растворов; Для частного строительства; Экономия времени на замесе]]></param>
@@ -117,7 +121,9 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="7398" name="Тип двигуна" valuecode="678773a3553bca197bf6d20c2d9166f1">електричний</param>
 <param paramcode="7395" name="Принцип дії" valuecode="3df6f364cd23d749813c80a0280df849">періодичний</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
 <param paramcode="7396" name="Швидкість обертання бака"><![CDATA[30]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
 <param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бетономешалка DETEX 160 л — 1 шт.]]></param>
 <param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Бетономішалка DETEX 160 л — 1 шт.]]></param>
 <param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Объём 160 л; Для бетона и растворов; Для частного строительства; Экономия времени на замесе]]></param>
@@ -159,7 +165,9 @@
 <param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
 <param paramcode="7398" name="Тип двигуна" valuecode="678773a3553bca197bf6d20c2d9166f1">електричний</param>
 <param paramcode="7395" name="Принцип дії" valuecode="3df6f364cd23d749813c80a0280df849">періодичний</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
 <param paramcode="7396" name="Швидкість обертання бака"><![CDATA[30]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
 <param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бетономешалка DETEX 180 л — 1 шт.]]></param>
 <param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Бетономішалка DETEX 180 л — 1 шт.]]></param>
 <param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Объём 180 л; Для бетона и растворов; Для частного строительства; Экономия времени на замесе]]></param>
