@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-27 13:39">
+<yml_catalog date="2026-12-27 13:44">
 <offers>
 <offer id="9-120" available="true">
 <price>10839</price>
@@ -20,6 +20,7 @@
 <param paramcode="762" name="Вага"><![CDATA[45.6]]></param>
 <param paramcode="6732" name="Клас" valuecode="c1d8ab4c9b7c05fa5b23cc8e55eccda8">побутова</param>
 <param paramcode="7393" name="Зернистість фракції"><![CDATA[40]]></param>
+<param paramcode="7165" name="Популярні запити" valuecode="76e2b74f936da3ec3b4cb52d18e7202d,2e0d59b8003c78b53bd2fcdbb12e04a5">гравітаційна, з електродвигуном</param>
 <param paramcode="7394" name="Об'єм готової суміші"><![CDATA[85]]></param>
 <param paramcode="8306" name="Потужність двигуна"><![CDATA[550]]></param>
 <param paramcode="7392" name="Вид бетономішалки" valuecode="baeec80074cc4289455fa43bfc6ab6a0">вінцева</param>
@@ -61,6 +62,7 @@
 <param paramcode="762" name="Вага"><![CDATA[47.5]]></param>
 <param paramcode="6732" name="Клас" valuecode="c1d8ab4c9b7c05fa5b23cc8e55eccda8">побутова</param>
 <param paramcode="7393" name="Зернистість фракції"><![CDATA[40]]></param>
+<param paramcode="7165" name="Популярні запити" valuecode="76e2b74f936da3ec3b4cb52d18e7202d,2e0d59b8003c78b53bd2fcdbb12e04a5">гравітаційна, з електродвигуном</param>
 <param paramcode="7394" name="Об'єм готової суміші"><![CDATA[100]]></param>
 <param paramcode="8306" name="Потужність двигуна"><![CDATA[650]]></param>
 <param paramcode="7392" name="Вид бетономішалки" valuecode="baeec80074cc4289455fa43bfc6ab6a0">вінцева</param>
@@ -102,6 +104,7 @@
 <param paramcode="762" name="Вага"><![CDATA[53.2]]></param>
 <param paramcode="6732" name="Клас" valuecode="c1d8ab4c9b7c05fa5b23cc8e55eccda8">побутова</param>
 <param paramcode="7393" name="Зернистість фракції"><![CDATA[40]]></param>
+<param paramcode="7165" name="Популярні запити" valuecode="76e2b74f936da3ec3b4cb52d18e7202d,2e0d59b8003c78b53bd2fcdbb12e04a5">гравітаційна, з електродвигуном</param>
 <param paramcode="7394" name="Об'єм готової суміші"><![CDATA[115]]></param>
 <param paramcode="8306" name="Потужність двигуна"><![CDATA[700]]></param>
 <param paramcode="7392" name="Вид бетономішалки" valuecode="baeec80074cc4289455fa43bfc6ab6a0">вінцева</param>
@@ -143,6 +146,7 @@
 <param paramcode="762" name="Вага"><![CDATA[57]]></param>
 <param paramcode="6732" name="Клас" valuecode="c1d8ab4c9b7c05fa5b23cc8e55eccda8">побутова</param>
 <param paramcode="7393" name="Зернистість фракції"><![CDATA[40]]></param>
+<param paramcode="7165" name="Популярні запити" valuecode="76e2b74f936da3ec3b4cb52d18e7202d,2e0d59b8003c78b53bd2fcdbb12e04a5">гравітаційна, з електродвигуном</param>
 <param paramcode="7394" name="Об'єм готової суміші"><![CDATA[130]]></param>
 <param paramcode="8306" name="Потужність двигуна"><![CDATA[800]]></param>
 <param paramcode="7392" name="Вид бетономішалки" valuecode="baeec80074cc4289455fa43bfc6ab6a0">вінцева</param>
