@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 01:17">
+<offers>
+<offer id="3697" available="false">
+<price>52.42</price>
+<price_old>56.41</price_old>
+<availability>out_of_stock</availability>
+<category code="2597">Пилки для лобзика</category>
+<attribute_set code="2597">Пилки для лобзика</attribute_set>
+<picture>https://images.prom.ua/8015533778_pilka-dlya-elektrolobzika.jpg</picture>
+<picture>https://images.prom.ua/1112854740_pilka-dlya-elektrolobzika.jpg</picture>
+<vendor code="bosch">Bosch</vendor>
+<name lang="ru">Пилка для электролобзика по дереву BOSCH 244D</name>
+<name lang="ua">Пилка для електролобзика по дереву BOSCH 244D</name>
+<description lang="ru"><![CDATA[<p><b>Пилка для электролобзика по дереву BOSCH 244D</b></p><p>Пилка BOSCH модели 244D для электролобзика, предназначена для резки дерева. Подходит для фигурной и прямой распиловки древесины, ДСП и фанеры при столярных и ремонтных работах.</p><p><b>Преимущества</b></p><ul><li>Бренд BOSCH, модель 244D</li><li>Для резки дерева</li><li>Прямой и фигурный рез</li><li>Подходит для ДСП и фанеры</li><li>Для электролобзика</li><li>Столярные и ремонтные работы</li></ul><p><b>Где пригодится</b></p><ul><li>Прямой и фигурный распил древесины</li><li>Резка ДСП и фанеры</li><li>Монтаж мебели и столярные работы</li><li>Ремонт и строительство</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: пилка для электролобзика</li><li>Бренд: BOSCH</li><li>Модель: 244D</li><li>Материал обработки: дерево</li></ul><p><b>Уход:</b> храните в сухом месте, меняйте пилку при затуплении зубьев.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Пилка для електролобзика по дереву BOSCH 244D</b></p><p>Пилка BOSCH моделі 244D для електролобзика, призначена для різання дерева. Підходить для фігурного та прямого розпилювання деревини, ДСП і фанери при столярних і ремонтних роботах.</p><p><b>Переваги</b></p><ul><li>Бренд BOSCH, модель 244D</li><li>Для різання дерева</li><li>Прямий та фігурний різ</li><li>Підходить для ДСП і фанери</li><li>Для електролобзика</li><li>Столярні та ремонтні роботи</li></ul><p><b>Де знадобиться</b></p><ul><li>Прямий і фігурний розпил деревини</li><li>Різання ДСП і фанери</li><li>Монтаж меблів і столярні роботи</li><li>Ремонт і будівництво</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: пилка для електролобзика</li><li>Бренд: BOSCH</li><li>Модель: 244D</li><li>Матеріал обробки: дерево</li></ul><p><b>Догляд:</b> зберігайте в сухому місці, змінюйте пилку при затупленні зубів.</p>]]></description>
+<country_of_origin code="che">Швейцарія</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[T244D]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9436" name="Вид пилочки" valuecode="3fbb3e50f8545b122c98eacf51445277">для електролобзика</param>
+<param paramcode="8802" name="Довжина полотна"><![CDATA[100]]></param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="8804" name="Призначення пилки" valuecode="9cdd156505d57f37b3fe607f5bba7723,e666ed7be4a13194b8fca6b0fd56ed12">дерево, ДСП</param>
+<param paramcode="8806" name="Тип різання" valuecode="c2c5dde2d7a01d1a3eabc8d8c6d0da3f,efdfb9e3f14aec3a77c59ee20be1e471">фігурне, грубе</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: пилка для электролобзика; Модель: 244D; Материал обработки: дерево]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: пилка для електролобзика; Модель: 244D; Матеріал обробки: дерево]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param paramcode="11319" name="Тип" valuecode="975a38bb1633576a6c63332f9b9f1f2b">пилка</param>
+<param paramcode="11317" name="Тип хвостовика" valuecode="41c9aeaa3cd55ad5cd0c843d7ec022fd">T-подібний</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Пилка для электролобзика по дереву BOSCH 244D — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Пилка для електролобзика по дереву BOSCH 244D — 1 шт.]]></param>
+<param paramcode="8805" name="Направлення зубців" valuecode="e3a5d0d1467c8515937863752486cc02">вгору</param>
+<param paramcode="8803" name="Матеріал пилки" valuecode="d2ea3825e8fdfc4d6e57c712f3832ed6">HCS (високовуглецева сталь)</param>
+<param paramcode="11321" name="Крок зубців"><![CDATA[4]]></param>
+<param paramcode="8807" name="Товщина пилки"><![CDATA[1.25]]></param>
+<weight>25</weight>
+<width>80</width>
+<height>10</height>
+<length>170</length>
+</offer>
+<offer id="6295" available="false">
+<price>84.49</price>
+<price_old>92.92</price_old>
+<availability>out_of_stock</availability>
+<category code="2597">Пилки для лобзика</category>
+<attribute_set code="2597">Пилки для лобзика</attribute_set>
+<picture>https://images.prom.ua/7960740763_pila-dlya-el.jpg</picture>
+<picture>https://images.prom.ua/7047506990_pila-dlya-el.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Пилки для электролобзика по дереву T101AO 5 шт SNBOS</name>
+<name lang="ua">Пилки для електролобзика по дереву T101AO 5 шт SNBOS</name>
+<description lang="ru"><![CDATA[<p><b>Пилки для электролобзика по дереву T101AO, 5 шт., SNBOS</b></p><p>Узкие пилки с мелким зубом для чистого реза. Они легко поворачивают по линии, поэтому ими вырезают круги, дуги и фигурные детали.</p><p>Край получается ровным, с небольшим количеством сколов. Хвостовик подходит к лобзикам с креплением типа T.</p><p><b>Преимущества</b></p><ul><li>Чистый край с минимумом сколов</li><li>Фигурный и криволинейный рез</li><li>Хвостовик типа T</li><li>5 пилок в упаковке</li></ul><p><b>Где пригодится</b></p><ul><li>Фанера и ДСП</li><li>Ламинат</li><li>Тонкая доска</li><li>Поделки и мебельные детали</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: пилки для электролобзика</li><li>Модель: 101AO</li><li>Материал обработки: дерево</li><li>Рез: чистый, фигурный</li><li>Количество: 5 шт.</li><li>Бренд: SNBOS</li></ul><p><b>Безопасность:</b> меняйте пилку только при отключенном от сети инструменте, работайте в очках. На поворотах ведите лобзик медленно и не давите вбок, узкая пилка так может сломаться.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Пилки для електролобзика по дереву T101AO, 5 шт., SNBOS</b></p><p>Вузькі пилки з дрібним зубом для чистого різу. Вони легко повертають по лінії, тому ними вирізають кола, дуги та фігурні деталі.</p><p>Край виходить рівним, із невеликою кількістю сколів. Хвостовик підходить до лобзиків із кріпленням типу T.</p><p><b>Переваги</b></p><ul><li>Чистий край із мінімумом сколів</li><li>Фігурний і криволінійний різ</li><li>Хвостовик типу T</li><li>5 пилок в упаковці</li></ul><p><b>Де знадобиться</b></p><ul><li>Фанера та ДСП</li><li>Ламінат</li><li>Тонка дошка</li><li>Вироби та меблеві деталі</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: пилки для електролобзика</li><li>Модель: 101AO</li><li>Матеріал обробки: дерево</li><li>Різ: чистий, фігурний</li><li>Кількість: 5 шт.</li><li>Бренд: SNBOS</li></ul><p><b>Безпека:</b> змінюйте пилку лише коли інструмент вимкнений з мережі, працюйте в окулярах. На поворотах ведіть лобзик повільно й не тисніть убік, вузька пилка так може зламатися.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[T101AO]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9436" name="Вид пилочки" valuecode="3fbb3e50f8545b122c98eacf51445277">для електролобзика</param>
+<param paramcode="8802" name="Довжина полотна"><![CDATA[83]]></param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[5]]></param>
+<param paramcode="8804" name="Призначення пилки" valuecode="9cdd156505d57f37b3fe607f5bba7723,e666ed7be4a13194b8fca6b0fd56ed12">дерево, ДСП</param>
+<param paramcode="8806" name="Тип різання" valuecode="d4e921aad0de0c54b1d8cb74ac0ca198,c2c5dde2d7a01d1a3eabc8d8c6d0da3f">чисте, фігурне</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: пилка для электролобзика; Материал: древесина; Модель: 101AO; Количество: 5 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: пилка для електролобзика; Матеріал: деревина; Модель: 101AO; Кількість: 5 шт]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="11319" name="Тип" valuecode="e845955970ad4d5136beebcc86d62b25">набір пилок</param>
+<param paramcode="11317" name="Тип хвостовика" valuecode="41c9aeaa3cd55ad5cd0c843d7ec022fd">T-подібний</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Пилки для электролобзика по дереву T101AO SNBOS — 5 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Пилки для електролобзика по дереву T101AO SNBOS — 5 шт.]]></param>
+<param paramcode="8805" name="Направлення зубців" valuecode="e3a5d0d1467c8515937863752486cc02">вгору</param>
+<param paramcode="8803" name="Матеріал пилки" valuecode="d2ea3825e8fdfc4d6e57c712f3832ed6">HCS (високовуглецева сталь)</param>
+<param paramcode="11321" name="Крок зубців"><![CDATA[1.4]]></param>
+<weight>45</weight>
+<width>80</width>
+<height>10</height>
+<length>120</length>
+</offer>
+<offer id="6296" available="false">
+<price>54.67</price>
+<price_old>58.87</price_old>
+<availability>out_of_stock</availability>
+<category code="2597">Пилки для лобзика</category>
+<attribute_set code="2597">Пилки для лобзика</attribute_set>
+<picture>https://images.prom.ua/7960739626_pila-dlya-el.jpg</picture>
+<picture>https://images.prom.ua/7047507253_pila-dlya-el.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Пилки для электролобзика по дереву T144D 5 шт SNBOS</name>
+<name lang="ua">Пилки для електролобзика по дереву T144D 5 шт SNBOS</name>
+<description lang="ru"><![CDATA[<p><b>Пилки для электролобзика по дереву T144D, 5 шт., SNBOS</b></p><p>Пилки с крупным зубом для быстрого реза дерева. Ими распускают доску и брусок, когда важна скорость, а не идеальный край.</p><p>Край получается грубее, при необходимости его шлифуют. Хвостовик подходит к лобзикам с креплением типа T.</p><p><b>Преимущества</b></p><ul><li>Крупный зуб, быстрый рез</li><li>Удобны для прямых линий</li><li>Хвостовик типа T</li><li>5 пилок в упаковке</li></ul><p><b>Где пригодится</b></p><ul><li>Фанера и ДСП</li><li>Брус и рейка</li><li>Доска</li><li>Стройка и ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: пилки для электролобзика</li><li>Модель: 144D</li><li>Материал обработки: дерево</li><li>Рез: грубый, быстрый</li><li>Количество: 5 шт.</li><li>Бренд: SNBOS</li></ul><p><b>Безопасность:</b> меняйте пилку только при отключенном от сети инструменте, работайте в очках. Прижимайте подошву к доске, а саму доску закрепите струбциной.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Пилки для електролобзика по дереву T144D, 5 шт., SNBOS</b></p><p>Пилки з великим зубом для швидкого різу дерева. Ними розпускають дошку та брусок, коли важлива швидкість, а не ідеальний край.</p><p>Край виходить грубішим, за потреби його шліфують. Хвостовик підходить до лобзиків із кріпленням типу T.</p><p><b>Переваги</b></p><ul><li>Великий зуб, швидкий різ</li><li>Зручні для прямих ліній</li><li>Хвостовик типу T</li><li>5 пилок в упаковці</li></ul><p><b>Де знадобиться</b></p><ul><li>Фанера та ДСП</li><li>Брус і рейка</li><li>Дошка</li><li>Будівництво та ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: пилки для електролобзика</li><li>Модель: 144D</li><li>Матеріал обробки: дерево</li><li>Різ: грубий, швидкий</li><li>Кількість: 5 шт.</li><li>Бренд: SNBOS</li></ul><p><b>Безпека:</b> змінюйте пилку лише коли інструмент вимкнений з мережі, працюйте в окулярах. Притискайте підошву до дошки, а саму дошку закріпіть струбциною.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[T144D]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9436" name="Вид пилочки" valuecode="3fbb3e50f8545b122c98eacf51445277">для електролобзика</param>
+<param paramcode="8802" name="Довжина полотна"><![CDATA[100]]></param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[5]]></param>
+<param paramcode="8804" name="Призначення пилки" valuecode="9cdd156505d57f37b3fe607f5bba7723,e666ed7be4a13194b8fca6b0fd56ed12">дерево, ДСП</param>
+<param paramcode="8806" name="Тип різання" valuecode="efdfb9e3f14aec3a77c59ee20be1e471,a60749a16a003791b357655a6adca5de">грубе, пряме</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: пилка для электролобзика; Материал: древесина; Модель: 144D; Количество: 5 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: пилка для електролобзика; Матеріал: деревина; Модель: 144D; Кількість: 5 шт]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="11319" name="Тип" valuecode="e845955970ad4d5136beebcc86d62b25">набір пилок</param>
+<param paramcode="11317" name="Тип хвостовика" valuecode="41c9aeaa3cd55ad5cd0c843d7ec022fd">T-подібний</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Пилки для электролобзика по дереву T144D SNBOS — 5 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Пилки для електролобзика по дереву T144D SNBOS — 5 шт.]]></param>
+<param paramcode="8805" name="Направлення зубців" valuecode="e3a5d0d1467c8515937863752486cc02">вгору</param>
+<param paramcode="8803" name="Матеріал пилки" valuecode="d2ea3825e8fdfc4d6e57c712f3832ed6">HCS (високовуглецева сталь)</param>
+<param paramcode="11321" name="Крок зубців"><![CDATA[4]]></param>
+<param paramcode="8807" name="Товщина пилки"><![CDATA[1.25]]></param>
+<weight>45</weight>
+<width>80</width>
+<height>10</height>
+<length>120</length>
+</offer>
+<offer id="5740" available="false">
+<price>80.78</price>
+<price_old>88.16</price_old>
+<availability>out_of_stock</availability>
+<category code="2597">Пилки для лобзика</category>
+<attribute_set code="2597">Пилки для лобзика</attribute_set>
+<picture>https://images.prom.ua/7916367057_pila-dlya-lobzika.jpg</picture>
+<picture>https://images.prom.ua/7044991440_pila-dlya-lobzika.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Пилки для лобзика набор 50 шт</name>
+<name lang="ua">Пилки для лобзика набір 50 шт</name>
+<description lang="ru"><![CDATA[<p><b>Пилки для лобзика, 50 шт., Украина</b></p><p>Набор сменных пилок для выпиливания фигур, узоров и прямых деталей из фанеры, дерева, ДВП и пластика.</p><p>Тонкие пилки часто ломаются на поворотах, поэтому запас в 50 штук выручает надолго.</p><p><b>Преимущества</b></p><ul><li>Большой запас, 50 пилок</li><li>Чистый рез по фанере</li><li>Удобно для фигурных линий</li><li>Производство Украина</li></ul><p><b>Где пригодится</b></p><ul><li>Поделки и сувениры</li><li>Уроки труда и кружки</li><li>Моделирование</li><li>Рамки, шкатулки, игрушки</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: пилки для лобзика</li><li>Количество: 50 шт.</li><li>Страна: Украина</li></ul><p><b>Совет:</b> ставьте пилку зубьями вниз, к ручке, и хорошо натяните. На повороте не давите вперёд, двигайте лобзик на месте. Детям работать только рядом со взрослыми.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Пилки для лобзика, 50 шт., Україна</b></p><p>Набір змінних пилок для випилювання фігур, візерунків і прямих деталей із фанери, дерева, ДВП і пластику.</p><p>Тонкі пилки часто ламаються на поворотах, тому запас у 50 штук виручає надовго.</p><p><b>Переваги</b></p><ul><li>Великий запас, 50 пилок</li><li>Чистий різ по фанері</li><li>Зручно для фігурних ліній</li><li>Виробництво Україна</li></ul><p><b>Де знадобиться</b></p><ul><li>Вироби та сувеніри</li><li>Уроки праці й гуртки</li><li>Моделювання</li><li>Рамки, скриньки, іграшки</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: пилки для лобзика</li><li>Кількість: 50 шт.</li><li>Країна: Україна</li></ul><p><b>Порада:</b> ставте пилку зубами вниз, до ручки, і добре натягніть. На повороті не тисніть уперед, рухайте лобзик на місці. Дітям працювати лише поруч із дорослими.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9436" name="Вид пилочки" valuecode="3fbb3e50f8545b122c98eacf51445277">для електролобзика</param>
+<param paramcode="8802" name="Довжина полотна"><![CDATA[130]]></param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[50]]></param>
+<param paramcode="8804" name="Призначення пилки" valuecode="9cdd156505d57f37b3fe607f5bba7723,5b77f21eea8bd83d2f98baf543ba8432,c7ac393f02950a45b9ed8f0b8c1d1d3c">дерево, ДВП, пластик</param>
+<param paramcode="8806" name="Тип різання" valuecode="c2c5dde2d7a01d1a3eabc8d8c6d0da3f,a60749a16a003791b357655a6adca5de">фігурне, пряме</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: пилки для лобзика; Количество: 50 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: пилки для лобзика; Кількість: 50 шт]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="11319" name="Тип" valuecode="e845955970ad4d5136beebcc86d62b25">набір пилок</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Пилки для лобзика — 50 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Пилки для лобзика — 50 шт.]]></param>
+<param paramcode="8805" name="Направлення зубців" valuecode="3329adb1c953583074eece3a9ed1d6da">вниз</param>
+<param paramcode="8803" name="Матеріал пилки" valuecode="d2ea3825e8fdfc4d6e57c712f3832ed6">HCS (високовуглецева сталь)</param>
+<weight>90</weight>
+<width>60</width>
+<height>15</height>
+<length>120</length>
+</offer>
+</offers>
+</yml_catalog>
