@@ -1,0 +1,983 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 00:35">
+<offers>
+<offer id="5796" available="true">
+<price>18.36</price>
+<price_old>19.46</price_old>
+<availability>in_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7935484864_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/7045523341_bur-po-betonu.jpg</picture>
+<vendor code="ve8yzzuzjfe9uq2w">Sparta</vendor>
+<name lang="ru">Бур по бетону SDS-plus 12х150 мм SPARTA сверло</name>
+<name lang="ua">Бур по бетону SDS-plus 12х150 мм SPARTA свердло</name>
+<description lang="ru"><![CDATA[<p><b>Бур по бетону SDS-plus 12×150 мм, SPARTA</b></p><p>Бур для перфоратора с хвостовиком SDS-plus. Делает отверстия 12 мм в бетоне, кирпиче и камне под дюбель, анкер или трубку.</p><p>Длина 150 мм указана общая, с хвостовиком. Бур вставляется в патрон без ключа и не прокручивается.</p><p><b>Преимущества</b></p><ul><li>Подходит к перфораторам SDS-plus</li><li>Диаметр отверстия 12 мм</li><li>Твёрдосплавная напайка</li><li>Быстрая замена без ключа</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбель 12 мм</li><li>Бетон, кирпич, камень</li><li>Монтаж полок, карнизов, техники</li><li>Прокладка кабеля</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Диаметр: 12 мм</li><li>Длина: 150 мм</li><li>Хвостовик: SDS-plus</li><li>Бренд: SPARTA</li></ul><p><b>Безопасность:</b> перед сверлением проверьте стену детектором проводки. Не давите сильно на перфоратор, время от времени вынимайте бур, чтобы убрать пыль. Работайте в очках и респираторе.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Бур по бетону SDS-plus 12×150 мм, SPARTA</b></p><p>Бур для перфоратора з хвостовиком SDS-plus. Робить отвори 12 мм у бетоні, цеглі та камені під дюбель, анкер або трубку.</p><p>Довжина 150 мм вказана загальна, з хвостовиком. Бур вставляється в патрон без ключа й не прокручується.</p><p><b>Переваги</b></p><ul><li>Підходить до перфораторів SDS-plus</li><li>Діаметр отвору 12 мм</li><li>Твердосплавна напайка</li><li>Швидка заміна без ключа</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбель 12 мм</li><li>Бетон, цегла, камінь</li><li>Монтаж полиць, карнизів, техніки</li><li>Прокладання кабелю</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Діаметр: 12 мм</li><li>Довжина: 150 мм</li><li>Хвостовик: SDS-plus</li><li>Бренд: SPARTA</li></ul><p><b>Безпека:</b> перед свердлінням перевірте стіну детектором проводки. Не тисніть сильно на перфоратор, час від часу виймайте бур, щоб прибрати пил. Працюйте в окулярах і респіраторі.</p>]]></description>
+<country_of_origin code="deu">Німеччина</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[71116]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[150]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[12]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону SDS-plus 12х150 мм SPARTA сверло — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону SDS-plus 12х150 мм SPARTA свердло — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[100]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="2c2a59b7743c51be7d99dfd154097d34">2 грані</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>106</weight>
+<width>30</width>
+<height>17</height>
+<length>170</length>
+</offer>
+<offer id="3441" available="true">
+<price>79.66</price>
+<price_old>85.57</price_old>
+<availability>in_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7816637697_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/212661370_bur-po-betonu.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Бур по бетону FALC SDS Plus 10х260 мм</name>
+<name lang="ua">Бур по бетону FALC SDS Plus 10х260 мм</name>
+<description lang="ru"><![CDATA[<p><b>Бур по бетону FALC SDS Plus 10×260 мм</b></p><p>Бур FALC с хвостовиком SDS Plus диаметром 10 мм и длиной 260 мм. Предназначен для работы с перфоратором при сверлении отверстий в бетоне, кирпиче и камне под дюбели, анкеры и другой крепёж.</p><p><b>Преимущества</b></p><ul><li>Хвостовик SDS Plus</li><li>Диаметр 10 мм</li><li>Длина 260 мм</li><li>Предназначен для бетона, кирпича, камня</li><li>Бренд FALC</li><li>Для перфоратора с патроном SDS Plus</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбели и анкеры в бетонных и кирпичных стенах</li><li>Монтаж кронштейнов, полок, карнизов</li><li>Прокладка коммуникаций</li><li>Ремонт и строительство</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Бренд: FALC</li><li>Хвостовик: SDS Plus</li><li>Диаметр: 10 мм</li><li>Длина: 260 мм</li></ul><p><b>Уход:</b> очищайте от пыли, не перегревайте, храните в сухом месте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Бур по бетону FALC SDS Plus 10×260 мм</b></p><p>Бур FALC із хвостовиком SDS Plus діаметром 10 мм і довжиною 260 мм. Призначений для роботи з перфоратором при свердлінні отворів у бетоні, цеглі та камені під дюбелі, анкери й інші кріплення.</p><p><b>Переваги</b></p><ul><li>Хвостовик SDS Plus</li><li>Діаметр 10 мм</li><li>Довжина 260 мм</li><li>Призначений для бетону, цегли, каменю</li><li>Бренд FALC</li><li>Для перфоратора з патроном SDS Plus</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбелі та анкери в бетонних і цегляних стінах</li><li>Монтаж кронштейнів, полиць, карнизів</li><li>Прокладання комунікацій</li><li>Ремонт і будівництво</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Бренд: FALC</li><li>Хвостовик: SDS Plus</li><li>Діаметр: 10 мм</li><li>Довжина: 260 мм</li></ul><p><b>Догляд:</b> очищайте від пилу, не перегрівайте, зберігайте в сухому місці.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521,2adabc8ee1ac5232256edf21dd6987d7,94a966db75167bc70d8756732c60eaa1">бетон, цегла, камінь</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[260]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[10]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону FALC SDS Plus 10х260 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону FALC SDS Plus 10х260 мм — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[210]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="2c2a59b7743c51be7d99dfd154097d34">2 грані</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>106</weight>
+<width>20</width>
+<height>20</height>
+<length>270</length>
+</offer>
+<offer id="3443" available="true">
+<price>165.2</price>
+<price_old>177.29</price_old>
+<availability>in_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7816612132_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/212661370_bur-po-betonu.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Бур по бетону FALC SDS Plus 10х460 мм</name>
+<name lang="ua">Бур по бетону FALC SDS Plus 10х460 мм</name>
+<description lang="ru"><![CDATA[<p><b>Бур по бетону FALC SDS Plus 10×460 мм</b></p><p>Бур FALC с хвостовиком SDS Plus диаметром 10 мм и длиной 460 мм. Предназначен для работы с перфоратором при сверлении отверстий в бетоне, кирпиче и камне под дюбели, анкеры и другой крепёж.</p><p><b>Преимущества</b></p><ul><li>Хвостовик SDS Plus</li><li>Диаметр 10 мм</li><li>Длина 460 мм</li><li>Предназначен для бетона, кирпича, камня</li><li>Бренд FALC</li><li>Для перфоратора с патроном SDS Plus</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбели и анкеры в бетонных и кирпичных стенах</li><li>Монтаж кронштейнов, полок, карнизов</li><li>Прокладка коммуникаций</li><li>Ремонт и строительство</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Бренд: FALC</li><li>Хвостовик: SDS Plus</li><li>Диаметр: 10 мм</li><li>Длина: 460 мм</li></ul><p><b>Уход:</b> очищайте от пыли, не перегревайте, храните в сухом месте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Бур по бетону FALC SDS Plus 10×460 мм</b></p><p>Бур FALC із хвостовиком SDS Plus діаметром 10 мм і довжиною 460 мм. Призначений для роботи з перфоратором при свердлінні отворів у бетоні, цеглі та камені під дюбелі, анкери й інші кріплення.</p><p><b>Переваги</b></p><ul><li>Хвостовик SDS Plus</li><li>Діаметр 10 мм</li><li>Довжина 460 мм</li><li>Призначений для бетону, цегли, каменю</li><li>Бренд FALC</li><li>Для перфоратора з патроном SDS Plus</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбелі та анкери в бетонних і цегляних стінах</li><li>Монтаж кронштейнів, полиць, карнизів</li><li>Прокладання комунікацій</li><li>Ремонт і будівництво</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Бренд: FALC</li><li>Хвостовик: SDS Plus</li><li>Діаметр: 10 мм</li><li>Довжина: 460 мм</li></ul><p><b>Догляд:</b> очищайте від пилу, не перегрівайте, зберігайте в сухому місці.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521,2adabc8ee1ac5232256edf21dd6987d7,94a966db75167bc70d8756732c60eaa1">бетон, цегла, камінь</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[460]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[10]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону FALC SDS Plus 10х460 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону FALC SDS Plus 10х460 мм — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[410]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="2c2a59b7743c51be7d99dfd154097d34">2 грані</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>190</weight>
+<width>30</width>
+<height>15</height>
+<length>485</length>
+</offer>
+<offer id="3951" available="true">
+<price>59.59</price>
+<price_old>63.64</price_old>
+<availability>in_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7849412890_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/207389853_bur-po-betonu.jpg</picture>
+<vendor code="yelzkq0owkjxszyf">MTX</vendor>
+<name lang="ru">Бур по бетону Matrix 12х160 мм SDS PLUS</name>
+<name lang="ua">Бур по бетону Matrix 12х160 мм SDS PLUS</name>
+<description lang="ru"><![CDATA[<p><b>Бур по бетону Matrix 12×160 мм SDS PLUS</b></p><p>Бур по бетону Matrix диаметром 12 мм и длиной 160 мм с хвостовиком SDS PLUS. Бур SDS PLUS 12×160 предназначен для перфораторов: им сверлят отверстия в бетоне, кирпиче и камне под дюбели, анкеры и крепления. Длина 160 мм подходит для неглубоких отверстий в стенах и перекрытиях.</p><p>Бур с хвостовиком SDS PLUS подходит для перфораторов большинства брендов. Им сверлят отверстия под дюбели, анкеры, трубы и кабель в бетоне, кирпиче и камне при монтаже полок, кухонь, кондиционеров и электрики.</p><p><b>Преимущества</b></p><ul><li>Диаметр 12 мм, длина 160 мм</li><li>Хвостовик SDS PLUS — быстрая замена</li><li>Для перфораторов</li><li>Для бетона, кирпича и камня</li><li>Бренд Matrix</li><li>Под дюбели и анкеры</li></ul><p><b>Где пригодится</b></p><ul><li>Сверление бетонных стен и перекрытий</li><li>Отверстия под дюбели и анкеры</li><li>Монтаж креплений, кронштейнов и полок</li><li>Ремонтные и строительные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Бренд: Matrix</li><li>Диаметр: 12 мм</li><li>Длина: 160 мм</li><li>Хвостовик: SDS PLUS</li><li>Материал обработки: бетон, кирпич, камень</li></ul><p><b>Уход:</b> не перегревайте бур, периодически выводите его из отверстия для удаления пыли, храните в сухом месте.</p><p><b>Совет:</b> сверлите в режиме «сверление с ударом», не давите на перфоратор сильно — бур работает за счёт удара, а лишнее усилие только ускоряет износ.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Бур по бетону Matrix 12×160 мм SDS PLUS</b></p><p>Бур по бетону Matrix діаметром 12 мм і довжиною 160 мм з хвостовиком SDS PLUS. Бур SDS PLUS 12×160 призначений для перфораторів: ним свердлять отвори в бетоні, цеглі та камені під дюбелі, анкери й кріплення. Довжина 160 мм підходить для неглибоких отворів у стінах і перекриттях.</p><p>Бур із хвостовиком SDS PLUS підходить для перфораторів більшості брендів. Ним свердлять отвори під дюбелі, анкери, труби й кабель у бетоні, цеглі та камені під час монтажу полиць, кухонь, кондиціонерів і електрики.</p><p><b>Переваги</b></p><ul><li>Діаметр 12 мм, довжина 160 мм</li><li>Хвостовик SDS PLUS — швидка заміна</li><li>Для перфораторів</li><li>Для бетону, цегли та каменю</li><li>Бренд Matrix</li><li>Під дюбелі та анкери</li></ul><p><b>Де знадобиться</b></p><ul><li>Свердління бетонних стін і перекриттів</li><li>Отвори під дюбелі та анкери</li><li>Монтаж кріплень, кронштейнів і полиць</li><li>Ремонтні та будівельні роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Бренд: Matrix</li><li>Діаметр: 12 мм</li><li>Довжина: 160 мм</li><li>Хвостовик: SDS PLUS</li><li>Матеріал обробки: бетон, цегла, камінь</li></ul><p><b>Догляд:</b> не перегрівайте бур, періодично виводьте його з отвору для видалення пилу, зберігайте в сухому місці.</p><p><b>Порада:</b> свердліть у режимі «свердління з ударом», не тисніть на перфоратор сильно — бур працює завдяки удару, а зайве зусилля лише пришвидшує знос.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[710239]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521,2adabc8ee1ac5232256edf21dd6987d7">бетон, цегла</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[160]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[12]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону Matrix 12х160 мм SDS PLUS — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону Matrix 12х160 мм SDS PLUS — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[110]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="2c2a59b7743c51be7d99dfd154097d34">2 грані</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>111</weight>
+<width>30</width>
+<height>17</height>
+<length>180</length>
+</offer>
+<offer id="3341" available="true">
+<price>33.96</price>
+<price_old>36.24</price_old>
+<availability>in_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7804932979_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/207389853_bur-po-betonu.jpg</picture>
+<vendor code="yelzkq0owkjxszyf">MTX</vendor>
+<name lang="ru">Бур по бетону Matrix 5х110 мм SDS PLUS для перфоратора</name>
+<name lang="ua">Бур по бетону Matrix 5х110 мм SDS PLUS для перфоратора</name>
+<description lang="ru"><![CDATA[<p><b>Бур по бетону Matrix 5×110 мм SDS PLUS</b></p><p>Бур Matrix диаметром 5 мм и длиной 110 мм с хвостовиком SDS PLUS для перфораторов. Предназначен для сверления небольших отверстий в бетоне, кирпиче и камне под дюбели и крепёж.</p><p><b>Преимущества</b></p><ul><li>Диаметр 5 мм, длина 110 мм</li><li>Хвостовик SDS PLUS</li><li>Подходит для бетона, кирпича, камня</li><li>Для небольших отверстий под дюбели</li><li>Бренд Matrix</li><li>Пригоден для перфораторов SDS PLUS</li></ul><p><b>Где пригодится</b></p><ul><li>Сверление отверстий под дюбели в бетоне и кирпиче</li><li>Монтаж электропроводки и крепления</li><li>Ремонт и строительство</li><li>Работа с перфоратором SDS PLUS</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Бренд: Matrix</li><li>Диаметр: 5 мм</li><li>Длина: 110 мм</li><li>Хвостовик: SDS PLUS</li></ul><p><b>Уход:</b> очищайте после использования от грязи и пыли, храните в сухом месте, чтобы избежать коррозии.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Бур по бетону Matrix 5×110 мм SDS PLUS</b></p><p>Бур Matrix діаметром 5 мм і довжиною 110 мм з хвостовиком SDS PLUS для перфораторів. Призначений для свердління невеликих отворів у бетоні, цеглі й камені під дюбелі та кріплення.</p><p><b>Переваги</b></p><ul><li>Діаметр 5 мм, довжина 110 мм</li><li>Хвостовик SDS PLUS</li><li>Підходить для бетону, цегли, каменю</li><li>Для невеликих отворів під дюбелі</li><li>Бренд Matrix</li><li>Придатний для перфораторів SDS PLUS</li></ul><p><b>Де знадобиться</b></p><ul><li>Свердління отворів під дюбелі в бетоні й цеглі</li><li>Монтаж електропроводки та кріплення</li><li>Ремонт і будівництво</li><li>Робота з перфоратором SDS PLUS</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Бренд: Matrix</li><li>Діаметр: 5 мм</li><li>Довжина: 110 мм</li><li>Хвостовик: SDS PLUS</li></ul><p><b>Догляд:</b> очищайте після використання від бруду й пилу, зберігайте в сухому місці, щоб уникнути корозії.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[710029]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[110]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[5]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону Matrix 5х110 мм SDS PLUS для перфоратора — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону Matrix 5х110 мм SDS PLUS для перфоратора — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[60]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="2c2a59b7743c51be7d99dfd154097d34">2 грані</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>44</weight>
+<width>30</width>
+<height>15</height>
+<length>130</length>
+</offer>
+<offer id="5717" available="true">
+<price>42.51</price>
+<price_old>45.83</price_old>
+<availability>in_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7916383641_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/7044986787_bur-po-betonu.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Бур по бетону SDS-plus 5х110 мм FALC сверло</name>
+<name lang="ua">Бур по бетону SDS-plus 5х110 мм FALC свердло</name>
+<description lang="ru"><![CDATA[<p><b>Бур по бетону SDS-plus 5×110 мм FALC</b></p><p>Бур для перфоратора с хвостовиком SDS-plus. Делает отверстия 5 мм в бетоне, кирпиче и камне под дюбель, анкер или трубку.</p><p>Длина 110 мм указана общая, с хвостовиком. Бур вставляется в патрон без ключа и не прокручивается.</p><p><b>Преимущества</b></p><ul><li>Подходит к перфораторам SDS-plus</li><li>Диаметр отверстия 5 мм</li><li>Твёрдосплавная напайка</li><li>Быстрая замена без ключа</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбель 5 мм</li><li>Бетон, кирпич, камень</li><li>Монтаж полок, карнизов, техники</li><li>Прокладка кабеля</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Диаметр: 5 мм</li><li>Длина: 110 мм</li><li>Хвостовик: SDS-plus, FALC</li></ul><p><b>Безопасность:</b> перед сверлением проверьте стену детектором проводки. Не давите сильно на перфоратор, время от времени вынимайте бур, чтобы убрать пыль. Работайте в очках и респираторе.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Бур по бетону SDS-plus 5×110 мм FALC</b></p><p>Бур для перфоратора з хвостовиком SDS-plus. Робить отвори 5 мм у бетоні, цеглі та камені під дюбель, анкер або трубку.</p><p>Довжина 110 мм вказана загальна, з хвостовиком. Бур вставляється в патрон без ключа й не прокручується.</p><p><b>Переваги</b></p><ul><li>Підходить до перфораторів SDS-plus</li><li>Діаметр отвору 5 мм</li><li>Твердосплавна напайка</li><li>Швидка заміна без ключа</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбель 5 мм</li><li>Бетон, цегла, камінь</li><li>Монтаж полиць, карнизів, техніки</li><li>Прокладання кабелю</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Діаметр: 5 мм</li><li>Довжина: 110 мм</li><li>Хвостовик: SDS-plus, FALC</li></ul><p><b>Безпека:</b> перед свердлінням перевірте стіну детектором проводки. Не тисніть сильно на перфоратор, час від часу виймайте бур, щоб прибрати пил. Працюйте в окулярах і респіраторі.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[110]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[5]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону SDS-plus 5х110 мм FALC сверло — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону SDS-plus 5х110 мм FALC свердло — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[60]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="2c2a59b7743c51be7d99dfd154097d34">2 грані</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>44</weight>
+<width>30</width>
+<height>15</height>
+<length>130</length>
+</offer>
+<offer id="5912" available="true">
+<price>152.06</price>
+<price_old>162.87</price_old>
+<availability>in_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7045732821_bur-po-betonu.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Сверло по бетону SDS-plus 8х460 мм FALC бур</name>
+<name lang="ua">Свердло по бетону SDS-plus 8х460 мм FALC бур</name>
+<description lang="ru"><![CDATA[<p><b>Сверло по бетону SDS-plus 8×460 мм, FALC</b></p><p>Бур для перфоратора с хвостовиком SDS-plus. Делает отверстия 8 мм в бетоне, кирпиче и камне, это размер под ходовой дюбель и анкер.</p><p>Общая длина 460 мм позволяет пройти стену насквозь и сверлить через толстый слой утеплителя.</p><p><b>Преимущества</b></p><ul><li>Подходит к перфораторам SDS-plus</li><li>Ходовой диаметр 8 мм</li><li>Длина 460 мм для сквозных отверстий</li><li>Быстрая установка без ключа</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбель 8 мм</li><li>Бетон, кирпич, камень</li><li>Монтаж полок, карнизов, кабеля</li><li>Крепление через утеплитель</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: сверло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Количество: 1 шт.</li><li>Диаметр: 8 мм</li><li>Общая длина: 460 мм</li><li>Бренд: FALC</li></ul><p><b>Безопасность:</b> проверьте, нет ли в стене проводки и труб. Работайте в очках и маске, время от времени вынимайте бур, чтобы вышла пыль. Хвостовик слегка смажьте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Свердло по бетону SDS-plus 8×460 мм, FALC</b></p><p>Бур для перфоратора з хвостовиком SDS-plus. Робить отвори 8 мм у бетоні, цеглі та камені, це розмір під ходовий дюбель і анкер.</p><p>Загальна довжина 460 мм дає змогу пройти стіну наскрізь і свердлити крізь товстий шар утеплювача.</p><p><b>Переваги</b></p><ul><li>Підходить до перфораторів SDS-plus</li><li>Ходовий діаметр 8 мм</li><li>Довжина 460 мм для наскрізних отворів</li><li>Швидке встановлення без ключа</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбель 8 мм</li><li>Бетон, цегла, камінь</li><li>Монтаж полиць, карнизів, кабелю</li><li>Кріплення крізь утеплювач</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: свердло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Кількість: 1 шт.</li><li>Діаметр: 8 мм</li><li>Загальна довжина: 460 мм</li><li>Бренд: FALC</li></ul><p><b>Безпека:</b> перевірте, чи немає в стіні проводки та труб. Працюйте в окулярах і масці, час від часу виймайте бур, щоб вийшов пил. Хвостовик злегка змастіть.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[460]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[8]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Сверло по бетону SDS-plus 8х460 мм FALC бур — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Свердло по бетону SDS-plus 8х460 мм FALC бур — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[410]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="2c2a59b7743c51be7d99dfd154097d34">2 грані</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>122</weight>
+<width>30</width>
+<height>15</height>
+<length>425</length>
+</offer>
+<offer id="2139" available="false">
+<price>45.84</price>
+<price_old>49.59</price_old>
+<availability>out_of_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7785225941_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/6917623622_bur-po-betonu.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Бур по бетону SDS Plus S4 6х160 мм для перфоратора</name>
+<name lang="ua">Бур по бетону SDS Plus S4 6х160 мм для перфоратора</name>
+<description lang="ru"><![CDATA[<p><b>Бур SDS Plus S4 6×160 мм</b></p><p>Бур SDS Plus S4 диаметром 6 мм и длиной 160 мм для перфораторов с патроном SDS Plus. Предназначен для сверления отверстий в бетоне, кирпиче и камне с ударом. Хвостовик SDS Plus быстро фиксируется в патроне и не требует ключа.</p><p><b>Преимущества</b></p><ul><li>Хвостовик SDS Plus — быстрая фиксация без ключа</li><li>Диаметр 6 мм, длина 160 мм</li><li>Для сверления с ударом</li><li>Подходит для бетона, кирпича, камня</li><li>Универсальный размер для установки дюбелей</li><li>Пригоден для ремонта и строительства</li></ul><p><b>Где пригодится</b></p><ul><li>Сверление отверстий под дюбели в бетоне и кирпиче</li><li>Монтаж электропроводки и крепления на стенах</li><li>Ремонт и строительство</li><li>Работа с перфоратором SDS Plus</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Хвостовик: SDS Plus</li><li>Серия: S4</li><li>Диаметр: 6 мм</li><li>Длина: 160 мм</li></ul><p><b>Уход:</b> очищайте от пыли после работы, храните в сухом месте; не перегревайте — делайте паузы при глубоком сверлении.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Бур SDS Plus S4 6×160 мм</b></p><p>Бур SDS Plus S4 діаметром 6 мм і довжиною 160 мм для перфораторів із патроном SDS Plus. Призначений для свердління отворів у бетоні, цеглі та каменю з ударом. Хвостовик SDS Plus швидко фіксується в патроні й не потребує ключа.</p><p><b>Переваги</b></p><ul><li>Хвостовик SDS Plus — швидка фіксація без ключа</li><li>Діаметр 6 мм, довжина 160 мм</li><li>Для свердління з ударом</li><li>Підходить для бетону, цегли, каменю</li><li>Універсальний розмір для встановлення дюбелів</li><li>Придатний для ремонту й будівництва</li></ul><p><b>Де знадобиться</b></p><ul><li>Свердління отворів під дюбелі в бетоні й цеглі</li><li>Монтаж електропроводки та кріплення на стінах</li><li>Ремонт і будівництво</li><li>Робота з перфоратором SDS Plus</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Хвостовик: SDS Plus</li><li>Серія: S4</li><li>Діаметр: 6 мм</li><li>Довжина: 160 мм</li></ul><p><b>Догляд:</b> очищайте від пилу після роботи, зберігайте в сухому місці; не перегрівайте — робіть паузи при глибокому свердлінні.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[160]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[6]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону SDS Plus S4 6х160 мм для перфоратора — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону SDS Plus S4 6х160 мм для перфоратора — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[110]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="520779f8b7c3438178230a572130a358">4 грані (квадро)</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>53</weight>
+<width>30</width>
+<height>15</height>
+<length>180</length>
+</offer>
+<offer id="2140" available="true">
+<price>75.4</price>
+<price_old>81.53</price_old>
+<availability>in_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7785228895_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/6917623623_bur-po-betonu.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Бур по бетону SDS Plus S4 6х210 мм для перфоратора</name>
+<name lang="ua">Бур по бетону SDS Plus S4 6х210 мм для перфоратора</name>
+<description lang="ru"><![CDATA[<p><b>Бур SDS Plus S4 6×210 мм</b></p><p>Бур SDS Plus S4 диаметром 6 мм и длиной 210 мм для перфораторов с патроном SDS Plus. Предназначен для сверления отверстий в бетоне, кирпиче и камне с ударом. Хвостовик SDS Plus быстро фиксируется в патроне и не требует ключа.</p><p><b>Преимущества</b></p><ul><li>Хвостовик SDS Plus — быстрая фиксация без ключа</li><li>Диаметр 6 мм, длина 210 мм</li><li>Для сверления с ударом</li><li>Подходит для бетона, кирпича, камня</li><li>Универсальный размер для установки дюбелей</li><li>Пригоден для ремонта и строительства</li></ul><p><b>Где пригодится</b></p><ul><li>Сверление отверстий под дюбели в бетоне и кирпиче</li><li>Монтаж электропроводки и крепления на стенах</li><li>Ремонт и строительство</li><li>Работа с перфоратором SDS Plus</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Хвостовик: SDS Plus</li><li>Серия: S4</li><li>Диаметр: 6 мм</li><li>Длина: 210 мм</li></ul><p><b>Уход:</b> очищайте от пыли после работы, храните в сухом месте; не перегревайте — делайте паузы при глубоком сверлении.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Бур SDS Plus S4 6×210 мм</b></p><p>Бур SDS Plus S4 діаметром 6 мм і довжиною 210 мм для перфораторів із патроном SDS Plus. Призначений для свердління отворів у бетоні, цеглі та каменю з ударом. Хвостовик SDS Plus швидко фіксується в патроні й не потребує ключа.</p><p><b>Переваги</b></p><ul><li>Хвостовик SDS Plus — швидка фіксація без ключа</li><li>Діаметр 6 мм, довжина 210 мм</li><li>Для свердління з ударом</li><li>Підходить для бетону, цегли, каменю</li><li>Універсальний розмір для встановлення дюбелів</li><li>Придатний для ремонту й будівництва</li></ul><p><b>Де знадобиться</b></p><ul><li>Свердління отворів під дюбелі в бетоні й цеглі</li><li>Монтаж електропроводки та кріплення на стінах</li><li>Ремонт і будівництво</li><li>Робота з перфоратором SDS Plus</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Хвостовик: SDS Plus</li><li>Серія: S4</li><li>Діаметр: 6 мм</li><li>Довжина: 210 мм</li></ul><p><b>Догляд:</b> очищайте від пилу після роботи, зберігайте в сухому місці; не перегрівайте — робіть паузи при глибокому свердлінні.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[210]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[6]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону SDS Plus S4 6х210 мм для перфоратора — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону SDS Plus S4 6х210 мм для перфоратора — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[160]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="520779f8b7c3438178230a572130a358">4 грані (квадро)</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>60</weight>
+<width>30</width>
+<height>15</height>
+<length>235</length>
+</offer>
+<offer id="2145" available="false">
+<price>87.28</price>
+<price_old>94.76</price_old>
+<availability>out_of_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7785234226_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/6917623630_bur-po-betonu.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Бур по бетону SDS Plus S4 8х260 мм для перфоратора</name>
+<name lang="ua">Бур по бетону SDS Plus S4 8х260 мм для перфоратора</name>
+<description lang="ru"><![CDATA[<p><b>Бур SDS Plus S4 8×260 мм</b></p><p>Бур SDS Plus S4 диаметром 8 мм и длиной 260 мм для перфораторов с патроном SDS Plus. Предназначен для сверления отверстий в бетоне, кирпиче и камне с ударом. Хвостовик SDS Plus быстро фиксируется в патроне и не требует ключа.</p><p><b>Преимущества</b></p><ul><li>Хвостовик SDS Plus — быстрая фиксация без ключа</li><li>Диаметр 8 мм, длина 260 мм</li><li>Для сверления с ударом</li><li>Подходит для бетона, кирпича, камня</li><li>Универсальный размер для установки дюбелей</li><li>Пригоден для ремонта и строительства</li></ul><p><b>Где пригодится</b></p><ul><li>Сверление отверстий под дюбели в бетоне и кирпиче</li><li>Монтаж электропроводки и крепления на стенах</li><li>Ремонт и строительство</li><li>Работа с перфоратором SDS Plus</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Хвостовик: SDS Plus</li><li>Серия: S4</li><li>Диаметр: 8 мм</li><li>Длина: 260 мм</li></ul><p><b>Уход:</b> очищайте от пыли после работы, храните в сухом месте; не перегревайте — делайте паузы при глубоком сверлении.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Бур SDS Plus S4 8×260 мм</b></p><p>Бур SDS Plus S4 діаметром 8 мм і довжиною 260 мм для перфораторів із патроном SDS Plus. Призначений для свердління отворів у бетоні, цеглі та каменю з ударом. Хвостовик SDS Plus швидко фіксується в патроні й не потребує ключа.</p><p><b>Переваги</b></p><ul><li>Хвостовик SDS Plus — швидка фіксація без ключа</li><li>Діаметр 8 мм, довжина 260 мм</li><li>Для свердління з ударом</li><li>Підходить для бетону, цегли, каменю</li><li>Універсальний розмір для встановлення дюбелів</li><li>Придатний для ремонту й будівництва</li></ul><p><b>Де знадобиться</b></p><ul><li>Свердління отворів під дюбелі в бетоні й цеглі</li><li>Монтаж електропроводки та кріплення на стінах</li><li>Ремонт і будівництво</li><li>Робота з перфоратором SDS Plus</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Хвостовик: SDS Plus</li><li>Серія: S4</li><li>Діаметр: 8 мм</li><li>Довжина: 260 мм</li></ul><p><b>Догляд:</b> очищайте від пилу після роботи, зберігайте в сухому місці; не перегрівайте — робіть паузи при глибокому свердлінні.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[260]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[8]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону SDS Plus S4 8х260 мм для перфоратора — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону SDS Plus S4 8х260 мм для перфоратора — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[210]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="520779f8b7c3438178230a572130a358">4 грані (квадро)</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>89</weight>
+<width>30</width>
+<height>15</height>
+<length>285</length>
+</offer>
+<offer id="2146" available="false">
+<price>95.77</price>
+<price_old>103.63</price_old>
+<availability>out_of_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7785238484_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/6917623622_bur-po-betonu.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Бур по бетону SDS Plus S4 8х310 мм для перфоратора</name>
+<name lang="ua">Бур по бетону SDS Plus S4 8х310 мм для перфоратора</name>
+<description lang="ru"><![CDATA[<p><b>Бур SDS Plus S4 8×310 мм</b></p><p>Бур SDS Plus S4 диаметром 8 мм и длиной 310 мм для перфораторов с патроном SDS Plus. Предназначен для сверления отверстий в бетоне, кирпиче и камне с ударом. Хвостовик SDS Plus быстро фиксируется в патроне и не требует ключа.</p><p><b>Преимущества</b></p><ul><li>Хвостовик SDS Plus — быстрая фиксация без ключа</li><li>Диаметр 8 мм, длина 310 мм</li><li>Для сверления с ударом</li><li>Подходит для бетона, кирпича, камня</li><li>Универсальный размер для установки дюбелей</li><li>Пригоден для ремонта и строительства</li></ul><p><b>Где пригодится</b></p><ul><li>Сверление отверстий под дюбели в бетоне и кирпиче</li><li>Монтаж электропроводки и крепления на стенах</li><li>Ремонт и строительство</li><li>Работа с перфоратором SDS Plus</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Хвостовик: SDS Plus</li><li>Серия: S4</li><li>Диаметр: 8 мм</li><li>Длина: 310 мм</li></ul><p><b>Уход:</b> очищайте от пыли после работы, храните в сухом месте; не перегревайте — делайте паузы при глубоком сверлении.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Бур SDS Plus S4 8×310 мм</b></p><p>Бур SDS Plus S4 діаметром 8 мм і довжиною 310 мм для перфораторів із патроном SDS Plus. Призначений для свердління отворів у бетоні, цеглі та каменю з ударом. Хвостовик SDS Plus швидко фіксується в патроні й не потребує ключа.</p><p><b>Переваги</b></p><ul><li>Хвостовик SDS Plus — швидка фіксація без ключа</li><li>Діаметр 8 мм, довжина 310 мм</li><li>Для свердління з ударом</li><li>Підходить для бетону, цегли, каменю</li><li>Універсальний розмір для встановлення дюбелів</li><li>Придатний для ремонту й будівництва</li></ul><p><b>Де знадобиться</b></p><ul><li>Свердління отворів під дюбелі в бетоні й цеглі</li><li>Монтаж електропроводки та кріплення на стінах</li><li>Ремонт і будівництво</li><li>Робота з перфоратором SDS Plus</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: бур по бетону</li><li>Хвостовик: SDS Plus</li><li>Серія: S4</li><li>Діаметр: 8 мм</li><li>Довжина: 310 мм</li></ul><p><b>Догляд:</b> очищайте від пилу після роботи, зберігайте в сухому місці; не перегрівайте — робіть паузи при глибокому свердлінні.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[310]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[8]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону SDS Plus S4 8х310 мм для перфоратора — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Бур по бетону SDS Plus S4 8х310 мм для перфоратора — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[260]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="520779f8b7c3438178230a572130a358">4 грані (квадро)</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>100</weight>
+<width>30</width>
+<height>15</height>
+<length>335</length>
+</offer>
+<offer id="6418" available="false">
+<price>73.98</price>
+<price_old>78.3</price_old>
+<availability>out_of_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7965373746_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/7047509538_bur-po-betonu.jpg</picture>
+<vendor code="3a694a50b844497697a201c0caaf3315">Apro</vendor>
+<name lang="ru">Сверло по бетону SDS-plus 10х210 мм S4 APRO бур</name>
+<name lang="ua">Свердло по бетону SDS-plus 10х210 мм S4 APRO бур</name>
+<description lang="ru"><![CDATA[<p><b>Сверло по бетону SDS-plus S4 10×210 мм, APRO</b></p><p>Бур для перфоратора с хвостовиком SDS-plus. Делает отверстия 10 мм в бетоне, кирпиче и камне, этот размер берут под дюбель и анкер.</p><p>Общая длина 210 мм позволяет сверлить глубоко и проходить через толстый слой штукатурки или утеплителя.</p><p><b>Преимущества</b></p><ul><li>Подходит к перфораторам SDS-plus</li><li>Ходовой диаметр 10 мм</li><li>Длина 210 мм для глубоких отверстий</li><li>Быстрая установка без ключа</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбель 10 мм</li><li>Бетон, кирпич, камень</li><li>Монтаж полок, карнизов, кабеля</li><li>Крепление через утеплитель</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: сверло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип кромки: S4</li><li>Диаметр: 10 мм</li><li>Общая длина: 210 мм</li><li>Бренд: APRO</li></ul><p><b>Безопасность:</b> проверьте, нет ли в стене проводки и труб. Работайте в очках и маске, время от времени вынимайте бур, чтобы вышла пыль. Хвостовик слегка смажьте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Свердло по бетону SDS-plus S4 10×210 мм, APRO</b></p><p>Бур для перфоратора з хвостовиком SDS-plus. Робить отвори 10 мм у бетоні, цеглі та камені, цей розмір беруть під дюбель та анкер.</p><p>Загальна довжина 210 мм дає змогу свердлити глибоко й проходити крізь товстий шар штукатурки чи утеплювача.</p><p><b>Переваги</b></p><ul><li>Підходить до перфораторів SDS-plus</li><li>Ходовий діаметр 10 мм</li><li>Довжина 210 мм для глибоких отворів</li><li>Швидке встановлення без ключа</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбель 10 мм</li><li>Бетон, цегла, камінь</li><li>Монтаж полиць, карнизів, кабелю</li><li>Кріплення крізь утеплювач</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: свердло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип крайки: S4</li><li>Діаметр: 10 мм</li><li>Загальна довжина: 210 мм</li><li>Бренд: APRO</li></ul><p><b>Безпека:</b> перевірте, чи немає в стіні проводки та труб. Працюйте в окулярах і масці, час від часу виймайте бур, щоб вийшов пил. Хвостовик злегка змастіть.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[815029]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[210]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[10]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Сверло по бетону SDS-plus 10х210 мм S4 APRO бур — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Свердло по бетону SDS-plus 10х210 мм S4 APRO бур — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[160]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="520779f8b7c3438178230a572130a358">4 грані (квадро)</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>98</weight>
+<width>30</width>
+<height>15</height>
+<length>235</length>
+</offer>
+<offer id="6553" available="true">
+<price>74.43</price>
+<price_old>79.4</price_old>
+<availability>in_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7971962933_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/7581155825_bur-po-betonu.jpg</picture>
+<vendor code="3a694a50b844497697a201c0caaf3315">Apro</vendor>
+<name lang="ru">Сверло по бетону SDS-plus 10х260 мм S4 APRO бур</name>
+<name lang="ua">Свердло по бетону SDS-plus 10х260 мм S4 APRO бур</name>
+<description lang="ru"><![CDATA[<p><b>Сверло по бетону SDS-plus S4 10×260 мм, APRO</b></p><p>Бур для перфоратора с хвостовиком SDS-plus. Делает отверстия 10 мм в бетоне, кирпиче и камне, этот размер берут под дюбель и анкер.</p><p>Общая длина 260 мм позволяет сверлить глубоко и проходить через толстый слой штукатурки или утеплителя.</p><p><b>Преимущества</b></p><ul><li>Подходит к перфораторам SDS-plus</li><li>Ходовой диаметр 10 мм</li><li>Длина 260 мм для глубоких отверстий</li><li>Быстрая установка без ключа</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбель 10 мм</li><li>Бетон, кирпич, камень</li><li>Монтаж полок, карнизов, кабеля</li><li>Крепление через утеплитель</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: сверло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип кромки: S4</li><li>Диаметр: 10 мм</li><li>Общая длина: 260 мм</li><li>Бренд: APRO</li></ul><p><b>Безопасность:</b> проверьте, нет ли в стене проводки и труб. Работайте в очках и маске, время от времени вынимайте бур, чтобы вышла пыль. Хвостовик слегка смажьте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Свердло по бетону SDS-plus S4 10×260 мм, APRO</b></p><p>Бур для перфоратора з хвостовиком SDS-plus. Робить отвори 10 мм у бетоні, цеглі та камені, цей розмір беруть під дюбель та анкер.</p><p>Загальна довжина 260 мм дає змогу свердлити глибоко й проходити крізь товстий шар штукатурки чи утеплювача.</p><p><b>Переваги</b></p><ul><li>Підходить до перфораторів SDS-plus</li><li>Ходовий діаметр 10 мм</li><li>Довжина 260 мм для глибоких отворів</li><li>Швидке встановлення без ключа</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбель 10 мм</li><li>Бетон, цегла, камінь</li><li>Монтаж полиць, карнизів, кабелю</li><li>Кріплення крізь утеплювач</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: свердло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип крайки: S4</li><li>Діаметр: 10 мм</li><li>Загальна довжина: 260 мм</li><li>Бренд: APRO</li></ul><p><b>Безпека:</b> перевірте, чи немає в стіні проводки та труб. Працюйте в окулярах і масці, час від часу виймайте бур, щоб вийшов пил. Хвостовик злегка змастіть.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[815030]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[260]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[10]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Сверло по бетону SDS-plus 10х260 мм S4 APRO бур — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Свердло по бетону SDS-plus 10х260 мм S4 APRO бур — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[210]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="520779f8b7c3438178230a572130a358">4 грані (квадро)</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>116</weight>
+<width>30</width>
+<height>15</height>
+<length>285</length>
+</offer>
+<offer id="6393" available="false">
+<price>94.95</price>
+<price_old>103.4</price_old>
+<availability>out_of_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7965581212_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/7047509538_bur-po-betonu.jpg</picture>
+<vendor code="3a694a50b844497697a201c0caaf3315">Apro</vendor>
+<name lang="ru">Сверло по бетону SDS-plus 10х310 мм S4 APRO бур</name>
+<name lang="ua">Свердло по бетону SDS-plus 10х310 мм S4 APRO бур</name>
+<description lang="ru"><![CDATA[<p><b>Сверло по бетону SDS-plus S4 10×310 мм, APRO</b></p><p>Бур для перфоратора с хвостовиком SDS-plus. Делает отверстия 10 мм в бетоне, кирпиче и камне, этот размер берут под дюбель и анкер.</p><p>Общая длина 310 мм позволяет сверлить глубоко и проходить через толстый слой штукатурки или утеплителя.</p><p><b>Преимущества</b></p><ul><li>Подходит к перфораторам SDS-plus</li><li>Ходовой диаметр 10 мм</li><li>Длина 310 мм для глубоких отверстий</li><li>Быстрая установка без ключа</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбель 10 мм</li><li>Бетон, кирпич, камень</li><li>Монтаж полок, карнизов, кабеля</li><li>Крепление через утеплитель</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: сверло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип кромки: S4</li><li>Диаметр: 10 мм</li><li>Общая длина: 310 мм</li><li>Бренд: APRO</li></ul><p><b>Безопасность:</b> проверьте, нет ли в стене проводки и труб. Работайте в очках и маске, время от времени вынимайте бур, чтобы вышла пыль. Хвостовик слегка смажьте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Свердло по бетону SDS-plus S4 10×310 мм, APRO</b></p><p>Бур для перфоратора з хвостовиком SDS-plus. Робить отвори 10 мм у бетоні, цеглі та камені, цей розмір беруть під дюбель та анкер.</p><p>Загальна довжина 310 мм дає змогу свердлити глибоко й проходити крізь товстий шар штукатурки чи утеплювача.</p><p><b>Переваги</b></p><ul><li>Підходить до перфораторів SDS-plus</li><li>Ходовий діаметр 10 мм</li><li>Довжина 310 мм для глибоких отворів</li><li>Швидке встановлення без ключа</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбель 10 мм</li><li>Бетон, цегла, камінь</li><li>Монтаж полиць, карнизів, кабелю</li><li>Кріплення крізь утеплювач</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: свердло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип крайки: S4</li><li>Діаметр: 10 мм</li><li>Загальна довжина: 310 мм</li><li>Бренд: APRO</li></ul><p><b>Безпека:</b> перевірте, чи немає в стіні проводки та труб. Працюйте в окулярах і масці, час від часу виймайте бур, щоб вийшов пил. Хвостовик злегка змастіть.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[815031]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[310]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[10]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Сверло по бетону SDS-plus 10х310 мм S4 APRO бур — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Свердло по бетону SDS-plus 10х310 мм S4 APRO бур — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[260]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="520779f8b7c3438178230a572130a358">4 грані (квадро)</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>135</weight>
+<width>30</width>
+<height>15</height>
+<length>335</length>
+</offer>
+<offer id="6384" available="true">
+<price>83.25</price>
+<price_old>90.61</price_old>
+<availability>in_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7967437252_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/7047509538_bur-po-betonu.jpg</picture>
+<vendor code="3a694a50b844497697a201c0caaf3315">Apro</vendor>
+<name lang="ru">Сверло по бетону SDS-plus 12х160 мм S4 APRO бур</name>
+<name lang="ua">Свердло по бетону SDS-plus 12х160 мм S4 APRO бур</name>
+<description lang="ru"><![CDATA[<p><b>Сверло по бетону SDS-plus S4 12×160 мм, APRO</b></p><p>Бур для перфоратора с хвостовиком SDS-plus. Делает отверстия 12 мм в бетоне, кирпиче и камне, этот размер берут под анкеры и крупные дюбели.</p><p>Общая длина 160 мм подходит для большинства монтажных работ.</p><p><b>Преимущества</b></p><ul><li>Подходит к перфораторам SDS-plus</li><li>Диаметр 12 мм</li><li>Длина 160 мм для монтажных работ</li><li>Быстрая установка без ключа</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбель 12 мм</li><li>Бетон, кирпич, камень</li><li>Анкеры, кронштейны, трубы</li><li>Крепление тяжелых предметов</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: сверло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип кромки: S4</li><li>Диаметр: 12 мм</li><li>Общая длина: 160 мм</li><li>Бренд: APRO</li></ul><p><b>Безопасность:</b> проверьте, нет ли в стене проводки и труб. Работайте в очках и маске, время от времени вынимайте бур, чтобы вышла пыль. Хвостовик слегка смажьте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Свердло по бетону SDS-plus S4 12×160 мм, APRO</b></p><p>Бур для перфоратора з хвостовиком SDS-plus. Робить отвори 12 мм у бетоні, цеглі та камені, цей розмір беруть під анкери та великі дюбелі.</p><p>Загальна довжина 160 мм підходить для більшості монтажних робіт.</p><p><b>Переваги</b></p><ul><li>Підходить до перфораторів SDS-plus</li><li>Діаметр 12 мм</li><li>Довжина 160 мм для монтажних робіт</li><li>Швидке встановлення без ключа</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбель 12 мм</li><li>Бетон, цегла, камінь</li><li>Анкери, кронштейни, труби</li><li>Кріплення важких предметів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: свердло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип крайки: S4</li><li>Діаметр: 12 мм</li><li>Загальна довжина: 160 мм</li><li>Бренд: APRO</li></ul><p><b>Безпека:</b> перевірте, чи немає в стіні проводки та труб. Працюйте в окулярах і масці, час від часу виймайте бур, щоб вийшов пил. Хвостовик злегка змастіть.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[815040]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[160]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[12]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Сверло по бетону SDS-plus 12х160 мм S4 APRO бур — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Свердло по бетону SDS-plus 12х160 мм S4 APRO бур — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[110]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="520779f8b7c3438178230a572130a358">4 грані (квадро)</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>111</weight>
+<width>30</width>
+<height>17</height>
+<length>180</length>
+</offer>
+<offer id="6561" available="false">
+<price>97.46</price>
+<price_old>105.78</price_old>
+<availability>out_of_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7971879351_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/7581155825_bur-po-betonu.jpg</picture>
+<vendor code="3a694a50b844497697a201c0caaf3315">Apro</vendor>
+<name lang="ru">Сверло по бетону SDS-plus 12х210 мм S4 APRO бур</name>
+<name lang="ua">Свердло по бетону SDS-plus 12х210 мм S4 APRO бур</name>
+<description lang="ru"><![CDATA[<p><b>Сверло по бетону SDS-plus S4 12×210 мм, APRO</b></p><p>Бур для перфоратора с хвостовиком SDS-plus. Делает отверстия 12 мм в бетоне, кирпиче и камне, этот размер берут под дюбель и анкер.</p><p>Общая длина 210 мм позволяет сверлить глубоко и проходить через толстый слой штукатурки или утеплителя.</p><p><b>Преимущества</b></p><ul><li>Подходит к перфораторам SDS-plus</li><li>Ходовой диаметр 12 мм</li><li>Длина 210 мм для глубоких отверстий</li><li>Быстрая установка без ключа</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбель 12 мм</li><li>Бетон, кирпич, камень</li><li>Монтаж полок, карнизов, кабеля</li><li>Крепление через утеплитель</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: сверло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип кромки: S4</li><li>Диаметр: 12 мм</li><li>Общая длина: 210 мм</li><li>Бренд: APRO</li></ul><p><b>Безопасность:</b> проверьте, нет ли в стене проводки и труб. Работайте в очках и маске, время от времени вынимайте бур, чтобы вышла пыль. Хвостовик слегка смажьте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Свердло по бетону SDS-plus S4 12×210 мм, APRO</b></p><p>Бур для перфоратора з хвостовиком SDS-plus. Робить отвори 12 мм у бетоні, цеглі та камені, цей розмір беруть під дюбель та анкер.</p><p>Загальна довжина 210 мм дає змогу свердлити глибоко й проходити крізь товстий шар штукатурки чи утеплювача.</p><p><b>Переваги</b></p><ul><li>Підходить до перфораторів SDS-plus</li><li>Ходовий діаметр 12 мм</li><li>Довжина 210 мм для глибоких отворів</li><li>Швидке встановлення без ключа</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбель 12 мм</li><li>Бетон, цегла, камінь</li><li>Монтаж полиць, карнизів, кабелю</li><li>Кріплення крізь утеплювач</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: свердло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип крайки: S4</li><li>Діаметр: 12 мм</li><li>Загальна довжина: 210 мм</li><li>Бренд: APRO</li></ul><p><b>Безпека:</b> перевірте, чи немає в стіні проводки та труб. Працюйте в окулярах і масці, час від часу виймайте бур, щоб вийшов пил. Хвостовик злегка змастіть.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[815041]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[210]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[12]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Сверло по бетону SDS-plus 12х210 мм S4 APRO бур — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Свердло по бетону SDS-plus 12х210 мм S4 APRO бур — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[160]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="520779f8b7c3438178230a572130a358">4 грані (квадро)</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>138</weight>
+<width>30</width>
+<height>17</height>
+<length>235</length>
+</offer>
+<offer id="6419" available="false">
+<price>89.48</price>
+<price_old>97.21</price_old>
+<availability>out_of_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7965368564_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/7047509538_bur-po-betonu.jpg</picture>
+<vendor code="3a694a50b844497697a201c0caaf3315">Apro</vendor>
+<name lang="ru">Сверло по бетону SDS-plus 12х260 мм S4 APRO бур</name>
+<name lang="ua">Свердло по бетону SDS-plus 12х260 мм S4 APRO бур</name>
+<description lang="ru"><![CDATA[<p><b>Сверло по бетону SDS-plus S4 12×260 мм, APRO</b></p><p>Бур для перфоратора с хвостовиком SDS-plus. Делает отверстия 12 мм в бетоне, кирпиче и камне, этот размер берут под дюбель и анкер.</p><p>Общая длина 260 мм позволяет сверлить глубоко и проходить через толстый слой штукатурки или утеплителя.</p><p><b>Преимущества</b></p><ul><li>Подходит к перфораторам SDS-plus</li><li>Ходовой диаметр 12 мм</li><li>Длина 260 мм для глубоких отверстий</li><li>Быстрая установка без ключа</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбель 12 мм</li><li>Бетон, кирпич, камень</li><li>Монтаж полок, карнизов, кабеля</li><li>Крепление через утеплитель</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: сверло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип кромки: S4</li><li>Диаметр: 12 мм</li><li>Общая длина: 260 мм</li><li>Бренд: APRO</li></ul><p><b>Безопасность:</b> проверьте, нет ли в стене проводки и труб. Работайте в очках и маске, время от времени вынимайте бур, чтобы вышла пыль. Хвостовик слегка смажьте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Свердло по бетону SDS-plus S4 12×260 мм, APRO</b></p><p>Бур для перфоратора з хвостовиком SDS-plus. Робить отвори 12 мм у бетоні, цеглі та камені, цей розмір беруть під дюбель та анкер.</p><p>Загальна довжина 260 мм дає змогу свердлити глибоко й проходити крізь товстий шар штукатурки чи утеплювача.</p><p><b>Переваги</b></p><ul><li>Підходить до перфораторів SDS-plus</li><li>Ходовий діаметр 12 мм</li><li>Довжина 260 мм для глибоких отворів</li><li>Швидке встановлення без ключа</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбель 12 мм</li><li>Бетон, цегла, камінь</li><li>Монтаж полиць, карнизів, кабелю</li><li>Кріплення крізь утеплювач</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: свердло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип крайки: S4</li><li>Діаметр: 12 мм</li><li>Загальна довжина: 260 мм</li><li>Бренд: APRO</li></ul><p><b>Безпека:</b> перевірте, чи немає в стіні проводки та труб. Працюйте в окулярах і масці, час від часу виймайте бур, щоб вийшов пил. Хвостовик злегка змастіть.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[815042]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[260]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[12]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Сверло по бетону SDS-plus 12х260 мм S4 APRO бур — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Свердло по бетону SDS-plus 12х260 мм S4 APRO бур — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[210]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="520779f8b7c3438178230a572130a358">4 грані (квадро)</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>164</weight>
+<width>30</width>
+<height>17</height>
+<length>285</length>
+</offer>
+<offer id="6613" available="false">
+<price>150.5</price>
+<price_old>165</price_old>
+<availability>out_of_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7977098317_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/7581155825_bur-po-betonu.jpg</picture>
+<vendor code="3a694a50b844497697a201c0caaf3315">Apro</vendor>
+<name lang="ru">Сверло по бетону SDS-plus 16х210 мм S4 APRO бур</name>
+<name lang="ua">Свердло по бетону SDS-plus 16х210 мм S4 APRO бур</name>
+<description lang="ru"><![CDATA[<p><b>Сверло по бетону SDS-plus S4 16×210 мм, APRO</b></p><p>Бур для перфоратора с хвостовиком SDS-plus. Делает отверстия 16 мм в бетоне, кирпиче и камне, этот размер берут под дюбель и анкер.</p><p>Общая длина 210 мм позволяет сверлить глубоко и проходить через толстый слой штукатурки или утеплителя.</p><p><b>Преимущества</b></p><ul><li>Подходит к перфораторам SDS-plus</li><li>Ходовой диаметр 16 мм</li><li>Длина 210 мм для глубоких отверстий</li><li>Быстрая установка без ключа</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбель 16 мм</li><li>Бетон, кирпич, камень</li><li>Монтаж полок, карнизов, кабеля</li><li>Крепление через утеплитель</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: сверло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип кромки: S4</li><li>Диаметр: 16 мм</li><li>Общая длина: 210 мм</li><li>Бренд: APRO</li></ul><p><b>Безопасность:</b> проверьте, нет ли в стене проводки и труб. Работайте в очках и маске, время от времени вынимайте бур, чтобы вышла пыль. Хвостовик слегка смажьте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Свердло по бетону SDS-plus S4 16×210 мм, APRO</b></p><p>Бур для перфоратора з хвостовиком SDS-plus. Робить отвори 16 мм у бетоні, цеглі та камені, цей розмір беруть під дюбель та анкер.</p><p>Загальна довжина 210 мм дає змогу свердлити глибоко й проходити крізь товстий шар штукатурки чи утеплювача.</p><p><b>Переваги</b></p><ul><li>Підходить до перфораторів SDS-plus</li><li>Ходовий діаметр 16 мм</li><li>Довжина 210 мм для глибоких отворів</li><li>Швидке встановлення без ключа</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбель 16 мм</li><li>Бетон, цегла, камінь</li><li>Монтаж полиць, карнизів, кабелю</li><li>Кріплення крізь утеплювач</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: свердло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип крайки: S4</li><li>Діаметр: 16 мм</li><li>Загальна довжина: 210 мм</li><li>Бренд: APRO</li></ul><p><b>Безпека:</b> перевірте, чи немає в стіні проводки та труб. Працюйте в окулярах і масці, час від часу виймайте бур, щоб вийшов пил. Хвостовик злегка змастіть.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[815059]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[210]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[16]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Сверло по бетону SDS-plus 16х210 мм S4 APRO бур — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Свердло по бетону SDS-plus 16х210 мм S4 APRO бур — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[160]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="520779f8b7c3438178230a572130a358">4 грані (квадро)</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>238</weight>
+<width>30</width>
+<height>21</height>
+<length>235</length>
+</offer>
+<offer id="6508" available="false">
+<price>44.3</price>
+<price_old>47.13</price_old>
+<availability>out_of_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7972176518_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/7581155825_bur-po-betonu.jpg</picture>
+<vendor code="3a694a50b844497697a201c0caaf3315">Apro</vendor>
+<name lang="ru">Сверло по бетону SDS-plus 6х110 мм S4 APRO бур</name>
+<name lang="ua">Свердло по бетону SDS-plus 6х110 мм S4 APRO бур</name>
+<description lang="ru"><![CDATA[<p><b>Сверло по бетону SDS-plus S4 6×110 мм, APRO</b></p><p>Бур для перфоратора с хвостовиком SDS-plus. Делает отверстия 6 мм в бетоне, кирпиче и камне, этот размер берут под дюбель и анкер.</p><p>Короткий бур 110 мм удобен для обычного монтажа дома: он не бьёт и им легко начать отверстие.</p><p><b>Преимущества</b></p><ul><li>Подходит к перфораторам SDS-plus</li><li>Ходовой диаметр 6 мм</li><li>Длина 110 мм, удобно работать у стены</li><li>Быстрая установка без ключа</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбель 6 мм</li><li>Бетон, кирпич, камень</li><li>Монтаж полок, карнизов, кабеля</li><li>Розетки, короба и кабель-каналы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: сверло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип кромки: S4</li><li>Диаметр: 6 мм</li><li>Общая длина: 110 мм</li><li>Бренд: APRO</li></ul><p><b>Безопасность:</b> проверьте, нет ли в стене проводки и труб. Работайте в очках и маске, время от времени вынимайте бур, чтобы вышла пыль. Хвостовик слегка смажьте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Свердло по бетону SDS-plus S4 6×110 мм, APRO</b></p><p>Бур для перфоратора з хвостовиком SDS-plus. Робить отвори 6 мм у бетоні, цеглі та камені, цей розмір беруть під дюбель та анкер.</p><p>Короткий бур 110 мм зручний для звичайного монтажу вдома: він не б'є, і ним легко почати отвір.</p><p><b>Переваги</b></p><ul><li>Підходить до перфораторів SDS-plus</li><li>Ходовий діаметр 6 мм</li><li>Довжина 110 мм, зручно працювати біля стіни</li><li>Швидке встановлення без ключа</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбель 6 мм</li><li>Бетон, цегла, камінь</li><li>Монтаж полиць, карнизів, кабелю</li><li>Розетки, короби та кабель-канали</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: свердло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип крайки: S4</li><li>Діаметр: 6 мм</li><li>Загальна довжина: 110 мм</li><li>Бренд: APRO</li></ul><p><b>Безпека:</b> перевірте, чи немає в стіні проводки та труб. Працюйте в окулярах і масці, час від часу виймайте бур, щоб вийшов пил. Хвостовик злегка змастіть.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[815006]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[110]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[6]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Сверло по бетону SDS-plus 6х110 мм S4 APRO бур — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Свердло по бетону SDS-plus 6х110 мм S4 APRO бур — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[60]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="520779f8b7c3438178230a572130a358">4 грані (квадро)</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>47</weight>
+<width>30</width>
+<height>15</height>
+<length>130</length>
+</offer>
+<offer id="6515" available="false">
+<price>64.88</price>
+<price_old>70.43</price_old>
+<availability>out_of_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7972157614_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/7581155825_bur-po-betonu.jpg</picture>
+<vendor code="3a694a50b844497697a201c0caaf3315">Apro</vendor>
+<name lang="ru">Сверло по бетону SDS-plus 6х160 мм S4 APRO бур</name>
+<name lang="ua">Свердло по бетону SDS-plus 6х160 мм S4 APRO бур</name>
+<description lang="ru"><![CDATA[<p><b>Сверло по бетону SDS-plus S4 6×160 мм, APRO</b></p><p>Бур для перфоратора с хвостовиком SDS-plus. Делает отверстия 6 мм в бетоне, кирпиче и камне, этот размер берут под дюбель и анкер.</p><p>Общая длина 160 мм позволяет сверлить глубоко и проходить через толстый слой штукатурки или утеплителя.</p><p><b>Преимущества</b></p><ul><li>Подходит к перфораторам SDS-plus</li><li>Ходовой диаметр 6 мм</li><li>Длина 160 мм для глубоких отверстий</li><li>Быстрая установка без ключа</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбель 6 мм</li><li>Бетон, кирпич, камень</li><li>Монтаж полок, карнизов, кабеля</li><li>Крепление через утеплитель</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: сверло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип кромки: S4</li><li>Диаметр: 6 мм</li><li>Общая длина: 160 мм</li><li>Бренд: APRO</li></ul><p><b>Безопасность:</b> проверьте, нет ли в стене проводки и труб. Работайте в очках и маске, время от времени вынимайте бур, чтобы вышла пыль. Хвостовик слегка смажьте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Свердло по бетону SDS-plus S4 6×160 мм, APRO</b></p><p>Бур для перфоратора з хвостовиком SDS-plus. Робить отвори 6 мм у бетоні, цеглі та камені, цей розмір беруть під дюбель та анкер.</p><p>Загальна довжина 160 мм дає змогу свердлити глибоко й проходити крізь товстий шар штукатурки чи утеплювача.</p><p><b>Переваги</b></p><ul><li>Підходить до перфораторів SDS-plus</li><li>Ходовий діаметр 6 мм</li><li>Довжина 160 мм для глибоких отворів</li><li>Швидке встановлення без ключа</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбель 6 мм</li><li>Бетон, цегла, камінь</li><li>Монтаж полиць, карнизів, кабелю</li><li>Кріплення крізь утеплювач</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: свердло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип крайки: S4</li><li>Діаметр: 6 мм</li><li>Загальна довжина: 160 мм</li><li>Бренд: APRO</li></ul><p><b>Безпека:</b> перевірте, чи немає в стіні проводки та труб. Працюйте в окулярах і масці, час від часу виймайте бур, щоб вийшов пил. Хвостовик злегка змастіть.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[815007]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[160]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[6]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Сверло по бетону SDS-plus 6х160 мм S4 APRO бур — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Свердло по бетону SDS-plus 6х160 мм S4 APRO бур — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[110]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="520779f8b7c3438178230a572130a358">4 грані (квадро)</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>53</weight>
+<width>30</width>
+<height>15</height>
+<length>180</length>
+</offer>
+<offer id="6510" available="false">
+<price>59.76</price>
+<price_old>64.12</price_old>
+<availability>out_of_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7972165714_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/7581155825_bur-po-betonu.jpg</picture>
+<vendor code="3a694a50b844497697a201c0caaf3315">Apro</vendor>
+<name lang="ru">Сверло по бетону SDS-plus 6х210 мм S4 APRO бур</name>
+<name lang="ua">Свердло по бетону SDS-plus 6х210 мм S4 APRO бур</name>
+<description lang="ru"><![CDATA[<p><b>Сверло по бетону SDS-plus S4 6×210 мм, APRO</b></p><p>Бур для перфоратора с хвостовиком SDS-plus. Делает отверстия 6 мм в бетоне, кирпиче и камне, этот размер берут под дюбель и анкер.</p><p>Общая длина 210 мм позволяет сверлить глубоко и проходить через толстый слой штукатурки или утеплителя.</p><p><b>Преимущества</b></p><ul><li>Подходит к перфораторам SDS-plus</li><li>Ходовой диаметр 6 мм</li><li>Длина 210 мм для глубоких отверстий</li><li>Быстрая установка без ключа</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбель 6 мм</li><li>Бетон, кирпич, камень</li><li>Монтаж полок, карнизов, кабеля</li><li>Крепление через утеплитель</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: сверло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип кромки: S4</li><li>Диаметр: 6 мм</li><li>Общая длина: 210 мм</li><li>Бренд: APRO</li></ul><p><b>Безопасность:</b> проверьте, нет ли в стене проводки и труб. Работайте в очках и маске, время от времени вынимайте бур, чтобы вышла пыль. Хвостовик слегка смажьте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Свердло по бетону SDS-plus S4 6×210 мм, APRO</b></p><p>Бур для перфоратора з хвостовиком SDS-plus. Робить отвори 6 мм у бетоні, цеглі та камені, цей розмір беруть під дюбель та анкер.</p><p>Загальна довжина 210 мм дає змогу свердлити глибоко й проходити крізь товстий шар штукатурки чи утеплювача.</p><p><b>Переваги</b></p><ul><li>Підходить до перфораторів SDS-plus</li><li>Ходовий діаметр 6 мм</li><li>Довжина 210 мм для глибоких отворів</li><li>Швидке встановлення без ключа</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбель 6 мм</li><li>Бетон, цегла, камінь</li><li>Монтаж полиць, карнизів, кабелю</li><li>Кріплення крізь утеплювач</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: свердло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип крайки: S4</li><li>Діаметр: 6 мм</li><li>Загальна довжина: 210 мм</li><li>Бренд: APRO</li></ul><p><b>Безпека:</b> перевірте, чи немає в стіні проводки та труб. Працюйте в окулярах і масці, час від часу виймайте бур, щоб вийшов пил. Хвостовик злегка змастіть.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[815008]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[210]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[6]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Сверло по бетону SDS-plus 6х210 мм S4 APRO бур — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Свердло по бетону SDS-plus 6х210 мм S4 APRO бур — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[160]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="520779f8b7c3438178230a572130a358">4 грані (квадро)</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>60</weight>
+<width>30</width>
+<height>15</height>
+<length>235</length>
+</offer>
+<offer id="6410" available="true">
+<price>57.85</price>
+<price_old>62.44</price_old>
+<availability>in_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7965429786_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/7047509538_bur-po-betonu.jpg</picture>
+<vendor code="3a694a50b844497697a201c0caaf3315">Apro</vendor>
+<name lang="ru">Сверло по бетону SDS-plus 8х210 мм S4 APRO бур</name>
+<name lang="ua">Свердло по бетону SDS-plus 8х210 мм S4 APRO бур</name>
+<description lang="ru"><![CDATA[<p><b>Сверло по бетону SDS-plus S4 8×210 мм, APRO</b></p><p>Бур для перфоратора с хвостовиком SDS-plus. Делает отверстия 8 мм в бетоне, кирпиче и камне, этот размер берут под дюбель и анкер.</p><p>Общая длина 210 мм позволяет сверлить глубоко и проходить через толстый слой штукатурки или утеплителя.</p><p><b>Преимущества</b></p><ul><li>Подходит к перфораторам SDS-plus</li><li>Ходовой диаметр 8 мм</li><li>Длина 210 мм для глубоких отверстий</li><li>Быстрая установка без ключа</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбель 8 мм</li><li>Бетон, кирпич, камень</li><li>Монтаж полок, карнизов, кабеля</li><li>Крепление через утеплитель</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: сверло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип кромки: S4</li><li>Диаметр: 8 мм</li><li>Общая длина: 210 мм</li><li>Бренд: APRO</li></ul><p><b>Безопасность:</b> проверьте, нет ли в стене проводки и труб. Работайте в очках и маске, время от времени вынимайте бур, чтобы вышла пыль. Хвостовик слегка смажьте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Свердло по бетону SDS-plus S4 8×210 мм, APRO</b></p><p>Бур для перфоратора з хвостовиком SDS-plus. Робить отвори 8 мм у бетоні, цеглі та камені, цей розмір беруть під дюбель та анкер.</p><p>Загальна довжина 210 мм дає змогу свердлити глибоко й проходити крізь товстий шар штукатурки чи утеплювача.</p><p><b>Переваги</b></p><ul><li>Підходить до перфораторів SDS-plus</li><li>Ходовий діаметр 8 мм</li><li>Довжина 210 мм для глибоких отворів</li><li>Швидке встановлення без ключа</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбель 8 мм</li><li>Бетон, цегла, камінь</li><li>Монтаж полиць, карнизів, кабелю</li><li>Кріплення крізь утеплювач</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: свердло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип крайки: S4</li><li>Діаметр: 8 мм</li><li>Загальна довжина: 210 мм</li><li>Бренд: APRO</li></ul><p><b>Безпека:</b> перевірте, чи немає в стіні проводки та труб. Працюйте в окулярах і масці, час від часу виймайте бур, щоб вийшов пил. Хвостовик злегка змастіть.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[815018]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[210]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[8]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Сверло по бетону SDS-plus 8х210 мм S4 APRO бур — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Свердло по бетону SDS-plus 8х210 мм S4 APRO бур — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[160]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="520779f8b7c3438178230a572130a358">4 грані (квадро)</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>77</weight>
+<width>30</width>
+<height>15</height>
+<length>235</length>
+</offer>
+<offer id="6546" available="false">
+<price>74.32</price>
+<price_old>81.58</price_old>
+<availability>out_of_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7972013370_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/7581155825_bur-po-betonu.jpg</picture>
+<vendor code="3a694a50b844497697a201c0caaf3315">Apro</vendor>
+<name lang="ru">Сверло по бетону SDS-plus 8х260 мм S4 APRO бур</name>
+<name lang="ua">Свердло по бетону SDS-plus 8х260 мм S4 APRO бур</name>
+<description lang="ru"><![CDATA[<p><b>Сверло по бетону SDS-plus S4 8×260 мм, APRO</b></p><p>Бур для перфоратора с хвостовиком SDS-plus. Делает отверстия 8 мм в бетоне, кирпиче и камне, этот размер берут под дюбель и анкер.</p><p>Общая длина 260 мм позволяет сверлить глубоко и проходить через толстый слой штукатурки или утеплителя.</p><p><b>Преимущества</b></p><ul><li>Подходит к перфораторам SDS-plus</li><li>Ходовой диаметр 8 мм</li><li>Длина 260 мм для глубоких отверстий</li><li>Быстрая установка без ключа</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбель 8 мм</li><li>Бетон, кирпич, камень</li><li>Монтаж полок, карнизов, кабеля</li><li>Крепление через утеплитель</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: сверло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип кромки: S4</li><li>Диаметр: 8 мм</li><li>Общая длина: 260 мм</li><li>Бренд: APRO</li></ul><p><b>Безопасность:</b> проверьте, нет ли в стене проводки и труб. Работайте в очках и маске, время от времени вынимайте бур, чтобы вышла пыль. Хвостовик слегка смажьте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Свердло по бетону SDS-plus S4 8×260 мм, APRO</b></p><p>Бур для перфоратора з хвостовиком SDS-plus. Робить отвори 8 мм у бетоні, цеглі та камені, цей розмір беруть під дюбель та анкер.</p><p>Загальна довжина 260 мм дає змогу свердлити глибоко й проходити крізь товстий шар штукатурки чи утеплювача.</p><p><b>Переваги</b></p><ul><li>Підходить до перфораторів SDS-plus</li><li>Ходовий діаметр 8 мм</li><li>Довжина 260 мм для глибоких отворів</li><li>Швидке встановлення без ключа</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбель 8 мм</li><li>Бетон, цегла, камінь</li><li>Монтаж полиць, карнизів, кабелю</li><li>Кріплення крізь утеплювач</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: свердло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип крайки: S4</li><li>Діаметр: 8 мм</li><li>Загальна довжина: 260 мм</li><li>Бренд: APRO</li></ul><p><b>Безпека:</b> перевірте, чи немає в стіні проводки та труб. Працюйте в окулярах і масці, час від часу виймайте бур, щоб вийшов пил. Хвостовик злегка змастіть.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[815019]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[260]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[8]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Сверло по бетону SDS-plus 8х260 мм S4 APRO бур — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Свердло по бетону SDS-plus 8х260 мм S4 APRO бур — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[210]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="520779f8b7c3438178230a572130a358">4 грані (квадро)</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>89</weight>
+<width>30</width>
+<height>15</height>
+<length>285</length>
+</offer>
+<offer id="6415" available="true">
+<price>71.33</price>
+<price_old>75.54</price_old>
+<availability>in_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7965392119_bur-po-betonu.jpg</picture>
+<picture>https://images.prom.ua/7047509538_bur-po-betonu.jpg</picture>
+<vendor code="3a694a50b844497697a201c0caaf3315">Apro</vendor>
+<name lang="ru">Сверло по бетону SDS-plus 8х310 мм S4 APRO бур</name>
+<name lang="ua">Свердло по бетону SDS-plus 8х310 мм S4 APRO бур</name>
+<description lang="ru"><![CDATA[<p><b>Сверло по бетону SDS-plus S4 8×310 мм, APRO</b></p><p>Бур для перфоратора с хвостовиком SDS-plus. Делает отверстия 8 мм в бетоне, кирпиче и камне, этот размер берут под дюбель и анкер.</p><p>Общая длина 310 мм позволяет сверлить глубоко и проходить через толстый слой штукатурки или утеплителя.</p><p><b>Преимущества</b></p><ul><li>Подходит к перфораторам SDS-plus</li><li>Ходовой диаметр 8 мм</li><li>Длина 310 мм для глубоких отверстий</li><li>Быстрая установка без ключа</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбель 8 мм</li><li>Бетон, кирпич, камень</li><li>Монтаж полок, карнизов, кабеля</li><li>Крепление через утеплитель</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: сверло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип кромки: S4</li><li>Диаметр: 8 мм</li><li>Общая длина: 310 мм</li><li>Бренд: APRO</li></ul><p><b>Безопасность:</b> проверьте, нет ли в стене проводки и труб. Работайте в очках и маске, время от времени вынимайте бур, чтобы вышла пыль. Хвостовик слегка смажьте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Свердло по бетону SDS-plus S4 8×310 мм, APRO</b></p><p>Бур для перфоратора з хвостовиком SDS-plus. Робить отвори 8 мм у бетоні, цеглі та камені, цей розмір беруть під дюбель та анкер.</p><p>Загальна довжина 310 мм дає змогу свердлити глибоко й проходити крізь товстий шар штукатурки чи утеплювача.</p><p><b>Переваги</b></p><ul><li>Підходить до перфораторів SDS-plus</li><li>Ходовий діаметр 8 мм</li><li>Довжина 310 мм для глибоких отворів</li><li>Швидке встановлення без ключа</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбель 8 мм</li><li>Бетон, цегла, камінь</li><li>Монтаж полиць, карнизів, кабелю</li><li>Кріплення крізь утеплювач</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: свердло по бетону (бур)</li><li>Хвостовик: SDS-plus</li><li>Тип крайки: S4</li><li>Діаметр: 8 мм</li><li>Загальна довжина: 310 мм</li><li>Бренд: APRO</li></ul><p><b>Безпека:</b> перевірте, чи немає в стіні проводки та труб. Працюйте в окулярах і масці, час від часу виймайте бур, щоб вийшов пил. Хвостовик злегка змастіть.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[815020]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="a106acf3efe8eca17b89249bfd83cc59">бур</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[310]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[8]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Сверло по бетону SDS-plus 8х310 мм S4 APRO бур — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Свердло по бетону SDS-plus 8х310 мм S4 APRO бур — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[260]]></param>
+<param paramcode="7801" name="Форма твердосплавної напайки" valuecode="520779f8b7c3438178230a572130a358">4 грані (квадро)</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>100</weight>
+<width>30</width>
+<height>15</height>
+<length>335</length>
+</offer>
+<offer id="6383" available="true">
+<price>1742.18</price>
+<price_old>1886.46</price_old>
+<availability>in_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7967441742_pikopodobnoe-zubilo-30mm.jpg</picture>
+<picture>https://images.prom.ua/7047509535_pikopodobnoe-zubilo-30mm.jpg</picture>
+<vendor code="bosch">Bosch</vendor>
+<name lang="ru">Зубило пикообразное 30/400 мм BOSCH 2608690111 пика для отбойного молотка</name>
+<name lang="ua">Зубило пікоподібне 30/400 мм BOSCH 2608690111 піка для відбійного молотка</name>
+<description lang="ru"><![CDATA[<p><b>Зубило пикообразное 30/400 мм, BOSCH 2608690111</b></p><p>Острое зубило для тяжелого демонтажа. Вся сила удара собирается в одной точке, поэтому твердый бетон и камень раскалываются быстрее, чем плоским зубилом.</p><p>Длина 400 мм дает удобное расстояние до материала. Перед заказом сверьте тип хвостовика со своим инструментом.</p><p><b>Преимущества</b></p><ul><li>Острый конец для твердых материалов</li><li>Длина 400 мм</li><li>Точный удар</li><li>Бренд BOSCH</li></ul><p><b>Где пригодится</b></p><ul><li>Демонтаж бетона</li><li>Разбивание кирпича и камня</li><li>Пробивка отверстий и ниш</li><li>Снятие старых полов и фундаментов</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: зубило пикообразное</li><li>Размер: 30/400 мм</li><li>Длина: 400 мм</li><li>Бренд: BOSCH</li><li>Артикул производителя: 2608690111</li></ul><p><b>Безопасность:</b> работайте в очках, наушниках, перчатках и маске. Перед демонтажем убедитесь, что в стене нет проводки, труб и газа. Начинайте от края и откалывайте небольшие куски, чтобы зубило не заклинило.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Зубило пікоподібне 30/400 мм, BOSCH 2608690111</b></p><p>Гостре зубило для важкого демонтажу. Уся сила удару збирається в одній точці, тому твердий бетон і камінь розколюються швидше, ніж плоским зубилом.</p><p>Довжина 400 мм дає зручну відстань до матеріалу. Перед замовленням звірте тип хвостовика зі своїм інструментом.</p><p><b>Переваги</b></p><ul><li>Гострий кінець для твердих матеріалів</li><li>Довжина 400 мм</li><li>Точний удар</li><li>Бренд BOSCH</li></ul><p><b>Де знадобиться</b></p><ul><li>Демонтаж бетону</li><li>Розбивання цегли та каменю</li><li>Пробивання отворів і ніш</li><li>Зняття старої підлоги та фундаментів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: зубило пікоподібне</li><li>Розмір: 30/400 мм</li><li>Довжина: 400 мм</li><li>Бренд: BOSCH</li><li>Артикул виробника: 2608690111</li></ul><p><b>Безпека:</b> працюйте в окулярах, навушниках, рукавичках і масці. Перед демонтажем переконайтеся, що в стіні немає проводки, труб і газу. Починайте від краю та відколюйте невеликі шматки, щоб зубило не заклинило.</p>]]></description>
+<country_of_origin code="deu">Німеччина</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[2608690111]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521,2adabc8ee1ac5232256edf21dd6987d7">бетон, цегла</param>
+<param paramcode="7796" name="Вид" valuecode="a48c64ae98c377bff94b47e0f81e3005">зубило</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[400]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="4c5bee8a814c489f1c0d1e113ec32c38">SDS HEX</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[30]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Зубило пикообразное 30/400 мм BOSCH 2608690111 пика для отбойного молотка — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Зубило пікоподібне 30/400 мм BOSCH 2608690111 піка для відбійного молотка — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[330]]></param>
+<param paramcode="7981" name="Розмір шестигранника" valuecode="9dd94ff593ae1541d88f04cdee362d21">HEX 30</param>
+<param paramcode="7797" name="Зубило" valuecode="11e12dcf1b8474ad33fb9ef2d608a241">піка</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>2100</weight>
+<width>30</width>
+<height>30</height>
+<length>420</length>
+</offer>
+<offer id="4436" available="true">
+<price>84.65</price>
+<price_old>89.14</price_old>
+<availability>in_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7881175997_zubilo-pika-granite.jpg</picture>
+<picture>https://images.prom.ua/6384842793_zubilo-pika-granite.jpg</picture>
+<vendor code="b995128339094ccd9c860618c20d41d6">GRANITE</vendor>
+<name lang="ru">Зубило-пика GRANITE SDS-Plus 250х14 мм</name>
+<name lang="ua">Зубило-піка GRANITE SDS-PLUS 250х14 мм</name>
+<description lang="ru"><![CDATA[<p><b>Пика GRANITE SDS-PLUS 250×14 мм</b></p><p>Пика GRANITE SDS-PLUS длиной 250 мм и диаметром 14 мм для перфораторов в режиме долбления. Пика нужна для разрушения бетона и кирпичной кладки, долбления отверстий и демонтажа. Хвостовик SDS-PLUS обеспечивает быструю замену оснастки.</p><p>Зубило-пика с хвостовиком SDS-Plus длиной 250 мм ставится в перфоратор с режимом долбления. Острым концом разбивают бетон, кирпич и камень, штробят стены под проводку и трубы, сбивают старую плитку и штукатурку.</p><p><b>Преимущества</b></p><ul><li>Размер 250×14 мм</li><li>Хвостовик SDS-PLUS</li><li>Для режима долбления</li><li>Для бетона и кирпича</li><li>Быстрая замена</li><li>Бренд GRANITE</li></ul><p><b>Где пригодится</b></p><ul><li>Разрушение бетона и кирпичной кладки</li><li>Долбление отверстий</li><li>Демонтажные работы</li><li>Ремонт и строительство</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: пика</li><li>Бренд: GRANITE</li><li>Размер: 250×14 мм</li><li>Хвостовик: SDS-PLUS</li></ul><p><b>Безопасность и хранение:</b> оберегайте от падений, храните в сухом месте, работайте в защитных очках.</p><p><b>Совет:</b> перед установкой смажьте хвостовик специальной смазкой для буров — так патрон перфоратора и пика прослужат дольше.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Зубило-піка GRANITE SDS-PLUS 250×14 мм</b></p><p>Зубило-піка GRANITE SDS-PLUS довжиною 250 мм і діаметром 14 мм для перфораторів у режимі довбання. Піка потрібна для руйнування бетону й цегляної кладки, довбання отворів і демонтажу. Хвостовик SDS-PLUS забезпечує швидку заміну оснащення.</p><p>Зубило-піка з хвостовиком SDS-Plus довжиною 250 мм ставиться в перфоратор із режимом довбання. Гострим кінцем розбивають бетон, цеглу й камінь, штроблять стіни під проводку та труби, збивають стару плитку й штукатурку.</p><p><b>Переваги</b></p><ul><li>Розмір 250×14 мм</li><li>Хвостовик SDS-PLUS</li><li>Для режиму довбання</li><li>Для бетону та цегли</li><li>Швидка заміна</li><li>Бренд GRANITE</li></ul><p><b>Де знадобиться</b></p><ul><li>Руйнування бетону та цегляної кладки</li><li>Довбання отворів</li><li>Демонтажні роботи</li><li>Ремонт і будівництво</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: зубило-піка</li><li>Бренд: GRANITE</li><li>Розмір: 250×14 мм</li><li>Хвостовик: SDS-PLUS</li></ul><p><b>Безпека та зберігання:</b> оберігайте від падінь, зберігайте в сухому місці, працюйте в захисних окулярах.</p><p><b>Порада:</b> перед встановленням змастіть хвостовик спеціальним мастилом для бурів — так патрон перфоратора й піка прослужать довше.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[1-00-250]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521,2adabc8ee1ac5232256edf21dd6987d7">бетон, цегла</param>
+<param paramcode="7796" name="Вид" valuecode="a48c64ae98c377bff94b47e0f81e3005">зубило</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[250]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[14]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Зубило-пика GRANITE SDS-Plus 250х14 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Зубило-піка GRANITE SDS-PLUS 250х14 мм — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[200]]></param>
+<param paramcode="7797" name="Зубило" valuecode="11e12dcf1b8474ad33fb9ef2d608a241">піка</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>238</weight>
+<width>40</width>
+<height>14</height>
+<length>340</length>
+</offer>
+<offer id="6816" available="true">
+<price>119.66</price>
+<price_old>126.06</price_old>
+<availability>in_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7978352160_zubilo-pika-sds-plus.jpg</picture>
+<picture>https://images.prom.ua/7739390015_zubilo-pika-sds-plus.jpg</picture>
+<vendor code="b995128339094ccd9c860618c20d41d6">GRANITE</vendor>
+<name lang="ru">Зубило-пика SDS-plus 14х250 мм GRANITE с победитовой напайкой</name>
+<name lang="ua">Зубило-піка SDS-plus 14х250 мм GRANITE з побідитовою напайкою</name>
+<description lang="ru"><![CDATA[<p><b>Зубило-пика SDS-plus 14×250 мм GRANITE</b></p><p>Острая пика для перфоратора в режиме удара. Она бьёт в одну точку, поэтому быстро разбивает бетон, кирпич и старую стяжку там, где плоское зубило скользит.</p><p>Победитовая напайка на конце твёрже обычной стали и дольше держит форму. Хвостовик SDS-plus подходит к большинству бытовых перфораторов.</p><p><b>Преимущества</b></p><ul><li>Твёрдая победитовая напайка</li><li>Хвостовик SDS-plus, быстрая замена</li><li>Удобная длина 250 мм</li><li>Точный удар в одну точку</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия и ниши в бетоне</li><li>Разборка кирпичной кладки</li><li>Снятие плитки и стяжки</li><li>Штробы под кабель и трубы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: зубило-пика</li><li>Хвостовик: SDS-plus</li><li>Размер: 14×250 мм</li><li>Напайка: победитовая</li><li>Бренд: GRANITE</li></ul><p><b>Безопасность:</b> работайте в очках, перчатках и наушниках. Включайте режим удара без вращения и проверьте, нет ли в стене проводки.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Зубило-піка SDS-plus 14×250 мм GRANITE</b></p><p>Гостра піка для перфоратора в режимі удару. Вона б'є в одну точку, тому швидко розбиває бетон, цеглу та стару стяжку там, де плоске зубило ковзає.</p><p>Побідитова напайка на кінці твердіша за звичайну сталь і довше тримає форму. Хвостовик SDS-plus підходить до більшості побутових перфораторів.</p><p><b>Переваги</b></p><ul><li>Тверда побідитова напайка</li><li>Хвостовик SDS-plus, швидка заміна</li><li>Зручна довжина 250 мм</li><li>Точний удар в одну точку</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори та ніші в бетоні</li><li>Розбирання цегляної кладки</li><li>Зняття плитки та стяжки</li><li>Штроби під кабель і труби</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: зубило-піка</li><li>Хвостовик: SDS-plus</li><li>Розмір: 14×250 мм</li><li>Напайка: побідитова</li><li>Бренд: GRANITE</li></ul><p><b>Безпека:</b> працюйте в окулярах, рукавицях і навушниках. Вмикайте режим удару без обертання й перевірте, чи немає в стіні проводки.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[1-01-250]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521,2adabc8ee1ac5232256edf21dd6987d7">бетон, цегла</param>
+<param paramcode="7796" name="Вид" valuecode="a48c64ae98c377bff94b47e0f81e3005">зубило</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[250]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="39d1eded1e49552eacff2600b610f374">SDS-plus</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[14]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Зубило-пика SDS-plus 14х250 мм GRANITE с победитовой напайкой — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Зубило-піка SDS-plus 14х250 мм GRANITE з побідитовою напайкою — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[200]]></param>
+<param paramcode="7797" name="Зубило" valuecode="11e12dcf1b8474ad33fb9ef2d608a241">піка</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>240</weight>
+<width>25</width>
+<height>20</height>
+<length>270</length>
+</offer>
+<offer id="5177" available="true">
+<price>116.21</price>
+<price_old>126.71</price_old>
+<availability>in_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7982110312_pika-18-h.jpg</picture>
+<picture>https://images.prom.ua/6435965073_pika-18-h.jpg</picture>
+<vendor code="yelzkq0owkjxszyf">MTX</vendor>
+<name lang="ru">Пика SDS-max 18х280 мм MTX зубило</name>
+<name lang="ua">Піка SDS-max 18х280 мм MTX зубило</name>
+<description lang="ru"><![CDATA[<p><b>Пика SDS-max 18×280 мм, MTX</b></p><p>Острая пика для мощного перфоратора или отбойного молотка. Вся сила удара идет в одну точку, поэтому бетон, кирпич и камень раскалываются быстрее.</p><p>Хвостовик SDS-max рассчитан на тяжелые нагрузки. Длина 280 мм удобна для стен и пола: инструмент легче удерживать под нужным углом.</p><p><b>Преимущества</b></p><ul><li>Точный сильный удар</li><li>Хвостовик SDS-max</li><li>Удобная длина 280 мм</li><li>Быстрая замена без ключа</li></ul><p><b>Где пригодится</b></p><ul><li>Демонтаж бетона и стяжки</li><li>Разборка кирпичной кладки</li><li>Пробивание проемов и ниш</li><li>Штробы под трубы и кабель</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: пика (зубило остроконечное)</li><li>Хвостовик: SDS-max</li><li>Диаметр: 18 мм</li><li>Длина: 280 мм</li><li>Бренд: MTX</li></ul><p><b>Безопасность:</b> работайте в очках, перчатках и наушниках, включайте режим удара без вращения. Хвостовик смазывайте. Проверьте, нет ли в стене проводки. К перфоратору SDS-plus эта пика не подходит.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Піка SDS-max 18×280 мм, MTX</b></p><p>Гостра піка для потужного перфоратора або відбійного молотка. Уся сила удару йде в одну точку, тому бетон, цегла й камінь розколюються швидше.</p><p>Хвостовик SDS-max розрахований на важкі навантаження. Довжина 280 мм зручна для стін і підлоги: інструмент легше тримати під потрібним кутом.</p><p><b>Переваги</b></p><ul><li>Точний сильний удар</li><li>Хвостовик SDS-max</li><li>Зручна довжина 280 мм</li><li>Швидка заміна без ключа</li></ul><p><b>Де знадобиться</b></p><ul><li>Демонтаж бетону та стяжки</li><li>Розбирання цегляної кладки</li><li>Пробивання прорізів і ніш</li><li>Штроби під труби й кабель</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: піка (зубило гостре)</li><li>Хвостовик: SDS-max</li><li>Діаметр: 18 мм</li><li>Довжина: 280 мм</li><li>Бренд: MTX</li></ul><p><b>Безпека:</b> працюйте в окулярах, рукавицях і навушниках, вмикайте режим удару без обертання. Хвостовик змащуйте. Перевірте, чи немає в стіні проводки. До перфоратора SDS-plus ця піка не підходить.</p>]]></description>
+<country_of_origin code="deu">Німеччина</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[703469]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521,2adabc8ee1ac5232256edf21dd6987d7,94a966db75167bc70d8756732c60eaa1">бетон, цегла, камінь</param>
+<param paramcode="7796" name="Вид" valuecode="8908a27d9ee38be80b6c30a65f4e76eb">піка</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[280]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="5d886d97b9a3e9f6d3be50941b77c73d">SDS-max</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[18]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Пика SDS-max 18х280 мм MTX зубило — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Піка SDS-max 18х280 мм MTX зубило — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[190]]></param>
+<param paramcode="7797" name="Зубило" valuecode="11e12dcf1b8474ad33fb9ef2d608a241">піка</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>520</weight>
+<width>20</width>
+<height>20</height>
+<length>290</length>
+</offer>
+<offer id="3333" available="true">
+<price>256.45</price>
+<price_old>280</price_old>
+<availability>in_stock</availability>
+<category code="2591">Бури та зубила</category>
+<attribute_set code="2591">Бури та зубила</attribute_set>
+<picture>https://images.prom.ua/7794823114_pika-matrix-18600.jpg</picture>
+<picture>https://images.prom.ua/207389500_pika-matrix-18600.jpg</picture>
+<vendor code="yelzkq0owkjxszyf">MTX</vendor>
+<name lang="ru">Пика Matrix 18х600 мм SDS MAX</name>
+<name lang="ua">Піка Matrix 18х600 мм SDS MAX</name>
+<description lang="ru"><![CDATA[<p><b>Пика Matrix 18×600 мм SDS MAX</b></p><p>Пика (острое зубило) Matrix размерами 18×600 мм с хвостовиком SDS MAX для перфораторов и отбойных молотков. Длина 600 мм позволяет работать глубоко. Используется для разрушения бетона и кирпичной кладки, пробивания отверстий.</p><p><b>Преимущества</b></p><ul><li>Хвостовик SDS MAX</li><li>Размеры 18×600 мм</li><li>Длина 600 мм — глубокая работа</li><li>Острый конец для разрушения материала</li><li>Бренд Matrix</li><li>Пригодна для демонтажа и строительства</li></ul><p><b>Где пригодится</b></p><ul><li>Разрушение бетона и кирпичной кладки</li><li>Пробивание отверстий в стенах и перекрытиях</li><li>Демонтаж бетонных конструкций</li><li>Строительные работы с перфоратором SDS MAX</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: пика (острое зубило)</li><li>Бренд: Matrix</li><li>Размеры: 18×600 мм</li><li>Хвостовик: SDS MAX</li></ul><p><b>Уход:</b> очищайте после использования от грязи и пыли, храните в сухом месте, чтобы избежать коррозии.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Піка Matrix 18×600 мм SDS MAX</b></p><p>Піка (гостре зубило) Matrix розмірами 18×600 мм з хвостовиком SDS MAX для перфораторів і відбійних молотків. Довжина 600 мм дозволяє працювати глибоко. Використовується для руйнування бетону й цегляної кладки, пробивання отворів.</p><p><b>Переваги</b></p><ul><li>Хвостовик SDS MAX</li><li>Розміри 18×600 мм</li><li>Довжина 600 мм — глибока робота</li><li>Гострий кінець для руйнування матеріалу</li><li>Бренд Matrix</li><li>Придатна для демонтажу й будівництва</li></ul><p><b>Де знадобиться</b></p><ul><li>Руйнування бетону й цегляної кладки</li><li>Пробивання отворів у стінах і перекриттях</li><li>Демонтаж бетонних конструкцій</li><li>Будівельні роботи з перфоратором SDS MAX</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: піка (гостре зубило)</li><li>Бренд: Matrix</li><li>Розміри: 18×600 мм</li><li>Хвостовик: SDS MAX</li></ul><p><b>Догляд:</b> очищайте після використання від бруду й пилу, зберігайте в сухому місці, щоб уникнути корозії.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[703489]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7799" name="Призначення" valuecode="937341af0064aa48de42615db79af521">бетон</param>
+<param paramcode="7796" name="Вид" valuecode="8908a27d9ee38be80b6c30a65f4e76eb">піка</param>
+<param paramcode="7935" name="Довжина загальна"><![CDATA[600]]></param>
+<param paramcode="7800" name="Тип хвостовика" valuecode="5d886d97b9a3e9f6d3be50941b77c73d">SDS-max</param>
+<param paramcode="9057" name="Діаметр"><![CDATA[18]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Пика Matrix 18х600 мм SDS MAX — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Піка Matrix 18х600 мм SDS MAX — 1 шт.]]></param>
+<param paramcode="7936" name="Довжина робоча"><![CDATA[510]]></param>
+<param paramcode="7797" name="Зубило" valuecode="11e12dcf1b8474ad33fb9ef2d608a241">піка</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<weight>1150</weight>
+<width>20</width>
+<height>20</height>
+<length>610</length>
+</offer>
+</offers>
+</yml_catalog>
