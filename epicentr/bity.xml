@@ -1,0 +1,612 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 00:41">
+<offers>
+<offer id="5216" available="true">
+<price>238.91</price>
+<price_old>260.27</price_old>
+<availability>in_stock</availability>
+<category code="2590">Біти для шуруповерта</category>
+<attribute_set code="2590">Біти для шуруповерта</attribute_set>
+<picture>https://images.prom.ua/7982078179_bita-ph2-h.jpg</picture>
+<picture>https://images.prom.ua/6448378804_bita-ph2-h.jpg</picture>
+<vendor code="46f9c8929f9f212fd820bb43b890ebf1">Haisser</vendor>
+<name lang="ru">Бита PH2х50 мм 10 шт HAISSER крестовая</name>
+<name lang="ua">Біта PH2х50 мм 10 шт HAISSER хрестова</name>
+<description lang="ru"><![CDATA[<p><b>Биты PH2×50 мм, 10 шт., HAISSER</b></p><p>Самый ходовой размер крестовой биты: под него сделано большинство саморезов для гипсокартона, дерева и металла.</p><p>Длина 50 мм удобнее коротких 25 мм: патрон не закрывает место работы, а держатель не нужен. В упаковке 10 штук, хватит надолго.</p><p><b>Преимущества</b></p><ul><li>Ходовой профиль PH2</li><li>Длина 50 мм, видно саморез</li><li>10 штук в упаковке</li><li>Для шуруповёрта и дрели</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж гипсокартона</li><li>Сборка мебели</li><li>Деревянные конструкции</li><li>Ремонт дома и стройка</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бита односторонняя</li><li>Профиль: PH2</li><li>Длина: 50 мм</li><li>Количество: 10 шт.</li><li>Бренд: HAISSER</li></ul><p><b>Совет:</b> прижимайте биту ровно по оси самореза и не путайте PH2 с PZ2. Как только грани скруглились, возьмите новую: так шлиц не сорвется.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Біти PH2×50 мм, 10 шт., HAISSER</b></p><p>Найходовіший розмір хрестової біти: під нього зроблена більшість саморізів для гіпсокартону, дерева й металу.</p><p>Довжина 50 мм зручніша за короткі 25 мм: патрон не закриває місце роботи, а тримач не потрібен. В упаковці 10 штук, вистачить надовго.</p><p><b>Переваги</b></p><ul><li>Ходовий профіль PH2</li><li>Довжина 50 мм, видно саморіз</li><li>10 штук в упаковці</li><li>Для шурупокрута та дриля</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж гіпсокартону</li><li>Складання меблів</li><li>Дерев'яні конструкції</li><li>Ремонт удома й будівництво</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: біта одностороння</li><li>Профіль: PH2</li><li>Довжина: 50 мм</li><li>Кількість: 10 шт.</li><li>Бренд: HAISSER</li></ul><p><b>Порада:</b> притискайте біту рівно по осі саморіза й не плутайте PH2 з PZ2. Щойно грані заокруглилися, візьміть нову: так шліц не зірветься.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_k_t">компл.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[2712704]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7405" name="Довжина біти"><![CDATA[50]]></param>
+<param paramcode="7410" name="Розмір біти"><![CDATA[ph2]]></param>
+<param paramcode="7416" name="Тип біти" valuecode="2f4df9acdd039373be3fb1abda738103,a1393bab12cc9bb38908d4a47284ced1">PH2, одностороння</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[10]]></param>
+<param paramcode="9056" name="Вид" valuecode="2a5c656d18c55f29e4238db020b096a0">біта</param>
+<param paramcode="7406" name="Матеріал виробу" valuecode="b5d8a8d84379b5eb234a8cef68d4d943">сталь</param>
+<param paramcode="7938" name="Кількість"><![CDATA[10]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: бита PH2; Длина: 50 мм; Упаковка: 10 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: біта PH2; Довжина: 50 мм; Упаковка: 10 шт]]></param>
+<param paramcode="8320" name="Посадковий квадрат" valuecode="978184a77c9e482000bc4715ab281575">1/4</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бита PH2х50 мм 10 шт HAISSER крестовая — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Біта PH2х50 мм 10 шт HAISSER хрестова — 1 шт.]]></param>
+<weight>100</weight>
+<width>100</width>
+<height>10</height>
+<length>100</length>
+</offer>
+<offer id="5219" available="false">
+<price>127.36</price>
+<price_old>137.93</price_old>
+<availability>out_of_stock</availability>
+<category code="2590">Біти для шуруповерта</category>
+<attribute_set code="2590">Біти для шуруповерта</attribute_set>
+<picture>https://images.prom.ua/7982075512_bita-ph250mm-.jpg</picture>
+<picture>https://images.prom.ua/6448376075_bita-ph250mm-.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Бита PH2х50 мм 10 шт ZHIWEI крестовая</name>
+<name lang="ua">Біта PH2х50 мм 10 шт ZHIWEI хрестова</name>
+<description lang="ru"><![CDATA[<p><b>Биты PH2×50 мм, 10 шт., ZHIWEI</b></p><p>Самый ходовой размер крестовой биты: под него сделано большинство саморезов для гипсокартона, дерева и металла.</p><p>Длина 50 мм удобнее коротких 25 мм: патрон не закрывает место работы, а держатель не нужен. В упаковке 10 штук, хватит надолго.</p><p><b>Преимущества</b></p><ul><li>Ходовой профиль PH2</li><li>Длина 50 мм, видно саморез</li><li>10 штук в упаковке</li><li>Для шуруповёрта и дрели</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж гипсокартона</li><li>Сборка мебели</li><li>Деревянные конструкции</li><li>Ремонт дома и стройка</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бита односторонняя</li><li>Профиль: PH2</li><li>Длина: 50 мм</li><li>Количество: 10 шт.</li><li>Бренд: ZHIWEI</li></ul><p><b>Совет:</b> прижимайте биту ровно по оси самореза и не путайте PH2 с PZ2. Как только грани скруглились, возьмите новую: так шлиц не сорвется.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Біти PH2×50 мм, 10 шт., ZHIWEI</b></p><p>Найходовіший розмір хрестової біти: під нього зроблена більшість саморізів для гіпсокартону, дерева й металу.</p><p>Довжина 50 мм зручніша за короткі 25 мм: патрон не закриває місце роботи, а тримач не потрібен. В упаковці 10 штук, вистачить надовго.</p><p><b>Переваги</b></p><ul><li>Ходовий профіль PH2</li><li>Довжина 50 мм, видно саморіз</li><li>10 штук в упаковці</li><li>Для шурупокрута та дриля</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж гіпсокартону</li><li>Складання меблів</li><li>Дерев'яні конструкції</li><li>Ремонт удома й будівництво</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: біта одностороння</li><li>Профіль: PH2</li><li>Довжина: 50 мм</li><li>Кількість: 10 шт.</li><li>Бренд: ZHIWEI</li></ul><p><b>Порада:</b> притискайте біту рівно по осі саморіза й не плутайте PH2 з PZ2. Щойно грані заокруглилися, візьміть нову: так шліц не зірветься.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_package">уп.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7405" name="Довжина біти"><![CDATA[50]]></param>
+<param paramcode="7410" name="Розмір біти"><![CDATA[ph2]]></param>
+<param paramcode="7416" name="Тип біти" valuecode="2f4df9acdd039373be3fb1abda738103,a1393bab12cc9bb38908d4a47284ced1">PH2, одностороння</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[10]]></param>
+<param paramcode="9056" name="Вид" valuecode="2a5c656d18c55f29e4238db020b096a0">біта</param>
+<param paramcode="7406" name="Матеріал виробу" valuecode="b5d8a8d84379b5eb234a8cef68d4d943">сталь</param>
+<param paramcode="7938" name="Кількість"><![CDATA[10]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: бита PH2; Длина: 50 мм; Упаковка: 10 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: біта PH2; Довжина: 50 мм; Упаковка: 10 шт]]></param>
+<param paramcode="8320" name="Посадковий квадрат" valuecode="978184a77c9e482000bc4715ab281575">1/4</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бита PH2х50 мм 10 шт ZHIWEI крестовая — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Біта PH2х50 мм 10 шт ZHIWEI хрестова — 1 шт.]]></param>
+<weight>120</weight>
+<width>100</width>
+<height>10</height>
+<length>150</length>
+</offer>
+<offer id="5221" available="false">
+<price>228.25</price>
+<price_old>247.33</price_old>
+<availability>out_of_stock</availability>
+<category code="2590">Біти для шуруповерта</category>
+<attribute_set code="2590">Біти для шуруповерта</attribute_set>
+<picture>https://images.prom.ua/7982068842_bita-ph290mm-.jpg</picture>
+<picture>https://images.prom.ua/6448374802_bita-ph290mm-.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Бита PH2х90 мм 10 шт ZHIWEI крестовая</name>
+<name lang="ua">Біта PH2х90 мм 10 шт ZHIWEI хрестова</name>
+<description lang="ru"><![CDATA[<p><b>Биты PH2×90 мм, 10 шт., ZHIWEI</b></p><p>Самый ходовой размер крестовой биты: под него сделано большинство саморезов для гипсокартона, дерева и металла.</p><p>Длина 90 мм удобнее коротких 25 мм: патрон не закрывает место работы, а держатель не нужен. В упаковке 10 штук, хватит надолго.</p><p><b>Преимущества</b></p><ul><li>Ходовой профиль PH2</li><li>Длина 90 мм, видно саморез</li><li>10 штук в упаковке</li><li>Для шуруповёрта и дрели</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж гипсокартона</li><li>Сборка мебели</li><li>Деревянные конструкции</li><li>Ремонт дома и стройка</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бита односторонняя</li><li>Профиль: PH2</li><li>Длина: 90 мм</li><li>Количество: 10 шт.</li><li>Бренд: ZHIWEI</li></ul><p><b>Совет:</b> прижимайте биту ровно по оси самореза и не путайте PH2 с PZ2. Как только грани скруглились, возьмите новую: так шлиц не сорвется.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Біти PH2×90 мм, 10 шт., ZHIWEI</b></p><p>Найходовіший розмір хрестової біти: під нього зроблена більшість саморізів для гіпсокартону, дерева й металу.</p><p>Довжина 90 мм зручніша за короткі 25 мм: патрон не закриває місце роботи, а тримач не потрібен. В упаковці 10 штук, вистачить надовго.</p><p><b>Переваги</b></p><ul><li>Ходовий профіль PH2</li><li>Довжина 90 мм, видно саморіз</li><li>10 штук в упаковці</li><li>Для шурупокрута та дриля</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж гіпсокартону</li><li>Складання меблів</li><li>Дерев'яні конструкції</li><li>Ремонт удома й будівництво</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: біта одностороння</li><li>Профіль: PH2</li><li>Довжина: 90 мм</li><li>Кількість: 10 шт.</li><li>Бренд: ZHIWEI</li></ul><p><b>Порада:</b> притискайте біту рівно по осі саморіза й не плутайте PH2 з PZ2. Щойно грані заокруглилися, візьміть нову: так шліц не зірветься.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_package">уп.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7405" name="Довжина біти"><![CDATA[90]]></param>
+<param paramcode="7410" name="Розмір біти"><![CDATA[ph2]]></param>
+<param paramcode="7416" name="Тип біти" valuecode="2f4df9acdd039373be3fb1abda738103,a1393bab12cc9bb38908d4a47284ced1">PH2, одностороння</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[10]]></param>
+<param paramcode="9056" name="Вид" valuecode="2a5c656d18c55f29e4238db020b096a0">біта</param>
+<param paramcode="7406" name="Матеріал виробу" valuecode="b5d8a8d84379b5eb234a8cef68d4d943">сталь</param>
+<param paramcode="7938" name="Кількість"><![CDATA[10]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: бита PH2; Длина: 90 мм; Упаковка: 10 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: біта PH2; Довжина: 90 мм; Упаковка: 10 шт]]></param>
+<param paramcode="8320" name="Посадковий квадрат" valuecode="978184a77c9e482000bc4715ab281575">1/4</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бита PH2х90 мм 10 шт ZHIWEI крестовая — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Біта PH2х90 мм 10 шт ZHIWEI хрестова — 1 шт.]]></param>
+<weight>210</weight>
+<width>100</width>
+<height>10</height>
+<length>170</length>
+</offer>
+<offer id="5227" available="true">
+<price>124.98</price>
+<price_old>136.96</price_old>
+<availability>in_stock</availability>
+<category code="2590">Біти для шуруповерта</category>
+<attribute_set code="2590">Біти для шуруповерта</attribute_set>
+<picture>https://images.prom.ua/7982065212_bita-pz250mm-.jpg</picture>
+<picture>https://images.prom.ua/6448393562_bita-pz250mm-.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Бита PZ2х50 мм 10 шт ZHIWEI крестовая</name>
+<name lang="ua">Біта PZ2х50 мм 10 шт ZHIWEI хрестова</name>
+<description lang="ru"><![CDATA[<p><b>Биты PZ2×50 мм, 10 шт., ZHIWEI</b></p><p>Бита под шлиц Pozidriv. Такой часто стоит на шурупах для дерева, ДСП и мебельной фурнитуры.</p><p>Длина 50 мм удобнее коротких 25 мм: патрон не закрывает место работы, а держатель не нужен. В упаковке 10 штук, хватит надолго.</p><p><b>Преимущества</b></p><ul><li>Ходовой профиль PZ2</li><li>Длина 50 мм, видно саморез</li><li>10 штук в упаковке</li><li>Для шуруповёрта и дрели</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж фурнитуры и петель</li><li>Сборка мебели</li><li>Деревянные конструкции</li><li>Ремонт дома и стройка</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бита односторонняя</li><li>Профиль: PZ2</li><li>Длина: 50 мм</li><li>Количество: 10 шт.</li><li>Бренд: ZHIWEI</li></ul><p><b>Совет:</b> прижимайте биту ровно по оси самореза и не путайте шлицы PZ и PH. Как только грани скруглились, возьмите новую: так шлиц не сорвется.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Біти PZ2×50 мм, 10 шт., ZHIWEI</b></p><p>Біта під шліц Pozidriv. Такий часто стоїть на шурупах для дерева, ДСП і меблевої фурнітури.</p><p>Довжина 50 мм зручніша за короткі 25 мм: патрон не закриває місце роботи, а тримач не потрібен. В упаковці 10 штук, вистачить надовго.</p><p><b>Переваги</b></p><ul><li>Ходовий профіль PZ2</li><li>Довжина 50 мм, видно саморіз</li><li>10 штук в упаковці</li><li>Для шурупокрута та дриля</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж фурнітури та завіс</li><li>Складання меблів</li><li>Дерев'яні конструкції</li><li>Ремонт удома й будівництво</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: біта одностороння</li><li>Профіль: PZ2</li><li>Довжина: 50 мм</li><li>Кількість: 10 шт.</li><li>Бренд: ZHIWEI</li></ul><p><b>Порада:</b> притискайте біту рівно по осі саморіза й не плутайте шліци PZ і PH. Щойно грані заокруглилися, візьміть нову: так шліц не зірветься.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_package">уп.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7405" name="Довжина біти"><![CDATA[50]]></param>
+<param paramcode="7410" name="Розмір біти"><![CDATA[pz2]]></param>
+<param paramcode="7416" name="Тип біти" valuecode="524bd7a1ef5e4b93692565c8a336b13a,a1393bab12cc9bb38908d4a47284ced1">PZ2, одностороння</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[10]]></param>
+<param paramcode="9056" name="Вид" valuecode="2a5c656d18c55f29e4238db020b096a0">біта</param>
+<param paramcode="7406" name="Матеріал виробу" valuecode="b5d8a8d84379b5eb234a8cef68d4d943">сталь</param>
+<param paramcode="7938" name="Кількість"><![CDATA[10]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: бита PZ2; Длина: 50 мм; Упаковка: 10 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: біта PZ2; Довжина: 50 мм; Упаковка: 10 шт]]></param>
+<param paramcode="8320" name="Посадковий квадрат" valuecode="978184a77c9e482000bc4715ab281575">1/4</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бита PZ2х50 мм 10 шт ZHIWEI крестовая — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Біта PZ2х50 мм 10 шт ZHIWEI хрестова — 1 шт.]]></param>
+<weight>120</weight>
+<width>100</width>
+<height>10</height>
+<length>150</length>
+</offer>
+<offer id="5235" available="true">
+<price>90.48</price>
+<price_old>98.92</price_old>
+<availability>in_stock</availability>
+<category code="2590">Біти для шуруповерта</category>
+<attribute_set code="2590">Біти для шуруповерта</attribute_set>
+<picture>https://images.prom.ua/7982059027_bita-krovelnaya-1048.jpg</picture>
+<picture>https://images.prom.ua/6448384417_bita-krovelnaya-1048.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Бита кровельная ZHIWEI 10х48 мм 5 шт</name>
+<name lang="ua">Біта покрівельна ZHIWEI 10х48 мм 5 шт</name>
+<description lang="ru"><![CDATA[<p><b>Бита кровельная 10×48 мм ZHIWEI, 5 шт</b></p><p>Насадка на шуруповёрт для кровельных саморезов с шестигранной головкой 10 мм. Головка самореза полностью садится в биту, поэтому не срывается и не портит краску на листе.</p><p>Короткая бита 48 мм меньше раскачивается, поэтому саморез идёт ровнее.</p><p><b>Преимущества</b></p><ul><li>Плотная посадка на головку 10 мм</li><li>Удобная длина 48 мм</li><li>5 штук в упаковке</li><li>Подходит для шуруповёрта</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж профнастила</li><li>Монтаж металлочерепицы</li><li>Заборы и навесы из металла</li><li>Водостоки и доборные планки</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бита кровельная</li><li>Размер: 10×48 мм</li><li>Количество: 5 шт. в упаковке</li><li>Бренд: ZHIWEI</li></ul><p><b>Совет:</b> не пережимайте саморез: резиновая шайба должна плотно прилегать к листу, но не расплющиваться.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Біта покрівельна 10×48 мм ZHIWEI, 5 шт</b></p><p>Насадка на шурупокрут для покрівельних саморізів із шестигранною головкою 10 мм. Головка саморіза повністю сідає в біту, тому не зривається й не псує фарбу на листі.</p><p>Коротка біта 48 мм менше розхитується, тому саморіз іде рівніше.</p><p><b>Переваги</b></p><ul><li>Щільна посадка на головку 10 мм</li><li>Зручна довжина 48 мм</li><li>5 штук в упаковці</li><li>Підходить для шурупокрута</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж профнастилу</li><li>Монтаж металочерепиці</li><li>Паркани й навіси з металу</li><li>Водостоки та добірні планки</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: біта покрівельна</li><li>Розмір: 10×48 мм</li><li>Кількість: 5 шт. в упаковці</li><li>Бренд: ZHIWEI</li></ul><p><b>Порада:</b> не перетискайте саморіз: гумова шайба має щільно прилягати до листа, але не розплющуватися.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_package">уп.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7405" name="Довжина біти"><![CDATA[48]]></param>
+<param paramcode="7410" name="Розмір біти"><![CDATA[10]]></param>
+<param paramcode="7416" name="Тип біти" valuecode="5cd0de05eeb50a6db53304c968659aa9,a1393bab12cc9bb38908d4a47284ced1">SW, одностороння</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[5]]></param>
+<param paramcode="9056" name="Вид" valuecode="2a5c656d18c55f29e4238db020b096a0">біта</param>
+<param paramcode="7406" name="Матеріал виробу" valuecode="b5d8a8d84379b5eb234a8cef68d4d943">сталь</param>
+<param paramcode="7938" name="Кількість"><![CDATA[5]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: бита кровельная; Размер: 10×48 мм; Количество: 5 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: біта покрівельна; Розмір: 10×48 мм; Кількість: 5 шт]]></param>
+<param paramcode="8320" name="Посадковий квадрат" valuecode="978184a77c9e482000bc4715ab281575">1/4</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бита кровельная ZHIWEI 10х48 мм 5 шт — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Біта покрівельна ZHIWEI 10х48 мм 5 шт — 1 шт.]]></param>
+<weight>141</weight>
+<width>100</width>
+<height>30</height>
+<length>160</length>
+</offer>
+<offer id="5242" available="false">
+<price>77.8</price>
+<price_old>83.13</price_old>
+<availability>out_of_stock</availability>
+<category code="2590">Біти для шуруповерта</category>
+<attribute_set code="2590">Біти для шуруповерта</attribute_set>
+<picture>https://images.prom.ua/7982054782_bita-krovelnaya-848.jpg</picture>
+<picture>https://images.prom.ua/6448379615_bita-krovelnaya-848.jpg</picture>
+<vendor code="5d32c1e0f9bc48018cb5aa215a93c6f0">Whirlpower</vendor>
+<name lang="ru">Бита кровельная WhirlPower 8х48 мм 5 шт</name>
+<name lang="ua">Біта покрівельна WhirlPower 8х48 мм 5 шт</name>
+<description lang="ru"><![CDATA[<p><b>Бита кровельная 8×48 мм WhirlPower, 5 шт</b></p><p>Насадка на шуруповёрт для кровельных саморезов с шестигранной головкой 8 мм. Головка самореза полностью садится в биту, поэтому не срывается и не портит краску на листе.</p><p>Короткая бита 48 мм меньше раскачивается, поэтому саморез идёт ровнее.</p><p><b>Преимущества</b></p><ul><li>Плотная посадка на головку 8 мм</li><li>Удобная длина 48 мм</li><li>5 штук в упаковке</li><li>Подходит для шуруповёрта</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж профнастила</li><li>Монтаж металлочерепицы</li><li>Заборы и навесы из металла</li><li>Водостоки и доборные планки</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бита кровельная</li><li>Размер: 8×48 мм</li><li>Количество: 5 шт. в упаковке</li><li>Бренд: WhirlPower</li></ul><p><b>Совет:</b> не пережимайте саморез: резиновая шайба должна плотно прилегать к листу, но не расплющиваться.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Біта покрівельна 8×48 мм WhirlPower, 5 шт</b></p><p>Насадка на шурупокрут для покрівельних саморізів із шестигранною головкою 8 мм. Головка саморіза повністю сідає в біту, тому не зривається й не псує фарбу на листі.</p><p>Коротка біта 48 мм менше розхитується, тому саморіз іде рівніше.</p><p><b>Переваги</b></p><ul><li>Щільна посадка на головку 8 мм</li><li>Зручна довжина 48 мм</li><li>5 штук в упаковці</li><li>Підходить для шурупокрута</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж профнастилу</li><li>Монтаж металочерепиці</li><li>Паркани й навіси з металу</li><li>Водостоки та добірні планки</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: біта покрівельна</li><li>Розмір: 8×48 мм</li><li>Кількість: 5 шт. в упаковці</li><li>Бренд: WhirlPower</li></ul><p><b>Порада:</b> не перетискайте саморіз: гумова шайба має щільно прилягати до листа, але не розплющуватися.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_package">уп.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7405" name="Довжина біти"><![CDATA[48]]></param>
+<param paramcode="7410" name="Розмір біти"><![CDATA[8]]></param>
+<param paramcode="7416" name="Тип біти" valuecode="5cd0de05eeb50a6db53304c968659aa9,a1393bab12cc9bb38908d4a47284ced1">SW, одностороння</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[5]]></param>
+<param paramcode="9056" name="Вид" valuecode="2a5c656d18c55f29e4238db020b096a0">біта</param>
+<param paramcode="7406" name="Матеріал виробу" valuecode="b5d8a8d84379b5eb234a8cef68d4d943">сталь</param>
+<param paramcode="7938" name="Кількість"><![CDATA[5]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: бита кровельная; Размер: 8×48 мм; Количество: 5 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: біта покрівельна; Розмір: 8×48 мм; Кількість: 5 шт]]></param>
+<param paramcode="8320" name="Посадковий квадрат" valuecode="978184a77c9e482000bc4715ab281575">1/4</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бита кровельная WhirlPower 8х48 мм 5 шт — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Біта покрівельна WhirlPower 8х48 мм 5 шт — 1 шт.]]></param>
+<weight>124</weight>
+<width>90</width>
+<height>30</height>
+<length>160</length>
+</offer>
+<offer id="6970" available="true">
+<price>78.59</price>
+<price_old>82.79</price_old>
+<availability>in_stock</availability>
+<category code="2590">Біти для шуруповерта</category>
+<attribute_set code="2590">Біти для шуруповерта</attribute_set>
+<picture>https://images.prom.ua/7979757433_bita-krovelnaya-848.jpg</picture>
+<picture>https://images.prom.ua/7926468925_bita-krovelnaya-848.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Бита кровельная ZHIWEI 8х48 мм 5 шт</name>
+<name lang="ua">Біта покрівельна ZHIWEI 8х48 мм 5 шт</name>
+<description lang="ru"><![CDATA[<p><b>Бита кровельная 8×48 мм ZHIWEI, 5 шт</b></p><p>Насадка на шуруповёрт для кровельных саморезов с шестигранной головкой 8 мм. Головка самореза полностью садится в биту, поэтому не срывается и не портит краску на листе.</p><p>Короткая бита 48 мм меньше раскачивается, поэтому саморез идёт ровнее.</p><p><b>Преимущества</b></p><ul><li>Плотная посадка на головку 8 мм</li><li>Удобная длина 48 мм</li><li>5 штук в упаковке</li><li>Подходит для шуруповёрта</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж профнастила</li><li>Монтаж металлочерепицы</li><li>Заборы и навесы из металла</li><li>Водостоки и доборные планки</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бита кровельная</li><li>Размер: 8×48 мм</li><li>Количество: 5 шт. в упаковке</li><li>Бренд: ZHIWEI</li></ul><p><b>Совет:</b> не пережимайте саморез: резиновая шайба должна плотно прилегать к листу, но не расплющиваться.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Біта покрівельна 8×48 мм ZHIWEI, 5 шт</b></p><p>Насадка на шурупокрут для покрівельних саморізів із шестигранною головкою 8 мм. Головка саморіза повністю сідає в біту, тому не зривається й не псує фарбу на листі.</p><p>Коротка біта 48 мм менше розхитується, тому саморіз іде рівніше.</p><p><b>Переваги</b></p><ul><li>Щільна посадка на головку 8 мм</li><li>Зручна довжина 48 мм</li><li>5 штук в упаковці</li><li>Підходить для шурупокрута</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж профнастилу</li><li>Монтаж металочерепиці</li><li>Паркани й навіси з металу</li><li>Водостоки та добірні планки</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: біта покрівельна</li><li>Розмір: 8×48 мм</li><li>Кількість: 5 шт. в упаковці</li><li>Бренд: ZHIWEI</li></ul><p><b>Порада:</b> не перетискайте саморіз: гумова шайба має щільно прилягати до листа, але не розплющуватися.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7405" name="Довжина біти"><![CDATA[48]]></param>
+<param paramcode="7410" name="Розмір біти"><![CDATA[8]]></param>
+<param paramcode="7416" name="Тип біти" valuecode="5cd0de05eeb50a6db53304c968659aa9,a1393bab12cc9bb38908d4a47284ced1">SW, одностороння</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[5]]></param>
+<param paramcode="9056" name="Вид" valuecode="2a5c656d18c55f29e4238db020b096a0">біта</param>
+<param paramcode="7406" name="Матеріал виробу" valuecode="b5d8a8d84379b5eb234a8cef68d4d943">сталь</param>
+<param paramcode="7938" name="Кількість"><![CDATA[5]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: бита кровельная; Размер: 8×48 мм; Количество: 5 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: біта покрівельна; Розмір: 8×48 мм; Кількість: 5 шт]]></param>
+<param paramcode="8320" name="Посадковий квадрат" valuecode="978184a77c9e482000bc4715ab281575">1/4</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бита кровельная ZHIWEI 8х48 мм 5 шт — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Біта покрівельна ZHIWEI 8х48 мм 5 шт — 1 шт.]]></param>
+<weight>124</weight>
+<width>90</width>
+<height>30</height>
+<length>160</length>
+</offer>
+<offer id="6819" available="true">
+<price>102.29</price>
+<price_old>109.29</price_old>
+<availability>in_stock</availability>
+<category code="2590">Біти для шуруповерта</category>
+<attribute_set code="2590">Біти для шуруповерта</attribute_set>
+<picture>https://images.prom.ua/7978337505_bita-krovelnaya-865.jpg</picture>
+<picture>https://images.prom.ua/7739388103_bita-krovelnaya-865.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Бита кровельная ZHIWEI 8х65 мм 5 шт</name>
+<name lang="ua">Біта покрівельна ZHIWEI 8х65 мм 5 шт</name>
+<description lang="ru"><![CDATA[<p><b>Бита кровельная 8×65 мм ZHIWEI, 5 шт</b></p><p>Насадка на шуруповёрт для кровельных саморезов с шестигранной головкой 8 мм. Головка самореза полностью садится в биту, поэтому не срывается и не портит краску на листе.</p><p>Длина 65 мм удобна, чтобы доставать до самореза в волне профнастила.</p><p><b>Преимущества</b></p><ul><li>Плотная посадка на головку 8 мм</li><li>Удобная длина 65 мм</li><li>5 штук в упаковке</li><li>Подходит для шуруповёрта</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж профнастила</li><li>Монтаж металлочерепицы</li><li>Заборы и навесы из металла</li><li>Водостоки и доборные планки</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бита кровельная</li><li>Размер: 8×65 мм</li><li>Количество: 5 шт. в упаковке</li><li>Бренд: ZHIWEI</li></ul><p><b>Совет:</b> не пережимайте саморез: резиновая шайба должна плотно прилегать к листу, но не расплющиваться.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Біта покрівельна 8×65 мм ZHIWEI, 5 шт</b></p><p>Насадка на шурупокрут для покрівельних саморізів із шестигранною головкою 8 мм. Головка саморіза повністю сідає в біту, тому не зривається й не псує фарбу на листі.</p><p>Довжина 65 мм зручна, щоб діставати до саморіза у хвилі профнастилу.</p><p><b>Переваги</b></p><ul><li>Щільна посадка на головку 8 мм</li><li>Зручна довжина 65 мм</li><li>5 штук в упаковці</li><li>Підходить для шурупокрута</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж профнастилу</li><li>Монтаж металочерепиці</li><li>Паркани й навіси з металу</li><li>Водостоки та добірні планки</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: біта покрівельна</li><li>Розмір: 8×65 мм</li><li>Кількість: 5 шт. в упаковці</li><li>Бренд: ZHIWEI</li></ul><p><b>Порада:</b> не перетискайте саморіз: гумова шайба має щільно прилягати до листа, але не розплющуватися.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7405" name="Довжина біти"><![CDATA[65]]></param>
+<param paramcode="7410" name="Розмір біти"><![CDATA[8]]></param>
+<param paramcode="7416" name="Тип біти" valuecode="5cd0de05eeb50a6db53304c968659aa9,a1393bab12cc9bb38908d4a47284ced1">SW, одностороння</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[5]]></param>
+<param paramcode="9056" name="Вид" valuecode="2a5c656d18c55f29e4238db020b096a0">біта</param>
+<param paramcode="7406" name="Матеріал виробу" valuecode="b5d8a8d84379b5eb234a8cef68d4d943">сталь</param>
+<param paramcode="7938" name="Кількість"><![CDATA[5]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: бита кровельная; Размер: 8×65 мм; Количество: 5 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: біта покрівельна; Розмір: 8×65 мм; Кількість: 5 шт]]></param>
+<param paramcode="8320" name="Посадковий квадрат" valuecode="978184a77c9e482000bc4715ab281575">1/4</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бита кровельная ZHIWEI 8х65 мм 5 шт — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Біта покрівельна ZHIWEI 8х65 мм 5 шт — 1 шт.]]></param>
+<weight>130</weight>
+<width>80</width>
+<height>20</height>
+<length>110</length>
+</offer>
+<offer id="6560" available="false">
+<price>82.61</price>
+<price_old>87.09</price_old>
+<availability>out_of_stock</availability>
+<category code="2590">Біти для шуруповерта</category>
+<attribute_set code="2590">Біти для шуруповерта</attribute_set>
+<picture>https://images.prom.ua/7971896391_bita-impact-ph2-150mm.jpg</picture>
+<picture>https://images.prom.ua/7581762271_bita-impact-ph2-150mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Бита ударная IMPACT PH2х150 мм 5 шт длинная крестовая</name>
+<name lang="ua">Біта ударна IMPACT PH2х150 мм 5 шт довга хрестова</name>
+<description lang="ru"><![CDATA[<p><b>Бита ударная IMPACT PH2 × 150 мм, 5 шт</b></p><p>Длинная бита достаёт до самореза в глубоком месте: внутри каркаса, между стойками, в узкой нише. Патрон шуруповёрта не задевает стену, а место работы хорошо видно.</p><p>Серия IMPACT рассчитана на ударные шуруповёрты, где обычная бита быстро ломается. В упаковке 5 бит PH2, под самые ходовые крестовые саморезы.</p><p><b>Преимущества</b></p><ul><li>Длина 150 мм для труднодоступных мест</li><li>Для ударного инструмента</li><li>Ходовой профиль PH2</li><li>Пять бит в упаковке</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж гипсокартона и профиля</li><li>Сборка мебели и деревянных каркасов</li><li>Кровля, террасы, заборы</li><li>Мастерская и стройка</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бита ударная</li><li>Профиль: PH2</li><li>Длина: 150 мм</li><li>Количество: 5 шт.</li><li>Серия: IMPACT</li></ul><p><b>Совет:</b> прижимайте биту по оси самореза и меняйте её, как только грани скруглились: так вы не сорвёте шлиц.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Біта ударна IMPACT PH2 × 150 мм, 5 шт</b></p><p>Довга біта дістає до саморіза в глибокому місці: усередині каркаса, між стійками, у вузькій ніші. Патрон шуруповерта не зачіпає стіну, а місце роботи добре видно.</p><p>Серія IMPACT розрахована на ударні шуруповерти, де звичайна біта швидко ламається. В упаковці 5 біт PH2, під найходовіші хрестові саморізи.</p><p><b>Переваги</b></p><ul><li>Довжина 150 мм для важкодоступних місць</li><li>Для ударного інструмента</li><li>Ходовий профіль PH2</li><li>П'ять біт в упаковці</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж гіпсокартону та профілю</li><li>Складання меблів і дерев'яних каркасів</li><li>Покрівля, тераси, паркани</li><li>Майстерня та будівництво</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: біта ударна</li><li>Профіль: PH2</li><li>Довжина: 150 мм</li><li>Кількість: 5 шт.</li><li>Серія: IMPACT</li></ul><p><b>Порада:</b> притискайте біту по осі саморіза й міняйте її, щойно грані заокруглилися: так ви не зірвете шліц.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7405" name="Довжина біти"><![CDATA[150]]></param>
+<param paramcode="7410" name="Розмір біти"><![CDATA[ph2]]></param>
+<param paramcode="7416" name="Тип біти" valuecode="2f4df9acdd039373be3fb1abda738103,a1393bab12cc9bb38908d4a47284ced1">PH2, одностороння</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[5]]></param>
+<param paramcode="9056" name="Вид" valuecode="2a5c656d18c55f29e4238db020b096a0">біта</param>
+<param paramcode="7406" name="Матеріал виробу" valuecode="b5d8a8d84379b5eb234a8cef68d4d943">сталь</param>
+<param paramcode="7938" name="Кількість"><![CDATA[5]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: бита ударная; Профиль: PH2; Длина: 150 мм; Количество: 5 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: біта ударна; Профіль: PH2; Довжина: 150 мм; Кількість: 5 шт]]></param>
+<param paramcode="8320" name="Посадковий квадрат" valuecode="978184a77c9e482000bc4715ab281575">1/4</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бита ударная IMPACT PH2х150 мм 5 шт длинная крестовая — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Біта ударна IMPACT PH2х150 мм 5 шт довга хрестова — 1 шт.]]></param>
+<param paramcode="7415" name="Технічні особливості" valuecode="bc9a2a2c446608505295782e1da9ef81">ударна біта</param>
+<weight>110</weight>
+<width>70</width>
+<height>15</height>
+<length>170</length>
+</offer>
+<offer id="6630" available="true">
+<price>158.12</price>
+<price_old>169.16</price_old>
+<availability>in_stock</availability>
+<category code="2590">Біти для шуруповерта</category>
+<attribute_set code="2590">Біти для шуруповерта</attribute_set>
+<picture>https://images.prom.ua/7977057754_bita-impact-ph2-200mm.jpg</picture>
+<picture>https://images.prom.ua/7581787310_bita-impact-ph2-200mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Бита ударная IMPACT PH2 200 мм длинная крестовая</name>
+<name lang="ua">Біта ударна IMPACT PH2 200 мм довга хрестова</name>
+<description lang="ru"><![CDATA[<p><b>Бита ударная IMPACT PH2 200 мм</b></p><p><b></b></p><p>Длинная бита достаёт до самореза в глубоком месте: внутри каркаса, между стойками, в узкой нише. Патрон шуруповёрта не задевает стену, а место работы хорошо видно.</p><p>Серия IMPACT рассчитана на ударные шуруповёрты, где обычная бита быстро ломается. Профиль PH2 подходит под самые ходовые крестовые саморезы.</p><p><b>Преимущества</b></p><ul><li>Длина 200 мм для труднодоступных мест</li><li>Для ударного инструмента</li><li>Ходовой профиль PH2</li><li>Не мешает патрон в узком месте</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж гипсокартона и профиля</li><li>Сборка мебели и деревянных каркасов</li><li>Кровля, террасы, заборы</li><li>Мастерская и стройка</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бита ударная</li><li>Профиль: PH2</li><li>Длина: 200 мм</li><li>Назначение: ударный шуруповёрт, гайковёрт</li><li>Серия: IMPACT</li></ul><p><b>Совет:</b> прижимайте биту по оси самореза и меняйте её, как только грани скруглились: так вы не сорвёте шлиц.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Біта ударна IMPACT PH2 200 мм</b></p><p><b></b></p><p>Довга біта дістає до саморіза в глибокому місці: усередині каркаса, між стійками, у вузькій ніші. Патрон шуруповерта не зачіпає стіну, а місце роботи добре видно.</p><p>Серія IMPACT розрахована на ударні шуруповерти, де звичайна біта швидко ламається. Профіль PH2 підходить під найходовіші хрестові саморізи.</p><p><b>Переваги</b></p><ul><li>Довжина 200 мм для важкодоступних місць</li><li>Для ударного інструмента</li><li>Ходовий профіль PH2</li><li>Не заважає патрон у вузькому місці</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж гіпсокартону та профілю</li><li>Складання меблів і дерев'яних каркасів</li><li>Покрівля, тераси, паркани</li><li>Майстерня та будівництво</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: біта ударна</li><li>Профіль: PH2</li><li>Довжина: 200 мм</li><li>Призначення: ударний шуруповерт, гайковерт</li><li>Серія: IMPACT</li></ul><p><b>Порада:</b> притискайте біту по осі саморіза й міняйте її, щойно грані заокруглилися: так ви не зірвете шліц.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7405" name="Довжина біти"><![CDATA[200]]></param>
+<param paramcode="7410" name="Розмір біти"><![CDATA[ph2]]></param>
+<param paramcode="7416" name="Тип біти" valuecode="2f4df9acdd039373be3fb1abda738103,a1393bab12cc9bb38908d4a47284ced1">PH2, одностороння</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9056" name="Вид" valuecode="2a5c656d18c55f29e4238db020b096a0">біта</param>
+<param paramcode="7406" name="Матеріал виробу" valuecode="b5d8a8d84379b5eb234a8cef68d4d943">сталь</param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: бита ударная; Профиль: PH2; Длина: 200 мм]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: біта ударна; Профіль: PH2; Довжина: 200 мм]]></param>
+<param paramcode="8320" name="Посадковий квадрат" valuecode="978184a77c9e482000bc4715ab281575">1/4</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бита ударная IMPACT PH2 200 мм длинная крестовая — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Біта ударна IMPACT PH2 200 мм довга хрестова — 1 шт.]]></param>
+<param paramcode="7415" name="Технічні особливості" valuecode="bc9a2a2c446608505295782e1da9ef81">ударна біта</param>
+<weight>40</weight>
+<width>15</width>
+<height>10</height>
+<length>210</length>
+</offer>
+<offer id="5166" available="true">
+<price>45.33</price>
+<price_old>49.63</price_old>
+<availability>in_stock</availability>
+<category code="2590">Біти для шуруповерта</category>
+<attribute_set code="2590">Біти для шуруповерта</attribute_set>
+<picture>https://images.prom.ua/7982118776_bity-s-tortsevymi.jpg</picture>
+<picture>https://images.prom.ua/6435952385_bity-s-tortsevymi.jpg</picture>
+<vendor code="yelzkq0owkjxszyf">MTX</vendor>
+<name lang="ru">Бита с торцевой головкой MTX 10х65 мм 2 шт</name>
+<name lang="ua">Біта з торцевою головкою MTX 10х65 мм 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Биты с торцевыми головками 10×65 мм, 2 шт., MTX</b></p><p>Насадка на шуруповёрт для болтов, гаек и саморезов с шестигранной головкой 10 мм. Крутит намного быстрее гаечного ключа.</p><p>Длина 65 мм помогает достать до крепежа в углублении. В наборе 2 штуки: одна в работе, вторая про запас.</p><p><b>Преимущества</b></p><ul><li>Размер под ключ 10 мм</li><li>Удлинённая, 65 мм</li><li>Две штуки в наборе</li><li>Экономит время на монтаже</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж каркасов и навесов</li><li>Кровля и профнастил</li><li>Сборка стеллажей и оборудования</li><li>Мастерская и гараж</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бита с торцевой головкой</li><li>Размер головки: 10 мм</li><li>Длина: 65 мм</li><li>Количество: 2 шт.</li><li>Бренд: MTX</li></ul><p><b>Совет:</b> насаживайте головку до упора и держите шуруповёрт ровно. Начинайте с малого момента, чтобы не сорвать резьбу.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Біти з торцевими головками 10×65 мм, 2 шт., MTX</b></p><p>Насадка на шурупокрут для болтів, гайок і саморізів із шестигранною головкою 10 мм. Крутить набагато швидше за гайковий ключ.</p><p>Довжина 65 мм допомагає дістати до кріплення в заглибленні. У наборі 2 штуки: одна в роботі, друга про запас.</p><p><b>Переваги</b></p><ul><li>Розмір під ключ 10 мм</li><li>Подовжена, 65 мм</li><li>Дві штуки в наборі</li><li>Економить час на монтажі</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж каркасів і навісів</li><li>Покрівля та профнастил</li><li>Складання стелажів і обладнання</li><li>Майстерня та гараж</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: біта з торцевою головкою</li><li>Розмір головки: 10 мм</li><li>Довжина: 65 мм</li><li>Кількість: 2 шт.</li><li>Бренд: MTX</li></ul><p><b>Порада:</b> насаджуйте головку до упору й тримайте шурупокрут рівно. Починайте з малого моменту, щоб не зірвати різьбу.</p>]]></description>
+<country_of_origin code="deu">Німеччина</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[115769]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7405" name="Довжина біти"><![CDATA[65]]></param>
+<param paramcode="7410" name="Розмір біти"><![CDATA[10]]></param>
+<param paramcode="7416" name="Тип біти" valuecode="5cd0de05eeb50a6db53304c968659aa9,a1393bab12cc9bb38908d4a47284ced1">SW, одностороння</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[2]]></param>
+<param paramcode="9056" name="Вид" valuecode="d510bce1e03c9cd53e1b53d357cb5d06">головка-біта</param>
+<param paramcode="7406" name="Матеріал виробу" valuecode="b5d8a8d84379b5eb234a8cef68d4d943">сталь</param>
+<param paramcode="7938" name="Кількість"><![CDATA[2]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: биты с торцевыми головками; Размер головки: 10 мм; Длина: 65 мм; Количество: 2 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: біти з торцевими головками; Розмір головки: 10 мм; Довжина: 65 мм; Кількість: 2 шт]]></param>
+<param paramcode="8320" name="Посадковий квадрат" valuecode="978184a77c9e482000bc4715ab281575">1/4</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бита с торцевой головкой MTX 10х65 мм 2 шт — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Біта з торцевою головкою MTX 10х65 мм 2 шт — 1 шт.]]></param>
+<weight>80</weight>
+<width>60</width>
+<height>22</height>
+<length>110</length>
+</offer>
+<offer id="5167" available="true">
+<price>45.57</price>
+<price_old>49.78</price_old>
+<availability>in_stock</availability>
+<category code="2590">Біти для шуруповерта</category>
+<attribute_set code="2590">Біти для шуруповерта</attribute_set>
+<picture>https://images.prom.ua/7982116856_bity-s-tortsevymi.jpg</picture>
+<picture>https://images.prom.ua/6435952385_bity-s-tortsevymi.jpg</picture>
+<vendor code="yelzkq0owkjxszyf">MTX</vendor>
+<name lang="ru">Бита с торцевой головкой MTX 12х45 мм 2 шт</name>
+<name lang="ua">Біта з торцевою головкою MTX 12х45 мм 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Биты с торцевыми головками 12×45 мм, 2 шт., MTX</b></p><p>Насадка на шуруповёрт для болтов, гаек и саморезов с шестигранной головкой 12 мм. Крутит намного быстрее гаечного ключа.</p><p>Короткая бита 45 мм меньше раскачивается, поэтому крепёж идёт ровнее. В наборе 2 штуки: одна в работе, вторая про запас.</p><p><b>Преимущества</b></p><ul><li>Размер под ключ 12 мм</li><li>Удобная длина 45 мм</li><li>Две штуки в наборе</li><li>Экономит время на монтаже</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж каркасов и навесов</li><li>Кровля и профнастил</li><li>Сборка стеллажей и оборудования</li><li>Мастерская и гараж</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бита с торцевой головкой</li><li>Размер головки: 12 мм</li><li>Длина: 45 мм</li><li>Количество: 2 шт.</li><li>Бренд: MTX</li></ul><p><b>Совет:</b> насаживайте головку до упора и держите шуруповёрт ровно. Начинайте с малого момента, чтобы не сорвать резьбу.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Біти з торцевими головками 12×45 мм, 2 шт., MTX</b></p><p>Насадка на шурупокрут для болтів, гайок і саморізів із шестигранною головкою 12 мм. Крутить набагато швидше за гайковий ключ.</p><p>Коротка біта 45 мм менше розхитується, тому кріплення йде рівніше. У наборі 2 штуки: одна в роботі, друга про запас.</p><p><b>Переваги</b></p><ul><li>Розмір під ключ 12 мм</li><li>Зручна довжина 45 мм</li><li>Дві штуки в наборі</li><li>Економить час на монтажі</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж каркасів і навісів</li><li>Покрівля та профнастил</li><li>Складання стелажів і обладнання</li><li>Майстерня та гараж</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: біта з торцевою головкою</li><li>Розмір головки: 12 мм</li><li>Довжина: 45 мм</li><li>Кількість: 2 шт.</li><li>Бренд: MTX</li></ul><p><b>Порада:</b> насаджуйте головку до упору й тримайте шурупокрут рівно. Починайте з малого моменту, щоб не зірвати різьбу.</p>]]></description>
+<country_of_origin code="deu">Німеччина</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[117889]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7405" name="Довжина біти"><![CDATA[45]]></param>
+<param paramcode="7410" name="Розмір біти"><![CDATA[12]]></param>
+<param paramcode="7416" name="Тип біти" valuecode="5cd0de05eeb50a6db53304c968659aa9,a1393bab12cc9bb38908d4a47284ced1">SW, одностороння</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[2]]></param>
+<param paramcode="9056" name="Вид" valuecode="d510bce1e03c9cd53e1b53d357cb5d06">головка-біта</param>
+<param paramcode="7406" name="Матеріал виробу" valuecode="b5d8a8d84379b5eb234a8cef68d4d943">сталь</param>
+<param paramcode="7938" name="Кількість"><![CDATA[2]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: биты с торцевыми головками; Размер головки: 12 мм; Длина: 45 мм; Количество: 2 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: біти з торцевими головками; Розмір головки: 12 мм; Довжина: 45 мм; Кількість: 2 шт]]></param>
+<param paramcode="8320" name="Посадковий квадрат" valuecode="978184a77c9e482000bc4715ab281575">1/4</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бита с торцевой головкой MTX 12х45 мм 2 шт — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Біта з торцевою головкою MTX 12х45 мм 2 шт — 1 шт.]]></param>
+<weight>75</weight>
+<width>60</width>
+<height>22</height>
+<length>90</length>
+</offer>
+<offer id="5390" available="true">
+<price>42.98</price>
+<price_old>45.72</price_old>
+<availability>in_stock</availability>
+<category code="2590">Біти для шуруповерта</category>
+<attribute_set code="2590">Біти для шуруповерта</attribute_set>
+<picture>https://images.prom.ua/7981384820_biti-z-tortsevimi.jpg</picture>
+<picture>https://images.prom.ua/6684556961_biti-z-tortsevimi.jpg</picture>
+<vendor code="yelzkq0owkjxszyf">MTX</vendor>
+<name lang="ru">Бита с торцевой головкой MTX 12х65 мм 2 шт</name>
+<name lang="ua">Біта з торцевою головкою MTX 12х65 мм 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Биты с торцевыми головками 12×65 мм, 2 шт., MTX</b></p><p>Насадка на шуруповёрт для болтов, гаек и саморезов с шестигранной головкой 12 мм. Крутит намного быстрее гаечного ключа.</p><p>Длина 65 мм помогает достать до крепежа в углублении. В наборе 2 штуки: одна в работе, вторая про запас.</p><p><b>Преимущества</b></p><ul><li>Размер под ключ 12 мм</li><li>Удлинённая, 65 мм</li><li>Две штуки в наборе</li><li>Экономит время на монтаже</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж каркасов и навесов</li><li>Кровля и профнастил</li><li>Сборка стеллажей и оборудования</li><li>Мастерская и гараж</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бита с торцевой головкой</li><li>Размер головки: 12 мм</li><li>Длина: 65 мм</li><li>Количество: 2 шт.</li><li>Бренд: MTX</li></ul><p><b>Совет:</b> насаживайте головку до упора и держите шуруповёрт ровно. Начинайте с малого момента, чтобы не сорвать резьбу.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Біти з торцевими головками 12×65 мм, 2 шт., MTX</b></p><p>Насадка на шурупокрут для болтів, гайок і саморізів із шестигранною головкою 12 мм. Крутить набагато швидше за гайковий ключ.</p><p>Довжина 65 мм допомагає дістати до кріплення в заглибленні. У наборі 2 штуки: одна в роботі, друга про запас.</p><p><b>Переваги</b></p><ul><li>Розмір під ключ 12 мм</li><li>Подовжена, 65 мм</li><li>Дві штуки в наборі</li><li>Економить час на монтажі</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж каркасів і навісів</li><li>Покрівля та профнастил</li><li>Складання стелажів і обладнання</li><li>Майстерня та гараж</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: біта з торцевою головкою</li><li>Розмір головки: 12 мм</li><li>Довжина: 65 мм</li><li>Кількість: 2 шт.</li><li>Бренд: MTX</li></ul><p><b>Порада:</b> насаджуйте головку до упору й тримайте шурупокрут рівно. Починайте з малого моменту, щоб не зірвати різьбу.</p>]]></description>
+<country_of_origin code="deu">Німеччина</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[117909]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7405" name="Довжина біти"><![CDATA[65]]></param>
+<param paramcode="7410" name="Розмір біти"><![CDATA[12]]></param>
+<param paramcode="7416" name="Тип біти" valuecode="5cd0de05eeb50a6db53304c968659aa9,a1393bab12cc9bb38908d4a47284ced1">SW, одностороння</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[2]]></param>
+<param paramcode="9056" name="Вид" valuecode="d510bce1e03c9cd53e1b53d357cb5d06">головка-біта</param>
+<param paramcode="7406" name="Матеріал виробу" valuecode="b5d8a8d84379b5eb234a8cef68d4d943">сталь</param>
+<param paramcode="7938" name="Кількість"><![CDATA[2]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: биты с торцевыми головками; Размер головки: 12 мм; Длина: 65 мм; Количество: 2 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: біти з торцевими головками; Розмір головки: 12 мм; Довжина: 65 мм; Кількість: 2 шт]]></param>
+<param paramcode="8320" name="Посадковий квадрат" valuecode="978184a77c9e482000bc4715ab281575">1/4</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бита с торцевой головкой MTX 12х65 мм 2 шт — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Біта з торцевою головкою MTX 12х65 мм 2 шт — 1 шт.]]></param>
+<weight>90</weight>
+<width>43</width>
+<height>22</height>
+<length>32</length>
+</offer>
+<offer id="5165" available="true">
+<price>34.79</price>
+<price_old>36.93</price_old>
+<availability>in_stock</availability>
+<category code="2590">Біти для шуруповерта</category>
+<attribute_set code="2590">Біти для шуруповерта</attribute_set>
+<picture>https://images.prom.ua/7982120914_bity-s-tortsevymi.jpg</picture>
+<picture>https://images.prom.ua/6435952385_bity-s-tortsevymi.jpg</picture>
+<vendor code="yelzkq0owkjxszyf">MTX</vendor>
+<name lang="ru">Бита с торцевой головкой MTX 7х45 мм 2 шт</name>
+<name lang="ua">Біта з торцевою головкою MTX 7х45 мм 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Биты с торцевыми головками 7×45 мм, 2 шт., MTX</b></p><p>Насадка на шуруповёрт для болтов, гаек и саморезов с шестигранной головкой 7 мм. Крутит намного быстрее гаечного ключа.</p><p>Короткая бита 45 мм меньше раскачивается, поэтому крепёж идёт ровнее. В наборе 2 штуки: одна в работе, вторая про запас.</p><p><b>Преимущества</b></p><ul><li>Размер под ключ 7 мм</li><li>Удобная длина 45 мм</li><li>Две штуки в наборе</li><li>Экономит время на монтаже</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж каркасов и навесов</li><li>Кровля и профнастил</li><li>Сборка стеллажей и оборудования</li><li>Мастерская и гараж</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бита с торцевой головкой</li><li>Размер головки: 7 мм</li><li>Длина: 45 мм</li><li>Количество: 2 шт.</li><li>Бренд: MTX</li></ul><p><b>Совет:</b> насаживайте головку до упора и держите шуруповёрт ровно. Начинайте с малого момента, чтобы не сорвать резьбу.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Біти з торцевими головками 7×45 мм, 2 шт., MTX</b></p><p>Насадка на шурупокрут для болтів, гайок і саморізів із шестигранною головкою 7 мм. Крутить набагато швидше за гайковий ключ.</p><p>Коротка біта 45 мм менше розхитується, тому кріплення йде рівніше. У наборі 2 штуки: одна в роботі, друга про запас.</p><p><b>Переваги</b></p><ul><li>Розмір під ключ 7 мм</li><li>Зручна довжина 45 мм</li><li>Дві штуки в наборі</li><li>Економить час на монтажі</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж каркасів і навісів</li><li>Покрівля та профнастил</li><li>Складання стелажів і обладнання</li><li>Майстерня та гараж</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: біта з торцевою головкою</li><li>Розмір головки: 7 мм</li><li>Довжина: 45 мм</li><li>Кількість: 2 шт.</li><li>Бренд: MTX</li></ul><p><b>Порада:</b> насаджуйте головку до упору й тримайте шурупокрут рівно. Починайте з малого моменту, щоб не зірвати різьбу.</p>]]></description>
+<country_of_origin code="deu">Німеччина</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[115689]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7405" name="Довжина біти"><![CDATA[45]]></param>
+<param paramcode="7410" name="Розмір біти"><![CDATA[7]]></param>
+<param paramcode="7416" name="Тип біти" valuecode="5cd0de05eeb50a6db53304c968659aa9,a1393bab12cc9bb38908d4a47284ced1">SW, одностороння</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[2]]></param>
+<param paramcode="9056" name="Вид" valuecode="d510bce1e03c9cd53e1b53d357cb5d06">головка-біта</param>
+<param paramcode="7406" name="Матеріал виробу" valuecode="b5d8a8d84379b5eb234a8cef68d4d943">сталь</param>
+<param paramcode="7938" name="Кількість"><![CDATA[2]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: биты с торцевыми головками; Размер головки: 7 мм; Длина: 45 мм; Количество: 2 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: біти з торцевими головками; Розмір головки: 7 мм; Довжина: 45 мм; Кількість: 2 шт]]></param>
+<param paramcode="8320" name="Посадковий квадрат" valuecode="978184a77c9e482000bc4715ab281575">1/4</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Бита с торцевой головкой MTX 7х45 мм 2 шт — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Біта з торцевою головкою MTX 7х45 мм 2 шт — 1 шт.]]></param>
+<weight>55</weight>
+<width>60</width>
+<height>22</height>
+<length>90</length>
+</offer>
+<offer id="5231" available="true">
+<price>144.75</price>
+<price_old>153.68</price_old>
+<availability>in_stock</availability>
+<category code="2590">Біти для шуруповерта</category>
+<attribute_set code="2590">Біти для шуруповерта</attribute_set>
+<picture>https://images.prom.ua/7982061537_nabor-bit-torx.jpg</picture>
+<picture>https://images.prom.ua/6448400906_nabor-bit-torx.jpg</picture>
+<vendor code="5bffeee2232b4976ad5e362d6dd28892">Gross</vendor>
+<name lang="ru">Биты TORX 6х50 мм 10 шт GROSS сталь S2 звёздочка</name>
+<name lang="ua">Біти TORX 6х50 мм 10 шт GROSS сталь S2 зірочка</name>
+<description lang="ru"><![CDATA[<p><b>Биты TORX 6×50 мм, 10 шт., сталь S2, GROSS</b></p><p>Биты «звёздочка» для мелких винтов TORX. Такой шлиц почти не срывается, потому что бита прижимается сразу шестью лучами.</p><p>Инструментальная сталь S2 хорошо держит кручение. Длина 50 мм помогает достать до винта в углублении.</p><p><b>Преимущества</b></p><ul><li>Прочная сталь S2</li><li>Плотная посадка в шлиц</li><li>Длина 50 мм</li><li>10 штук в наборе</li></ul><p><b>Где пригодится</b></p><ul><li>Электроника и бытовая техника</li><li>Мелкие механизмы</li><li>Корпуса электроинструмента</li><li>Сервис и мастерская</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бита TORX (звёздочка)</li><li>Размер: TORX 6</li><li>Длина: 50 мм</li><li>Материал: сталь S2</li><li>Количество: 10 шт.</li><li>Бренд: GROSS</li></ul><p><b>Совет:</b> размер 6 мелкий, поэтому работайте на малом моменте или вручную с держателем. Перед работой очистите шлиц винта от грязи.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Біти TORX 6×50 мм, 10 шт., сталь S2, GROSS</b></p><p>Біти «зірочка» для дрібних гвинтів TORX. Такий шліц майже не зривається, бо біта притискається одразу шістьма променями.</p><p>Інструментальна сталь S2 добре тримає кручення. Довжина 50 мм допомагає дістати до гвинта в заглибленні.</p><p><b>Переваги</b></p><ul><li>Міцна сталь S2</li><li>Щільна посадка в шліц</li><li>Довжина 50 мм</li><li>10 штук у наборі</li></ul><p><b>Де знадобиться</b></p><ul><li>Електроніка та побутова техніка</li><li>Дрібні механізми</li><li>Корпуси електроінструменту</li><li>Сервіс і майстерня</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: біта TORX (зірочка)</li><li>Розмір: TORX 6</li><li>Довжина: 50 мм</li><li>Матеріал: сталь S2</li><li>Кількість: 10 шт.</li><li>Бренд: GROSS</li></ul><p><b>Порада:</b> розмір 6 дрібний, тому працюйте на малому моменті або вручну з тримачем. Перед роботою очистьте шліц гвинта від бруду.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[11466]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7405" name="Довжина біти"><![CDATA[50]]></param>
+<param paramcode="7410" name="Розмір біти"><![CDATA[6]]></param>
+<param paramcode="7416" name="Тип біти" valuecode="3a5de8ce6e2ec4bd55f90d869612dde6,a1393bab12cc9bb38908d4a47284ced1">Torx, одностороння</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[10]]></param>
+<param paramcode="9056" name="Вид" valuecode="2a5c656d18c55f29e4238db020b096a0">біта</param>
+<param paramcode="7406" name="Матеріал виробу" valuecode="c30f35cfdf1af4d046d6d9f7f24448a3">сталь S2</param>
+<param paramcode="7938" name="Кількість"><![CDATA[10]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: биты TORX; Размер: TORX 6×50 мм; Сталь: S2; Количество: 10 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: біти TORX; Розмір: TORX 6×50 мм; Сталь: S2; Кількість: 10 шт]]></param>
+<param paramcode="8320" name="Посадковий квадрат" valuecode="978184a77c9e482000bc4715ab281575">1/4</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Биты TORX 6х50 мм 10 шт GROSS сталь S2 звёздочка — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Біти TORX 6х50 мм 10 шт GROSS сталь S2 зірочка — 1 шт.]]></param>
+<weight>80</weight>
+<width>60</width>
+<height>20</height>
+<length>90</length>
+</offer>
+<offer id="3164" available="true">
+<price>132.38</price>
+<price_old>140.7</price_old>
+<availability>in_stock</availability>
+<category code="2590">Біти для шуруповерта</category>
+<attribute_set code="2590">Біти для шуруповерта</attribute_set>
+<picture>https://images.prom.ua/7804966791_nabor-bit-ph2.jpg</picture>
+<picture>https://images.prom.ua/207381856_nabor-bit-ph2.jpg</picture>
+<vendor code="5bffeee2232b4976ad5e362d6dd28892">Gross</vendor>
+<name lang="ru">Набор бит PH2 25 мм из стали S2</name>
+<name lang="ua">Набір біт PH2 25 мм зі сталі S2</name>
+<description lang="ru"><![CDATA[<p><b>Набор бит PH2 25 мм, сталь S2</b></p><p>Набор бит PH2 длиной 25 мм из стали S2. Биты PH2 предназначены для винтов и шурупов с крестообразным шлицем Phillips размера 2 — одним из самых распространённых в бытовом и строительном применении. Сталь S2 известна повышенной твёрдостью и износостойкостью.</p><p><b>Преимущества</b></p><ul><li>Сталь S2 — повышенная твёрдость и износостойкость</li><li>Профиль PH2 — самый распространённый шлиц Phillips</li><li>Длина 25 мм — стандартный формат бит</li><li>Подходит для шуруповёрта и отвёртки</li><li>Набор — запас на длительное использование</li><li>Пригодны для сборки мебели, ремонта и монтажа</li></ul><p><b>Где пригодится</b></p><ul><li>Закручивание саморезов и шурупов Phillips</li><li>Сборка мебели</li><li>Монтажные и ремонтные работы</li><li>Работа с шуруповёртом</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: набор бит</li><li>Профиль: PH2 (Phillips)</li><li>Длина: 25 мм</li><li>Материал: сталь S2</li></ul><p><b>Хранение:</b> храните в сухом месте в держателе или кейсе; заменяйте изношенные биты.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Набір біт PH2 25 мм, сталь S2</b></p><p>Набір біт PH2 довжиною 25 мм зі сталі S2. Біти PH2 призначені для гвинтів і шурупів із хрестоподібним шліцем Phillips розміру 2 — одним із найпоширеніших у побутовому й будівельному застосуванні. Сталь S2 відома підвищеною твердістю й зносостійкістю.</p><p><b>Переваги</b></p><ul><li>Сталь S2 — підвищена твердість і зносостійкість</li><li>Профіль PH2 — найпоширеніший шліц Phillips</li><li>Довжина 25 мм — стандартний формат біт</li><li>Підходить для шуруповерта й викрутки</li><li>Набір — запас на тривале використання</li><li>Придатні для збирання меблів, ремонту й монтажу</li></ul><p><b>Де знадобиться</b></p><ul><li>Закручування саморізів і шурупів Phillips</li><li>Збирання меблів</li><li>Монтажні та ремонтні роботи</li><li>Робота з шуруповертом</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: набір біт</li><li>Профіль: PH2 (Phillips)</li><li>Довжина: 25 мм</li><li>Матеріал: сталь S2</li></ul><p><b>Зберігання:</b> зберігайте в сухому місці в тримачі або кейсі; замінюйте зношені біти.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[11330]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7405" name="Довжина біти"><![CDATA[25]]></param>
+<param paramcode="7410" name="Розмір біти"><![CDATA[ph2]]></param>
+<param paramcode="7416" name="Тип біти" valuecode="2f4df9acdd039373be3fb1abda738103,a1393bab12cc9bb38908d4a47284ced1">PH2, одностороння</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[10]]></param>
+<param paramcode="9056" name="Вид" valuecode="228099d74de3c012e5856e985d379164,2a5c656d18c55f29e4238db020b096a0">набір, біта</param>
+<param paramcode="7406" name="Матеріал виробу" valuecode="c30f35cfdf1af4d046d6d9f7f24448a3">сталь S2</param>
+<param paramcode="7938" name="Кількість"><![CDATA[10]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: набор бит; Профиль: PH2 (Phillips); Длина: 25 мм; Материал: сталь S2]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: набір біт; Профіль: PH2 (Phillips); Довжина: 25 мм; Матеріал: сталь S2]]></param>
+<param paramcode="8320" name="Посадковий квадрат" valuecode="978184a77c9e482000bc4715ab281575">1/4</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Набор бит PH2 25 мм из стали S2 — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Набір біт PH2 25 мм зі сталі S2 — 1 шт.]]></param>
+<weight>61</weight>
+<width>300</width>
+<height>190</height>
+<length>140</length>
+</offer>
+<offer id="6271" available="true">
+<price>274.26</price>
+<price_old>295.58</price_old>
+<availability>in_stock</availability>
+<category code="2590">Біти для шуруповерта</category>
+<attribute_set code="2590">Біти для шуруповерта</attribute_set>
+<picture>https://images.prom.ua/7960126676_derzhatel-adapter-nasadok.jpg</picture>
+<picture>https://images.prom.ua/7053096451_derzhatel-adapter-nasadok.jpg</picture>
+<vendor code="to37i7thqyyp4ave">YATO</vendor>
+<name lang="ru">Держатель для бит магнитный YATO YT-04682 HEX 1/4 дюйм 200 мм</name>
+<name lang="ua">Тримач для біт магнітний YATO YT-04682 HEX 1/4 дюйм 200 мм</name>
+<description lang="ru"><![CDATA[<p><b>Держатель для бит магнитный YATO YT-04682, HEX 1/4", 200 мм</b></p><p>Длинный держатель помогает закрутить саморез там, куда не проходит патрон шуруповерта: в нише, между рейками, в глубине корпуса.</p><p>Магнит удерживает биту, поэтому она не выпадает во время работы. Хвостовик 1/4" подходит к большинству шуруповертов.</p><p><b>Преимущества</b></p><ul><li>Длина 200 мм для труднодоступных мест</li><li>Магнит держит биту</li><li>Стандартный хвостовик 1/4"</li><li>Быстрая смена бит</li></ul><p><b>Где пригодится</b></p><ul><li>Сборка мебели</li><li>Монтаж гипсокартона и профиля</li><li>Ремонт техники и авто</li><li>Работа в узких местах</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: держатель-адаптер для бит</li><li>Хвостовик: HEX 1/4"</li><li>Длина: 200 мм</li><li>Фиксация: магнитная</li><li>Бренд: YATO</li><li>Артикул производителя: YT-04682</li></ul><p><b>Совет:</b> начинайте закручивать на малых оборотах и держите инструмент ровно по оси самореза, длинный держатель так меньше бьет. Биты подбираются отдельно.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Тримач для біт магнітний YATO YT-04682, HEX 1/4", 200 мм</b></p><p>Довгий тримач допомагає закрутити саморіз там, куди не проходить патрон шурупокрута: у ніші, між рейками, у глибині корпусу.</p><p>Магніт утримує біту, тому вона не випадає під час роботи. Хвостовик 1/4" підходить до більшості шурупокрутів.</p><p><b>Переваги</b></p><ul><li>Довжина 200 мм для важкодоступних місць</li><li>Магніт тримає біту</li><li>Стандартний хвостовик 1/4"</li><li>Швидка заміна біт</li></ul><p><b>Де знадобиться</b></p><ul><li>Складання меблів</li><li>Монтаж гіпсокартону та профілю</li><li>Ремонт техніки й авто</li><li>Робота у вузьких місцях</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: тримач-адаптер для біт</li><li>Хвостовик: HEX 1/4"</li><li>Довжина: 200 мм</li><li>Фіксація: магнітна</li><li>Бренд: YATO</li><li>Артикул виробника: YT-04682</li></ul><p><b>Порада:</b> починайте закручувати на малих обертах і тримайте інструмент рівно по осі самореза, довгий тримач так менше б'є. Біти підбираються окремо.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[YT-04682]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7405" name="Довжина біти"><![CDATA[200]]></param>
+<param paramcode="7410" name="Розмір біти"><![CDATA[1/4"]]></param>
+<param paramcode="7416" name="Тип біти" valuecode="183e13a150b3a317f9d3909942d12689">HEX</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9056" name="Вид" valuecode="24ac06f22841833115a3e07b92d59abf,2a5c656d18c55f29e4238db020b096a0">тримач біт, біта</param>
+<param paramcode="7406" name="Матеріал виробу" valuecode="b5d8a8d84379b5eb234a8cef68d4d943">сталь</param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="pol">Польща</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: держатель для бит; Хвостовик: HEX 1/4"; Длина: 200 мм; Удержание: магнитное]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: тримач для біт; Хвостовик: HEX 1/4"; Довжина: 200 мм; Утримання: магнітне]]></param>
+<param paramcode="8320" name="Посадковий квадрат" valuecode="978184a77c9e482000bc4715ab281575">1/4</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Держатель для бит магнитный YATO YT-04682 HEX 1/4 дюйм 200 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Тримач для біт магнітний YATO YT-04682 HEX 1/4 дюйм 200 мм — 1 шт.]]></param>
+<param paramcode="7415" name="Технічні особливості" valuecode="ef33160ab4bf63b4a914f52e23bab59e">магнітний тримач</param>
+<param paramcode="7404" name="Довжина бітотримача"><![CDATA[200]]></param>
+<weight>90</weight>
+<width>40</width>
+<height>15</height>
+<length>230</length>
+</offer>
+</offers>
+</yml_catalog>
