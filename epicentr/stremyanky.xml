@@ -1,0 +1,1562 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-30 22:55">
+<offers>
+<offer id="601" available="true">
+<price>2464.04</price>
+<price_old>2687.39</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7666846676_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/7020726179_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6734950182_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6750469834_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6750469837_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6750469840_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/7666847073_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Лестница алюминиевая односторонняя SCALA.TOP QUICKSTEP 4 ступени бытовая стремянка складная</name>
+<name lang="ua">Драбина алюмінієва одностороння SCALA.TOP QUICKSTEP 4 сходинки побутова стрем'янка складана</name>
+<description lang="ru"><![CDATA[<p><b>Лестница алюминиевая SCALA.TOP QUICKSTEP, 4 ступени</b></p>
+<p>Компактная односторонняя алюминиевая лестница-стремянка на четыре ступени &mdash; для ежедневных бытовых задач в квартире, на даче и в офисе. Это та высота, которой хватает повесить шторы, достать коробку с антресоли, заменить лампочку или разобрать верхнюю полку в кладовой, и при этом лестница не занимает полкомнаты, когда не нужна. Алюминиевая рама лёгкая &mdash; переносить можно одной рукой, а в сложенном виде лестница становится за шкаф, в кладовую или на балкон.</p>
+
+<p><b>Преимущества</b></p>
+<ul>
+<li>Компактная &mdash; хранится за шкафом, в кладовой или на балконе</li>
+<li>Алюминиевая рама &mdash; лёгкая, не ржавеет</li>
+<li>Рифлёные ступени &mdash; стопа не скользит</li>
+<li>Устойчивые опоры и надёжные соединения</li>
+<li>Складывается за несколько секунд</li>
+<li>Удобна для частого использования и переноски</li>
+</ul>
+<p><b>Где пригодится</b></p>
+<ul>
+<li>Небольшие ремонтные и отделочные работы</li>
+<li>Развешивание штор, жалюзи и настенного декора</li>
+<li>Обслуживание светильников и потолочных аксессуаров</li>
+<li>Хозяйственные работы в кладовой, гараже, на балконе</li>
+<li>Доступ к верхним полкам и антресолям</li>
+</ul>
+<p><b>Основные характеристики</b></p>
+<ul>
+<li>Материал: алюминий</li>
+<li>Количество ступеней: 4</li>
+<li>Конструкция: односторонняя</li>
+</ul>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина алюмінієва SCALA.TOP QUICKSTEP, 4 сходинки</b></p>
+<p>Компактна одностороння алюмінієва драбина-стрем&#39;янка на чотири сходинки &mdash; для щоденних побутових задач у квартирі, на дачі та в офісі. Це та висота, якої вистачає повісити штори, дістати коробку з антресолі, замінити лампочку чи розібрати верхню полицю в коморі, і при цьому драбина не займає півкімнати, коли не потрібна. Алюмінієва рама легка &mdash; переносити можна однією рукою, а в складеному вигляді драбина стає за шафу, у комору чи на балкон.</p>
+
+<p><b>Переваги</b></p>
+<ul>
+<li>Компактна &mdash; зберігається за шафою, у коморі чи на балконі</li>
+<li>Алюмінієва рама &mdash; легка, не іржавіє</li>
+<li>Рифлені сходинки &mdash; стопа не ковзає</li>
+<li>Стійкі опори та надійні з&#39;єднання</li>
+<li>Складається за кілька секунд</li>
+<li>Зручна для частого використання й перенесення</li>
+</ul>
+<p><b>Де знадобиться</b></p>
+<ul>
+<li>Невеликі ремонтні й опоряджувальні роботи</li>
+<li>Розвішування штор, жалюзі та настінного декору</li>
+<li>Обслуговування світильників і стельових аксесуарів</li>
+<li>Господарські роботи в коморі, гаражі, на балконі</li>
+<li>Доступ до верхніх полиць і антресолей</li>
+</ul>
+<p><b>Основні характеристики</b></p>
+<ul>
+<li>Матеріал: алюміній</li>
+<li>Кількість сходинок: 4</li>
+<li>Конструкція: одностороння</li>
+</ul>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Quickstep]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[0.76]]></param>
+<param paramcode="762" name="Вага"><![CDATA[3.1]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[4]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="4d3454695a6a26308578f8b8b2f6b281">2,6-3</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="a42145b9cc14bbe0e929036d733c5f9d">0,5-1</param>
+<param paramcode="11575" name="Ширина"><![CDATA[45]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[2.76]]></param>
+<param paramcode="9993" name="Колір" valuecode="0d959ef93d9145b5efcdb268b94795e5">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Материал: алюминий; Количество ступеней: 4; Конструкция: односторонняя]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Матеріал: алюміній; Кількість сходинок: 4; Конструкція: одностороння]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,37 × 0,42 × 0,1]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,37 × 0,42 × 0,1]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="96099e99b695523d073b95cf18f69ee9">4</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[137 × 42 × 10]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[137 × 42 × 10]]></param>
+<weight>3400</weight>
+<width>100</width>
+<height>1370</height>
+<length>420</length>
+</offer>
+<offer id="602" available="true">
+<price>2802.65</price>
+<price_old>3025.36</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7647392498_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6734950181_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6750469834_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/7647410394_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/7647417442_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6750469837_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6750469840_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Лестница алюминиевая односторонняя SCALA.TOP QUICKSTEP 5 ступеней 150 кг бытовая стремянка складная</name>
+<name lang="ua">Драбина алюмінієва одностороння SCALA.TOP QUICKSTEP 5 сходинок 150 кг побутова стрем'янка складана</name>
+<description lang="ru"><![CDATA[<p><b>Лестница алюминиевая SCALA.TOP QUICKSTEP, 5 ступеней</b></p>
+<p>Односторонняя алюминиевая лестница-стремянка для дома, дачи и ремонтных работ. Высота до платформы 0,98 м &mdash; этого достаточно, чтобы дотянуться до потолка в квартире со стандартными перекрытиями: заменить лампочку, повесить карниз, покрасить стену под потолком или достать коробку с антресоли. Выдерживает до 150 кг, при этом весит всего 3,6 кг: переносить из комнаты в комнату можно одной рукой, а в сложенном виде лестница занимает полосу толщиной 16 см за шкафом или в багажнике.</p>
+
+<p><b>Преимущества</b></p>
+<ul>
+<li>Алюминиевый профиль с антикоррозийным покрытием &mdash; не ржавеет на балконе, в гараже и на улице</li>
+<li>Рифлёные ступени &mdash; стопа не скользит даже в гладкой обуви или домашних тапках</li>
+<li>Усиленные соединения ступеней и тетивы &mdash; рассчитаны на ежедневную нагрузку, а не на разовый ремонт</li>
+<li>Широкая платформа &mdash; можно стоять долго, ступни не устают</li>
+<li>Противоскользящие наконечники на ножках &mdash; лестница не &laquo;гуляет&raquo; на плитке и ламинате</li>
+<li>Раскладывается за несколько секунд, без фиксаторов, которые нужно искать</li>
+</ul>
+<p><b>Основные характеристики</b></p>
+<ul>
+<li>Материал: алюминий с антикоррозийным покрытием</li>
+<li>Количество ступеней: 5</li>
+<li>Конструкция: односторонняя</li>
+<li>Высота до платформы: 0,98 м</li>
+<li>Максимальная нагрузка: 150 кг</li>
+<li>Вес: 3,6 кг</li>
+<li>Производитель: Scala, Украина</li>
+</ul>
+<p><b>Комплектация:</b> лестница в собранном виде &mdash; 1 шт.</p>
+<p><b>Уход:</b> протирать сухой или влажной тканью без абразивов, хранить сложенной в сухом месте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина алюмінієва SCALA.TOP QUICKSTEP, 5 сходинок</b></p>
+<p>Одностороння алюмінієва драбина-стрем&#39;янка для дому, дачі та ремонтних робіт. Висота до платформи 0,98 м &mdash; цього достатньо, щоб дотягнутися до стелі у квартирі зі стандартними перекриттями: замінити лампочку, повісити карниз, пофарбувати стіну під стелею або дістати коробку з антресолі. Витримує до 150 кг, при цьому важить лише 3,6 кг: переносити з кімнати в кімнату можна однією рукою, а в складеному вигляді драбина займає смугу завтовшки 16 см за шафою або в багажнику.</p>
+
+<p><b>Переваги</b></p>
+<ul>
+<li>Алюмінієвий профіль з антикорозійним покриттям &mdash; не ржавіє на балконі, у гаражі та на вулиці</li>
+<li>Рифлені сходинки &mdash; стопа не ковзає навіть у гладкому взутті чи домашніх капцях</li>
+<li>Посилені з&#39;єднання сходинок і тятиви &mdash; розраховані на щоденне навантаження, а не на разовий ремонт</li>
+<li>Широка платформа &mdash; можна стояти довго, ступні не втомлюються</li>
+<li>Протиковзкі наконечники на ніжках &mdash; драбина не &laquo;гуляє&raquo; на плитці й ламінаті</li>
+<li>Розкладається за кілька секунд, без фіксаторів, які треба шукати</li>
+</ul>
+<p><b>Основні характеристики</b></p>
+<ul>
+<li>Матеріал: алюміній з антикорозійним покриттям</li>
+<li>Кількість сходинок: 5</li>
+<li>Конструкція: одностороння</li>
+<li>Висота до платформи: 0,98 м</li>
+<li>Максимальне навантаження: 150 кг</li>
+<li>Вага: 3,6 кг</li>
+<li>Виробник: Scala, Україна</li>
+</ul>
+<p><b>Комплектація:</b> драбина в зібраному вигляді &mdash; 1 шт.</p>
+<p><b>Догляд:</b> протирати сухою або вологою ганчіркою без абразивів, зберігати складеною в сухому місці.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Quickstep]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[0.98]]></param>
+<param paramcode="762" name="Вага"><![CDATA[3.6]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[5]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="4d3454695a6a26308578f8b8b2f6b281">2,6-3</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="a42145b9cc14bbe0e929036d733c5f9d">0,5-1</param>
+<param paramcode="11575" name="Ширина"><![CDATA[46]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[2.98]]></param>
+<param paramcode="9993" name="Колір" valuecode="0d959ef93d9145b5efcdb268b94795e5">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Материал: алюминий с антикоррозийным покрытием; Количество ступеней: 5; Конструкция: односторонняя; Высота до платформы: 0,98 м; Максимальная нагрузка: 150 кг; Вес: 3,6 кг]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Матеріал: алюміній з антикорозійним покриттям; Кількість сходинок: 5; Конструкція: одностороння; Висота до платформи: 0,98 м; Максимальне навантаження: 150 кг; Вага: 3,6 кг]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,6 × 0,44 × 0,1]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,6 × 0,44 × 0,1]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="f410f4f86afe51fcfbf7a2b560d88710">5</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[160 × 44 × 10]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[160 × 44 × 10]]></param>
+<weight>4000</weight>
+<width>440</width>
+<height>1600</height>
+<length>100</length>
+</offer>
+<offer id="603" available="true">
+<price>3097.27</price>
+<price_old>3308.6</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7661791916_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/7661797938_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6734950183_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/7020725897_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6750469834_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6750469837_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6750469840_lestnitsa-alyuminievaya-odnostoronnyaya.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Лестница алюминиевая односторонняя SCALA.TOP QUICKSTEP 6 ступеней бытовая стремянка складная</name>
+<name lang="ua">Драбина алюмінієва одностороння SCALA.TOP QUICKSTEP 6 сходинок побутова стрем'янка складана</name>
+<description lang="ru"><![CDATA[<p><b>Лестница алюминиевая SCALA.TOP QUICKSTEP, 6 ступеней</b></p>
+<p>Односторонняя алюминиевая лестница-стремянка на шесть ступеней &mdash; для работы там, где пятиступенчатой уже не хватает. Достать до потолка в доме с высокими перекрытиями, обслужить потолочный светильник, покрасить верх стены, дотянуться до верхней полки стеллажа в гараже или на складе. Алюминиевый профиль держит вес и при этом остаётся лёгким &mdash; лестницу переносит один человек, а складывается она в плоскую конструкцию, которая возится в багажнике и хранится за шкафом.</p>
+<p><b>Преимущества</b></p>
+<ul>
+<li>Шесть ступеней &mdash; большая рабочая высота, чем у стандартной пятёрки</li>
+<li>Алюминиевый профиль &mdash; не ржавеет, лёгкий в переноске</li>
+<li>Рифлёные ступени &mdash; стопа не скользит даже в гладкой обуви</li>
+<li>Широкая платформа &mdash; стоять комфортно, ступни не устают</li>
+<li>Устойчивые опоры и усиленные соединения</li>
+<li>Складывается за несколько секунд, перевозится в автомобиле</li>
+</ul>
+<p><b>Где пригодится</b></p>
+<ul>
+<li>Ремонт и отделка верхней части стен и потолков</li>
+<li>Монтаж и обслуживание потолочного освещения</li>
+<li>Работа со стеллажами в гараже, на складе, в мастерской</li>
+<li>Частные дома и дача</li>
+</ul>
+<p><b>Основные характеристики</b></p>
+<ul>
+<li>Материал: алюминий</li>
+<li>Количество ступеней: 6</li>
+<li>Конструкция: односторонняя</li>
+</ul>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина алюмінієва SCALA.TOP QUICKSTEP, 6 сходинок</b></p>
+<p>Одностороння алюмінієва драбина-стрем&#39;янка на шість сходинок &mdash; для роботи там, де п&#39;ятисходинкової вже не вистачає. Дістати до стелі в будинку з високими перекриттями, обслужити стельовий світильник, пофарбувати верх стіни, дотягнутися до верхньої полиці стелажа в гаражі чи на складі. Алюмінієвий профіль тримає вагу і при цьому лишається легким &mdash; драбину переносить одна людина, а складається вона в пласку конструкцію, яка возиться в багажнику й зберігається за шафою.</p>
+<p><b>Переваги</b></p>
+<ul>
+<li>Шість сходинок &mdash; більша робоча висота, ніж у стандартної п&#39;ятірки</li>
+<li>Алюмінієвий профіль &mdash; не ржавіє, легкий у перенесенні</li>
+<li>Рифлені сходинки &mdash; стопа не ковзає навіть у гладкому взутті</li>
+<li>Широка платформа &mdash; стояти комфортно, ступні не втомлюються</li>
+<li>Стійкі опори та посилені з&#39;єднання</li>
+<li>Складається за кілька секунд, перевозиться в автомобілі</li>
+</ul>
+<p><b>Де знадобиться</b></p>
+<ul>
+<li>Ремонт і оздоблення верхньої частини стін і стель</li>
+<li>Монтаж і обслуговування стельового освітлення</li>
+<li>Робота зі стелажами в гаражі, на складі, у майстерні</li>
+<li>Приватні будинки й дача</li>
+</ul>
+<p><b>Основні характеристики</b></p>
+<ul>
+<li>Матеріал: алюміній</li>
+<li>Кількість сходинок: 6</li>
+<li>Конструкція: одностороння</li>
+</ul>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Quickstep]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[1.195]]></param>
+<param paramcode="762" name="Вага"><![CDATA[4.3]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[6]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="fbf2536be55913901b9e23b5343cda8d">3,1-3,5</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="d64acb83d62e283b7d32ba7b7cc3c0aa">1,1-1,5</param>
+<param paramcode="11575" name="Ширина"><![CDATA[47]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[3.2]]></param>
+<param paramcode="9993" name="Колір" valuecode="0d959ef93d9145b5efcdb268b94795e5">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Материал: алюминий; Количество ступеней: 6; Конструкция: односторонняя]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Матеріал: алюміній; Кількість сходинок: 6; Конструкція: одностороння]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,82 × 0,46 × 0,1]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,82 × 0,46 × 0,1]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="23a9a3d052fe3cd2a129106a762a978f">6</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[182 × 46 × 10]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[182 × 46 × 10]]></param>
+<weight>4700</weight>
+<width>460</width>
+<height>1820</height>
+<length>100</length>
+</offer>
+<offer id="598" available="true">
+<price>1263.85</price>
+<price_old>1378.07</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7666857991_lestnitsa-metallicheskaya-scala.jpg</picture>
+<picture>https://images.prom.ua/7020728758_lestnitsa-metallicheskaya-scala.jpg</picture>
+<picture>https://images.prom.ua/7589571011_lestnitsa-metallicheskaya-scala.jpg</picture>
+<picture>https://images.prom.ua/6734958854_lestnitsa-metallicheskaya-scala.jpg</picture>
+<picture>https://images.prom.ua/6751346894_lestnitsa-metallicheskaya-scala.jpg</picture>
+<picture>https://images.prom.ua/6751346895_lestnitsa-metallicheskaya-scala.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Лестница металлическая SCALA Steel 5 ступеней стремянка стальная бытовая складная для дома</name>
+<name lang="ua">Драбина металева SCALA Steel 5 сходинок стрем'янка сталева побутова складана для дому</name>
+<description lang="ru"><![CDATA[<p><b>Лестница металлическая SCALA Steel, 5 ступеней</b></p>
+<p>Универсальная стальная лестница-стремянка на пять ступеней &mdash; базовая высота для квартиры и стандартного потолка. Этого хватает, чтобы покрасить стену под потолком, поклеить багет, заменить светильник, помыть верх шкафа или перевесить шторы. Стальная рама держит форму и стоит устойчиво благодаря опорным дугам и ножкам, рифлёные ступени не дают ноге соскользнуть. В сложенном виде лестница занимает мало места и легко перевозится.</p>
+
+<p><b>Преимущества</b></p>
+<ul>
+<li>Пять ступеней &mdash; оптимальная высота для стандартных помещений</li>
+<li>Стальная рама &mdash; устойчива к ударам и деформациям</li>
+<li>Рифлёные ступени с противоскользящей поверхностью</li>
+<li>Устойчивость благодаря опорным дугам и ножкам</li>
+<li>Компактное складывание и удобная перевозка</li>
+<li>Яркий зелёный цвет &mdash; лестницу видно в гараже и на объекте</li>
+</ul>
+<p><b>Где пригодится</b></p>
+<ul>
+<li>Отделочные работы до потолка стандартных помещений</li>
+<li>Монтаж потолочных светильников и аксессуаров</li>
+<li>Генеральная уборка и обслуживание труднодоступных зон</li>
+<li>Кладовая, гараж, мастерская</li>
+<li>Доступ к стеллажам средней высоты</li>
+</ul>
+<p><b>Основные характеристики</b></p>
+<ul>
+<li>Материал: сталь</li>
+<li>Количество ступеней: 5</li>
+<li>Цвет: зелёный</li>
+</ul>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина металева SCALA Steel, 5 сходинок</b></p>
+<p>Універсальна сталева драбина-стрем&#39;янка на п&#39;ять сходинок &mdash; базова висота для квартири й стандартної стелі. Цього вистачає, щоб пофарбувати стіну під стелею, поклеїти багет, замінити світильник, помити верх шафи чи перевісити штори. Сталева рама тримає форму і стоїть стійко завдяки опорним дугам і ніжкам, рифлені сходинки не дають нозі зісковзнути. У складеному вигляді драбина займає мало місця й легко перевозиться.</p>
+
+<p><b>Переваги</b></p>
+<ul>
+<li>П&#39;ять сходинок &mdash; оптимальна висота для стандартних приміщень</li>
+<li>Сталева рама &mdash; стійка до ударів і деформацій</li>
+<li>Рифлені сходинки з протиковзною поверхнею</li>
+<li>Стійкість завдяки опорним дугам і ніжкам</li>
+<li>Компактне складання й зручне перевезення</li>
+<li>Яскравий зелений колір &mdash; драбину видно в гаражі й на об&#39;єкті</li>
+</ul>
+<p><b>Де знадобиться</b></p>
+<ul>
+<li>Оздоблювальні роботи до стелі стандартних приміщень</li>
+<li>Монтаж стельових світильників і аксесуарів</li>
+<li>Генеральне прибирання й обслуговування важкодоступних зон</li>
+<li>Комора, гараж, майстерня</li>
+<li>Доступ до стелажів середньої висоти</li>
+</ul>
+<p><b>Основні характеристики</b></p>
+<ul>
+<li>Матеріал: сталь</li>
+<li>Кількість сходинок: 5</li>
+<li>Колір: зелений</li>
+</ul>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[1.1]]></param>
+<param paramcode="762" name="Вага"><![CDATA[6.15]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[5]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="4996030c41217b8e4777665b838c6b53">сталь</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="fbf2536be55913901b9e23b5343cda8d">3,1-3,5</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="d64acb83d62e283b7d32ba7b7cc3c0aa">1,1-1,5</param>
+<param paramcode="11575" name="Ширина"><![CDATA[46]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[3.1]]></param>
+<param paramcode="9993" name="Колір" valuecode="b9f6zzbllpjc75ur">зелений</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Материал: сталь; Количество ступеней: 5; Цвет: зелёный]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Матеріал: сталь; Кількість сходинок: 5; Колір: зелений]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,81 × 0,52 × 0,1]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,81 × 0,52 × 0,1]]></param>
+<param paramcode="7165" name="Популярні запити" valuecode="fb0b7a05678e60bcfa962ee7794c3c6b">металеві</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="f410f4f86afe51fcfbf7a2b560d88710">5</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[181 × 52 × 10]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[181 × 52 × 10]]></param>
+<weight>6800</weight>
+<width>100</width>
+<height>1810</height>
+<length>520</length>
+</offer>
+<offer id="599" available="true">
+<price>1619.31</price>
+<price_old>1748.55</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7666848495_lestnitsa-metallicheskaya-scala.jpg</picture>
+<picture>https://images.prom.ua/7020728788_lestnitsa-metallicheskaya-scala.jpg</picture>
+<picture>https://images.prom.ua/7589571011_lestnitsa-metallicheskaya-scala.jpg</picture>
+<picture>https://images.prom.ua/6734958863_lestnitsa-metallicheskaya-scala.jpg</picture>
+<picture>https://images.prom.ua/6751346900_lestnitsa-metallicheskaya-scala.jpg</picture>
+<picture>https://images.prom.ua/6751346896_lestnitsa-metallicheskaya-scala.jpg</picture>
+<picture>https://images.prom.ua/7666848913_lestnitsa-metallicheskaya-scala.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Лестница металлическая SCALA Steel 6 ступеней стремянка стальная бытовая складная для дома</name>
+<name lang="ua">Драбина металева SCALA Steel 6 сходинок стрем'янка сталева побутова складана для дому</name>
+<description lang="ru"><![CDATA[<p><b>Лестница металлическая SCALA Steel, 6 ступеней</b></p>
+<p>Стальная лестница-стремянка на шесть ступеней для работы на высоте: ремонт потолков и верхних участков стен, монтаж многоуровневого освещения, доступ к высоким стеллажам и антресолям. Стальная рама &mdash; главное отличие от алюминиевых моделей: она тяжелее, зато устойчивее к ударам и деформациям, поэтому лестницу не жалко держать в гараже, мастерской или на даче, где инструмент живёт не в тепличных условиях. Ступени и опоры с противоскользящими элементами, конструкция складывается до компактных размеров для хранения.</p>
+
+<p><b>Преимущества</b></p>
+<ul>
+<li>Шесть ступеней &mdash; большая рабочая высота, чем у моделей на 4&mdash;5 ступеней</li>
+<li>Стальная рама &mdash; устойчива к ударам и деформациям</li>
+<li>Противоскользящие ступени и опоры</li>
+<li>Складывается до компактных размеров</li>
+<li>Рассчитана на интенсивную эксплуатацию</li>
+<li>Яркий зелёный цвет &mdash; лестницу видно в гараже и на объекте</li>
+</ul>
+<p><b>Где пригодится</b></p>
+<ul>
+<li>Ремонт потолков и верхних участков стен</li>
+<li>Монтаж многоуровневого освещения и декора</li>
+<li>Доступ к высоким стеллажам и антресолям</li>
+<li>Дача, гараж, мастерская</li>
+</ul>
+<p><b>Основные характеристики</b></p>
+<ul>
+<li>Материал: сталь</li>
+<li>Количество ступеней: 6</li>
+<li>Цвет: зелёный</li>
+</ul>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина металева SCALA Steel, 6 сходинок</b></p>
+<p>Сталева драбина-стрем&#39;янка на шість сходинок для роботи на висоті: ремонт стель і верхніх ділянок стін, монтаж багаторівневого освітлення, доступ до високих стелажів та антресолей. Сталева рама &mdash; головна відмінність від алюмінієвих моделей: вона важча, зате стійкіша до ударів і деформацій, тому драбину не шкода тримати в гаражі, майстерні чи на дачі, де інструмент живе не в тепличних умовах. Сходинки й опори з протиковзними елементами, конструкція складається до компактних розмірів для зберігання.</p>
+
+<p><b>Переваги</b></p>
+<ul>
+<li>Шість сходинок &mdash; більша робоча висота, ніж у моделей на 4&mdash;5 сходинок</li>
+<li>Сталева рама &mdash; стійка до ударів і деформацій</li>
+<li>Протиковзні сходинки й опори</li>
+<li>Складається до компактних розмірів</li>
+<li>Розрахована на інтенсивну експлуатацію</li>
+<li>Яскравий зелений колір &mdash; драбину видно в гаражі й на об&#39;єкті</li>
+</ul>
+<p><b>Де знадобиться</b></p>
+<ul>
+<li>Ремонт стель і верхніх ділянок стін</li>
+<li>Монтаж багаторівневого освітлення та декору</li>
+<li>Доступ до високих стелажів і антресолей</li>
+<li>Дача, гараж, майстерня</li>
+</ul>
+<p><b>Основні характеристики</b></p>
+<ul>
+<li>Матеріал: сталь</li>
+<li>Кількість сходинок: 6</li>
+<li>Колір: зелений</li>
+</ul>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[1.33]]></param>
+<param paramcode="762" name="Вага"><![CDATA[7.2]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[6]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="4996030c41217b8e4777665b838c6b53">сталь</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="fbf2536be55913901b9e23b5343cda8d">3,1-3,5</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="d64acb83d62e283b7d32ba7b7cc3c0aa">1,1-1,5</param>
+<param paramcode="11575" name="Ширина"><![CDATA[47]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[3.33]]></param>
+<param paramcode="9993" name="Колір" valuecode="b9f6zzbllpjc75ur">зелений</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Материал: сталь; Количество ступеней: 6; Цвет: зелёный]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Матеріал: сталь; Кількість сходинок: 6; Колір: зелений]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,05 × 0,55 × 0,1]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,05 × 0,55 × 0,1]]></param>
+<param paramcode="7165" name="Популярні запити" valuecode="fb0b7a05678e60bcfa962ee7794c3c6b">металеві</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="23a9a3d052fe3cd2a129106a762a978f">6</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[205 × 55 × 10]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[205 × 55 × 10]]></param>
+<weight>7900</weight>
+<width>100</width>
+<height>2050</height>
+<length>550</length>
+</offer>
+<offer id="600" available="true">
+<price>2019.64</price>
+<price_old>2166.54</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7666853683_lestnitsa-metallicheskaya-scala.jpg</picture>
+<picture>https://images.prom.ua/7020728627_lestnitsa-metallicheskaya-scala.jpg</picture>
+<picture>https://images.prom.ua/7589571011_lestnitsa-metallicheskaya-scala.jpg</picture>
+<picture>https://images.prom.ua/6685821877_lestnitsa-metallicheskaya-scala.jpg</picture>
+<picture>https://images.prom.ua/6751346897_lestnitsa-metallicheskaya-scala.jpg</picture>
+<picture>https://images.prom.ua/6751346898_lestnitsa-metallicheskaya-scala.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Лестница металлическая SCALA Steel 7 ступеней стремянка стальная высокая складная для дома</name>
+<name lang="ua">Драбина металева SCALA Steel 7 сходинок стрем'янка сталева висока складана для дому</name>
+<description lang="ru"><![CDATA[<p><b>Лестница металлическая SCALA Steel, 7 ступеней</b></p>
+<p>Усиленная стальная лестница-стремянка на семь ступеней &mdash; самая высокая в линейке, для помещений с высокими потолками, складов с многоярусными стеллажами и интенсивных бытовых работ. Семь ступеней дают доступ туда, куда шести уже не хватает: потолочные конструкции, трековое освещение, карнизы под высоким потолком, верхние ярусы стеллажей. Жёсткая стальная конструкция стоит устойчиво без дополнительной поддержки, а рифлёные ступени и опорные наконечники держат ногу на месте. В сложенном виде лестница перевозится в легковом автомобиле.</p>
+
+<p><b>Преимущества</b></p>
+<ul>
+<li>Семь ступеней &mdash; наибольшая рабочая высота в линейке</li>
+<li>Жёсткая стальная конструкция &mdash; устойчивость без дополнительной поддержки</li>
+<li>Рифлёные ступени и устойчивые опорные наконечники</li>
+<li>Рассчитана на интенсивные бытовые и полупрофессиональные работы</li>
+<li>Складывается и перевозится в легковом автомобиле</li>
+<li>Яркий зелёный цвет &mdash; лестницу видно на объекте</li>
+</ul>
+<p><b>Где пригодится</b></p>
+<ul>
+<li>Ремонт и отделка помещений с высокими потолками</li>
+<li>Монтаж потолочных конструкций, трекового освещения и карнизов</li>
+<li>Работы в складских помещениях с высокими стеллажами</li>
+<li>Частные дома и дачные участки</li>
+</ul>
+<p><b>Основные характеристики</b></p>
+<ul>
+<li>Материал: сталь</li>
+<li>Количество ступеней: 7</li>
+<li>Цвет: зелёный</li>
+</ul>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина металева SCALA Steel, 7 сходинок</b></p>
+<p>Посилена сталева драбина-стрем&#39;янка на сім сходинок &mdash; найвища в лінійці, для приміщень із високими стелями, складів із багатоярусними стелажами та інтенсивних побутових робіт. Сім сходинок дають доступ туди, куди шести вже не вистачає: стельові конструкції, трекове освітлення, карнизи під високою стелею, верхні яруси стелажів. Жорстка сталева конструкція стоїть стійко без додаткової підтримки, а рифлені сходинки та опорні наконечники тримають ногу на місці. У складеному вигляді драбина перевозиться в легковому автомобілі.</p>
+
+<p><b>Переваги</b></p>
+<ul>
+<li>Сім сходинок &mdash; найбільша робоча висота в лінійці</li>
+<li>Жорстка сталева конструкція &mdash; стійкість без додаткової підтримки</li>
+<li>Рифлені сходинки та стійкі опорні наконечники</li>
+<li>Розрахована на інтенсивні побутові й напівпрофесійні роботи</li>
+<li>Складається й перевозиться в легковому автомобілі</li>
+<li>Яскравий зелений колір &mdash; драбину видно на об&#39;єкті</li>
+</ul>
+<p><b>Де знадобиться</b></p>
+<ul>
+<li>Ремонт і оздоблення приміщень із високими стелями</li>
+<li>Монтаж стельових конструкцій, трекового освітлення та карнизів</li>
+<li>Роботи в складських приміщеннях із високими стелажами</li>
+<li>Приватні будинки й дачні ділянки</li>
+</ul>
+<p><b>Основні характеристики</b></p>
+<ul>
+<li>Матеріал: сталь</li>
+<li>Кількість сходинок: 7</li>
+<li>Колір: зелений</li>
+</ul>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[1.56]]></param>
+<param paramcode="762" name="Вага"><![CDATA[9.4]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[7]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="4996030c41217b8e4777665b838c6b53">сталь</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="d9732442d7fa4e46356f9dec6569b1bd">3,6-4</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="d64acb83d62e283b7d32ba7b7cc3c0aa">1,1-1,5</param>
+<param paramcode="11575" name="Ширина"><![CDATA[49]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[3.56]]></param>
+<param paramcode="9993" name="Колір" valuecode="b9f6zzbllpjc75ur">зелений</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Материал: сталь; Количество ступеней: 7; Цвет: зелёный]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Матеріал: сталь; Кількість сходинок: 7; Колір: зелений]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,3 × 0,58 × 0,1]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,3 × 0,58 × 0,1]]></param>
+<param paramcode="7165" name="Популярні запити" valuecode="fb0b7a05678e60bcfa962ee7794c3c6b">металеві</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="e73f41e7f3f5cf8618d0de718379d732">7</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[230 × 58 × 10]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[230 × 58 × 10]]></param>
+<weight>10300</weight>
+<width>100</width>
+<height>2300</height>
+<length>580</length>
+</offer>
+<offer id="597" available="true">
+<price>1105.89</price>
+<price_old>1209.35</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7750889925_lestnitsa-stremyanka-metallicheskaya-steel.jpg</picture>
+<picture>https://images.prom.ua/7020728969_lestnitsa-stremyanka-metallicheskaya-steel.jpg</picture>
+<picture>https://images.prom.ua/7589571011_lestnitsa-stremyanka-metallicheskaya-steel.jpg</picture>
+<picture>https://images.prom.ua/6734958864_lestnitsa-stremyanka-metallicheskaya-steel.jpg</picture>
+<picture>https://images.prom.ua/6751346899_lestnitsa-stremyanka-metallicheskaya-steel.jpg</picture>
+<picture>https://images.prom.ua/6751346893_lestnitsa-stremyanka-metallicheskaya-steel.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Лестница-стремянка металлическая Steel SCALA 4 ступени</name>
+<name lang="ua">Драбина-стрем'янка металева Steel SCALA 4 сходинки</name>
+<description lang="ru"><![CDATA[<p><b>Лестница-стремянка металлическая Steel SCALA, 4 ступени</b></p><p>Металлическая стремянка Steel SCALA на 4 ступени — надёжный и доступный инструмент для бытовых работ дома, в гараже или на даче: замена лампочек, мытьё окон, мелкий ремонт, работа на небольшой высоте. Устойчивая треугольная конструкция с распорками обеспечивает стабильность при использовании. Прорезиненные ножки не скользят и не повреждают пол. Компактно складывается для хранения.</p><p><b>Преимущества</b></p><ul><li>Устойчивая треугольная конструкция с распорками</li><li>Прорезиненные ножки — не скользят и не царапают пол</li><li>4 ступени — достаточно для бытовых задач на небольшой высоте</li><li>Компактно складывается для удобного хранения</li><li>Металлический каркас — прочный и долговечный</li><li>Производитель SCALA</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: Металлическая стремянка</li><li>Количество ступеней: 4</li><li>Материал: Сталь</li><li>Серия: Steel</li><li>Производитель: SCALA</li></ul><p><b>Хранение:</b> в свёрнутом виде, в сухом месте, без прямого солнца.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина-стрем'янка металева Steel SCALA, 4 сходинки</b></p><p>Металева стрем'янка Steel SCALA на 4 сходинки — надійний і доступний інструмент для побутових робіт удома, в гаражі чи на дачі: заміна лампочок, миття вікон, дрібний ремонт, робота на невеликій висоті. Стійка трикутна конструкція з розпірками забезпечує стабільність під час використання. Прогумовані ніжки не ковзають і не пошкоджують підлогу. Компактно складається для зберігання.</p><p><b>Переваги</b></p><ul><li>Стійка трикутна конструкція з розпірками</li><li>Прогумовані ніжки — не ковзають і не дряпають підлогу</li><li>4 сходинки — достатньо для побутових завдань на невеликій висоті</li><li>Компактно складається для зручного зберігання</li><li>Металевий каркас — міцний і довговічний</li><li>Виробник SCALA</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: Металева стрем'янка</li><li>Кількість сходинок: 4</li><li>Матеріал: Сталь</li><li>Серія: Steel</li><li>Виробник: SCALA</li></ul><p><b>Зберігання:</b> у згорнутому вигляді, у сухому місці, без прямого сонця.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[0.87]]></param>
+<param paramcode="762" name="Вага"><![CDATA[5.2]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[4]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="b89ba1de62ab59b8b9b49ea70604acce">метал</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="4d3454695a6a26308578f8b8b2f6b281">2,6-3</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="a42145b9cc14bbe0e929036d733c5f9d">0,5-1</param>
+<param paramcode="11575" name="Ширина"><![CDATA[45]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[2.87]]></param>
+<param paramcode="9993" name="Колір" valuecode="0x6gr5dveiztw08x">сталь</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Металлическая стремянка; Количество ступеней: 4; Материал: Сталь; Серия: Steel]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Металева стрем'янка; Кількість сходинок: 4; Матеріал: Сталь; Серія: Steel]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,56 × 0,5 × 0,07]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,56 × 0,5 × 0,07]]></param>
+<param paramcode="7165" name="Популярні запити" valuecode="fb0b7a05678e60bcfa962ee7794c3c6b">металеві</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="96099e99b695523d073b95cf18f69ee9">4</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[156 × 50 × 7]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[156 × 50 × 7]]></param>
+<weight>5700</weight>
+<width>70</width>
+<height>1560</height>
+<length>500</length>
+</offer>
+<offer id="607" available="true">
+<price>1941.77</price>
+<price_old>2113.2</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7763173850_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/7020725305_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6869628097_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6856736169_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6856736166_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6856736167_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6856736164_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6856736163_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6856736161_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Стремянка алюминиевая двухсторонняя SCALA.TOP TWINSTEP 2х3 ступени</name>
+<name lang="ua">Стрем'янка алюмінієва двостороння SCALA.TOP TWINSTEP 2х3 сходинки</name>
+<description lang="ru"><![CDATA[<p><b>Стремянка алюминиевая двухсторонняя SCALA.TOP TWINSTEP, 2х3 ступени</b></p><p>Алюминиевая двухсторонняя стремянка SCALA.TOP TWINSTEP на 2х3 ступени — универсальный вариант, с которого можно работать с любой стороны, без опоры на стену. Идеальна для работ посреди комнаты, в саду или во дворе, где нет поверхности для упора задней части лестницы. Алюминиевый каркас лёгкий и не подвержен коррозии. Широкие рифлёные ступени с обеих сторон обеспечивают устойчивый упор ноги.</p><p><b>Преимущества</b></p><ul><li>Двухсторонняя конструкция — работать можно с любой стороны</li><li>Не требует опоры на стену — подходит для работы посреди комнаты</li><li>Алюминиевый каркас — лёгкий и не подвержен коррозии</li><li>Широкие рифлёные ступени с обеих сторон</li><li>Устойчивая самостоятельная конструкция</li><li>Производитель SCALA.TOP</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: Алюминиевая двухсторонняя стремянка</li><li>Количество ступеней: 2х3</li><li>Материал: Алюминий</li><li>Серия: SCALA.TOP TWINSTEP</li><li>Особенность: Работа с обеих сторон без опоры на стену</li></ul><p><b>Хранение:</b> в свёрнутом виде, в сухом месте, без прямого солнца.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стрем'янка алюмінієва двостороння SCALA.TOP TWINSTEP, 2×3 сходинки</b></p><p>Алюмінієва двостороння стрем'янка SCALA.TOP TWINSTEP на 2×3 сходинки — універсальний варіант, з якого можна працювати з будь-якого боку, без опори на стіну. Ідеальна для робіт посеред кімнати, у саду чи на подвір'ї, де немає поверхні для упору задньої частини драбини. Алюмінієвий каркас легкий і не піддається корозії. Широкі рифлені сходинки з обох боків забезпечують стійкий упор ноги.</p><p><b>Переваги</b></p><ul><li>Двостороння конструкція — працювати можна з будь-якого боку</li><li>Не потребує опори на стіну — підходить для роботи посеред кімнати</li><li>Алюмінієвий каркас — легкий і не піддається корозії</li><li>Широкі рифлені сходинки з обох боків</li><li>Стійка самостійна конструкція</li><li>Виробник SCALA.TOP</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: Алюмінієва двостороння стрем'янка</li><li>Кількість сходинок: 2×3</li><li>Матеріал: Алюміній</li><li>Серія: SCALA.TOP TWINSTEP</li><li>Особливість: Робота з обох боків без опори на стіну</li></ul><p><b>Зберігання:</b> у згорнутому вигляді, у сухому місці, без прямого сонця.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[0.65]]></param>
+<param paramcode="762" name="Вага"><![CDATA[1.85]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[3]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="4d3454695a6a26308578f8b8b2f6b281">2,6-3</param>
+<param paramcode="10259" name="Тип" valuecode="8fe011ed490d1220799a0915a567672c">двостороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="a42145b9cc14bbe0e929036d733c5f9d">0,5-1</param>
+<param paramcode="11575" name="Ширина"><![CDATA[43]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[2.65]]></param>
+<param paramcode="9993" name="Колір" valuecode="0d959ef93d9145b5efcdb268b94795e5">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюминиевая двухсторонняя стремянка; Количество ступеней: 2х3; Материал: Алюминий; Серия: SCALA.TOP TWINSTEP; Особенность: Работа с обеих сторон без опоры на стену]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюмінієва двостороння стрем'янка; Кількість сходинок: 2×3; Матеріал: Алюміній; Серія: SCALA.TOP TWINSTEP; Особливість: Робота з обох боків без опори на стіну]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,4 × 0,15]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,4 × 0,15]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="1909746ed34f5020e064a1307afc19f5">3</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 40 × 15]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 40 × 15]]></param>
+<weight>2000</weight>
+<width>400</width>
+<height>1310</height>
+<length>150</length>
+</offer>
+<offer id="608" available="true">
+<price>2487</price>
+<price_old>2686.86</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7763168496_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/7020724990_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6869628132_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6856736169_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6856736166_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6856736167_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6856736164_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6856736163_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6856736161_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Стремянка алюминиевая двухсторонняя SCALA.TOP TWINSTEP 2х4 ступени</name>
+<name lang="ua">Стрем'янка алюмінієва двостороння SCALA.TOP TWINSTEP 2х4 сходинки</name>
+<description lang="ru"><![CDATA[<p><b>Стремянка алюминиевая двухсторонняя SCALA.TOP TWINSTEP 2х4 ступени для работы без опоры</b></p><p>Алюминиевая двухсторонняя стремянка SCALA.TOP TWINSTEP на 2х4 ступени — универсальный вариант для работы на несколько большей высоте, чем модель 2х3, с которого можно работать с любой стороны без опоры на стену. Идеальна для работ посреди комнаты, в саду или во дворе, где нет поверхности для упора задней части лестницы. Алюминиевый каркас лёгкий и не подвержен коррозии.</p><p><b>Преимущества</b></p><ul><li>Двухсторонняя конструкция — работать можно с любой стороны</li><li>Не требует опоры на стену — подходит для работы посреди комнаты</li><li>4 ступени с каждой стороны — для работы на большей высоте</li><li>Алюминиевый каркас — лёгкий и не подвержен коррозии</li><li>Широкие рифлёные ступени с обеих сторон</li><li>Производитель SCALA.TOP</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: Алюминиевая двухсторонняя стремянка</li><li>Количество ступеней: 2х4</li><li>Материал: Алюминий</li><li>Серия: SCALA.TOP TWINSTEP</li><li>Особенность: Работа с обеих сторон без опоры на стену</li></ul><p><b>Уход:</b> хранить в сухом помещении, периодически проверять крепления и шарниры.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стрем'янка алюмінієва двостороння SCALA.TOP TWINSTEP 2×4 сходинки для роботи без опори</b></p><p>Алюмінієва двостороння стрем'янка SCALA.TOP TWINSTEP на 2×4 сходинки — універсальний варіант для роботи на дещо більшій висоті, ніж модель 2×3, з якого можна працювати з будь-якого боку без опори на стіну. Ідеальна для робіт посеред кімнати, у саду чи на подвір'ї, де немає поверхні для упору задньої частини драбини. Алюмінієвий каркас легкий і не піддається корозії.</p><p><b>Переваги</b></p><ul><li>Двостороння конструкція — працювати можна з будь-якого боку</li><li>Не потребує опори на стіну — підходить для роботи посеред кімнати</li><li>4 сходинки з кожного боку — для роботи на більшій висоті</li><li>Алюмінієвий каркас — легкий і не піддається корозії</li><li>Широкі рифлені сходинки з обох боків</li><li>Виробник SCALA.TOP</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: Алюмінієва двостороння стрем'янка</li><li>Кількість сходинок: 2×4</li><li>Матеріал: Алюміній</li><li>Серія: SCALA.TOP TWINSTEP</li><li>Особливість: Робота з обох боків без опори на стіну</li></ul><p><b>Догляд:</b> зберігати в сухому приміщенні, періодично перевіряти кріплення та шарніри.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[0.86]]></param>
+<param paramcode="762" name="Вага"><![CDATA[2.35]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[4]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="4d3454695a6a26308578f8b8b2f6b281">2,6-3</param>
+<param paramcode="10259" name="Тип" valuecode="8fe011ed490d1220799a0915a567672c">двостороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="a42145b9cc14bbe0e929036d733c5f9d">0,5-1</param>
+<param paramcode="11575" name="Ширина"><![CDATA[45]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[2.86]]></param>
+<param paramcode="9993" name="Колір" valuecode="0d959ef93d9145b5efcdb268b94795e5">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюминиевая двухсторонняя стремянка; Количество ступеней: 2х4; Материал: Алюминий; Серия: SCALA.TOP TWINSTEP; Особенность: Работа с обеих сторон без опоры на стену]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюмінієва двостороння стрем'янка; Кількість сходинок: 2×4; Матеріал: Алюміній; Серія: SCALA.TOP TWINSTEP; Особливість: Робота з обох боків без опори на стіну]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,42 × 0,15]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,42 × 0,15]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="96099e99b695523d073b95cf18f69ee9">4</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 42 × 15]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 42 × 15]]></param>
+<weight>2600</weight>
+<width>420</width>
+<height>1310</height>
+<length>150</length>
+</offer>
+<offer id="609" available="true">
+<price>3041.79</price>
+<price_old>3334.1</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7750880872_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/7020723773_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6869627936_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6856736169_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6856736166_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6856736167_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6856736164_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6856736163_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6856736161_stremyanka-alyuminievaya-dvuhstoronnyaya.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Стремянка алюминиевая двухсторонняя SCALA.TOP TWINSTEP 2х5 ступеней</name>
+<name lang="ua">Стрем'янка алюмінієва двостороння SCALA.TOP TWINSTEP 2х5 сходинок</name>
+<description lang="ru"><![CDATA[<p><b>Стремянка алюминиевая двухсторонняя SCALA.TOP TWINSTEP 2х5 ступеней для работы без опоры</b></p><p>Алюминиевая двухсторонняя стремянка SCALA.TOP TWINSTEP на 2х5 ступеней — самый высокий вариант в линейке TWINSTEP, с которого можно работать с любой стороны без опоры на стену. Идеальна для работ на существенной высоте посреди комнаты, в саду или во дворе, где нет поверхности для упора задней части лестницы. Алюминиевый каркас лёгкий и не подвержен коррозии.</p><p><b>Преимущества</b></p><ul><li>Двухсторонняя конструкция — работать можно с любой стороны</li><li>Не требует опоры на стену — подходит для работы посреди комнаты</li><li>5 ступеней с каждой стороны — для работы на существенной высоте</li><li>Алюминиевый каркас — лёгкий и не подвержен коррозии</li><li>Широкие рифлёные ступени с обеих сторон</li><li>Производитель SCALA.TOP</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: Алюминиевая двухсторонняя стремянка</li><li>Количество ступеней: 2х5</li><li>Материал: Алюминий</li><li>Серия: SCALA.TOP TWINSTEP</li><li>Особенность: Работа с обеих сторон без опоры на стену</li></ul><p><b>Уход:</b> хранить в сухом помещении, периодически проверять крепления и шарниры.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стрем'янка алюмінієва двостороння SCALA.TOP TWINSTEP 2×5 сходинок для роботи без опори</b></p><p>Алюмінієва двостороння стрем'янка SCALA.TOP TWINSTEP на 2×5 сходинок — найвищий варіант у лінійці TWINSTEP, з якого можна працювати з будь-якого боку без опори на стіну. Ідеальна для робіт на суттєвій висоті посеред кімнати, у саду чи на подвір'ї, де немає поверхні для упору задньої частини драбини. Алюмінієвий каркас легкий і не піддається корозії.</p><p><b>Переваги</b></p><ul><li>Двостороння конструкція — працювати можна з будь-якого боку</li><li>Не потребує опори на стіну — підходить для роботи посеред кімнати</li><li>5 сходинок з кожного боку — для роботи на суттєвій висоті</li><li>Алюмінієвий каркас — легкий і не піддається корозії</li><li>Широкі рифлені сходинки з обох боків</li><li>Виробник SCALA.TOP</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: Алюмінієва двостороння стрем'янка</li><li>Кількість сходинок: 2×5</li><li>Матеріал: Алюміній</li><li>Серія: SCALA.TOP TWINSTEP</li><li>Особливість: Робота з обох боків без опори на стіну</li></ul><p><b>Догляд:</b> зберігати в сухому приміщенні, періодично перевіряти кріплення та шарніри.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[1.07]]></param>
+<param paramcode="762" name="Вага"><![CDATA[3]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[5]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="fbf2536be55913901b9e23b5343cda8d">3,1-3,5</param>
+<param paramcode="10259" name="Тип" valuecode="8fe011ed490d1220799a0915a567672c">двостороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="d64acb83d62e283b7d32ba7b7cc3c0aa">1,1-1,5</param>
+<param paramcode="11575" name="Ширина"><![CDATA[46]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[3.07]]></param>
+<param paramcode="9993" name="Колір" valuecode="0d959ef93d9145b5efcdb268b94795e5">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюминиевая двухсторонняя стремянка; Количество ступеней: 2х5; Материал: Алюминий; Серия: SCALA.TOP TWINSTEP; Особенность: Работа с обеих сторон без опоры на стену]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюмінієва двостороння стрем'янка; Кількість сходинок: 2×5; Матеріал: Алюміній; Серія: SCALA.TOP TWINSTEP; Особливість: Робота з обох боків без опори на стіну]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,21 × 0,44 × 0,15]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,21 × 0,44 × 0,15]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="f410f4f86afe51fcfbf7a2b560d88710">5</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[121 × 44 × 15]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[121 × 44 × 15]]></param>
+<weight>3300</weight>
+<width>440</width>
+<height>1210</height>
+<length>150</length>
+</offer>
+<offer id="604" available="true">
+<price>2672.56</price>
+<price_old>2851.81</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7750882047_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/7020725810_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6734951193_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6750469834_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6750469859_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6750469840_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Стремянка алюминиевая односторонняя SCALA.TOP QUICKSTEP+ 4 ступени</name>
+<name lang="ua">Стрем'янка алюмінієва одностороння SCALA.TOP QUICKSTEP+ 4 сходинки</name>
+<description lang="ru"><![CDATA[<p><b>Стремянка алюминиевая односторонняя SCALA.TOP QUICKSTEP+, 4 ступени</b></p><p>Алюминиевая односторонняя стремянка SCALA.TOP QUICKSTEP+ на 4 ступени — лёгкий и безопасный инструмент для бытовых и полупрофессиональных работ. Алюминиевый каркас в несколько раз легче металлического, что упрощает перенос и установку. Широкие рифлёные ступени системы QuickStep+ обеспечивают удобный и устойчивый упор ноги, снижая риск скольжения. Верхняя платформа-полка позволяет держать инструменты под рукой во время работы.</p><p><b>Преимущества</b></p><ul><li>Алюминиевый каркас — лёгкий, удобный для переноса</li><li>Не подвержен коррозии, в отличие от стали</li><li>Широкие рифлёные ступени QuickStep+ — устойчивый упор ноги</li><li>Верхняя платформа для инструментов</li><li>Прорезиненные ножки — устойчивость на любой поверхности</li><li>Производитель SCALA.TOP</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: Алюминиевая односторонняя стремянка</li><li>Количество ступеней: 4</li><li>Материал: Алюминий</li><li>Серия: SCALA.TOP QUICKSTEP+</li><li>Особенность: Широкие рифлёные ступени, верхняя платформа</li></ul><p><b>Хранение:</b> в свёрнутом виде, в сухом месте, без прямого солнца.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стрем'янка алюмінієва одностороння SCALA.TOP QUICKSTEP+, 4 сходинки</b></p><p>Алюмінієва одностороння стрем'янка SCALA.TOP QUICKSTEP+ на 4 сходинки — легкий і безпечний інструмент для побутових і напівпрофесійних робіт. Алюмінієвий каркас у кілька разів легший за металевий, що спрощує перенесення та встановлення. Широкі рифлені сходинки системи QuickStep+ забезпечують зручний та стійкий упор ноги, знижуючи ризик ковзання. Верхня платформа-полиця дозволяє тримати інструменти під рукою під час роботи.</p><p><b>Переваги</b></p><ul><li>Алюмінієвий каркас — легкий, зручний для перенесення</li><li>Не піддається корозії, на відміну від сталі</li><li>Широкі рифлені сходинки QuickStep+ — стійкий упор ноги</li><li>Верхня платформа для інструментів</li><li>Прогумовані ніжки — стійкість на будь-якій поверхні</li><li>Виробник SCALA.TOP</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: Алюмінієва одностороння стрем'янка</li><li>Кількість сходинок: 4</li><li>Матеріал: Алюміній</li><li>Серія: SCALA.TOP QUICKSTEP+</li><li>Особливість: Широкі рифлені сходинки, верхня платформа</li></ul><p><b>Зберігання:</b> у згорнутому вигляді, у сухому місці, без прямого сонця.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[0.76]]></param>
+<param paramcode="762" name="Вага"><![CDATA[3.6]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[4]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="4d3454695a6a26308578f8b8b2f6b281">2,6-3</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="a42145b9cc14bbe0e929036d733c5f9d">0,5-1</param>
+<param paramcode="11575" name="Ширина"><![CDATA[45]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[2.76]]></param>
+<param paramcode="9993" name="Колір" valuecode="0d959ef93d9145b5efcdb268b94795e5">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюминиевая односторонняя стремянка; Количество ступеней: 4; Материал: Алюминий; Серия: SCALA.TOP QUICKSTEP+; Особенность: Широкие рифлёные ступени, верхняя платформа]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюмінієва одностороння стрем'янка; Кількість сходинок: 4; Матеріал: Алюміній; Серія: SCALA.TOP QUICKSTEP+; Особливість: Широкі рифлені сходинки, верхня платформа]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,37 × 0,42 × 0,1]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,37 × 0,42 × 0,1]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="96099e99b695523d073b95cf18f69ee9">4</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[137 × 42 × 10]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[137 × 42 × 10]]></param>
+<weight>4000</weight>
+<width>420</width>
+<height>1370</height>
+<length>100</length>
+</offer>
+<offer id="605" available="true">
+<price>3020.73</price>
+<price_old>3251.84</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7763169588_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/7020725615_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6734951194_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6750469834_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6750469859_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6750469840_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Стремянка алюминиевая односторонняя SCALA.TOP QUICKSTEP+ 5 ступеней</name>
+<name lang="ua">Стрем'янка алюмінієва одностороння SCALA.TOP QUICKSTEP+ 5 сходинок</name>
+<description lang="ru"><![CDATA[<p><b>Стремянка алюминиевая односторонняя SCALA.TOP QUICKSTEP+, 5 ступеней</b></p><p>Алюминиевая односторонняя стремянка SCALA.TOP QUICKSTEP+ на 5 ступеней — лёгкий и безопасный инструмент для работ на чуть большей высоте: обрезка деревьев, покраска потолка, работа под потолком. Алюминиевый каркас в несколько раз легче металлического. Широкие рифлёные ступени системы QuickStep+ обеспечивают удобный и устойчивый упор ноги. Верхняя платформа-полка позволяет держать инструменты под рукой во время работы.</p><p><b>Преимущества</b></p><ul><li>Алюминиевый каркас — лёгкий, удобный для переноса</li><li>5 ступеней — для работы на большей высоте</li><li>Широкие рифлёные ступени QuickStep+ — устойчивый упор ноги</li><li>Верхняя платформа для инструментов</li><li>Прорезиненные ножки — устойчивость на любой поверхности</li><li>Производитель SCALA.TOP</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: Алюминиевая односторонняя стремянка</li><li>Количество ступеней: 5</li><li>Материал: Алюминий</li><li>Серия: SCALA.TOP QUICKSTEP+</li><li>Особенность: Широкие рифлёные ступени, верхняя платформа</li></ul><p><b>Хранение:</b> в свёрнутом виде, в сухом месте, без прямого солнца.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стрем'янка алюмінієва одностороння SCALA.TOP QUICKSTEP+, 5 сходинок</b></p><p>Алюмінієва одностороння стрем'янка SCALA.TOP QUICKSTEP+ на 5 сходинок — легкий і безпечний інструмент для робіт на трохи більшій висоті: обрізка дерев, фарбування стелі, робота під стелею. Алюмінієвий каркас у кілька разів легший за металевий. Широкі рифлені сходинки системи QuickStep+ забезпечують зручний і стійкий упор ноги. Верхня платформа-полиця дозволяє тримати інструменти під рукою під час роботи.</p><p><b>Переваги</b></p><ul><li>Алюмінієвий каркас — легкий, зручний для перенесення</li><li>5 сходинок — для роботи на більшій висоті</li><li>Широкі рифлені сходинки QuickStep+ — стійкий упор ноги</li><li>Верхня платформа для інструментів</li><li>Прогумовані ніжки — стійкість на будь-якій поверхні</li><li>Виробник SCALA.TOP</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: Алюмінієва одностороння стрем'янка</li><li>Кількість сходинок: 5</li><li>Матеріал: Алюміній</li><li>Серія: SCALA.TOP QUICKSTEP+</li><li>Особливість: Широкі рифлені сходинки, верхня платформа</li></ul><p><b>Зберігання:</b> у згорнутому вигляді, у сухому місці, без прямого сонця.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[0.98]]></param>
+<param paramcode="762" name="Вага"><![CDATA[4.1]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[5]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="4d3454695a6a26308578f8b8b2f6b281">2,6-3</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="a42145b9cc14bbe0e929036d733c5f9d">0,5-1</param>
+<param paramcode="11575" name="Ширина"><![CDATA[46]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[2.98]]></param>
+<param paramcode="9993" name="Колір" valuecode="0d959ef93d9145b5efcdb268b94795e5">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюминиевая односторонняя стремянка; Количество ступеней: 5; Материал: Алюминий; Серия: SCALA.TOP QUICKSTEP+; Особенность: Широкие рифлёные ступени, верхняя платформа]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюмінієва одностороння стрем'янка; Кількість сходинок: 5; Матеріал: Алюміній; Серія: SCALA.TOP QUICKSTEP+; Особливість: Широкі рифлені сходинки, верхня платформа]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,6 × 0,44 × 0,1]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,6 × 0,44 × 0,1]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="f410f4f86afe51fcfbf7a2b560d88710">5</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[160 × 44 × 10]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[160 × 44 × 10]]></param>
+<weight>4500</weight>
+<width>440</width>
+<height>1600</height>
+<length>100</length>
+</offer>
+<offer id="606" available="true">
+<price>3359.36</price>
+<price_old>3549.25</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7763166788_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/7020725454_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6734951191_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6750469834_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6750469859_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/6750469840_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Стремянка алюминиевая односторонняя SCALA.TOP QUICKSTEP+ 6 ступеней</name>
+<name lang="ua">Стрем'янка алюмінієва одностороння SCALA.TOP QUICKSTEP+ 6 сходинок</name>
+<description lang="ru"><![CDATA[<p><b>Стремянка алюминиевая односторонняя SCALA.TOP QUICKSTEP+, 6 ступеней</b></p><p>Алюминиевая односторонняя стремянка SCALA.TOP QUICKSTEP+ на 6 ступеней — лёгкий и безопасный инструмент для работ на высоте: покраска потолков, мытьё высоких окон, монтаж освещения. Алюминиевый каркас в несколько раз легче металлического, удобен для переноса лестницы по дому или объекту. Широкие рифлёные ступени системы QuickStep+ обеспечивают удобный и устойчивый упор ноги даже при длительной работе. Верхняя платформа-полка держит инструменты под рукой.</p><p><b>Преимущества</b></p><ul><li>Алюминиевый каркас — лёгкий, удобный для переноса</li><li>6 ступеней — для работы на существенной высоте</li><li>Широкие рифлёные ступени QuickStep+ — комфорт при длительной работе</li><li>Верхняя платформа для инструментов</li><li>Прорезиненные ножки — устойчивость на любой поверхности</li><li>Производитель SCALA.TOP</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: Алюминиевая односторонняя стремянка</li><li>Количество ступеней: 6</li><li>Материал: Алюминий</li><li>Серия: SCALA.TOP QUICKSTEP+</li><li>Особенность: Широкие рифлёные ступени, верхняя платформа</li></ul><p><b>Хранение:</b> в свёрнутом виде, в сухом месте, без прямого солнца.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стрем'янка алюмінієва одностороння SCALA.TOP QUICKSTEP+, 6 сходинок</b></p><p>Алюмінієва одностороння стрем'янка SCALA.TOP QUICKSTEP+ на 6 сходинок — легкий і безпечний інструмент для робіт на висоті: фарбування стель, миття високих вікон, монтаж освітлення. Алюмінієвий каркас у кілька разів легший за металевий, зручний для перенесення драбини по будинку чи об'єкту. Широкі рифлені сходинки системи QuickStep+ забезпечують зручний і стійкий упор ноги навіть при тривалій роботі. Верхня платформа-полиця тримає інструменти під рукою.</p><p><b>Переваги</b></p><ul><li>Алюмінієвий каркас — легкий, зручний для перенесення</li><li>6 сходинок — для роботи на суттєвій висоті</li><li>Широкі рифлені сходинки QuickStep+ — комфорт при тривалій роботі</li><li>Верхня платформа для інструментів</li><li>Прогумовані ніжки — стійкість на будь-якій поверхні</li><li>Виробник SCALA.TOP</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: Алюмінієва одностороння стрем'янка</li><li>Кількість сходинок: 6</li><li>Матеріал: Алюміній</li><li>Серія: SCALA.TOP QUICKSTEP+</li><li>Особливість: Широкі рифлені сходинки, верхня платформа</li></ul><p><b>Зберігання:</b> у згорнутому вигляді, у сухому місці, без прямого сонця.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[1.195]]></param>
+<param paramcode="762" name="Вага"><![CDATA[4.7]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[6]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="fbf2536be55913901b9e23b5343cda8d">3,1-3,5</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="d64acb83d62e283b7d32ba7b7cc3c0aa">1,1-1,5</param>
+<param paramcode="11575" name="Ширина"><![CDATA[47]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[3.2]]></param>
+<param paramcode="9993" name="Колір" valuecode="0d959ef93d9145b5efcdb268b94795e5">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюминиевая односторонняя стремянка; Количество ступеней: 6; Материал: Алюминий; Серия: SCALA.TOP QUICKSTEP+; Особенность: Широкие рифлёные ступени, верхняя платформа]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюмінієва одностороння стрем'янка; Кількість сходинок: 6; Матеріал: Алюміній; Серія: SCALA.TOP QUICKSTEP+; Особливість: Широкі рифлені сходинки, верхня платформа]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,82 × 0,46 × 0,1]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,82 × 0,46 × 0,1]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="23a9a3d052fe3cd2a129106a762a978f">6</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[182 × 46 × 10]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[182 × 46 × 10]]></param>
+<weight>5200</weight>
+<width>460</width>
+<height>1820</height>
+<length>100</length>
+</offer>
+<offer id="6801" available="true">
+<price>5696.45</price>
+<price_old>5995.13</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7750895626_lestnitsa-stremyanka-alyuminievaya-mnogofunktsionalnaya.jpg</picture>
+<picture>https://images.prom.ua/7745697787_lestnitsa-stremyanka-alyuminievaya-mnogofunktsionalnaya.jpg</picture>
+<picture>https://images.prom.ua/7582067950_lestnitsa-stremyanka-alyuminievaya-mnogofunktsionalnaya.jpg</picture>
+<vendor code="6aec39d9bce647cdb1ae99a5b6950602">DETEX</vendor>
+<name lang="ru">Лестница-стремянка алюминиевая многофункциональная DETEX 4х3 ступени трансформер DLH-4s3</name>
+<name lang="ua">Драбина-стрем'янка алюмінієва багатофункційна DETEX 4х3 сходинки трансформер DLH-4s3</name>
+<description lang="ru"><![CDATA[<p><b>Лестница-стремянка алюминиевая многофункциональная DETEX, 4х3 ступени, DLH-4s3</b></p><p>Многофункциональная алюминиевая лестница-трансформер DETEX DLH-4s3 с четырьмя секциями по 3 ступени — компактный и лёгкий вариант для бытовых задач на небольшой высоте. Складывается в несколько конфигураций: прямая лестница, стремянка, леса, лестница для ступеней. Шарнирные соединения с фиксаторами позволяют быстро переналадить лестницу без дополнительных инструментов. Компактна в сложенном виде, удобна для хранения и переноса.</p><p><b>Преимущества</b></p><ul><li>Четыре конфигурации в одном изделии — лестница, стремянка, леса</li><li>Компактная и лёгкая — удобна для переноса и хранения</li><li>Шарнирные фиксаторы — быстрая переналадка без инструментов</li><li>Алюминиевый каркас — не подвержен коррозии</li><li>Противоскользящие резиновые наконечники на ножках</li><li>Модель DLH-4s3, производитель DETEX</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: Многофункциональная лестница-трансформер</li><li>Конфигурация: 4х3 ступени</li><li>Материал: Алюминий</li><li>Модель: DLH-4s3</li><li>Производитель: DETEX</li></ul><p><b>Уход:</b> хранить в сухом помещении, периодически проверять крепления и шарниры.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина-стрем'янка алюмінієва багатофункційна DETEX, 4×3 сходинки, DLH-4s3</b></p><p>Багатофункційна алюмінієва драбина-трансформер DETEX DLH-4s3 із чотирма секціями по 3 сходинки — компактний і легкий варіант для побутових завдань на невеликій висоті. Складається в кілька конфігурацій: пряма драбина, стрем'янка, риштування, драбина для сходів. Шарнірні з'єднання з фіксаторами дозволяють швидко переналаштувати драбину без додаткових інструментів. Компактна у складеному вигляді, зручна для зберігання і перенесення.</p><p><b>Переваги</b></p><ul><li>Чотири конфігурації в одному виробі — драбина, стрем'янка, риштування</li><li>Компактна і легка — зручна для перенесення і зберігання</li><li>Шарнірні фіксатори — швидке переналаштування без інструментів</li><li>Алюмінієвий каркас — не піддається корозії</li><li>Протиковзні гумові накінечники на ніжках</li><li>Модель DLH-4s3, виробник DETEX</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: Багатофункційна драбина-трансформер</li><li>Конфігурація: 4×3 сходинки</li><li>Матеріал: Алюміній</li><li>Модель: DLH-4s3</li><li>Виробник: DETEX</li></ul><p><b>Догляд:</b> зберігати в сухому приміщенні, періодично перевіряти кріплення та шарніри.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[1.2]]></param>
+<param paramcode="762" name="Вага"><![CDATA[10.5]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[3]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="fbf2536be55913901b9e23b5343cda8d">3,1-3,5</param>
+<param paramcode="10259" name="Тип" valuecode="8fe011ed490d1220799a0915a567672c">двостороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="d64acb83d62e283b7d32ba7b7cc3c0aa">1,1-1,5</param>
+<param paramcode="11575" name="Ширина"><![CDATA[35]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[3.2]]></param>
+<param paramcode="9993" name="Колір" valuecode="0d959ef93d9145b5efcdb268b94795e5">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Многофункциональная лестница-трансформер; Конфигурация: 4х3 ступени; Материал: Алюминий; Модель: DLH-4s3]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Багатофункційна драбина-трансформер; Конфігурація: 4×3 сходинки; Матеріал: Алюміній; Модель: DLH-4s3]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,37 × 0,27]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,37 × 0,27]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="1909746ed34f5020e064a1307afc19f5">3</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 37 × 27]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 37 × 27]]></param>
+<weight>11600</weight>
+<width>270</width>
+<height>1310</height>
+<length>370</length>
+</offer>
+<offer id="6793" available="true">
+<price>6905.15</price>
+<price_old>7458.27</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7750891474_lestnitsa-stremyanka-alyuminievaya-mnogofunktsionalnaya.jpg</picture>
+<picture>https://images.prom.ua/7617141260_lestnitsa-stremyanka-alyuminievaya-mnogofunktsionalnaya.jpg</picture>
+<vendor code="6aec39d9bce647cdb1ae99a5b6950602">DETEX</vendor>
+<name lang="ru">Лестница-стремянка алюминиевая многофункциональная DETEX 4х4 ступени трансформер</name>
+<name lang="ua">Драбина-стрем'янка алюмінієва багатофункційна DETEX 4х4 сходинки трансформер</name>
+<description lang="ru"><![CDATA[<p><b>Лестница-стремянка алюминиевая многофункциональная DETEX, 4х4 ступени</b></p><p>Многофункциональная алюминиевая лестница-трансформер DETEX с четырьмя секциями по 4 ступени — универсальный инструмент, складывающийся в несколько конфигураций: прямая лестница, стремянка, леса с доской для настила, лестница для ступеней. Шарнирные соединения с фиксаторами позволяют быстро переналадить лестницу под конкретную задачу без дополнительных инструментов. Лёгкий алюминиевый каркас не подвержен коррозии и остаётся прочным на протяжении многих лет использования.</p><p><b>Преимущества</b></p><ul><li>Четыре конфигурации в одном изделии — лестница, стремянка, леса</li><li>Шарнирные фиксаторы — быстрая переналадка без инструментов</li><li>Алюминиевый каркас — лёгкий и не подвержен коррозии</li><li>Противоскользящие резиновые наконечники на ножках</li><li>Подходит для неровных поверхностей и лестниц</li><li>Производитель DETEX</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: Многофункциональная лестница-трансформер</li><li>Конфигурация: 4х4 ступени</li><li>Материал: Алюминий</li><li>Количество секций: 4</li><li>Производитель: DETEX</li></ul><p><b>Уход:</b> хранить в сухом помещении, периодически проверять крепления и шарниры.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина-стрем'янка алюмінієва багатофункційна DETEX, 4×4 сходинки</b></p><p>Багатофункційна алюмінієва драбина-трансформер DETEX із чотирма секціями по 4 сходинки — універсальний інструмент, що складається в кілька конфігурацій: пряма драбина, стрем'янка, риштування з дошкою для настилу, драбина для сходів. Шарнірні з'єднання з фіксаторами дозволяють швидко переналаштувати драбину під конкретне завдання без додаткових інструментів. Легкий алюмінієвий каркас не піддається корозії і залишається міцним протягом багатьох років використання.</p><p><b>Переваги</b></p><ul><li>Чотири конфігурації в одному виробі — драбина, стрем'янка, риштування</li><li>Шарнірні фіксатори — швидке переналаштування без інструментів</li><li>Алюмінієвий каркас — легкий і не піддається корозії</li><li>Протиковзні гумові накінечники на ніжках</li><li>Підходить для нерівних поверхонь і сходів</li><li>Виробник DETEX</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: Багатофункційна драбина-трансформер</li><li>Конфігурація: 4×4 сходинки</li><li>Матеріал: Алюміній</li><li>Кількість секцій: 4</li><li>Виробник: DETEX</li></ul><p><b>Догляд:</b> зберігати в сухому приміщенні, періодично перевіряти кріплення та шарніри.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[DLH-4s3]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[1.7]]></param>
+<param paramcode="762" name="Вага"><![CDATA[13.5]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[4]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="d9732442d7fa4e46356f9dec6569b1bd">3,6-4</param>
+<param paramcode="10259" name="Тип" valuecode="8fe011ed490d1220799a0915a567672c">двостороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="08ff1c2b96adef80f5b98ac423a4b7c7">1,6-2</param>
+<param paramcode="11575" name="Ширина"><![CDATA[35]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[3.7]]></param>
+<param paramcode="9993" name="Колір" valuecode="0d959ef93d9145b5efcdb268b94795e5">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Многофункциональная лестница-трансформер; Конфигурация: 4х4 ступени; Материал: Алюминий; Количество секций: 4]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Багатофункційна драбина-трансформер; Конфігурація: 4×4 сходинки; Матеріал: Алюміній; Кількість секцій: 4]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,37 × 0,27]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,37 × 0,27]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="96099e99b695523d073b95cf18f69ee9">4</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 37 × 27]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 37 × 27]]></param>
+<weight>14800</weight>
+<width>270</width>
+<height>1310</height>
+<length>370</length>
+</offer>
+<offer id="6795" available="true">
+<price>7768.51</price>
+<price_old>8335.64</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7745708955_lestnitsa-stremyanka-alyuminievaya-mnogofunktsionalnaya.jpg</picture>
+<picture>https://images.prom.ua/7582067950_lestnitsa-stremyanka-alyuminievaya-mnogofunktsionalnaya.jpg</picture>
+<vendor code="6aec39d9bce647cdb1ae99a5b6950602">DETEX</vendor>
+<name lang="ru">Лестница-стремянка алюминиевая многофункциональная DETEX 4х5 ступеней трансформер</name>
+<name lang="ua">Драбина-стрем'янка алюмінієва багатофункційна DETEX 4х5 сходинок трансформер</name>
+<description lang="ru"><![CDATA[<p><b>Лестница-стремянка алюминиевая многофункциональная DETEX, 4х5 ступеней</b></p><p>Многофункциональная алюминиевая лестница-трансформер DETEX с четырьмя секциями по 5 ступеней — универсальный инструмент для работы на большей высоте, чем модель 4х4. Складывается в несколько конфигураций: прямая лестница, стремянка, леса с доской для настила, лестница для ступеней. Шарнирные соединения с фиксаторами позволяют быстро переналадить лестницу без дополнительных инструментов. Лёгкий алюминиевый каркас не подвержен коррозии.</p><p><b>Преимущества</b></p><ul><li>Четыре конфигурации в одном изделии — лестница, стремянка, леса</li><li>5 ступеней в секции — работа на большей высоте</li><li>Шарнирные фиксаторы — быстрая переналадка без инструментов</li><li>Алюминиевый каркас — лёгкий и не подвержен коррозии</li><li>Противоскользящие резиновые наконечники на ножках</li><li>Производитель DETEX</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: Многофункциональная лестница-трансформер</li><li>Конфигурация: 4х5 ступеней</li><li>Материал: Алюминий</li><li>Количество секций: 4</li><li>Производитель: DETEX</li></ul><p><b>Уход:</b> хранить в сухом помещении, периодически проверять крепления и шарниры.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина-стрем'янка алюмінієва багатофункційна DETEX, 4×5 сходинок</b></p><p>Багатофункційна алюмінієва драбина-трансформер DETEX із чотирма секціями по 5 сходинок — універсальний інструмент для роботи на більшій висоті, ніж модель 4×4. Складається в кілька конфігурацій: пряма драбина, стрем'янка, риштування з дошкою для настилу, драбина для сходів. Шарнірні з'єднання з фіксаторами дозволяють швидко переналаштувати драбину без додаткових інструментів. Легкий алюмінієвий каркас не піддається корозії.</p><p><b>Переваги</b></p><ul><li>Чотири конфігурації в одному виробі — драбина, стрем'янка, риштування</li><li>5 сходинок у секції — робота на більшій висоті</li><li>Шарнірні фіксатори — швидке переналаштування без інструментів</li><li>Алюмінієвий каркас — легкий і не піддається корозії</li><li>Протиковзні гумові накінечники на ніжках</li><li>Виробник DETEX</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: Багатофункційна драбина-трансформер</li><li>Конфігурація: 4×5 сходинок</li><li>Матеріал: Алюміній</li><li>Кількість секцій: 4</li><li>Виробник: DETEX</li></ul><p><b>Догляд:</b> зберігати в сухому приміщенні, періодично перевіряти кріплення та шарніри.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[2.2]]></param>
+<param paramcode="762" name="Вага"><![CDATA[16.5]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[5]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="c1a8ee99bcded49234e30201a6c21617">від 4</param>
+<param paramcode="10259" name="Тип" valuecode="8fe011ed490d1220799a0915a567672c">двостороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="e4f67a6392c1bcec7aad4a37a5208e35">2,1-2,5</param>
+<param paramcode="11575" name="Ширина"><![CDATA[35]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[4.2]]></param>
+<param paramcode="9993" name="Колір" valuecode="0d959ef93d9145b5efcdb268b94795e5">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Многофункциональная лестница-трансформер; Конфигурация: 4х5 ступеней; Материал: Алюминий; Количество секций: 4]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Багатофункційна драбина-трансформер; Конфігурація: 4×5 сходинок; Матеріал: Алюміній; Кількість секцій: 4]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,37 × 0,29]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,37 × 0,29]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="f410f4f86afe51fcfbf7a2b560d88710">5</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 37 × 29]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 37 × 29]]></param>
+<weight>18200</weight>
+<width>290</width>
+<height>1310</height>
+<length>370</length>
+</offer>
+<offer id="6743" available="false">
+<price>1047.69</price>
+<price_old>1107.19</price_old>
+<availability>out_of_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7977623131_promo-drabina-stremyanka-met.jpg</picture>
+<picture>https://images.prom.ua/7822364418_promo-drabina-stremyanka-met.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Лестница-стремянка металлическая 4 ступени 3+1 с тентом 2х3 м</name>
+<name lang="ua">Драбина-стрем'янка металева 4 сходинки 3+1 з тентом 2х3 м</name>
+<description lang="ru"><![CDATA[<p><b>Стремянка металлическая 4 ступени (3+1) с тентом 2×3 м</b></p><p>Устойчивая стремянка для дома и ремонта: поменять лампу, повесить шторы, достать вещи с верхней полки, покрасить стену.</p><p>В комплекте идёт синий тент 2×3 м плотностью 65 г/м². Им можно накрыть мебель или пол во время ремонта, дрова или технику во дворе.</p><p><b>Преимущества</b></p><ul><li>Складывается, занимает мало места</li><li>Металлический каркас</li><li>4 ступени: 3 и верхняя площадка</li><li>Тент в комплекте</li></ul><p><b>Где пригодится</b></p><ul><li>Уборка и бытовые дела</li><li>Покраска, поклейка обоев</li><li>Замена ламп, монтаж карнизов</li><li>Сад, гараж, кладовая</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лестница-стремянка</li><li>Количество ступеней: 4 (3+1)</li><li>Материал: металл</li><li>Тент: 2×3 м, синий</li><li>Плотность тента: 65 г/м²</li></ul><p><b>Безопасность:</b> ставьте стремянку на ровный пол, раскрывайте полностью и не тянитесь далеко в сторону.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стрем'янка металева 4 сходинки (3+1) з тентом 2×3 м</b></p><p>Стійка стрем'янка для дому та ремонту: замінити лампу, повісити штори, дістати речі з верхньої полиці, пофарбувати стіну.</p><p>У комплекті йде синій тент 2×3 м щільністю 65 г/м². Ним можна накрити меблі або підлогу під час ремонту, дрова чи техніку у дворі.</p><p><b>Переваги</b></p><ul><li>Складається, займає мало місця</li><li>Металевий каркас</li><li>4 сходинки: 3 і верхній майданчик</li><li>Тент у комплекті</li></ul><p><b>Де знадобиться</b></p><ul><li>Прибирання та побутові справи</li><li>Фарбування, поклейка шпалер</li><li>Заміна ламп, монтаж карнизів</li><li>Сад, гараж, комора</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: драбина-стрем'янка</li><li>Кількість сходинок: 4 (3+1)</li><li>Матеріал: метал</li><li>Тент: 2×3 м, синій</li><li>Щільність тенту: 65 г/м²</li></ul><p><b>Безпека:</b> ставте стрем'янку на рівну підлогу, розкривайте повністю й не тягніться далеко вбік.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[0.65]]></param>
+<param paramcode="762" name="Вага"><![CDATA[6]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[120]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[4]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="b89ba1de62ab59b8b9b49ea70604acce">метал</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="4d3454695a6a26308578f8b8b2f6b281">2,6-3</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="a42145b9cc14bbe0e929036d733c5f9d">0,5-1</param>
+<param paramcode="11575" name="Ширина"><![CDATA[45]]></param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[2.65]]></param>
+<param paramcode="9993" name="Колір" valuecode="k8o4cmkygbfzn296">синій</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лестница-стремянка; Количество ступеней: 4 (3+1); Материал: металл; Тент: 2×3 м, синий; Плотность тента: 65 г/м²]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: драбина-стрем'янка; Кількість сходинок: 4 (3+1); Матеріал: метал; Тент: 2×3 м, синій; Щільність тенту: 65 г/м²]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,47 × 0,15]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,47 × 0,15]]></param>
+<param paramcode="7165" name="Популярні запити" valuecode="fb0b7a05678e60bcfa962ee7794c3c6b">металеві</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="96099e99b695523d073b95cf18f69ee9">4</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 47 × 15]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 47 × 15]]></param>
+<weight>6600</weight>
+<width>150</width>
+<height>1310</height>
+<length>470</length>
+</offer>
+<offer id="6756" available="false">
+<price>1534.08</price>
+<price_old>1613.12</price_old>
+<availability>out_of_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7977541364_promo-drabina-stremyanka-met.jpg</picture>
+<picture>https://images.prom.ua/7822361690_promo-drabina-stremyanka-met.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Лестница-стремянка металлическая 6 ступеней 5+1 с перчатками и рулеткой 3 м</name>
+<name lang="ua">Драбина-стрем'янка металева 6 сходинок 5+1 з рукавичками та рулеткою 3 м</name>
+<description lang="ru"><![CDATA[<p><b>Лестница-стремянка металлическая 6 ступеней (5+1) с перчатками и рулеткой</b></p><p>Металлическая стремянка на 6 ступеней (5+1) — раскладная лестница для работ, где не хватает собственного роста: повесить шторы, поменять лампу, достать вещи с верхней полки, покрасить стену или поклеить обои. Она стоит самостоятельно, поэтому её не нужно прислонять к стене.</p><p>Вместе со стремянкой вы получаете перчатки «Волна» и магнитную рулетку 3 м × 16 мм — полезный набор для мелкого ремонта сразу в одной покупке.</p><p><b>Преимущества</b></p><ul><li>6 ступеней (5+1) — удобная высота для большинства домашних работ</li><li>Металлическая конструкция для регулярного использования</li><li>Складывается и не занимает много места при хранении</li><li>Не требует опоры о стену</li><li>В комплекте рабочие перчатки и магнитная рулетка</li></ul><p><b>Где пригодится</b></p><ul><li>Замена ламп, монтаж люстр и карнизов</li><li>Покраска, побелка, поклейка обоев</li><li>Мытьё окон и уборка верхних полок</li><li>Работы в гараже, кладовой, на складе и на даче</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лестница-стремянка</li><li>Материал: металл</li><li>Количество ступеней: 6 (5+1)</li></ul><p><b>Комплектация</b></p><ul><li>Стремянка — 1 шт.</li><li>Перчатки «Волна»</li><li>Рулетка магнитная 3 м × 16 мм</li></ul><p><b>Безопасность:</b> перед работой полностью разложите стремянку и поставьте её на ровную твёрдую поверхность.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина-стрем'янка металева 6 сходинок (5+1) з рукавичками та рулеткою</b></p><p>Металева стрем'янка на 6 сходинок (5+1) — розкладна драбина для робіт, де не вистачає власного зросту: повісити штори, замінити лампу, дістати речі з верхньої полиці, пофарбувати стіну чи поклеїти шпалери. Вона стоїть самостійно, тому її не потрібно притуляти до стіни.</p><p>Разом зі стрем'янкою ви отримуєте рукавички «Хвиля» і магнітну рулетку 3 м × 16 мм — корисний набір для дрібного ремонту одразу в одній покупці.</p><p><b>Переваги</b></p><ul><li>6 сходинок (5+1) — зручна висота для більшості домашніх робіт</li><li>Металева конструкція для регулярного використання</li><li>Складається і не займає багато місця під час зберігання</li><li>Не потребує опори об стіну</li><li>У комплекті робочі рукавички та магнітна рулетка</li></ul><p><b>Де знадобиться</b></p><ul><li>Заміна ламп, монтаж люстр і карнизів</li><li>Фарбування, побілка, поклейка шпалер</li><li>Миття вікон і прибирання верхніх полиць</li><li>Роботи в гаражі, коморі, на складі та на дачі</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: драбина-стрем'янка</li><li>Матеріал: метал</li><li>Кількість сходинок: 6 (5+1)</li></ul><p><b>Комплектація</b></p><ul><li>Стрем'янка — 1 шт.</li><li>Рукавички «Хвиля»</li><li>Рулетка магнітна 3 м × 16 мм</li></ul><p><b>Безпека:</b> перед роботою повністю розкладіть стрем'янку і поставте її на рівну тверду поверхню.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[1.29]]></param>
+<param paramcode="762" name="Вага"><![CDATA[8.5]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[120]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[6]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="b89ba1de62ab59b8b9b49ea70604acce">метал</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="fbf2536be55913901b9e23b5343cda8d">3,1-3,5</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="d64acb83d62e283b7d32ba7b7cc3c0aa">1,1-1,5</param>
+<param paramcode="11575" name="Ширина"><![CDATA[47]]></param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[3.29]]></param>
+<param paramcode="9993" name="Колір" valuecode="k8o4cmkygbfzn296">синій</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лестница-стремянка; Количество ступеней: 6 (5+1); Материал: металл; Перчатки «Волна»; Рулетка 3 м × 16 мм с магнитом]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: драбина-стрем'янка; Кількість сходинок: 6 (5+1); Матеріал: метал; Рукавички «Хвиля»; Рулетка 3 м × 16 мм з магнітом]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,85 × 0,47 × 0,12]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,85 × 0,47 × 0,12]]></param>
+<param paramcode="7165" name="Популярні запити" valuecode="fb0b7a05678e60bcfa962ee7794c3c6b">металеві</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="23a9a3d052fe3cd2a129106a762a978f">6</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[185 × 47 × 12]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[185 × 47 × 12]]></param>
+<weight>9000</weight>
+<width>470</width>
+<height>120</height>
+<length>1850</length>
+</offer>
+<offer id="6757" available="false">
+<price>1534.08</price>
+<price_old>1626.49</price_old>
+<availability>out_of_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7977544902_promo-drabina-stremyanka-met.jpg</picture>
+<picture>https://images.prom.ua/7822362952_promo-drabina-stremyanka-met.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Лестница-стремянка металлическая 6 ступеней 5+1 с тентом 2х3 м</name>
+<name lang="ua">Драбина-стрем'янка металева 6 сходинок 5+1 з тентом 2х3 м</name>
+<description lang="ru"><![CDATA[<p><b>Стремянка металлическая 6 ступеней (5+1) с тентом 2×3 м</b></p><p>Устойчивая стремянка для дома и ремонта: поменять лампу, повесить шторы, достать вещи с верхней полки, покрасить стену.</p><p>В комплекте идёт синий тент 2×3 м плотностью 65 г/м². Им можно накрыть мебель или пол во время ремонта, дрова или технику во дворе.</p><p><b>Преимущества</b></p><ul><li>Складывается, занимает мало места</li><li>Металлический каркас</li><li>6 ступеней: 5 и верхняя площадка</li><li>Тент в комплекте</li></ul><p><b>Где пригодится</b></p><ul><li>Уборка и бытовые дела</li><li>Покраска, поклейка обоев</li><li>Замена ламп, монтаж карнизов</li><li>Сад, гараж, кладовая</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лестница-стремянка</li><li>Количество ступеней: 6 (5+1)</li><li>Материал: металл</li><li>Тент: 2×3 м, синий</li><li>Плотность тента: 65 г/м²</li></ul><p><b>Безопасность:</b> ставьте стремянку на ровный пол, раскрывайте полностью и не тянитесь далеко в сторону.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стрем'янка металева 6 сходинок (5+1) з тентом 2×3 м</b></p><p>Стійка стрем'янка для дому та ремонту: замінити лампу, повісити штори, дістати речі з верхньої полиці, пофарбувати стіну.</p><p>У комплекті йде синій тент 2×3 м щільністю 65 г/м². Ним можна накрити меблі або підлогу під час ремонту, дрова чи техніку у дворі.</p><p><b>Переваги</b></p><ul><li>Складається, займає мало місця</li><li>Металевий каркас</li><li>6 сходинок: 5 і верхній майданчик</li><li>Тент у комплекті</li></ul><p><b>Де знадобиться</b></p><ul><li>Прибирання та побутові справи</li><li>Фарбування, поклейка шпалер</li><li>Заміна ламп, монтаж карнизів</li><li>Сад, гараж, комора</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: драбина-стрем'янка</li><li>Кількість сходинок: 6 (5+1)</li><li>Матеріал: метал</li><li>Тент: 2×3 м, синій</li><li>Щільність тенту: 65 г/м²</li></ul><p><b>Безпека:</b> ставте стрем'янку на рівну підлогу, розкривайте повністю й не тягніться далеко вбік.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[0.65]]></param>
+<param paramcode="762" name="Вага"><![CDATA[8.5]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[120]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[6]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="b89ba1de62ab59b8b9b49ea70604acce">метал</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="4d3454695a6a26308578f8b8b2f6b281">2,6-3</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="a42145b9cc14bbe0e929036d733c5f9d">0,5-1</param>
+<param paramcode="11575" name="Ширина"><![CDATA[47]]></param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[2.65]]></param>
+<param paramcode="9993" name="Колір" valuecode="k8o4cmkygbfzn296">синій</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лестница-стремянка; Количество ступеней: 6 (5+1); Материал: металл; Тент: 2×3 м, синий; Плотность тента: 65 г/м²]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: драбина-стрем'янка; Кількість сходинок: 6 (5+1); Матеріал: метал; Тент: 2×3 м, синій; Щільність тенту: 65 г/м²]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,48 × 0,15]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,48 × 0,15]]></param>
+<param paramcode="7165" name="Популярні запити" valuecode="fb0b7a05678e60bcfa962ee7794c3c6b">металеві</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="23a9a3d052fe3cd2a129106a762a978f">6</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 48 × 15]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 48 × 15]]></param>
+<weight>9400</weight>
+<width>150</width>
+<height>1310</height>
+<length>480</length>
+</offer>
+<offer id="6760" available="false">
+<price>1913.34</price>
+<price_old>2097.7</price_old>
+<availability>out_of_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7977527225_promo-drabina-stremyanka-met.jpg</picture>
+<picture>https://images.prom.ua/7822356828_promo-drabina-stremyanka-met.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Лестница-стремянка металлическая 7 ступеней 6+1 с тентом 2х3 м</name>
+<name lang="ua">Драбина-стрем'янка металева 7 сходинок 6+1 з тентом 2х3 м</name>
+<description lang="ru"><![CDATA[<p><b>Стремянка металлическая 7 ступеней (6+1) с тентом 2×3 м</b></p><p>Устойчивая стремянка для дома и ремонта: поменять лампу, повесить шторы, достать вещи с верхней полки, покрасить стену.</p><p>В комплекте идёт синий тент 2×3 м плотностью 65 г/м². Им можно накрыть мебель или пол во время ремонта, дрова или технику во дворе.</p><p><b>Преимущества</b></p><ul><li>Складывается, занимает мало места</li><li>Металлический каркас</li><li>7 ступеней: 6 и верхняя площадка</li><li>Тент в комплекте</li></ul><p><b>Где пригодится</b></p><ul><li>Уборка и бытовые дела</li><li>Покраска, поклейка обоев</li><li>Замена ламп, монтаж карнизов</li><li>Сад, гараж, кладовая</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лестница-стремянка</li><li>Количество ступеней: 7 (6+1)</li><li>Материал: металл</li><li>Тент: 2×3 м, синий</li><li>Плотность тента: 65 г/м²</li></ul><p><b>Безопасность:</b> ставьте стремянку на ровный пол, раскрывайте полностью и не тянитесь далеко в сторону.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стрем'янка металева 7 сходинок (6+1) з тентом 2×3 м</b></p><p>Стійка стрем'янка для дому та ремонту: замінити лампу, повісити штори, дістати речі з верхньої полиці, пофарбувати стіну.</p><p>У комплекті йде синій тент 2×3 м щільністю 65 г/м². Ним можна накрити меблі або підлогу під час ремонту, дрова чи техніку у дворі.</p><p><b>Переваги</b></p><ul><li>Складається, займає мало місця</li><li>Металевий каркас</li><li>7 сходинок: 6 і верхній майданчик</li><li>Тент у комплекті</li></ul><p><b>Де знадобиться</b></p><ul><li>Прибирання та побутові справи</li><li>Фарбування, поклейка шпалер</li><li>Заміна ламп, монтаж карнизів</li><li>Сад, гараж, комора</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: драбина-стрем'янка</li><li>Кількість сходинок: 7 (6+1)</li><li>Матеріал: метал</li><li>Тент: 2×3 м, синій</li><li>Щільність тенту: 65 г/м²</li></ul><p><b>Безпека:</b> ставте стрем'янку на рівну підлогу, розкривайте повністю й не тягніться далеко вбік.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[0.65]]></param>
+<param paramcode="762" name="Вага"><![CDATA[9.5]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[120]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[7]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="b89ba1de62ab59b8b9b49ea70604acce">метал</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="4d3454695a6a26308578f8b8b2f6b281">2,6-3</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="a42145b9cc14bbe0e929036d733c5f9d">0,5-1</param>
+<param paramcode="11575" name="Ширина"><![CDATA[49]]></param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[2.65]]></param>
+<param paramcode="9993" name="Колір" valuecode="k8o4cmkygbfzn296">синій</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лестница-стремянка; Количество ступеней: 7 (6+1); Материал: металл; Тент: 2×3 м, синий; Плотность тента: 65 г/м²]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: драбина-стрем'янка; Кількість сходинок: 7 (6+1); Матеріал: метал; Тент: 2×3 м, синій; Щільність тенту: 65 г/м²]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,49 × 0,15]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,49 × 0,15]]></param>
+<param paramcode="7165" name="Популярні запити" valuecode="fb0b7a05678e60bcfa962ee7794c3c6b">металеві</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="e73f41e7f3f5cf8618d0de718379d732">7</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 49 × 15]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 49 × 15]]></param>
+<weight>10400</weight>
+<width>150</width>
+<height>1310</height>
+<length>490</length>
+</offer>
+<offer id="6763" available="true">
+<price>2239.56</price>
+<price_old>2415.89</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7750906072_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/7582043406_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<vendor code="6aec39d9bce647cdb1ae99a5b6950602">DETEX</vendor>
+<name lang="ru">Стремянка алюминиевая односторонняя DETEX 3 ступени лёгкая компактная</name>
+<name lang="ua">Стрем'янка алюмінієва одностороння DETEX 3 сходинки легка компактна</name>
+<description lang="ru"><![CDATA[<p><b>Стремянка алюминиевая односторонняя DETEX 3 ступени лёгкая компактная</b></p><p>Алюминиевая односторонняя стремянка DETEX на 3 ступени — самая компактная и лёгкая модель в линейке, идеальна для мелких бытовых задач: достать что-то с верхней полки, заменить лампочку, полить цветы на высоком подоконнике. Алюминиевый каркас в несколько раз легче металлического, легко переносится одной рукой. Прорезиненные ножки обеспечивают устойчивость на любом полу.</p><p><b>Преимущества</b></p><ul><li>Алюминиевый каркас — лёгкий, удобный для переноса</li><li>Не подвержен коррозии, в отличие от стали</li><li>3 ступени — компактная для мелких бытовых задач</li><li>Прорезиненные ножки — устойчивость на любой поверхности</li><li>Легко складывается для компактного хранения</li><li>Производитель DETEX</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: Алюминиевая односторонняя стремянка</li><li>Количество ступеней: 3</li><li>Материал: Алюминий</li><li>Производитель: DETEX</li></ul><p><b>Уход:</b> хранить в сухом помещении, периодически проверять крепления и шарниры.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стрем'янка алюмінієва одностороння DETEX 3 сходинки легка компактна</b></p><p>Алюмінієва одностороння стрем'янка DETEX на 3 сходинки — найкомпактніша і найлегша модель у лінійці, ідеальна для дрібних побутових завдань: дістати щось із верхньої полиці, замінити лампочку, полити квіти на високому підвіконні. Алюмінієвий каркас у кілька разів легший за металевий, легко переноситься однією рукою. Прогумовані ніжки забезпечують стійкість на будь-якій підлозі.</p><p><b>Переваги</b></p><ul><li>Алюмінієвий каркас — легкий, зручний для перенесення</li><li>Не піддається корозії, на відміну від сталі</li><li>3 сходинки — компактна для дрібних побутових завдань</li><li>Прогумовані ніжки — стійкість на будь-якій поверхні</li><li>Легко складається для компактного зберігання</li><li>Виробник DETEX</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: Алюмінієва одностороння стрем'янка</li><li>Кількість сходинок: 3</li><li>Матеріал: Алюміній</li><li>Виробник: DETEX</li></ul><p><b>Догляд:</b> зберігати в сухому приміщенні, періодично перевіряти кріплення та шарніри.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[0.65]]></param>
+<param paramcode="762" name="Вага"><![CDATA[3.1]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[3]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="4d3454695a6a26308578f8b8b2f6b281">2,6-3</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="a42145b9cc14bbe0e929036d733c5f9d">0,5-1</param>
+<param paramcode="11575" name="Ширина"><![CDATA[43]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[2.65]]></param>
+<param paramcode="9993" name="Колір" valuecode="0d959ef93d9145b5efcdb268b94795e5">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюминиевая односторонняя стремянка; Количество ступеней: 3; Материал: Алюминий]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюмінієва одностороння стрем'янка; Кількість сходинок: 3; Матеріал: Алюміній]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,42 × 0,1]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,42 × 0,1]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="1909746ed34f5020e064a1307afc19f5">3</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 42 × 10]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 42 × 10]]></param>
+<weight>3400</weight>
+<width>420</width>
+<height>1310</height>
+<length>100</length>
+</offer>
+<offer id="6767" available="true">
+<price>2593.54</price>
+<price_old>2726.8</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7750902159_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/7582049320_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<vendor code="6aec39d9bce647cdb1ae99a5b6950602">DETEX</vendor>
+<name lang="ru">Стремянка алюминиевая односторонняя DETEX 4 ступени</name>
+<name lang="ua">Стрем'янка алюмінієва одностороння DETEX 4 сходинки</name>
+<description lang="ru"><![CDATA[<p><b>Стремянка алюминиевая односторонняя DETEX 4 ступени лёгкая и надёжная</b></p><p>Алюминиевая односторонняя стремянка DETEX на 4 ступени — универсальная модель для большинства бытовых задач дома, в гараже или на даче: замена лампочек, мытьё окон, мелкий ремонт. Алюминиевый каркас в несколько раз легче металлического, удобен для переноса и установки. Прорезиненные ножки обеспечивают устойчивость на любой поверхности.</p><p><b>Преимущества</b></p><ul><li>Алюминиевый каркас — лёгкий, удобный для переноса</li><li>Не подвержен коррозии, в отличие от стали</li><li>4 ступени — для большинства бытовых задач</li><li>Прорезиненные ножки — устойчивость на любой поверхности</li><li>Легко складывается для компактного хранения</li><li>Производитель DETEX</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: Алюминиевая односторонняя стремянка</li><li>Количество ступеней: 4</li><li>Материал: Алюминий</li><li>Производитель: DETEX</li></ul><p><b>Уход:</b> хранить в сухом помещении, периодически проверять крепления и шарниры.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стрем'янка алюмінієва одностороння DETEX 4 сходинки легка і надійна</b></p><p>Алюмінієва одностороння стрем'янка DETEX на 4 сходинки — універсальна модель для більшості побутових завдань удома, в гаражі чи на дачі: заміна лампочок, миття вікон, дрібний ремонт. Алюмінієвий каркас у кілька разів легший за металевий, зручний для перенесення і встановлення. Прогумовані ніжки забезпечують стійкість на будь-якій поверхні.</p><p><b>Переваги</b></p><ul><li>Алюмінієвий каркас — легкий, зручний для перенесення</li><li>Не піддається корозії, на відміну від сталі</li><li>4 сходинки — для більшості побутових завдань</li><li>Прогумовані ніжки — стійкість на будь-якій поверхні</li><li>Легко складається для компактного зберігання</li><li>Виробник DETEX</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: Алюмінієва одностороння стрем'янка</li><li>Кількість сходинок: 4</li><li>Матеріал: Алюміній</li><li>Виробник: DETEX</li></ul><p><b>Догляд:</b> зберігати в сухому приміщенні, періодично перевіряти кріплення та шарніри.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[0.86]]></param>
+<param paramcode="762" name="Вага"><![CDATA[3.8]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[4]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="4d3454695a6a26308578f8b8b2f6b281">2,6-3</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="a42145b9cc14bbe0e929036d733c5f9d">0,5-1</param>
+<param paramcode="11575" name="Ширина"><![CDATA[45]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[2.86]]></param>
+<param paramcode="9993" name="Колір" valuecode="0d959ef93d9145b5efcdb268b94795e5">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюминиевая односторонняя стремянка; Количество ступеней: 4; Материал: Алюминий]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюмінієва одностороння стрем'янка; Кількість сходинок: 4; Матеріал: Алюміній]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,44 × 0,1]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,44 × 0,1]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="96099e99b695523d073b95cf18f69ee9">4</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 44 × 10]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 44 × 10]]></param>
+<weight>4200</weight>
+<width>440</width>
+<height>1310</height>
+<length>100</length>
+</offer>
+<offer id="6771" available="true">
+<price>2911.25</price>
+<price_old>3060.59</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7750898617_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/7582053966_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<vendor code="6aec39d9bce647cdb1ae99a5b6950602">DETEX</vendor>
+<name lang="ru">Стремянка алюминиевая односторонняя DETEX 5 ступеней</name>
+<name lang="ua">Стрем'янка алюмінієва одностороння DETEX 5 сходинок</name>
+<description lang="ru"><![CDATA[<p><b>Стремянка алюминиевая односторонняя DETEX 5 ступеней лёгкая и надёжная</b></p><p>Алюминиевая односторонняя стремянка DETEX на 5 ступеней — для работ на несколько большей высоте: покраска потолка, работа с верхними полками, обрезка невысоких деревьев. Алюминиевый каркас в несколько раз легче металлического, удобен для переноса. Прорезиненные ножки обеспечивают устойчивость на любой поверхности даже при работе на высоте.</p><p><b>Преимущества</b></p><ul><li>Алюминиевый каркас — лёгкий, удобный для переноса</li><li>Не подвержен коррозии, в отличие от стали</li><li>5 ступеней — для работы на несколько большей высоте</li><li>Прорезиненные ножки — устойчивость на любой поверхности</li><li>Легко складывается для компактного хранения</li><li>Производитель DETEX</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: Алюминиевая односторонняя стремянка</li><li>Количество ступеней: 5</li><li>Материал: Алюминий</li><li>Производитель: DETEX</li></ul><p><b>Уход:</b> хранить в сухом помещении, периодически проверять крепления и шарниры.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стрем'янка алюмінієва одностороння DETEX 5 сходинок легка і надійна</b></p><p>Алюмінієва одностороння стрем'янка DETEX на 5 сходинок — для робіт на дещо більшій висоті: фарбування стелі, робота з верхніми полицями, обрізка невисоких дерев. Алюмінієвий каркас у кілька разів легший за металевий, зручний для перенесення. Прогумовані ніжки забезпечують стійкість на будь-якій поверхні навіть при роботі на висоті.</p><p><b>Переваги</b></p><ul><li>Алюмінієвий каркас — легкий, зручний для перенесення</li><li>Не піддається корозії, на відміну від сталі</li><li>5 сходинок — для роботи на дещо більшій висоті</li><li>Прогумовані ніжки — стійкість на будь-якій поверхні</li><li>Легко складається для компактного зберігання</li><li>Виробник DETEX</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: Алюмінієва одностороння стрем'янка</li><li>Кількість сходинок: 5</li><li>Матеріал: Алюміній</li><li>Виробник: DETEX</li></ul><p><b>Догляд:</b> зберігати в сухому приміщенні, періодично перевіряти кріплення та шарніри.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[1.07]]></param>
+<param paramcode="762" name="Вага"><![CDATA[4.5]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[5]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="fbf2536be55913901b9e23b5343cda8d">3,1-3,5</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="d64acb83d62e283b7d32ba7b7cc3c0aa">1,1-1,5</param>
+<param paramcode="11575" name="Ширина"><![CDATA[46]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[3.07]]></param>
+<param paramcode="9993" name="Колір" valuecode="0d959ef93d9145b5efcdb268b94795e5">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюминиевая односторонняя стремянка; Количество ступеней: 5; Материал: Алюминий]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюмінієва одностороння стрем'янка; Кількість сходинок: 5; Матеріал: Алюміній]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,46 × 0,1]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,46 × 0,1]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="f410f4f86afe51fcfbf7a2b560d88710">5</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 46 × 10]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 46 × 10]]></param>
+<weight>5000</weight>
+<width>460</width>
+<height>1310</height>
+<length>100</length>
+</offer>
+<offer id="6776" available="true">
+<price>3292.85</price>
+<price_old>3587.84</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7750876112_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/7582059563_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<vendor code="6aec39d9bce647cdb1ae99a5b6950602">DETEX</vendor>
+<name lang="ru">Стремянка алюминиевая односторонняя DETEX 6 ступеней</name>
+<name lang="ua">Стрем'янка алюмінієва одностороння DETEX 6 сходинок</name>
+<description lang="ru"><![CDATA[<p><b>Стремянка алюминиевая односторонняя DETEX 6 ступеней лёгкая и надёжная</b></p>
+<p>Алюминиевая односторонняя стремянка DETEX на 6 ступеней &mdash; для работ на существенной высоте: мытьё высоких окон, монтаж освещения, покраска потолков в помещениях со стандартными потолками. Алюминиевый каркас в несколько раз легче металлического, удобен для переноса по дому или объекту. Прорезиненные ножки обеспечивают устойчивость на любой поверхности.</p>
+<p><b>Преимущества</b></p>
+<ul>
+<li>Алюминиевый каркас &mdash; лёгкий, удобный для переноса</li>
+<li>Не подвержен коррозии, в отличие от стали</li>
+<li>6 ступеней &mdash; для работы на существенной высоте</li>
+<li>Прорезиненные ножки &mdash; устойчивость на любой поверхности</li>
+<li>Легко складывается для компактного хранения</li>
+<li>Производитель DETEX</li>
+</ul>
+<p><b>Основные характеристики</b></p>
+<ul>
+<li>(&#39;Тип&#39;, &#39;Алюминиевая односторонняя стремянка&#39;)</li>
+<li>(&#39;Количество ступеней&#39;, &#39;6&#39;)</li>
+<li>(&#39;Материал&#39;, &#39;Алюминий&#39;)</li>
+<li>(&#39;Производитель&#39;, &#39;DETEX&#39;)</li>
+</ul>
+<p><b>Уход:</b> хранить в сухом помещении, периодически проверять крепления и шарниры.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стрем&#39;янка алюмінієва одностороння DETEX 6 сходинок легка і надійна</b></p>
+<p>Алюмінієва одностороння стрем&#39;янка DETEX на 6 сходинок &mdash; для робіт на суттєвій висоті: миття високих вікон, монтаж освітлення, фарбування стель у приміщеннях зі стандартними стелями. Алюмінієвий каркас у кілька разів легший за металевий, зручний для перенесення по будинку чи об&#39;єкту. Прогумовані ніжки забезпечують стійкість на будь-якій поверхні.</p>
+<p><b>Переваги</b></p>
+<ul>
+<li>Алюмінієвий каркас &mdash; легкий, зручний для перенесення</li>
+<li>Не піддається корозії, на відміну від сталі</li>
+<li>6 сходинок &mdash; для роботи на суттєвій висоті</li>
+<li>Прогумовані ніжки &mdash; стійкість на будь-якій поверхні</li>
+<li>Легко складається для компактного зберігання</li>
+<li>Виробник DETEX</li>
+</ul>
+<p><b>Основні характеристики</b></p>
+<ul>
+<li>(&#39;Тип&#39;, "Алюмінієва одностороння стрем&#39;янка")</li>
+<li>(&#39;Кількість сходинок&#39;, &#39;6&#39;)</li>
+<li>(&#39;Матеріал&#39;, &#39;Алюміній&#39;)</li>
+<li>(&#39;Виробник&#39;, &#39;DETEX&#39;)</li>
+</ul>
+<p><b>Догляд:</b> зберігати в сухому приміщенні, періодично перевіряти кріплення та шарніри.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[1.29]]></param>
+<param paramcode="762" name="Вага"><![CDATA[5.2]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[6]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="fbf2536be55913901b9e23b5343cda8d">3,1-3,5</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="d64acb83d62e283b7d32ba7b7cc3c0aa">1,1-1,5</param>
+<param paramcode="11575" name="Ширина"><![CDATA[47]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[3.29]]></param>
+<param paramcode="9993" name="Колір" valuecode="0d959ef93d9145b5efcdb268b94795e5">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюминиевая односторонняя стремянка; Количество ступеней: 6; Материал: Алюминий]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюмінієва одностороння стрем'янка; Кількість сходинок: 6; Матеріал: Алюміній]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,48 × 0,1]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,48 × 0,1]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="23a9a3d052fe3cd2a129106a762a978f">6</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 48 × 10]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 48 × 10]]></param>
+<weight>5700</weight>
+<width>480</width>
+<height>1310</height>
+<length>100</length>
+</offer>
+<offer id="6779" available="true">
+<price>3629.57</price>
+<price_old>3871.57</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7763166021_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/7617111997_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<vendor code="6aec39d9bce647cdb1ae99a5b6950602">DETEX</vendor>
+<name lang="ru">Стремянка алюминиевая односторонняя DETEX 7 ступеней для работы на высоте</name>
+<name lang="ua">Стрем'янка алюмінієва одностороння DETEX 7 сходинок для роботи на висоті</name>
+<description lang="ru"><![CDATA[<p><b>Стремянка алюминиевая односторонняя DETEX 7 ступеней для работы на высоте</b></p><p>Алюминиевая односторонняя стремянка DETEX на 7 ступеней — для работ на значительной высоте: обслуживание фасадов, работа под высокими потолками, монтажные работы на объекте. Несмотря на большую высоту, алюминиевый каркас остаётся значительно легче металлического аналога, а усиленная конструкция обеспечивает надёжную устойчивость. Прорезиненные ножки не скользят на любой поверхности.</p><p><b>Преимущества</b></p><ul><li>Алюминиевый каркас — лёгкий, удобный для переноса</li><li>Не подвержен коррозии, в отличие от стали</li><li>7 ступеней — для работы на значительной высоте</li><li>Прорезиненные ножки — устойчивость на любой поверхности</li><li>Усиленная конструкция для большей высоты</li><li>Производитель DETEX</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: Алюминиевая односторонняя стремянка</li><li>Количество ступеней: 7</li><li>Материал: Алюминий</li><li>Производитель: DETEX</li></ul><p><b>Уход:</b> хранить в сухом помещении, периодически проверять крепления и шарниры.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стрем'янка алюмінієва одностороння DETEX 7 сходинок для роботи на висоті</b></p><p>Алюмінієва одностороння стрем'янка DETEX на 7 сходинок — для робіт на значній висоті: обслуговування фасадів, робота під високими стелями, монтажні роботи на об'єкті. Незважаючи на більшу висоту, алюмінієвий каркас лишається значно легшим за металевий аналог, а посилена конструкція забезпечує надійну стійкість. Прогумовані ніжки не ковзають на будь-якій поверхні.</p><p><b>Переваги</b></p><ul><li>Алюмінієвий каркас — легкий, зручний для перенесення</li><li>Не піддається корозії, на відміну від сталі</li><li>7 сходинок — для роботи на значній висоті</li><li>Прогумовані ніжки — стійкість на будь-якій поверхні</li><li>Посилена конструкція для більшої висоти</li><li>Виробник DETEX</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: Алюмінієва одностороння стрем'янка</li><li>Кількість сходинок: 7</li><li>Матеріал: Алюміній</li><li>Виробник: DETEX</li></ul><p><b>Догляд:</b> зберігати в сухому приміщенні, періодично перевіряти кріплення та шарніри.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[1.5]]></param>
+<param paramcode="762" name="Вага"><![CDATA[5.9]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[7]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="fbf2536be55913901b9e23b5343cda8d">3,1-3,5</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="d64acb83d62e283b7d32ba7b7cc3c0aa">1,1-1,5</param>
+<param paramcode="11575" name="Ширина"><![CDATA[49]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[3.5]]></param>
+<param paramcode="9993" name="Колір" valuecode="0d959ef93d9145b5efcdb268b94795e5">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюминиевая односторонняя стремянка; Количество ступеней: 7; Материал: Алюминий]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюмінієва одностороння стрем'янка; Кількість сходинок: 7; Матеріал: Алюміній]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,5 × 0,1]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,5 × 0,1]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="e73f41e7f3f5cf8618d0de718379d732">7</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 50 × 10]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 50 × 10]]></param>
+<weight>6500</weight>
+<width>500</width>
+<height>1310</height>
+<length>100</length>
+</offer>
+<offer id="6782" available="true">
+<price>3983.54</price>
+<price_old>4358.8</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<picture>https://images.prom.ua/7763165134_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<picture>https://images.prom.ua/7582060116_stremyanka-alyuminievaya-odnostoronnyaya.jpg</picture>
+<vendor code="6aec39d9bce647cdb1ae99a5b6950602">DETEX</vendor>
+<name lang="ru">Стремянка алюминиевая односторонняя DETEX 8 ступеней</name>
+<name lang="ua">Стрем'янка алюмінієва одностороння DETEX 8 сходинок</name>
+<description lang="ru"><![CDATA[<p><b>Стремянка алюминиевая односторонняя DETEX 8 ступеней для работы на значительной высоте</b></p><p>Алюминиевая односторонняя стремянка DETEX на 8 ступеней — самая высокая модель в линейке одностороннего типа для работ на значительной высоте: обслуживание фасадов многоэтажных зданий, монтажные и ремонтные работы под высокими потолками. Несмотря на высоту, алюминиевый каркас значительно легче металлического аналога, а усиленная конструкция обеспечивает надёжную устойчивость при работе.</p><p><b>Преимущества</b></p><ul><li>Алюминиевый каркас — лёгкий, удобный для переноса</li><li>Не подвержен коррозии, в отличие от стали</li><li>8 ступеней — максимальная высота в линейке одностороннего типа</li><li>Прорезиненные ножки — устойчивость на любой поверхности</li><li>Усиленная конструкция для надёжной работы на высоте</li><li>Производитель DETEX</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: Алюминиевая односторонняя стремянка</li><li>Количество ступеней: 8</li><li>Материал: Алюминий</li><li>Производитель: DETEX</li></ul><p><b>Уход:</b> хранить в сухом помещении, периодически проверять крепления и шарниры.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стрем'янка алюмінієва одностороння DETEX 8 сходинок для роботи на значній висоті</b></p><p>Алюмінієва одностороння стрем'янка DETEX на 8 сходинок — найвища модель у лінійці одностороннього типу для робіт на значній висоті: обслуговування фасадів багатоповерхових будівель, монтажні та ремонтні роботи під високими стелями. Незважаючи на висоту, алюмінієвий каркас значно легший за металевий аналог, а посилена конструкція забезпечує надійну стійкість під час роботи.</p><p><b>Переваги</b></p><ul><li>Алюмінієвий каркас — легкий, зручний для перенесення</li><li>Не піддається корозії, на відміну від сталі</li><li>8 сходинок — максимальна висота в лінійці одностороннього типу</li><li>Прогумовані ніжки — стійкість на будь-якій поверхні</li><li>Посилена конструкція для надійної роботи на висоті</li><li>Виробник DETEX</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: Алюмінієва одностороння стрем'янка</li><li>Кількість сходинок: 8</li><li>Матеріал: Алюміній</li><li>Виробник: DETEX</li></ul><p><b>Догляд:</b> зберігати в сухому приміщенні, періодично перевіряти кріплення та шарніри.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[1.72]]></param>
+<param paramcode="762" name="Вага"><![CDATA[6.6]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[150]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[8]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="d9732442d7fa4e46356f9dec6569b1bd">3,6-4</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="08ff1c2b96adef80f5b98ac423a4b7c7">1,6-2</param>
+<param paramcode="11575" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[3.72]]></param>
+<param paramcode="9993" name="Колір" valuecode="0d959ef93d9145b5efcdb268b94795e5">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюминиевая односторонняя стремянка; Количество ступеней: 8; Материал: Алюминий]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: Алюмінієва одностороння стрем'янка; Кількість сходинок: 8; Матеріал: Алюміній]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,52 × 0,11]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,52 × 0,11]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="79b655e78208a0773ae7d147ca27bb8a">8</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 52 × 11]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 52 × 11]]></param>
+<weight>7300</weight>
+<width>520</width>
+<height>1310</height>
+<length>110</length>
+</offer>
+<offer id="6983" available="true">
+<price>995.31</price>
+<price_old>1066.36</price_old>
+<availability>in_stock</availability>
+<category code="4055">Стрем'янки</category>
+<attribute_set code="4055">Стрем'янки</attribute_set>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Лестница-стремянка металлическая 4 ступени 3+1 с перчатками и рулеткой 3 м</name>
+<name lang="ua">Драбина-стрем'янка металева 4 сходинки 3+1 з рукавичками та рулеткою 3 м</name>
+<description lang="ru"><![CDATA[<p><b>Лестница-стремянка металлическая 4 ступени (3+1) с перчатками и рулеткой</b></p><p>Металлическая стремянка на 4 ступени (3+1) — раскладная лестница для работ, где не хватает собственного роста: повесить шторы, поменять лампу, достать вещи с верхней полки, покрасить стену или поклеить обои. Она стоит самостоятельно, поэтому её не нужно прислонять к стене.</p><p>Вместе со стремянкой вы получаете перчатки «Волна» и магнитную рулетку 3 м × 16 мм — полезный набор для мелкого ремонта сразу в одной покупке.</p><p><b>Преимущества</b></p><ul><li>4 ступени (3+1) — удобная высота для большинства домашних работ</li><li>Металлическая конструкция для регулярного использования</li><li>Складывается и не занимает много места при хранении</li><li>Не требует опоры о стену</li><li>В комплекте рабочие перчатки и магнитная рулетка</li></ul><p><b>Где пригодится</b></p><ul><li>Замена ламп, монтаж люстр и карнизов</li><li>Покраска, побелка, поклейка обоев</li><li>Мытьё окон и уборка верхних полок</li><li>Работы в гараже, кладовой, на складе и на даче</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лестница-стремянка</li><li>Материал: металл</li><li>Количество ступеней: 4 (3+1)</li></ul><p><b>Комплектация</b></p><ul><li>Стремянка — 1 шт.</li><li>Перчатки «Волна»</li><li>Рулетка магнитная 3 м × 16 мм</li></ul><p><b>Безопасность:</b> перед работой полностью разложите стремянку и поставьте её на ровную твёрдую поверхность.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина-стрем'янка металева 4 сходинки (3+1) з рукавичками та рулеткою</b></p><p>Металева стрем'янка на 4 сходинки (3+1) — розкладна драбина для робіт, де не вистачає власного зросту: повісити штори, замінити лампу, дістати речі з верхньої полиці, пофарбувати стіну чи поклеїти шпалери. Вона стоїть самостійно, тому її не потрібно притуляти до стіни.</p><p>Разом зі стрем'янкою ви отримуєте рукавички «Хвиля» і магнітну рулетку 3 м × 16 мм — корисний набір для дрібного ремонту одразу в одній покупці.</p><p><b>Переваги</b></p><ul><li>4 сходинки (3+1) — зручна висота для більшості домашніх робіт</li><li>Металева конструкція для регулярного використання</li><li>Складається і не займає багато місця під час зберігання</li><li>Не потребує опори об стіну</li><li>У комплекті робочі рукавички та магнітна рулетка</li></ul><p><b>Де знадобиться</b></p><ul><li>Заміна ламп, монтаж люстр і карнизів</li><li>Фарбування, побілка, поклейка шпалер</li><li>Миття вікон і прибирання верхніх полиць</li><li>Роботи в гаражі, коморі, на складі та на дачі</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: драбина-стрем'янка</li><li>Матеріал: метал</li><li>Кількість сходинок: 4 (3+1)</li></ul><p><b>Комплектація</b></p><ul><li>Стрем'янка — 1 шт.</li><li>Рукавички «Хвиля»</li><li>Рулетка магнітна 3 м × 16 мм</li></ul><p><b>Безпека:</b> перед роботою повністю розкладіть стрем'янку і поставте її на рівну тверду поверхню.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10048" name="Висота до платформи"><![CDATA[0.65]]></param>
+<param paramcode="762" name="Вага"><![CDATA[6]]></param>
+<param paramcode="489" name="Максимальне навантаження"><![CDATA[120]]></param>
+<param paramcode="538" name="Кількість щаблів"><![CDATA[4]]></param>
+<param paramcode="11122" name="Матеріал" valuecode="b89ba1de62ab59b8b9b49ea70604acce">метал</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="532e967b85e8abedd34b64a932fd9b9a">немає</param>
+<param paramcode="12317" name="Робоча висота" valuecode="4d3454695a6a26308578f8b8b2f6b281">2,6-3</param>
+<param paramcode="10259" name="Тип" valuecode="31677e61c33a7fd825792c938af3d038">одностороння</param>
+<param paramcode="6973" name="Висота до платформи" valuecode="a42145b9cc14bbe0e929036d733c5f9d">0,5-1</param>
+<param paramcode="11575" name="Ширина"><![CDATA[45]]></param>
+<param paramcode="10051" name="Робоча висота"><![CDATA[2.65]]></param>
+<param paramcode="9993" name="Колір" valuecode="k8o4cmkygbfzn296">синій</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лестница-стремянка; Ступеней: 4 (3+1); Материал: металл; Комплект: перчатки «Хвиля», рулетка 3 м × 16 мм с магнитом]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: драбина-стрем'янка; Сходинок: 4 (3+1); Матеріал: метал; Комплект: рукавички «Хвиля», рулетка 3 м × 16 мм з магнітом]]></param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,47 × 0,15]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[1,31 × 0,47 × 0,15]]></param>
+<param paramcode="7165" name="Популярні запити" valuecode="fb0b7a05678e60bcfa962ee7794c3c6b">металеві</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="96099e99b695523d073b95cf18f69ee9">4</param>
+<param lang="ru" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 47 × 15]]></param>
+<param lang="ua" paramcode="11984" name="Розмір в складеному вигляді"><![CDATA[131 × 47 × 15]]></param>
+<weight>6500</weight>
+<width>470</width>
+<height>150</height>
+<length>1310</length>
+</offer>
+</offers>
+</yml_catalog>
