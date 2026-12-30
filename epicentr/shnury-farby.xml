@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-31 00:26">
+<yml_catalog date="2026-12-31 00:27">
 <offers>
 <offer id="1242" available="false">
 <price>79.76</price>
@@ -56,6 +56,7 @@
 <param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Шнур 30 м; Мел в комплекте; Ровные прямые линии; Для стен, пола, крыши; Быстрая разметка]]></param>
 <param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Шнур 30 м; Крейда в комплекті; Рівні прямі лінії; Для стін, підлоги, даху; Швидка розмітка]]></param>
 <param paramcode="9373" name="Вага фарби"><![CDATA[100]]></param>
+<param paramcode="9377" name="Колір фарби (крейди)" valuecode="roiaf3xb">синій</param>
 <param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
 <param paramcode="8296" name="Матеріал корпусу" valuecode="57e8f4823d4921e6a4830b6e05e367f3">пластик</param>
 <param paramcode="8345" name="Упаковка" valuecode="6f8b0886c513ce9b7d950c0c256bbb4a">блістерна упаковка</param>
@@ -89,6 +90,7 @@
 <param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Масса 90 г; Для стирки белья; Для побелки; Нейтрализует желтизну; Экономна в использовании]]></param>
 <param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Маса 90 г; Для прання білизни; Для побілки; Нейтралізує жовтизну; Економна у використанні]]></param>
 <param paramcode="9373" name="Вага фарби"><![CDATA[90]]></param>
+<param paramcode="9377" name="Колір фарби (крейди)" valuecode="roiaf3xb">синій</param>
 <param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
 <param paramcode="8345" name="Упаковка" valuecode="9b34b2ed8c5fa41b45922593d987d3a9">захисна плівка</param>
 <param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Синька Чинар 90 г — 1 шт.]]></param>
