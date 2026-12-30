@@ -1,0 +1,548 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-30 22:38">
+<offers>
+<offer id="612" available="true">
+<price>2628.56</price>
+<price_old>2789.62</price_old>
+<availability>in_stock</availability>
+<category code="4054">Драбини</category>
+<attribute_set code="4054">Драбини</attribute_set>
+<picture>https://images.prom.ua/7020726505_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6739973353_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470580_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470582_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470583_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470584_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Лестница алюминиевая приставная 10 ступеней SCALA.TOP SOLOSTEP односекционная</name>
+<name lang="ua">Драбина алюмінієва приставна 10 сходинок SCALA.TOP SOLOSTEP односекційна</name>
+<description lang="ru"><![CDATA[<p><b>Лестница алюминиевая приставная SCALA.TOP SOLOSTEP, 10 ступеней</b></p><p>Простая приставная лестница из одной секции: прислонили к стене или дереву и работаете. Нет шарниров и замков, которые могут разболтаться.</p><p>Алюминий лёгкий и не ржавеет, поэтому лестницу легко переносить одному и можно хранить в гараже или сарае. Выдерживает до 150 кг.</p><p><b>Преимущества</b></p><ul><li>Нагрузка до 150 кг</li><li>Лёгкий алюминий</li><li>Не ржавеет</li><li>Простая надёжная конструкция</li></ul><p><b>Где пригодится</b></p><ul><li>Подъём на чердак и крышу</li><li>Сбор урожая и обрезка деревьев</li><li>Ремонт фасада</li><li>Стройка и гараж</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лестница приставная односекционная</li><li>Материал: алюминий</li><li>Количество ступеней: 10</li><li>Максимальная нагрузка: 150 кг</li><li>Серия: SOLOSTEP</li><li>Бренд: SCALA.TOP</li><li>Длину уточните у менеджера</li></ul><p><b>Безопасность:</b> ставьте лестницу на твёрдую ровную опору под углом около 75°, верх закрепите. Не становитесь на верхние ступени и не работайте возле проводов под напряжением.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина алюмінієва приставна SCALA.TOP SOLOSTEP, 10 сходинок</b></p><p>Проста приставна драбина з однієї секції: приставили до стіни чи дерева й працюєте. Немає шарнірів і замків, які можуть розхитатися.</p><p>Алюміній легкий і не іржавіє, тому драбину легко переносити самому й можна зберігати в гаражі чи сараї. Витримує до 150 кг.</p><p><b>Переваги</b></p><ul><li>Навантаження до 150 кг</li><li>Легкий алюміній</li><li>Не іржавіє</li><li>Проста надійна конструкція</li></ul><p><b>Де знадобиться</b></p><ul><li>Підйом на горище й дах</li><li>Збирання врожаю та обрізання дерев</li><li>Ремонт фасаду</li><li>Будівництво та гараж</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: драбина приставна односекційна</li><li>Матеріал: алюміній</li><li>Кількість сходинок: 10</li><li>Максимальне навантаження: 150 кг</li><li>Серія: SOLOSTEP</li><li>Бренд: SCALA.TOP</li><li>Довжину уточніть у менеджера</li></ul><p><b>Безпека:</b> ставте драбину на тверду рівну опору під кутом близько 75°, верх закріпіть. Не ставайте на верхні сходинки й не працюйте біля дротів під напругою.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6113" name="Робоча висота однієї секції" valuecode="41bbbc91983f8638c0561ef0ea4398f9">2-4</param>
+<param paramcode="12318" name="Максимальне навантаження" valuecode="b246b862938892984f635252714c709b">150</param>
+<param paramcode="4168" name="Конструкція" valuecode="f3401b7cdec9fbfe4195359e7c9350ee">приставна</param>
+<param paramcode="12319" name="Кількість секцій" valuecode="c732ec2d657c7731f34f0819fd737f62">1</param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="f645eb399ebe7eb2b60d882d3bf6673f">10</param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="10053" name="Вид" valuecode="7623a0022a5f9ad62aba0ef2edd90dd5">драбина</param>
+<param paramcode="13818" name="Робоча висота загальна"><![CDATA[3.8]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16446" name="Призначення" valuecode="de85e579f93b1989f6f2bb31c31071ff">побутові</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="13730" name="Робоча висота загальна" valuecode="f416e8f6a010b90523b9c054dabe169a">2-4</param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,8 × 0,34 × 0,06]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,8 × 0,34 × 0,06]]></param>
+<param paramcode="762" name="Вага"><![CDATA[3.9]]></param>
+<param paramcode="11464" name="Робоча висота однієї секції"><![CDATA[3.8]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лестница алюминиевая; Количество ступеней: 10; Количество секций: 1; Серия: SOLOSTEP]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: драбина алюмінієва; Кількість сходинок: 10; Кількість секцій: 1; Серія: SOLOSTEP]]></param>
+<param paramcode="9019" name="Довжина однієї секції, м" valuecode="19f3f730f1f8b6f86349fbc9e3181af6">2,8</param>
+<param paramcode="7075" name="Довжина загальна, м" valuecode="858e21a218e9b6020413b5d118fd814e">2,8</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="ed9cb04f6e6291be8217399a3eb7a723">антиковзні опори</param>
+<weight>3900</weight>
+<width>340</width>
+<height>2800</height>
+<length>60</length>
+</offer>
+<offer id="611" available="false">
+<price>3018.62</price>
+<price_old>3209.06</price_old>
+<availability>out_of_stock</availability>
+<category code="4054">Драбини</category>
+<attribute_set code="4054">Драбини</attribute_set>
+<picture>https://images.prom.ua/7020726345_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6885817772_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470580_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470582_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470583_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470584_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Лестница алюминиевая приставная 11 ступеней SCALA.TOP SOLOSTEP односекционная</name>
+<name lang="ua">Драбина алюмінієва приставна 11 сходинок SCALA.TOP SOLOSTEP односекційна</name>
+<description lang="ru"><![CDATA[<p><b>Лестница алюминиевая приставная SCALA.TOP SOLOSTEP, 11 ступеней</b></p><p>Простая приставная лестница из одной секции: прислонили к стене или дереву и работаете. Нет шарниров и замков, которые могут разболтаться.</p><p>Алюминий лёгкий и не ржавеет, поэтому лестницу легко переносить одному и можно хранить в гараже или сарае. Выдерживает до 150 кг.</p><p><b>Преимущества</b></p><ul><li>Нагрузка до 150 кг</li><li>Лёгкий алюминий</li><li>Не ржавеет</li><li>Простая надёжная конструкция</li></ul><p><b>Где пригодится</b></p><ul><li>Подъём на чердак и крышу</li><li>Сбор урожая и обрезка деревьев</li><li>Ремонт фасада</li><li>Стройка и гараж</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лестница приставная односекционная</li><li>Материал: алюминий</li><li>Количество ступеней: 11</li><li>Максимальная нагрузка: 150 кг</li><li>Серия: SOLOSTEP</li><li>Бренд: SCALA.TOP</li><li>Длину уточните у менеджера</li></ul><p><b>Безопасность:</b> ставьте лестницу на твёрдую ровную опору под углом около 75°, верх закрепите. Не становитесь на верхние ступени и не работайте возле проводов под напряжением.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина алюмінієва приставна SCALA.TOP SOLOSTEP, 11 сходинок</b></p><p>Проста приставна драбина з однієї секції: приставили до стіни чи дерева й працюєте. Немає шарнірів і замків, які можуть розхитатися.</p><p>Алюміній легкий і не іржавіє, тому драбину легко переносити самому й можна зберігати в гаражі чи сараї. Витримує до 150 кг.</p><p><b>Переваги</b></p><ul><li>Навантаження до 150 кг</li><li>Легкий алюміній</li><li>Не іржавіє</li><li>Проста надійна конструкція</li></ul><p><b>Де знадобиться</b></p><ul><li>Підйом на горище й дах</li><li>Збирання врожаю та обрізання дерев</li><li>Ремонт фасаду</li><li>Будівництво та гараж</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: драбина приставна односекційна</li><li>Матеріал: алюміній</li><li>Кількість сходинок: 11</li><li>Максимальне навантаження: 150 кг</li><li>Серія: SOLOSTEP</li><li>Бренд: SCALA.TOP</li><li>Довжину уточніть у менеджера</li></ul><p><b>Безпека:</b> ставте драбину на тверду рівну опору під кутом близько 75°, верх закріпіть. Не ставайте на верхні сходинки й не працюйте біля дротів під напругою.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6113" name="Робоча висота однієї секції" valuecode="09d843c666a099183dfd8f8a3945c2c6">4-6</param>
+<param paramcode="12318" name="Максимальне навантаження" valuecode="b246b862938892984f635252714c709b">150</param>
+<param paramcode="4168" name="Конструкція" valuecode="f3401b7cdec9fbfe4195359e7c9350ee">приставна</param>
+<param paramcode="12319" name="Кількість секцій" valuecode="c732ec2d657c7731f34f0819fd737f62">1</param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="47c850059343bb8e81b4525c3ea1baa5">11</param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="10053" name="Вид" valuecode="7623a0022a5f9ad62aba0ef2edd90dd5">драбина</param>
+<param paramcode="13818" name="Робоча висота загальна"><![CDATA[4.1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16446" name="Призначення" valuecode="de85e579f93b1989f6f2bb31c31071ff">побутові</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="13730" name="Робоча висота загальна" valuecode="91644b1208ebbb2e2ec10447bf2387e4">4-6</param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[3,08 × 0,34 × 0,06]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[3,08 × 0,34 × 0,06]]></param>
+<param paramcode="762" name="Вага"><![CDATA[3.9]]></param>
+<param paramcode="11464" name="Робоча висота однієї секції"><![CDATA[4.1]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лестница алюминиевая; Количество ступеней: 11; Количество секций: 1; Серия: SOLOSTEP]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: драбина алюмінієва; Кількість сходинок: 11; Кількість секцій: 1; Серія: SOLOSTEP]]></param>
+<param paramcode="9019" name="Довжина однієї секції, м" valuecode="706e260e9531b74befdc57b7007f5a99">3,1</param>
+<param paramcode="7075" name="Довжина загальна, м" valuecode="b55b66093616f4a81b647326d56a9607">3,08</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="ed9cb04f6e6291be8217399a3eb7a723">антиковзні опори</param>
+<weight>3900</weight>
+<width>340</width>
+<height>2800</height>
+<length>60</length>
+</offer>
+<offer id="613" available="true">
+<price>2192.37</price>
+<price_old>2385.84</price_old>
+<availability>in_stock</availability>
+<category code="4054">Драбини</category>
+<attribute_set code="4054">Драбини</attribute_set>
+<picture>https://images.prom.ua/7020726865_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470585_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470580_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470582_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470583_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470584_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Лестница алюминиевая приставная 8 ступеней SCALA.TOP SOLOSTEP односекционная</name>
+<name lang="ua">Драбина алюмінієва приставна 8 сходинок SCALA.TOP SOLOSTEP односекційна</name>
+<description lang="ru"><![CDATA[<p><b>Лестница алюминиевая приставная SCALA.TOP SOLOSTEP, 8 ступеней</b></p><p>Простая приставная лестница из одной секции: прислонили к стене или дереву и работаете. Нет шарниров и замков, которые могут разболтаться.</p><p>Алюминий лёгкий и не ржавеет, поэтому лестницу легко переносить одному и можно хранить в гараже или сарае. Выдерживает до 150 кг.</p><p><b>Преимущества</b></p><ul><li>Нагрузка до 150 кг</li><li>Лёгкий алюминий</li><li>Не ржавеет</li><li>Простая надёжная конструкция</li></ul><p><b>Где пригодится</b></p><ul><li>Подъём на чердак и крышу</li><li>Сбор урожая и обрезка деревьев</li><li>Ремонт фасада</li><li>Стройка и гараж</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лестница приставная односекционная</li><li>Материал: алюминий</li><li>Количество ступеней: 8</li><li>Максимальная нагрузка: 150 кг</li><li>Серия: SOLOSTEP</li><li>Бренд: SCALA.TOP</li><li>Длину уточните у менеджера</li></ul><p><b>Безопасность:</b> ставьте лестницу на твёрдую ровную опору под углом около 75°, верх закрепите. Не становитесь на верхние ступени и не работайте возле проводов под напряжением.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина алюмінієва приставна SCALA.TOP SOLOSTEP, 8 сходинок</b></p><p>Проста приставна драбина з однієї секції: приставили до стіни чи дерева й працюєте. Немає шарнірів і замків, які можуть розхитатися.</p><p>Алюміній легкий і не іржавіє, тому драбину легко переносити самому й можна зберігати в гаражі чи сараї. Витримує до 150 кг.</p><p><b>Переваги</b></p><ul><li>Навантаження до 150 кг</li><li>Легкий алюміній</li><li>Не іржавіє</li><li>Проста надійна конструкція</li></ul><p><b>Де знадобиться</b></p><ul><li>Підйом на горище й дах</li><li>Збирання врожаю та обрізання дерев</li><li>Ремонт фасаду</li><li>Будівництво та гараж</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: драбина приставна односекційна</li><li>Матеріал: алюміній</li><li>Кількість сходинок: 8</li><li>Максимальне навантаження: 150 кг</li><li>Серія: SOLOSTEP</li><li>Бренд: SCALA.TOP</li><li>Довжину уточніть у менеджера</li></ul><p><b>Безпека:</b> ставте драбину на тверду рівну опору під кутом близько 75°, верх закріпіть. Не ставайте на верхні сходинки й не працюйте біля дротів під напругою.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6113" name="Робоча висота однієї секції" valuecode="41bbbc91983f8638c0561ef0ea4398f9">2-4</param>
+<param paramcode="12318" name="Максимальне навантаження" valuecode="b246b862938892984f635252714c709b">150</param>
+<param paramcode="4168" name="Конструкція" valuecode="f3401b7cdec9fbfe4195359e7c9350ee">приставна</param>
+<param paramcode="12319" name="Кількість секцій" valuecode="c732ec2d657c7731f34f0819fd737f62">1</param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="79b655e78208a0773ae7d147ca27bb8a">8</param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="10053" name="Вид" valuecode="7623a0022a5f9ad62aba0ef2edd90dd5">драбина</param>
+<param paramcode="13818" name="Робоча висота загальна"><![CDATA[3.2]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16446" name="Призначення" valuecode="de85e579f93b1989f6f2bb31c31071ff">побутові</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="13730" name="Робоча висота загальна" valuecode="f416e8f6a010b90523b9c054dabe169a">2-4</param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,24 × 0,34 × 0,06]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,24 × 0,34 × 0,06]]></param>
+<param paramcode="762" name="Вага"><![CDATA[3.3]]></param>
+<param paramcode="11464" name="Робоча висота однієї секції"><![CDATA[3.2]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лестница алюминиевая; Количество ступеней: 8; Количество секций: 1; Серия: SOLOSTEP]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: драбина алюмінієва; Кількість сходинок: 8; Кількість секцій: 1; Серія: SOLOSTEP]]></param>
+<param paramcode="9019" name="Довжина однієї секції, м" valuecode="a4c6f3c14ce2dcf25be1a4a6ed1f0236">2,25</param>
+<param paramcode="7075" name="Довжина загальна, м" valuecode="c3efb93045bca445dfc1525d9534c85c">2,25</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="ed9cb04f6e6291be8217399a3eb7a723">антиковзні опори</param>
+<weight>3300</weight>
+<width>340</width>
+<height>2240</height>
+<length>60</length>
+</offer>
+<offer id="614" available="false">
+<price>2525.26</price>
+<price_old>2664.84</price_old>
+<availability>out_of_stock</availability>
+<category code="4054">Драбини</category>
+<attribute_set code="4054">Драбини</attribute_set>
+<picture>https://images.prom.ua/7020726669_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470591_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470580_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470582_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470583_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470584_alyuminievaya-odnosektsionnaya-lestnitsa.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Лестница алюминиевая приставная 9 ступеней SCALA.TOP SOLOSTEP односекционная</name>
+<name lang="ua">Драбина алюмінієва приставна 9 сходинок SCALA.TOP SOLOSTEP односекційна</name>
+<description lang="ru"><![CDATA[<p><b>Лестница алюминиевая приставная SCALA.TOP SOLOSTEP, 9 ступеней</b></p><p>Простая приставная лестница из одной секции: прислонили к стене или дереву и работаете. Нет шарниров и замков, которые могут разболтаться.</p><p>Алюминий лёгкий и не ржавеет, поэтому лестницу легко переносить одному и можно хранить в гараже или сарае. Выдерживает до 150 кг.</p><p><b>Преимущества</b></p><ul><li>Нагрузка до 150 кг</li><li>Лёгкий алюминий</li><li>Не ржавеет</li><li>Простая надёжная конструкция</li></ul><p><b>Где пригодится</b></p><ul><li>Подъём на чердак и крышу</li><li>Сбор урожая и обрезка деревьев</li><li>Ремонт фасада</li><li>Стройка и гараж</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лестница приставная односекционная</li><li>Материал: алюминий</li><li>Количество ступеней: 9</li><li>Максимальная нагрузка: 150 кг</li><li>Серия: SOLOSTEP</li><li>Бренд: SCALA.TOP</li><li>Длину уточните у менеджера</li></ul><p><b>Безопасность:</b> ставьте лестницу на твёрдую ровную опору под углом около 75°, верх закрепите. Не становитесь на верхние ступени и не работайте возле проводов под напряжением.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина алюмінієва приставна SCALA.TOP SOLOSTEP, 9 сходинок</b></p><p>Проста приставна драбина з однієї секції: приставили до стіни чи дерева й працюєте. Немає шарнірів і замків, які можуть розхитатися.</p><p>Алюміній легкий і не іржавіє, тому драбину легко переносити самому й можна зберігати в гаражі чи сараї. Витримує до 150 кг.</p><p><b>Переваги</b></p><ul><li>Навантаження до 150 кг</li><li>Легкий алюміній</li><li>Не іржавіє</li><li>Проста надійна конструкція</li></ul><p><b>Де знадобиться</b></p><ul><li>Підйом на горище й дах</li><li>Збирання врожаю та обрізання дерев</li><li>Ремонт фасаду</li><li>Будівництво та гараж</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: драбина приставна односекційна</li><li>Матеріал: алюміній</li><li>Кількість сходинок: 9</li><li>Максимальне навантаження: 150 кг</li><li>Серія: SOLOSTEP</li><li>Бренд: SCALA.TOP</li><li>Довжину уточніть у менеджера</li></ul><p><b>Безпека:</b> ставте драбину на тверду рівну опору під кутом близько 75°, верх закріпіть. Не ставайте на верхні сходинки й не працюйте біля дротів під напругою.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6113" name="Робоча висота однієї секції" valuecode="41bbbc91983f8638c0561ef0ea4398f9">2-4</param>
+<param paramcode="12318" name="Максимальне навантаження" valuecode="b246b862938892984f635252714c709b">150</param>
+<param paramcode="4168" name="Конструкція" valuecode="f3401b7cdec9fbfe4195359e7c9350ee">приставна</param>
+<param paramcode="12319" name="Кількість секцій" valuecode="c732ec2d657c7731f34f0819fd737f62">1</param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="c93db7d101ebcf4a81c7d97af260321b">9</param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="10053" name="Вид" valuecode="7623a0022a5f9ad62aba0ef2edd90dd5">драбина</param>
+<param paramcode="13818" name="Робоча висота загальна"><![CDATA[3.5]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16446" name="Призначення" valuecode="de85e579f93b1989f6f2bb31c31071ff">побутові</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="13730" name="Робоча висота загальна" valuecode="f416e8f6a010b90523b9c054dabe169a">2-4</param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,5 × 0,34 × 0,06]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,5 × 0,34 × 0,06]]></param>
+<param paramcode="762" name="Вага"><![CDATA[3.7]]></param>
+<param paramcode="11464" name="Робоча висота однієї секції"><![CDATA[3.5]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лестница алюминиевая; Количество ступеней: 9; Количество секций: 1; Серия: SOLOSTEP]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: драбина алюмінієва; Кількість сходинок: 9; Кількість секцій: 1; Серія: SOLOSTEP]]></param>
+<param paramcode="9019" name="Довжина однієї секції, м" valuecode="94389510655dc33f701d00848e6c0903">2,5</param>
+<param paramcode="7075" name="Довжина загальна, м" valuecode="0cfb72eca4da4bfc48750b68297ff531">2,52</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="ed9cb04f6e6291be8217399a3eb7a723">антиковзні опори</param>
+<weight>3700</weight>
+<width>340</width>
+<height>2500</height>
+<length>60</length>
+</offer>
+<offer id="615" available="false">
+<price>10284.28</price>
+<price_old>10968.22</price_old>
+<availability>out_of_stock</availability>
+<category code="4054">Драбини</category>
+<attribute_set code="4054">Драбини</attribute_set>
+<picture>https://images.prom.ua/7020723477_alyuminievaya-tryohsektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6734979388_alyuminievaya-tryohsektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470599_alyuminievaya-tryohsektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470601_alyuminievaya-tryohsektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470584_alyuminievaya-tryohsektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470607_alyuminievaya-tryohsektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470609_alyuminievaya-tryohsektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470583_alyuminievaya-tryohsektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470582_alyuminievaya-tryohsektsionnaya-lestnitsa.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Лестница алюминиевая трёхсекционная SCALA.TOP FLEXIREACH 3х10 ступеней универсальная раздвижная</name>
+<name lang="ua">Драбина алюмінієва трисекційна SCALA.TOP FLEXIREACH 3х10 сходинок універсальна розсувна</name>
+<description lang="ru"><![CDATA[<p><b>Лестница алюминиевая трёхсекционная SCALA.TOP FLEXIREACH, 3×10 ступеней</b></p><p>Универсальная лестница из трёх секций по 10 ступеней. Её можно раскладывать под разную высоту, поэтому одна лестница заменяет несколько: и для дома, и для фасада, и для крыши.</p><p>Алюминий легче стали и не ржавеет, лестницу проще переносить и ставить. В сложенном виде она занимает намного меньше места.</p><p><b>Преимущества</b></p><ul><li>Три секции по 10 ступеней</li><li>Регулируется под высоту работы</li><li>Алюминий не ржавеет</li><li>Легче стальной лестницы</li></ul><p><b>Где пригодится</b></p><ul><li>Фасадные и кровельные работы</li><li>Монтаж водостока, антенн, освещения</li><li>Стройка и ремонт</li><li>Обрезка деревьев в саду</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лестница универсальная трёхсекционная</li><li>Материал: алюминий</li><li>Количество ступеней: 3×10</li><li>Серия: FLEXIREACH</li><li>Бренд: SCALA.TOP</li><li>Максимальная нагрузка: 150 кг</li><li>Рабочую высоту уточните у менеджера</li></ul><p><b>Безопасность:</b> ставьте лестницу на ровную твёрдую опору, проверьте фиксацию секций и не работайте возле проводов под напряжением.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина алюмінієва трисекційна SCALA.TOP FLEXIREACH, 3×10 сходинок</b></p><p>Універсальна драбина з трьох секцій по 10 сходинок. Її можна розкладати під різну висоту, тому одна драбина замінює кілька: і для дому, і для фасаду, і для даху.</p><p>Алюміній легший за сталь і не іржавіє, драбину простіше переносити й ставити. У складеному вигляді вона займає набагато менше місця.</p><p><b>Переваги</b></p><ul><li>Три секції по 10 сходинок</li><li>Регулюється під висоту роботи</li><li>Алюміній не іржавіє</li><li>Легша за сталеву драбину</li></ul><p><b>Де знадобиться</b></p><ul><li>Фасадні та покрівельні роботи</li><li>Монтаж водостоку, антен, освітлення</li><li>Будівництво та ремонт</li><li>Обрізання дерев у саду</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: драбина універсальна трисекційна</li><li>Матеріал: алюміній</li><li>Кількість сходинок: 3×10</li><li>Серія: FLEXIREACH</li><li>Бренд: SCALA.TOP</li><li>Максимальне навантаження: 150 кг</li><li>Робочу висоту уточніть у менеджера</li></ul><p><b>Безпека:</b> ставте драбину на рівну тверду опору, перевірте фіксацію секцій і не працюйте біля дротів під напругою.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6113" name="Робоча висота однієї секції" valuecode="41bbbc91983f8638c0561ef0ea4398f9">2-4</param>
+<param paramcode="12318" name="Максимальне навантаження" valuecode="b246b862938892984f635252714c709b">150</param>
+<param paramcode="4168" name="Конструкція" valuecode="be3382cfb589061d3b9e92d0cf805613,1b568ef08a1872686d720539797e38bc">універсальна, розставна</param>
+<param paramcode="12319" name="Кількість секцій" valuecode="01c2105e9dbff49937a846ecd019929f">3</param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="f645eb399ebe7eb2b60d882d3bf6673f">10</param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="10053" name="Вид" valuecode="7623a0022a5f9ad62aba0ef2edd90dd5">драбина</param>
+<param paramcode="13818" name="Робоча висота загальна"><![CDATA[6.88]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16446" name="Призначення" valuecode="de85e579f93b1989f6f2bb31c31071ff">побутові</param>
+<param paramcode="11463" name="Робоча висота в положенні стрем'янки"><![CDATA[3.9]]></param>
+<param paramcode="13822" name="Робоча висота в положенні λ-стрем'янки"><![CDATA[6]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="13730" name="Робоча висота загальна" valuecode="126353d59aabc4a5afb4ab97fce2a0ad">6-8</param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,8 × 0,34 × 0,18]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,8 × 0,34 × 0,18]]></param>
+<param paramcode="762" name="Вага"><![CDATA[14.1]]></param>
+<param paramcode="11464" name="Робоча висота однієї секції"><![CDATA[3.8]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лестница алюминиевая; Количество ступеней: 3×10; Количество секций: 3; Серия: FLEXIREACH]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: драбина алюмінієва; Кількість сходинок: 3×10; Кількість секцій: 3; Серія: FLEXIREACH]]></param>
+<param paramcode="13820" name="Робоча висота в положенні λ-стрем'янки" valuecode="e37e92102796af654675eebbad0eebd7">4-6</param>
+<param paramcode="9019" name="Довжина однієї секції, м" valuecode="19f3f730f1f8b6f86349fbc9e3181af6">2,8</param>
+<param paramcode="4623" name="Висота стрем'янки, м" valuecode="a78f41b1041df87212fe6ed2bb52d481">2,6</param>
+<param paramcode="7075" name="Довжина загальна, м" valuecode="bab84b0b60c4e9969729fe96d6b5311c">5,93</param>
+<param paramcode="9731" name="Робоча висота в положенні стрем'янки" valuecode="ad7edb37d0b6263be9e94fe8a6ab129a">2-4</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="ed9cb04f6e6291be8217399a3eb7a723">антиковзні опори</param>
+<weight>14100</weight>
+<width>340</width>
+<height>2800</height>
+<length>180</length>
+</offer>
+<offer id="618" available="false">
+<price>7243.49</price>
+<price_old>7833.36</price_old>
+<availability>out_of_stock</availability>
+<category code="4054">Драбини</category>
+<attribute_set code="4054">Драбини</attribute_set>
+<picture>https://images.prom.ua/7020723585_alyuminievaya-tryohsektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6885810991_alyuminievaya-tryohsektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470599_alyuminievaya-tryohsektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470601_alyuminievaya-tryohsektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6893449551_alyuminievaya-tryohsektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470607_alyuminievaya-tryohsektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6750470609_alyuminievaya-tryohsektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6893449552_alyuminievaya-tryohsektsionnaya-lestnitsa.jpg</picture>
+<picture>https://images.prom.ua/6893449553_alyuminievaya-tryohsektsionnaya-lestnitsa.jpg</picture>
+<vendor code="80aa2d44ae5e4fa0bbbaae681737412c">Scala</vendor>
+<name lang="ru">Лестница алюминиевая трёхсекционная SCALA.TOP FLEXIREACH 3х7 ступеней универсальная раздвижная</name>
+<name lang="ua">Драбина алюмінієва трисекційна SCALA.TOP FLEXIREACH 3х7 сходинок універсальна розсувна</name>
+<description lang="ru"><![CDATA[<p><b>Лестница алюминиевая трёхсекционная SCALA.TOP FLEXIREACH, 3×7 ступеней</b></p><p>Универсальная лестница из трёх секций по 7 ступеней. Её можно раскладывать под разную высоту, поэтому одна лестница заменяет несколько: и для дома, и для фасада, и для крыши.</p><p>Алюминий легче стали и не ржавеет, лестницу проще переносить и ставить. В сложенном виде она занимает намного меньше места.</p><p><b>Преимущества</b></p><ul><li>Три секции по 7 ступеней</li><li>Регулируется под высоту работы</li><li>Алюминий не ржавеет</li><li>Легче стальной лестницы</li></ul><p><b>Где пригодится</b></p><ul><li>Фасадные и кровельные работы</li><li>Монтаж водостока, антенн, освещения</li><li>Стройка и ремонт</li><li>Обрезка деревьев в саду</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лестница универсальная трёхсекционная</li><li>Материал: алюминий</li><li>Количество ступеней: 3×7</li><li>Серия: FLEXIREACH</li><li>Бренд: SCALA.TOP</li><li>Максимальная нагрузка: 150 кг</li><li>Рабочую высоту уточните у менеджера</li></ul><p><b>Безопасность:</b> ставьте лестницу на ровную твёрдую опору, проверьте фиксацию секций и не работайте возле проводов под напряжением.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина алюмінієва трисекційна SCALA.TOP FLEXIREACH, 3×7 сходинок</b></p><p>Універсальна драбина з трьох секцій по 7 сходинок. Її можна розкладати під різну висоту, тому одна драбина замінює кілька: і для дому, і для фасаду, і для даху.</p><p>Алюміній легший за сталь і не іржавіє, драбину простіше переносити й ставити. У складеному вигляді вона займає набагато менше місця.</p><p><b>Переваги</b></p><ul><li>Три секції по 7 сходинок</li><li>Регулюється під висоту роботи</li><li>Алюміній не іржавіє</li><li>Легша за сталеву драбину</li></ul><p><b>Де знадобиться</b></p><ul><li>Фасадні та покрівельні роботи</li><li>Монтаж водостоку, антен, освітлення</li><li>Будівництво та ремонт</li><li>Обрізання дерев у саду</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: драбина універсальна трисекційна</li><li>Матеріал: алюміній</li><li>Кількість сходинок: 3×7</li><li>Серія: FLEXIREACH</li><li>Бренд: SCALA.TOP</li><li>Максимальне навантаження: 150 кг</li><li>Робочу висоту уточніть у менеджера</li></ul><p><b>Безпека:</b> ставте драбину на рівну тверду опору, перевірте фіксацію секцій і не працюйте біля дротів під напругою.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6113" name="Робоча висота однієї секції" valuecode="41bbbc91983f8638c0561ef0ea4398f9">2-4</param>
+<param paramcode="12318" name="Максимальне навантаження" valuecode="b246b862938892984f635252714c709b">150</param>
+<param paramcode="4168" name="Конструкція" valuecode="be3382cfb589061d3b9e92d0cf805613,1b568ef08a1872686d720539797e38bc">універсальна, розставна</param>
+<param paramcode="12319" name="Кількість секцій" valuecode="01c2105e9dbff49937a846ecd019929f">3</param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="e73f41e7f3f5cf8618d0de718379d732">7</param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="10053" name="Вид" valuecode="7623a0022a5f9ad62aba0ef2edd90dd5">драбина</param>
+<param paramcode="13818" name="Робоча висота загальна"><![CDATA[5.2]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16446" name="Призначення" valuecode="de85e579f93b1989f6f2bb31c31071ff">побутові</param>
+<param paramcode="11463" name="Робоча висота в положенні стрем'янки"><![CDATA[3]]></param>
+<param paramcode="13822" name="Робоча висота в положенні λ-стрем'янки"><![CDATA[4.5]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="13730" name="Робоча висота загальна" valuecode="91644b1208ebbb2e2ec10447bf2387e4">4-6</param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,24 × 0,34 × 0,17]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,24 × 0,34 × 0,17]]></param>
+<param paramcode="762" name="Вага"><![CDATA[11.2]]></param>
+<param paramcode="11464" name="Робоча висота однієї секції"><![CDATA[3]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лестница алюминиевая; Количество ступеней: 3×7; Количество секций: 3; Серия: FLEXIREACH]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: драбина алюмінієва; Кількість сходинок: 3×7; Кількість секцій: 3; Серія: FLEXIREACH]]></param>
+<param paramcode="13820" name="Робоча висота в положенні λ-стрем'янки" valuecode="e37e92102796af654675eebbad0eebd7">4-6</param>
+<param paramcode="9019" name="Довжина однієї секції, м" valuecode="9973965513f108192649dd6272d14727">1,95</param>
+<param paramcode="4623" name="Висота стрем'янки, м" valuecode="a44b41184b0e7308d63ea6fd1c2917de">1,85</param>
+<param paramcode="7075" name="Довжина загальна, м" valuecode="ba435b8ef95cb8d94284b918af08e32c">4,2</param>
+<param paramcode="9731" name="Робоча висота в положенні стрем'янки" valuecode="ad7edb37d0b6263be9e94fe8a6ab129a">2-4</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="ed9cb04f6e6291be8217399a3eb7a723">антиковзні опори</param>
+<weight>11200</weight>
+<width>340</width>
+<height>2240</height>
+<length>170</length>
+</offer>
+<offer id="6964" available="true">
+<price>12330.6</price>
+<price_old>13362.43</price_old>
+<availability>in_stock</availability>
+<category code="4054">Драбини</category>
+<attribute_set code="4054">Драбини</attribute_set>
+<picture>https://images.prom.ua/7979765754_lestnitsa-alyuminievaya-tryohsektsionnaya.jpg</picture>
+<picture>https://images.prom.ua/7926476144_lestnitsa-alyuminievaya-tryohsektsionnaya.jpg</picture>
+<vendor code="6aec39d9bce647cdb1ae99a5b6950602">DETEX</vendor>
+<name lang="ru">Лестница алюминиевая трёхсекционная DETEX 3х10 ступеней DLUpro-3s10 универсальная раздвижная</name>
+<name lang="ua">Драбина алюмінієва трисекційна DETEX 3х10 сходинок DLUpro-3s10 універсальна розсувна</name>
+<description lang="ru"><![CDATA[<p><b>Лестница алюминиевая трёхсекционная DETEX 3×10, DLUpro-3s10</b></p><p>Универсальная лестница из трёх секций по 10 ступеней. Её можно раскладывать под разную высоту, поэтому одна лестница заменяет несколько: и для дома, и для фасада, и для крыши.</p><p>Алюминий легче стали и не ржавеет, лестницу проще переносить и ставить. В сложенном виде она занимает намного меньше места.</p><p><b>Преимущества</b></p><ul><li>Три секции по 10 ступеней</li><li>Регулируется под высоту работы</li><li>Алюминий не ржавеет</li><li>Легче стальной лестницы</li></ul><p><b>Где пригодится</b></p><ul><li>Фасадные и кровельные работы</li><li>Монтаж водостока, антенн, освещения</li><li>Стройка и ремонт</li><li>Обрезка деревьев в саду</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лестница универсальная трёхсекционная</li><li>Материал: алюминий</li><li>Количество ступеней: 3×10</li><li>Модель: DLUpro-3s10</li><li>Бренд: DETEX</li><li>Рабочую высоту и нагрузку уточните у менеджера</li></ul><p><b>Безопасность:</b> ставьте лестницу на ровную твёрдую опору, проверьте фиксацию секций и не работайте возле проводов под напряжением.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина алюмінієва трисекційна DETEX 3×10, DLUpro-3s10</b></p><p>Універсальна драбина з трьох секцій по 10 сходинок. Її можна розкладати під різну висоту, тому одна драбина замінює кілька: і для дому, і для фасаду, і для даху.</p><p>Алюміній легший за сталь і не іржавіє, драбину простіше переносити й ставити. У складеному вигляді вона займає набагато менше місця.</p><p><b>Переваги</b></p><ul><li>Три секції по 10 сходинок</li><li>Регулюється під висоту роботи</li><li>Алюміній не іржавіє</li><li>Легша за сталеву драбину</li></ul><p><b>Де знадобиться</b></p><ul><li>Фасадні та покрівельні роботи</li><li>Монтаж водостоку, антен, освітлення</li><li>Будівництво та ремонт</li><li>Обрізання дерев у саду</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: драбина універсальна трисекційна</li><li>Матеріал: алюміній</li><li>Кількість сходинок: 3×10</li><li>Модель: DLUpro-3s10</li><li>Бренд: DETEX</li><li>Робочу висоту та навантаження уточніть у менеджера</li></ul><p><b>Безпека:</b> ставте драбину на рівну тверду опору, перевірте фіксацію секцій і не працюйте біля дротів під напругою.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[DLUpro-3s10]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6113" name="Робоча висота однієї секції" valuecode="41bbbc91983f8638c0561ef0ea4398f9">2-4</param>
+<param paramcode="12318" name="Максимальне навантаження" valuecode="b246b862938892984f635252714c709b">150</param>
+<param paramcode="4168" name="Конструкція" valuecode="be3382cfb589061d3b9e92d0cf805613,1b568ef08a1872686d720539797e38bc">універсальна, розставна</param>
+<param paramcode="12319" name="Кількість секцій" valuecode="01c2105e9dbff49937a846ecd019929f">3</param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="f645eb399ebe7eb2b60d882d3bf6673f">10</param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="10053" name="Вид" valuecode="7623a0022a5f9ad62aba0ef2edd90dd5">драбина</param>
+<param paramcode="13818" name="Робоча висота загальна"><![CDATA[6.88]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16446" name="Призначення" valuecode="de85e579f93b1989f6f2bb31c31071ff">побутові</param>
+<param paramcode="11463" name="Робоча висота в положенні стрем'янки"><![CDATA[3.9]]></param>
+<param paramcode="13822" name="Робоча висота в положенні λ-стрем'янки"><![CDATA[6]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="13730" name="Робоча висота загальна" valuecode="126353d59aabc4a5afb4ab97fce2a0ad">6-8</param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,8 × 0,48 × 0,18]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,8 × 0,48 × 0,18]]></param>
+<param paramcode="762" name="Вага"><![CDATA[14]]></param>
+<param paramcode="11464" name="Робоча висота однієї секції"><![CDATA[3.8]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лестница трёхсекционная; Материал: алюминий; Количество ступеней: 3×10; Модель: DLUpro-3s10]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: драбина трисекційна; Матеріал: алюміній; Кількість сходинок: 3×10; Модель: DLUpro-3s10]]></param>
+<param paramcode="13820" name="Робоча висота в положенні λ-стрем'янки" valuecode="e37e92102796af654675eebbad0eebd7">4-6</param>
+<param paramcode="9019" name="Довжина однієї секції, м" valuecode="19f3f730f1f8b6f86349fbc9e3181af6">2,8</param>
+<param paramcode="4623" name="Висота стрем'янки, м" valuecode="a78f41b1041df87212fe6ed2bb52d481">2,6</param>
+<param paramcode="7075" name="Довжина загальна, м" valuecode="bab84b0b60c4e9969729fe96d6b5311c">5,93</param>
+<param paramcode="9731" name="Робоча висота в положенні стрем'янки" valuecode="ad7edb37d0b6263be9e94fe8a6ab129a">2-4</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="ed9cb04f6e6291be8217399a3eb7a723">антиковзні опори</param>
+<weight>14500</weight>
+<width>480</width>
+<height>180</height>
+<length>2800</length>
+</offer>
+<offer id="6961" available="false">
+<price>13279.39</price>
+<price_old>14282.99</price_old>
+<availability>out_of_stock</availability>
+<category code="4054">Драбини</category>
+<attribute_set code="4054">Драбини</attribute_set>
+<picture>https://images.prom.ua/7979771548_lestnitsa-alyuminievaya-tryohsektsionnaya.jpg</picture>
+<picture>https://images.prom.ua/7926476129_lestnitsa-alyuminievaya-tryohsektsionnaya.jpg</picture>
+<vendor code="6aec39d9bce647cdb1ae99a5b6950602">DETEX</vendor>
+<name lang="ru">Лестница алюминиевая трёхсекционная DETEX 3х11 ступеней DLUpro-3s11 универсальная раздвижная</name>
+<name lang="ua">Драбина алюмінієва трисекційна DETEX 3х11 сходинок DLUpro-3s11 універсальна розсувна</name>
+<description lang="ru"><![CDATA[<p><b>Лестница алюминиевая трёхсекционная DETEX 3×11, DLUpro-3s11</b></p><p>Универсальная лестница из трёх секций по 11 ступеней. Её можно раскладывать под разную высоту, поэтому одна лестница заменяет несколько: и для дома, и для фасада, и для крыши.</p><p>Алюминий легче стали и не ржавеет, лестницу проще переносить и ставить. В сложенном виде она занимает намного меньше места.</p><p><b>Преимущества</b></p><ul><li>Три секции по 11 ступеней</li><li>Регулируется под высоту работы</li><li>Алюминий не ржавеет</li><li>Легче стальной лестницы</li></ul><p><b>Где пригодится</b></p><ul><li>Фасадные и кровельные работы</li><li>Монтаж водостока, антенн, освещения</li><li>Стройка и ремонт</li><li>Обрезка деревьев в саду</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лестница универсальная трёхсекционная</li><li>Материал: алюминий</li><li>Количество ступеней: 3×11</li><li>Модель: DLUpro-3s11</li><li>Бренд: DETEX</li><li>Рабочую высоту и нагрузку уточните у менеджера</li></ul><p><b>Безопасность:</b> ставьте лестницу на ровную твёрдую опору, проверьте фиксацию секций и не работайте возле проводов под напряжением.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина алюмінієва трисекційна DETEX 3×11, DLUpro-3s11</b></p><p>Універсальна драбина з трьох секцій по 11 сходинок. Її можна розкладати під різну висоту, тому одна драбина замінює кілька: і для дому, і для фасаду, і для даху.</p><p>Алюміній легший за сталь і не іржавіє, драбину простіше переносити й ставити. У складеному вигляді вона займає набагато менше місця.</p><p><b>Переваги</b></p><ul><li>Три секції по 11 сходинок</li><li>Регулюється під висоту роботи</li><li>Алюміній не іржавіє</li><li>Легша за сталеву драбину</li></ul><p><b>Де знадобиться</b></p><ul><li>Фасадні та покрівельні роботи</li><li>Монтаж водостоку, антен, освітлення</li><li>Будівництво та ремонт</li><li>Обрізання дерев у саду</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: драбина універсальна трисекційна</li><li>Матеріал: алюміній</li><li>Кількість сходинок: 3×11</li><li>Модель: DLUpro-3s11</li><li>Бренд: DETEX</li><li>Робочу висоту та навантаження уточніть у менеджера</li></ul><p><b>Безпека:</b> ставте драбину на рівну тверду опору, перевірте фіксацію секцій і не працюйте біля дротів під напругою.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[DLUpro-3s11]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6113" name="Робоча висота однієї секції" valuecode="09d843c666a099183dfd8f8a3945c2c6">4-6</param>
+<param paramcode="12318" name="Максимальне навантаження" valuecode="b246b862938892984f635252714c709b">150</param>
+<param paramcode="4168" name="Конструкція" valuecode="be3382cfb589061d3b9e92d0cf805613,1b568ef08a1872686d720539797e38bc">універсальна, розставна</param>
+<param paramcode="12319" name="Кількість секцій" valuecode="01c2105e9dbff49937a846ecd019929f">3</param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="47c850059343bb8e81b4525c3ea1baa5">11</param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="10053" name="Вид" valuecode="7623a0022a5f9ad62aba0ef2edd90dd5">драбина</param>
+<param paramcode="13818" name="Робоча висота загальна"><![CDATA[7.44]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16446" name="Призначення" valuecode="de85e579f93b1989f6f2bb31c31071ff">побутові</param>
+<param paramcode="11463" name="Робоча висота в положенні стрем'янки"><![CDATA[4.2]]></param>
+<param paramcode="13822" name="Робоча висота в положенні λ-стрем'янки"><![CDATA[6.5]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="13730" name="Робоча висота загальна" valuecode="126353d59aabc4a5afb4ab97fce2a0ad">6-8</param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[3,09 × 0,48 × 0,18]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[3,09 × 0,48 × 0,18]]></param>
+<param paramcode="762" name="Вага"><![CDATA[16]]></param>
+<param paramcode="11464" name="Робоча висота однієї секції"><![CDATA[4.1]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лестница трёхсекционная; Материал: алюминий; Количество ступеней: 3×11; Модель: DLUpro-3s11]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: драбина трисекційна; Матеріал: алюміній; Кількість сходинок: 3×11; Модель: DLUpro-3s11]]></param>
+<param paramcode="13820" name="Робоча висота в положенні λ-стрем'янки" valuecode="ff0cc4b24d945efd5cd166da5275800f">6-8</param>
+<param paramcode="9019" name="Довжина однієї секції, м" valuecode="706e260e9531b74befdc57b7007f5a99">3,1</param>
+<param paramcode="4623" name="Висота стрем'янки, м" valuecode="fefb76d3fc40a0d925a3e6075ddf6a18">2,85</param>
+<param paramcode="7075" name="Довжина загальна, м" valuecode="a7529049a0b87a50b52a7f7c606638f6">6,45</param>
+<param paramcode="9731" name="Робоча висота в положенні стрем'янки" valuecode="57caf8926297ddcef52fdb31eb1a1a3f">4-6</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="ed9cb04f6e6291be8217399a3eb7a723">антиковзні опори</param>
+<weight>16500</weight>
+<width>480</width>
+<height>180</height>
+<length>3090</length>
+</offer>
+<offer id="6959" available="false">
+<price>15300.56</price>
+<price_old>16624.61</price_old>
+<availability>out_of_stock</availability>
+<category code="4054">Драбини</category>
+<attribute_set code="4054">Драбини</attribute_set>
+<picture>https://images.prom.ua/7979773622_lestnitsa-alyuminievaya-tryohsektsionnaya.jpg</picture>
+<picture>https://images.prom.ua/7926476036_lestnitsa-alyuminievaya-tryohsektsionnaya.jpg</picture>
+<vendor code="6aec39d9bce647cdb1ae99a5b6950602">DETEX</vendor>
+<name lang="ru">Лестница алюминиевая трёхсекционная DETEX 3х12 ступеней DLUpro-3s12 универсальная раздвижная</name>
+<name lang="ua">Драбина алюмінієва трисекційна DETEX 3х12 сходинок DLUpro-3s12 універсальна розсувна</name>
+<description lang="ru"><![CDATA[<p><b>Лестница алюминиевая трёхсекционная DETEX 3×12, DLUpro-3s12</b></p><p>Универсальная лестница из трёх секций по 12 ступеней. Её можно раскладывать под разную высоту, поэтому одна лестница заменяет несколько: и для дома, и для фасада, и для крыши.</p><p>Алюминий легче стали и не ржавеет, лестницу проще переносить и ставить. В сложенном виде она занимает намного меньше места.</p><p><b>Преимущества</b></p><ul><li>Три секции по 12 ступеней</li><li>Регулируется под высоту работы</li><li>Алюминий не ржавеет</li><li>Легче стальной лестницы</li></ul><p><b>Где пригодится</b></p><ul><li>Фасадные и кровельные работы</li><li>Монтаж водостока, антенн, освещения</li><li>Стройка и ремонт</li><li>Обрезка деревьев в саду</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лестница универсальная трёхсекционная</li><li>Материал: алюминий</li><li>Количество ступеней: 3×12</li><li>Модель: DLUpro-3s12</li><li>Бренд: DETEX</li><li>Рабочую высоту и нагрузку уточните у менеджера</li></ul><p><b>Безопасность:</b> ставьте лестницу на ровную твёрдую опору, проверьте фиксацию секций и не работайте возле проводов под напряжением.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина алюмінієва трисекційна DETEX 3×12, DLUpro-3s12</b></p><p>Універсальна драбина з трьох секцій по 12 сходинок. Її можна розкладати під різну висоту, тому одна драбина замінює кілька: і для дому, і для фасаду, і для даху.</p><p>Алюміній легший за сталь і не іржавіє, драбину простіше переносити й ставити. У складеному вигляді вона займає набагато менше місця.</p><p><b>Переваги</b></p><ul><li>Три секції по 12 сходинок</li><li>Регулюється під висоту роботи</li><li>Алюміній не іржавіє</li><li>Легша за сталеву драбину</li></ul><p><b>Де знадобиться</b></p><ul><li>Фасадні та покрівельні роботи</li><li>Монтаж водостоку, антен, освітлення</li><li>Будівництво та ремонт</li><li>Обрізання дерев у саду</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: драбина універсальна трисекційна</li><li>Матеріал: алюміній</li><li>Кількість сходинок: 3×12</li><li>Модель: DLUpro-3s12</li><li>Бренд: DETEX</li><li>Робочу висоту та навантаження уточніть у менеджера</li></ul><p><b>Безпека:</b> ставте драбину на рівну тверду опору, перевірте фіксацію секцій і не працюйте біля дротів під напругою.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[DLUpro-3s12]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6113" name="Робоча висота однієї секції" valuecode="09d843c666a099183dfd8f8a3945c2c6">4-6</param>
+<param paramcode="12318" name="Максимальне навантаження" valuecode="b246b862938892984f635252714c709b">150</param>
+<param paramcode="4168" name="Конструкція" valuecode="be3382cfb589061d3b9e92d0cf805613,1b568ef08a1872686d720539797e38bc">універсальна, розставна</param>
+<param paramcode="12319" name="Кількість секцій" valuecode="01c2105e9dbff49937a846ecd019929f">3</param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="92a47625335689bf9e1fe0231d592682">12</param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="10053" name="Вид" valuecode="7623a0022a5f9ad62aba0ef2edd90dd5">драбина</param>
+<param paramcode="13818" name="Робоча висота загальна"><![CDATA[8]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16446" name="Призначення" valuecode="de85e579f93b1989f6f2bb31c31071ff">побутові</param>
+<param paramcode="11463" name="Робоча висота в положенні стрем'янки"><![CDATA[4.5]]></param>
+<param paramcode="13822" name="Робоча висота в положенні λ-стрем'янки"><![CDATA[7]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="13730" name="Робоча висота загальна" valuecode="126353d59aabc4a5afb4ab97fce2a0ad">6-8</param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[3,37 × 0,48 × 0,18]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[3,37 × 0,48 × 0,18]]></param>
+<param paramcode="762" name="Вага"><![CDATA[18]]></param>
+<param paramcode="11464" name="Робоча висота однієї секції"><![CDATA[4.4]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лестница трёхсекционная; Материал: алюминий; Количество ступеней: 3×12; Модель: DLUpro-3s12]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: драбина трисекційна; Матеріал: алюміній; Кількість сходинок: 3×12; Модель: DLUpro-3s12]]></param>
+<param paramcode="13820" name="Робоча висота в положенні λ-стрем'янки" valuecode="ff0cc4b24d945efd5cd166da5275800f">6-8</param>
+<param paramcode="9019" name="Довжина однієї секції, м" valuecode="7a23841792dc4a35ee12f7624a341378">3,36</param>
+<param paramcode="4623" name="Висота стрем'янки, м" valuecode="dd6d32101e65d69e254729b1e478a986">3,1</param>
+<param paramcode="7075" name="Довжина загальна, м" valuecode="ea5212f56bbca51c6a543e5d492095f5">6,89</param>
+<param paramcode="9731" name="Робоча висота в положенні стрем'янки" valuecode="57caf8926297ddcef52fdb31eb1a1a3f">4-6</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="ed9cb04f6e6291be8217399a3eb7a723">антиковзні опори</param>
+<weight>18500</weight>
+<width>480</width>
+<height>180</height>
+<length>3370</length>
+</offer>
+<offer id="6850" available="true">
+<price>9412.35</price>
+<price_old>10290.58</price_old>
+<availability>in_stock</availability>
+<category code="4054">Драбини</category>
+<attribute_set code="4054">Драбини</attribute_set>
+<picture>https://images.prom.ua/7980009562_lestnitsa-alyuminievaya-tryohsektsionnaya.jpg</picture>
+<picture>https://images.prom.ua/7822328107_lestnitsa-alyuminievaya-tryohsektsionnaya.jpg</picture>
+<vendor code="6aec39d9bce647cdb1ae99a5b6950602">DETEX</vendor>
+<name lang="ru">Лестница алюминиевая трёхсекционная DETEX 3х8 ступеней DLUpro-3s8 универсальная раздвижная</name>
+<name lang="ua">Драбина алюмінієва трисекційна DETEX 3х8 сходинок DLUpro-3s8 універсальна розсувна</name>
+<description lang="ru"><![CDATA[<p><b>Лестница алюминиевая трёхсекционная DETEX 3×8, DLUpro-3s8</b></p><p>Универсальная лестница из трёх секций по 8 ступеней. Её можно раскладывать под разную высоту, поэтому одна лестница заменяет несколько: и для дома, и для фасада, и для крыши.</p><p>Алюминий легче стали и не ржавеет, лестницу проще переносить и ставить. В сложенном виде она занимает намного меньше места.</p><p><b>Преимущества</b></p><ul><li>Три секции по 8 ступеней</li><li>Регулируется под высоту работы</li><li>Алюминий не ржавеет</li><li>Легче стальной лестницы</li></ul><p><b>Где пригодится</b></p><ul><li>Фасадные и кровельные работы</li><li>Монтаж водостока, антенн, освещения</li><li>Стройка и ремонт</li><li>Обрезка деревьев в саду</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лестница универсальная трёхсекционная</li><li>Материал: алюминий</li><li>Количество ступеней: 3×8</li><li>Модель: DLUpro-3s8</li><li>Бренд: DETEX</li><li>Рабочую высоту и нагрузку уточните у менеджера</li></ul><p><b>Безопасность:</b> ставьте лестницу на ровную твёрдую опору, проверьте фиксацию секций и не работайте возле проводов под напряжением.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина алюмінієва трисекційна DETEX 3×8, DLUpro-3s8</b></p><p>Універсальна драбина з трьох секцій по 8 сходинок. Її можна розкладати під різну висоту, тому одна драбина замінює кілька: і для дому, і для фасаду, і для даху.</p><p>Алюміній легший за сталь і не іржавіє, драбину простіше переносити й ставити. У складеному вигляді вона займає набагато менше місця.</p><p><b>Переваги</b></p><ul><li>Три секції по 8 сходинок</li><li>Регулюється під висоту роботи</li><li>Алюміній не іржавіє</li><li>Легша за сталеву драбину</li></ul><p><b>Де знадобиться</b></p><ul><li>Фасадні та покрівельні роботи</li><li>Монтаж водостоку, антен, освітлення</li><li>Будівництво та ремонт</li><li>Обрізання дерев у саду</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: драбина універсальна трисекційна</li><li>Матеріал: алюміній</li><li>Кількість сходинок: 3×8</li><li>Модель: DLUpro-3s8</li><li>Бренд: DETEX</li><li>Робочу висоту та навантаження уточніть у менеджера</li></ul><p><b>Безпека:</b> ставте драбину на рівну тверду опору, перевірте фіксацію секцій і не працюйте біля дротів під напругою.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[DLUpro-3s8]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6113" name="Робоча висота однієї секції" valuecode="41bbbc91983f8638c0561ef0ea4398f9">2-4</param>
+<param paramcode="12318" name="Максимальне навантаження" valuecode="b246b862938892984f635252714c709b">150</param>
+<param paramcode="4168" name="Конструкція" valuecode="be3382cfb589061d3b9e92d0cf805613,1b568ef08a1872686d720539797e38bc">універсальна, розставна</param>
+<param paramcode="12319" name="Кількість секцій" valuecode="01c2105e9dbff49937a846ecd019929f">3</param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="79b655e78208a0773ae7d147ca27bb8a">8</param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="10053" name="Вид" valuecode="7623a0022a5f9ad62aba0ef2edd90dd5">драбина</param>
+<param paramcode="13818" name="Робоча висота загальна"><![CDATA[5.76]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16446" name="Призначення" valuecode="de85e579f93b1989f6f2bb31c31071ff">побутові</param>
+<param paramcode="11463" name="Робоча висота в положенні стрем'янки"><![CDATA[3.3]]></param>
+<param paramcode="13822" name="Робоча висота в положенні λ-стрем'янки"><![CDATA[5]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="13730" name="Робоча висота загальна" valuecode="91644b1208ebbb2e2ec10447bf2387e4">4-6</param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,25 × 0,48 × 0,18]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,25 × 0,48 × 0,18]]></param>
+<param paramcode="762" name="Вага"><![CDATA[10.3]]></param>
+<param paramcode="11464" name="Робоча висота однієї секції"><![CDATA[3.2]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лестница трёхсекционная; Материал: алюминий; Количество ступеней: 3×8; Модель: DLUpro-3s8]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: драбина трисекційна; Матеріал: алюміній; Кількість сходинок: 3×8; Модель: DLUpro-3s8]]></param>
+<param paramcode="13820" name="Робоча висота в положенні λ-стрем'янки" valuecode="e37e92102796af654675eebbad0eebd7">4-6</param>
+<param paramcode="9019" name="Довжина однієї секції, м" valuecode="a4c6f3c14ce2dcf25be1a4a6ed1f0236">2,25</param>
+<param paramcode="4623" name="Висота стрем'янки, м" valuecode="f0c6c4a05a2cb97b85bc4eaa56cd3837">2,1</param>
+<param paramcode="7075" name="Довжина загальна, м" valuecode="139a1a128d010b092d8d6c1b3c4ca96f">4,75</param>
+<param paramcode="9731" name="Робоча висота в положенні стрем'янки" valuecode="ad7edb37d0b6263be9e94fe8a6ab129a">2-4</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="ed9cb04f6e6291be8217399a3eb7a723">антиковзні опори</param>
+<weight>10800</weight>
+<width>480</width>
+<height>180</height>
+<length>2250</length>
+</offer>
+<offer id="6839" available="true">
+<price>10313.69</price>
+<price_old>11183.82</price_old>
+<availability>in_stock</availability>
+<category code="4054">Драбини</category>
+<attribute_set code="4054">Драбини</attribute_set>
+<picture>https://images.prom.ua/7978273404_lestnitsa-alyuminievaya-tryohsektsionnaya.jpg</picture>
+<picture>https://images.prom.ua/7822328107_lestnitsa-alyuminievaya-tryohsektsionnaya.jpg</picture>
+<vendor code="6aec39d9bce647cdb1ae99a5b6950602">DETEX</vendor>
+<name lang="ru">Лестница алюминиевая трёхсекционная DETEX 3х9 ступеней DLUpro-3s9 универсальная раздвижная</name>
+<name lang="ua">Драбина алюмінієва трисекційна DETEX 3х9 сходинок DLUpro-3s9 універсальна розсувна</name>
+<description lang="ru"><![CDATA[<p><b>Лестница алюминиевая трёхсекционная DETEX 3×9, DLUpro-3s9</b></p><p>Универсальная лестница из трёх секций по 9 ступеней. Её можно раскладывать под разную высоту, поэтому одна лестница заменяет несколько: и для дома, и для фасада, и для крыши.</p><p>Алюминий легче стали и не ржавеет, лестницу проще переносить и ставить. В сложенном виде она занимает намного меньше места.</p><p><b>Преимущества</b></p><ul><li>Три секции по 9 ступеней</li><li>Регулируется под высоту работы</li><li>Алюминий не ржавеет</li><li>Легче стальной лестницы</li></ul><p><b>Где пригодится</b></p><ul><li>Фасадные и кровельные работы</li><li>Монтаж водостока, антенн, освещения</li><li>Стройка и ремонт</li><li>Обрезка деревьев в саду</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лестница универсальная трёхсекционная</li><li>Материал: алюминий</li><li>Количество ступеней: 3×9</li><li>Модель: DLUpro-3s9</li><li>Бренд: DETEX</li><li>Рабочую высоту и нагрузку уточните у менеджера</li></ul><p><b>Безопасность:</b> ставьте лестницу на ровную твёрдую опору, проверьте фиксацию секций и не работайте возле проводов под напряжением.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Драбина алюмінієва трисекційна DETEX 3×9, DLUpro-3s9</b></p><p>Універсальна драбина з трьох секцій по 9 сходинок. Її можна розкладати під різну висоту, тому одна драбина замінює кілька: і для дому, і для фасаду, і для даху.</p><p>Алюміній легший за сталь і не іржавіє, драбину простіше переносити й ставити. У складеному вигляді вона займає набагато менше місця.</p><p><b>Переваги</b></p><ul><li>Три секції по 9 сходинок</li><li>Регулюється під висоту роботи</li><li>Алюміній не іржавіє</li><li>Легша за сталеву драбину</li></ul><p><b>Де знадобиться</b></p><ul><li>Фасадні та покрівельні роботи</li><li>Монтаж водостоку, антен, освітлення</li><li>Будівництво та ремонт</li><li>Обрізання дерев у саду</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: драбина універсальна трисекційна</li><li>Матеріал: алюміній</li><li>Кількість сходинок: 3×9</li><li>Модель: DLUpro-3s9</li><li>Бренд: DETEX</li><li>Робочу висоту та навантаження уточніть у менеджера</li></ul><p><b>Безпека:</b> ставте драбину на рівну тверду опору, перевірте фіксацію секцій і не працюйте біля дротів під напругою.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[DLUpro-3s9]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6113" name="Робоча висота однієї секції" valuecode="41bbbc91983f8638c0561ef0ea4398f9">2-4</param>
+<param paramcode="12318" name="Максимальне навантаження" valuecode="b246b862938892984f635252714c709b">150</param>
+<param paramcode="4168" name="Конструкція" valuecode="be3382cfb589061d3b9e92d0cf805613,1b568ef08a1872686d720539797e38bc">універсальна, розставна</param>
+<param paramcode="12319" name="Кількість секцій" valuecode="01c2105e9dbff49937a846ecd019929f">3</param>
+<param paramcode="12316" name="Кількість щаблів в секції" valuecode="c93db7d101ebcf4a81c7d97af260321b">9</param>
+<param paramcode="11122" name="Матеріал" valuecode="17643841bd6daae95b4eb7e7c41e6d04">алюміній</param>
+<param paramcode="10053" name="Вид" valuecode="7623a0022a5f9ad62aba0ef2edd90dd5">драбина</param>
+<param paramcode="13818" name="Робоча висота загальна"><![CDATA[6.32]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16446" name="Призначення" valuecode="de85e579f93b1989f6f2bb31c31071ff">побутові</param>
+<param paramcode="11463" name="Робоча висота в положенні стрем'янки"><![CDATA[3.6]]></param>
+<param paramcode="13822" name="Робоча висота в положенні λ-стрем'янки"><![CDATA[5.5]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="13730" name="Робоча висота загальна" valuecode="126353d59aabc4a5afb4ab97fce2a0ad">6-8</param>
+<param lang="ru" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,53 × 0,48 × 0,18]]></param>
+<param lang="ua" paramcode="11160" name="Розмір в складеному вигляді"><![CDATA[2,53 × 0,48 × 0,18]]></param>
+<param paramcode="762" name="Вага"><![CDATA[12.5]]></param>
+<param paramcode="11464" name="Робоча висота однієї секції"><![CDATA[3.5]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лестница трёхсекционная; Материал: алюминий; Количество ступеней: 3×9; Модель: DLUpro-3s9]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: драбина трисекційна; Матеріал: алюміній; Кількість сходинок: 3×9; Модель: DLUpro-3s9]]></param>
+<param paramcode="13820" name="Робоча висота в положенні λ-стрем'янки" valuecode="e37e92102796af654675eebbad0eebd7">4-6</param>
+<param paramcode="9019" name="Довжина однієї секції, м" valuecode="94389510655dc33f701d00848e6c0903">2,5</param>
+<param paramcode="4623" name="Висота стрем'янки, м" valuecode="18ac5a63d3d1390ab1b0e85b683da816">2,35</param>
+<param paramcode="7075" name="Довжина загальна, м" valuecode="da08b7c2dd2d19218e1028dc62f5a634">5,3</param>
+<param paramcode="9731" name="Робоча висота в положенні стрем'янки" valuecode="ad7edb37d0b6263be9e94fe8a6ab129a">2-4</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="ed9cb04f6e6291be8217399a3eb7a723">антиковзні опори</param>
+<weight>13000</weight>
+<width>480</width>
+<height>180</height>
+<length>2530</length>
+</offer>
+</offers>
+</yml_catalog>
