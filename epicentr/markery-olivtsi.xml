@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 00:03">
+<offers>
+<offer id="4234" available="true">
+<price>41.52</price>
+<price_old>44.9</price_old>
+<availability>in_stock</availability>
+<category code="2648">Маркери та олівці будівельні</category>
+<attribute_set code="2648">Маркери та олівці будівельні</attribute_set>
+<picture>https://images.prom.ua/7868080299_krejda-budivelna-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6384847362_krejda-budivelna-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Мел строительный для шнура MASTERTOOL 120 г Синий</name>
+<name lang="ua">Крейда будівельна для шнура MASTERTOOL 120 г Синя</name>
+<description lang="ru"><![CDATA[<p><b>Мел строительный MASTERTOOL 120 г синий</b></p><p>Строительный мел MASTERTOOL весом 120 г, синего цвета. Мел засыпается в разметочный (отбивочный) шнур для нанесения прямых линий на стены, пол, доски и фанеру. Синий мел даёт заметную линию, которая хорошо видна на светлых поверхностях.</p><p>Синий строительный мел 120 г засыпается в шнур-отбойку и оставляет чёткую линию на стенах, полу, потолке, листах гипсокартона и фанеры. Нужен при разметке под плитку, профили, перегородки и кладку.</p><p><b>Преимущества</b></p><ul><li>Вес 120 г</li><li>Синий цвет — яркая линия</li><li>Для разметки шнуром</li><li>Для стен, пола, дерева</li><li>Хорошо видно на светлых поверхностях</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Разметка линий при кладке и монтаже</li><li>Разметка пола и стен</li><li>Столярные и плотницкие работы</li><li>Укладка плитки и ламината</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: мел строительный</li><li>Бренд: MASTERTOOL</li><li>Вес: 120 г</li><li>Цвет: синий</li></ul><p><b>Хранение:</b> храните в сухом закрытом месте, вдали от влаги.</p><p><b>Совет:</b> храните мел в сухом месте и плотно закрывайте флакон — отсыревший мел комкуется и плохо отбивает линию.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Крейда будівельна MASTERTOOL 120 г синя</b></p><p>Будівельна крейда MASTERTOOL вагою 120 г, синього кольору. Крейда насипається в розмічальний (відбивний) шнур для нанесення прямих ліній на стіни, підлогу, дошки та фанеру. Синя крейда дає помітну лінію, яка добре видна на світлих поверхнях.</p><p>Синя будівельна крейда 120 г засипається в шнур-відбивач і залишає чітку лінію на стінах, підлозі, стелі, листах гіпсокартону та фанери. Потрібна під час розмітки під плитку, профілі, перегородки й кладку.</p><p><b>Переваги</b></p><ul><li>Вага 120 г</li><li>Синій колір — яскрава лінія</li><li>Для розмітки шнуром</li><li>Для стін, підлоги, дерева</li><li>Добре видно на світлих поверхнях</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Розмітка ліній при кладці та монтажі</li><li>Розмітка підлоги й стін</li><li>Столярні та теслярські роботи</li><li>Укладання плитки та ламінату</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: крейда будівельна</li><li>Бренд: MASTERTOOL</li><li>Вага: 120 г</li><li>Колір: синій</li></ul><p><b>Зберігання:</b> зберігайте в сухому закритому місці, подалі від вологи.</p><p><b>Порада:</b> зберігайте крейду в сухому місці й щільно закривайте флакон — крейда, що відсиріла, грудкується й погано відбиває лінію.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[30-0616]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8501" name="Вид" valuecode="10a5ff8af87ccfed0fa5b93d2f12692c">крейда</param>
+<param paramcode="8503" name="Кількість"><![CDATA[1]]></param>
+<param paramcode="8504" name="Поверхня, що маркується" valuecode="21faaeba5af2ba5995dc017c9bbd6a68">різна (універсальна)</param>
+<param paramcode="8509" name="Колір наконечника" valuecode="roiaf3xb">синій</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Вес 120 г; Синий цвет — яркая линия; Для разметки шнуром; Для стен, пола, дерева; Хорошо видно на светлых поверхностях]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Вага 120 г; Синій колір — яскрава лінія; Для розмітки шнуром; Для стін, підлоги, дерева; Добре видно на світлих поверхнях]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Мел строительный для шнура MASTERTOOL 120 г Синий — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Крейда будівельна для шнура MASTERTOOL 120 г Синя — 1 шт.]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="8345" name="Упаковка" valuecode="0a28c28bddcf780185ca788af1f17ebe">коробка пластикова</param>
+<weight>135</weight>
+<width>50</width>
+<height>50</height>
+<length>150</length>
+</offer>
+<offer id="5337" available="true">
+<price>44.22</price>
+<price_old>46.72</price_old>
+<availability>in_stock</availability>
+<category code="2648">Маркери та олівці будівельні</category>
+<attribute_set code="2648">Маркери та олівці будівельні</attribute_set>
+<picture>https://images.prom.ua/7981530653_mel-markirovochnyj-chyornyj.jpg</picture>
+<picture>https://images.prom.ua/6545416098_mel-markirovochnyj-chyornyj.jpg</picture>
+<vendor code="35f4f0e4c74048eda481f9f7e2147623">KREYDA</vendor>
+<name lang="ru">Мел маркировочный чёрный 13 мм 2 шт KREYDA восковой карандаш</name>
+<name lang="ua">Крейда маркувальна чорна 13 мм 2 шт KREYDA восковий олівець</name>
+<description lang="ru"><![CDATA[<p><b>Мел маркировочный чёрный 13 мм, 2 шт., KREYDA</b></p><p>Восковой мелок оставляет заметную чёрную линию на светлых и шероховатых поверхностях, где обычный карандаш почти не пишет.</p><p>Им размечают металл, дерево, бетон, камень, плитку, гипсокартон и пластик. Толщина 13 мм удобна в руке и в перчатках.</p><p><b>Преимущества</b></p><ul><li>Чёткая чёрная линия</li><li>Пишет по гладкому и шершавому</li><li>Не нужно затачивать, как карандаш</li><li>2 штуки в наборе</li></ul><p><b>Где пригодится</b></p><ul><li>Разметка под рез и сварку</li><li>Раскрой досок, листов, плитки</li><li>Пометки на складе и стройке</li><li>Мастерская и СТО</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: мел маркировочный восковой</li><li>Цвет: чёрный</li><li>Диаметр: 13 мм</li><li>Количество: 2 шт. в наборе</li><li>Бренд: KREYDA</li></ul><p><b>Совет:</b> очистите поверхность от пыли и влаги, тогда линия ляжет ровнее. На видимых местах сначала проверьте, как мелок стирается.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Крейда маркувальна чорна 13 мм, 2 шт., KREYDA</b></p><p>Воскова крейда лишає помітну чорну лінію на світлих і шорстких поверхнях, де звичайний олівець майже не пише.</p><p>Нею розмічають метал, дерево, бетон, камінь, плитку, гіпсокартон і пластик. Товщина 13 мм зручна в руці та в рукавицях.</p><p><b>Переваги</b></p><ul><li>Чітка чорна лінія</li><li>Пише по гладкому й шорсткому</li><li>Не треба загострювати, як олівець</li><li>2 штуки в наборі</li></ul><p><b>Де знадобиться</b></p><ul><li>Розмітка під різ і зварювання</li><li>Розкрій дощок, листів, плитки</li><li>Позначки на складі та будівництві</li><li>Майстерня і СТО</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: крейда маркувальна воскова</li><li>Колір: чорний</li><li>Діаметр: 13 мм</li><li>Кількість: 2 шт. у наборі</li><li>Бренд: KREYDA</li></ul><p><b>Порада:</b> очистьте поверхню від пилу та вологи, тоді лінія ляже рівніше. На видимих місцях спершу перевірте, як крейда стирається.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_package">уп.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8501" name="Вид" valuecode="10a5ff8af87ccfed0fa5b93d2f12692c">крейда</param>
+<param paramcode="8503" name="Кількість"><![CDATA[2]]></param>
+<param paramcode="8504" name="Поверхня, що маркується" valuecode="bdcd6493654a959774227d16ba20d29e">плитка</param>
+<param paramcode="8509" name="Колір наконечника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8502" name="Вид маркера" valuecode="880b26bbf8e3405f9f4cccc1b21557d2">твердотілий</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Цвет чёрный; Диаметр 13 мм; Набор 2 шт; Чёткая линия]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Колір чорний; Діаметр 13 мм; Набір 2 шт; Чітка лінія]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[120]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Мел маркировочный чёрный 13 мм 2 шт KREYDA восковой карандаш — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Крейда маркувальна чорна 13 мм 2 шт KREYDA восковий олівець — 1 шт.]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="8345" name="Упаковка" valuecode="6f8b0886c513ce9b7d950c0c256bbb4a">блістерна упаковка</param>
+<param paramcode="8508" name="Товщина лінії" valuecode="d1e4cd2d9aca706fad8f45046b17037d">товста (4-10 мм)</param>
+<param paramcode="8507" name="Тип наконечника" valuecode="d4622381ccbbc4f3c2aec341c32d4261">круглий</param>
+<weight>60</weight>
+<width>60</width>
+<height>20</height>
+<length>100</length>
+</offer>
+<offer id="6078" available="true">
+<price>46.46</price>
+<price_old>48.85</price_old>
+<availability>in_stock</availability>
+<category code="2648">Маркери та олівці будівельні</category>
+<attribute_set code="2648">Маркери та олівці будівельні</attribute_set>
+<picture>https://images.prom.ua/7959624999_marker-belyj-kraska.jpg</picture>
+<picture>https://images.prom.ua/7046579286_marker-belyj-kraska.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Маркер-краска белый толстый перманентный PAINT</name>
+<name lang="ua">Маркер-фарба білий товстий перманентний PAINT</name>
+<description lang="ru"><![CDATA[<p><b>Маркер-краска белый толстый</b></p><p>Маркер заправлен не чернилами, а белой краской, поэтому линия плотная и хорошо видна на темной поверхности. Им подписывают металл, резину, стекло, пластик, дерево и камень.</p><p>Закругленный толстый наконечник дает широкую линию для разметки и крупных надписей. После высыхания краска держится на гладкой поверхности и не смывается обычной водой.</p><p><b>Преимущества</b></p><ul><li>Яркая белая линия на темном</li><li>Пишет по гладким поверхностям</li><li>Толстый наконечник</li><li>Не нужна кисть и банка краски</li></ul><p><b>Где пригодится</b></p><ul><li>Надписи на шинах и дисках</li><li>Разметка металла и труб</li><li>Маркировка деталей и ящиков</li><li>Декор, стекло, поделки</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: маркер с краской</li><li>Цвет: белый</li><li>Толщина: толстый</li><li>В заводской упаковке: 12 шт.</li></ul><p><b>Совет:</b> перед первым письмом встряхните маркер с закрытым колпачком и нажмите наконечником на черновик, пока не появится краска. Поверхность обезжирьте. Работайте в проветриваемом месте и плотно закрывайте колпачок.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Маркер-фарба білий товстий</b></p><p>Маркер заправлений не чорнилом, а білою фарбою, тому лінія щільна й добре видна на темній поверхні. Ним підписують метал, гуму, скло, пластик, дерево та камінь.</p><p>Заокруглений товстий наконечник дає широку лінію для розмітки та великих написів. Після висихання фарба тримається на гладкій поверхні й не змивається звичайною водою.</p><p><b>Переваги</b></p><ul><li>Яскрава біла лінія на темному</li><li>Пише по гладких поверхнях</li><li>Товстий наконечник</li><li>Не потрібні пензель і банка фарби</li></ul><p><b>Де знадобиться</b></p><ul><li>Написи на шинах і дисках</li><li>Розмітка металу й труб</li><li>Маркування деталей і ящиків</li><li>Декор, скло, вироби</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: маркер із фарбою</li><li>Колір: білий</li><li>Товщина: товстий</li><li>У заводській упаковці: 12 шт.</li></ul><p><b>Порада:</b> перед першим письмом струсіть маркер із закритим ковпачком і натисніть наконечником на чернетку, доки не з'явиться фарба. Поверхню знежирте. Працюйте в провітрюваному місці й щільно закривайте ковпачок.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8501" name="Вид" valuecode="11a6b856d77e184633802db242cf3ba3">маркер</param>
+<param paramcode="8503" name="Кількість"><![CDATA[1]]></param>
+<param paramcode="8504" name="Поверхня, що маркується" valuecode="50993b0f44602548053d97d1cd855cb7,fdd480eb0c91f929a5260b08ca3dd793">метал, скло</param>
+<param paramcode="8509" name="Колір наконечника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8506" name="Тип маркера" valuecode="cba469cd8d19ff334a2ab50b7cf3171e">незмивний</param>
+<param paramcode="8502" name="Вид маркера" valuecode="49453adf59ffbe19f64aab3d747664fe">перманентний</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Белый цвет; Толстый пишущий узел; Маркер-краска; Для разных поверхностей; Контрастный на тёмном]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Білий колір; Товстий пишучий вузол; Маркер-фарба; Для різних поверхонь; Контрастний на темному]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[140]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Маркер-краска белый толстый перманентный PAINT — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Маркер-фарба білий товстий перманентний PAINT — 1 шт.]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="8508" name="Товщина лінії" valuecode="16b9898041e4ebb5f9b65845a8f302f8">середня (2-4 мм)</param>
+<param paramcode="8507" name="Тип наконечника" valuecode="d4622381ccbbc4f3c2aec341c32d4261">круглий</param>
+<weight>25</weight>
+<width>25</width>
+<height>20</height>
+<length>145</length>
+</offer>
+<offer id="6300" available="true">
+<price>65.07</price>
+<price_old>69.05</price_old>
+<availability>in_stock</availability>
+<category code="2648">Маркери та олівці будівельні</category>
+<attribute_set code="2648">Маркери та олівці будівельні</attribute_set>
+<picture>https://images.prom.ua/7960734842_marker-belyj-tolstyj.jpg</picture>
+<picture>https://images.prom.ua/7047507257_marker-belyj-tolstyj.jpg</picture>
+<vendor code="xmlid329">Centropen</vendor>
+<name lang="ru">Маркер белый толстый Centropen</name>
+<name lang="ua">Маркер білий товстий Centropen</name>
+<description lang="ru"><![CDATA[<p><b>Маркер белый толстый Centropen, Чехия</b></p><p>Белая линия хорошо видна на темном металле, резине, дереве и пластике, где обычный черный маркер теряется.</p><p>Толстый стержень дает заметную метку, которую легко найти на складе или стройке.</p><p><b>Преимущества</b></p><ul><li>Виден на темных поверхностях</li><li>Толстая заметная линия</li><li>Удобен для быстрой маркировки</li><li>Сделан в Чехии</li></ul><p><b>Где пригодится</b></p><ul><li>Разметка металла и труб</li><li>Маркировка шин и колес</li><li>Темное дерево и пластик</li><li>Склад, мастерская, стройка</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: маркер</li><li>Цвет: белый</li><li>Линия: толстая</li><li>Бренд: Centropen</li><li>Страна производства: Чехия</li><li>В заводской упаковке: 10 шт.</li></ul><p><b>Совет:</b> перед работой встряхните маркер и проверьте на незаметном месте, держится ли надпись. Поверхность должна быть сухой и без жира. Плотно закрывайте колпачок.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Маркер білий товстий Centropen, Чехія</b></p><p>Біла лінія добре видна на темному металі, гумі, дереві та пластику, де звичайний чорний маркер губиться.</p><p>Товстий стрижень дає помітну мітку, яку легко знайти на складі чи будівництві.</p><p><b>Переваги</b></p><ul><li>Видно на темних поверхнях</li><li>Товста помітна лінія</li><li>Зручний для швидкого маркування</li><li>Зроблений у Чехії</li></ul><p><b>Де знадобиться</b></p><ul><li>Розмітка металу та труб</li><li>Маркування шин і коліс</li><li>Темне дерево та пластик</li><li>Склад, майстерня, будівництво</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: маркер</li><li>Колір: білий</li><li>Лінія: товста</li><li>Бренд: Centropen</li><li>Країна виробництва: Чехія</li><li>У заводській упаковці: 10 шт.</li></ul><p><b>Порада:</b> перед роботою струсніть маркер і перевірте на непомітному місці, чи тримається напис. Поверхня має бути сухою та без жиру. Щільно закривайте ковпачок.</p>]]></description>
+<country_of_origin code="cze">Чехія</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[8586]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8501" name="Вид" valuecode="11a6b856d77e184633802db242cf3ba3">маркер</param>
+<param paramcode="8503" name="Кількість"><![CDATA[1]]></param>
+<param paramcode="8504" name="Поверхня, що маркується" valuecode="fdd480eb0c91f929a5260b08ca3dd793,50993b0f44602548053d97d1cd855cb7">скло, метал</param>
+<param paramcode="8509" name="Колір наконечника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8506" name="Тип маркера" valuecode="cba469cd8d19ff334a2ab50b7cf3171e">незмивний</param>
+<param paramcode="8502" name="Вид маркера" valuecode="49453adf59ffbe19f64aab3d747664fe">перманентний</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Белый цвет; Пишущий узел толстый; Контрастный на тёмном]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Білий колір; Пишучий вузол товстий; Контрастний на темному]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[140]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Маркер белый толстый Centropen — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Маркер білий товстий Centropen — 1 шт.]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="8508" name="Товщина лінії" valuecode="16b9898041e4ebb5f9b65845a8f302f8">середня (2-4 мм)</param>
+<param paramcode="8507" name="Тип наконечника" valuecode="6a7c63fc6dfd139e34051013bba1d08b">плоский</param>
+<weight>25</weight>
+<width>25</width>
+<height>20</height>
+<length>145</length>
+</offer>
+<offer id="6142" available="true">
+<price>45.05</price>
+<price_old>48.57</price_old>
+<availability>in_stock</availability>
+<category code="2648">Маркери та олівці будівельні</category>
+<attribute_set code="2648">Маркери та олівці будівельні</attribute_set>
+<picture>https://images.prom.ua/7959817775_marker-belyj-tonkij.jpg</picture>
+<picture>https://images.prom.ua/7046641013_marker-belyj-tonkij.jpg</picture>
+<vendor code="xmlid329">Centropen</vendor>
+<name lang="ru">Маркер перманентный белый тонкий Centropen 2686</name>
+<name lang="ua">Маркер перманентний білий тонкий Centropen 2686</name>
+<description lang="ru"><![CDATA[<p><b>Маркер перманентный белый тонкий Centropen 2686 (Чехия)</b></p><p>Белый маркер чешской марки Centropen для надписей на темном: черном пластике, резине, металле, цветном картоне, стекле. Там, где обычный черный маркер не виден, белая линия остается четкой.</p><p>Тонкий наконечник удобен для мелкого текста, номеров и точной разметки. Чернила перманентные, после высыхания не смываются водой.</p><p><b>Преимущества</b></p><ul><li>Белая линия на темном фоне</li><li>Тонкий наконечник</li><li>Не смывается водой</li><li>Чешское производство</li></ul><p><b>Где пригодится</b></p><ul><li>Маркировка черного кабеля и труб</li><li>Подпись инструмента и корпусов техники</li><li>Разметка темного металла и пластика</li><li>Творчество, альбомы, декор</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: маркер перманентный</li><li>Цвет: белый</li><li>Линия: тонкая</li><li>Модель: Centropen 2686</li><li>Страна: Чехия</li><li>В заводской упаковке: 10 шт.</li></ul><p><b>Совет:</b> сначала встряхните маркер и распишите его на черновике. Дайте надписи высохнуть, белый цвет проявляется полностью через несколько секунд. Плотно закрывайте колпачок.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Маркер перманентний білий тонкий Centropen 2686 (Чехія)</b></p><p>Білий маркер чеської марки Centropen для написів на темному: чорному пластику, гумі, металі, кольоровому картоні, склі. Там, де звичайного чорного маркера не видно, біла лінія лишається чіткою.</p><p>Тонкий наконечник зручний для дрібного тексту, номерів і точної розмітки. Чорнило перманентне, після висихання не змивається водою.</p><p><b>Переваги</b></p><ul><li>Біла лінія на темному тлі</li><li>Тонкий наконечник</li><li>Не змивається водою</li><li>Чеське виробництво</li></ul><p><b>Де знадобиться</b></p><ul><li>Маркування чорного кабелю та труб</li><li>Підписування інструменту й корпусів техніки</li><li>Розмітка темного металу та пластику</li><li>Творчість, альбоми, декор</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: маркер перманентний</li><li>Колір: білий</li><li>Лінія: тонка</li><li>Модель: Centropen 2686</li><li>Країна: Чехія</li><li>У заводській упаковці: 10 шт.</li></ul><p><b>Порада:</b> спочатку струсніть маркер і розпишіть його на чернетці. Дайте напису висохнути, білий колір проявляється повністю за кілька секунд. Щільно закривайте ковпачок.</p>]]></description>
+<country_of_origin code="cze">Чехія</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[2686]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8501" name="Вид" valuecode="11a6b856d77e184633802db242cf3ba3">маркер</param>
+<param paramcode="8503" name="Кількість"><![CDATA[1]]></param>
+<param paramcode="8504" name="Поверхня, що маркується" valuecode="fdd480eb0c91f929a5260b08ca3dd793,50993b0f44602548053d97d1cd855cb7">скло, метал</param>
+<param paramcode="8509" name="Колір наконечника" valuecode="ophru6z8">білий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8506" name="Тип маркера" valuecode="cba469cd8d19ff334a2ab50b7cf3171e">незмивний</param>
+<param paramcode="8502" name="Вид маркера" valuecode="49453adf59ffbe19f64aab3d747664fe">перманентний</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Цвет белый; Пишущий узел тонкий; Для разных поверхностей]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Колір білий; Пишучий вузол тонкий; Для різних поверхонь]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[140]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Маркер перманентный белый тонкий Centropen 2686 — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Маркер перманентний білий тонкий Centropen 2686 — 1 шт.]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="8508" name="Товщина лінії" valuecode="a3a3c24a45c258f680d5d54d757dc7a2">тонка (1-2 мм)</param>
+<param paramcode="8507" name="Тип наконечника" valuecode="d4622381ccbbc4f3c2aec341c32d4261">круглий</param>
+<weight>15</weight>
+<width>15</width>
+<height>15</height>
+<length>145</length>
+</offer>
+<offer id="6482" available="true">
+<price>24.57</price>
+<price_old>26.66</price_old>
+<availability>in_stock</availability>
+<category code="2648">Маркери та олівці будівельні</category>
+<attribute_set code="2648">Маркери та олівці будівельні</attribute_set>
+<picture>https://images.prom.ua/7967818267_marker-2-h-storonnij.jpg</picture>
+<picture>https://images.prom.ua/7581080955_marker-2-h-storonnij.jpg</picture>
+<vendor code="990c7117cf2440a083152c988797f488">Neo Line</vendor>
+<name lang="ru">Маркер перманентный двусторонний PERMANENT PM-5846 NEO line</name>
+<name lang="ua">Маркер перманентний двосторонній PERMANENT PM-5846 NEO line</name>
+<description lang="ru"><![CDATA[<p><b>Маркер перманентный двусторонний PM-5846 NEO line</b></p><p>У маркера два пишущих узла, по одному с каждой стороны, поэтому на столе лежит один маркер вместо двух. Удобно и подписать коробку, и сделать мелкую пометку.</p><p>Перманентные чернила держатся на гладких поверхностях, где обычный фломастер стирается: на пластике, металле, стекле и скотче.</p><p><b>Преимущества</b></p><ul><li>Два наконечника в одном корпусе</li><li>Чернила не стираются пальцем</li><li>Пишет по гладким поверхностям</li><li>Удобен на складе и в мастерской</li></ul><p><b>Где пригодится</b></p><ul><li>Подпись коробок и посылок</li><li>Разметка металла, пластика и дерева</li><li>Маркировка банок, труб и кабелей</li><li>Офис, школа и склад</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: маркер перманентный</li><li>Исполнение: двусторонний</li><li>Модель: PM-5846</li><li>Бренд: NEO line</li></ul><p><b>Совет:</b> плотно закрывайте оба колпачка до щелчка и храните маркер горизонтально, тогда оба наконечника не высохнут.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Маркер перманентний двосторонній PM-5846 NEO line</b></p><p>У маркера два пишучі вузли, по одному з кожного боку, тому на столі лежить один маркер замість двох. Зручно і підписати коробку, і зробити дрібну позначку.</p><p>Перманентне чорнило тримається на гладких поверхнях, де звичайний фломастер стирається: на пластику, металі, склі та скотчі.</p><p><b>Переваги</b></p><ul><li>Два наконечники в одному корпусі</li><li>Чорнило не стирається пальцем</li><li>Пише по гладких поверхнях</li><li>Зручний на складі та в майстерні</li></ul><p><b>Де знадобиться</b></p><ul><li>Підпис коробок і посилок</li><li>Розмітка металу, пластику та дерева</li><li>Маркування банок, труб і кабелів</li><li>Офіс, школа та склад</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: маркер перманентний</li><li>Виконання: двосторонній</li><li>Модель: PM-5846</li><li>Бренд: NEO line</li></ul><p><b>Порада:</b> щільно закривайте обидва ковпачки до клацання й зберігайте маркер горизонтально, тоді обидва наконечники не висохнуть.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[PM-5846]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8501" name="Вид" valuecode="11a6b856d77e184633802db242cf3ba3">маркер</param>
+<param paramcode="8503" name="Кількість"><![CDATA[1]]></param>
+<param paramcode="8504" name="Поверхня, що маркується" valuecode="21faaeba5af2ba5995dc017c9bbd6a68">різна (універсальна)</param>
+<param paramcode="8509" name="Колір наконечника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8506" name="Тип маркера" valuecode="cba469cd8d19ff334a2ab50b7cf3171e">незмивний</param>
+<param paramcode="8502" name="Вид маркера" valuecode="49453adf59ffbe19f64aab3d747664fe">перманентний</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Двусторонний; Перманентный; Модель РМ-5846; Для разных поверхностей]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Двосторонній; Перманентний; Модель РМ-5846; Для різних поверхонь]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[140]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Маркер перманентный двусторонний PERMANENT PM-5846 NEO line — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Маркер перманентний двосторонній PERMANENT PM-5846 NEO line — 1 шт.]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="8508" name="Товщина лінії" valuecode="a3a3c24a45c258f680d5d54d757dc7a2">тонка (1-2 мм)</param>
+<param paramcode="8507" name="Тип наконечника" valuecode="d4622381ccbbc4f3c2aec341c32d4261">круглий</param>
+<weight>15</weight>
+<width>15</width>
+<height>15</height>
+<length>145</length>
+</offer>
+<offer id="3657" available="true">
+<price>8.47</price>
+<price_old>9.25</price_old>
+<availability>in_stock</availability>
+<category code="2648">Маркери та олівці будівельні</category>
+<attribute_set code="2648">Маркери та олівці будівельні</attribute_set>
+<picture>https://images.prom.ua/358559427_sverlo-po-betonu.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Маркер строительный толстый</name>
+<name lang="ua">Маркер будівельний товстий</name>
+<description lang="ru"><![CDATA[<p><b>Маркер толстый</b></p><p>Маркер с толстым наконечником для разметки, подписей и нанесения заметных широких линий. Удобен в мастерской, на складе и стройке.</p><p><b>Преимущества</b></p><ul><li>Толстый наконечник</li><li>Заметная широкая линия</li><li>Для разметки и надписей</li><li>Удобен в руке</li><li>Бытовое и профессиональное применение</li></ul><p><b>Где пригодится</b></p><ul><li>Разметка заготовок и деталей</li><li>Подпись упаковок и коробок</li><li>Обозначения на стройке и в мастерской</li><li>Офисное и бытовое использование</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: маркер</li><li>Наконечник: толстый</li></ul><p><b>Уход:</b> держите колпачок закрытым, храните в горизонтальном положении.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Маркер товстий</b></p><p>Маркер з товстим наконечником для розмітки, підписів та нанесення помітних широких ліній. Зручний у майстерні, на складі та будівництві.</p><p><b>Переваги</b></p><ul><li>Товстий наконечник</li><li>Помітна широка лінія</li><li>Для розмітки та написів</li><li>Зручний у руці</li><li>Побутове та професійне застосування</li></ul><p><b>Де знадобиться</b></p><ul><li>Розмітка заготовок і деталей</li><li>Підпис упаковок і коробок</li><li>Позначення на будівництві та в майстерні</li><li>Офісне та побутове використання</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: маркер</li><li>Наконечник: товстий</li></ul><p><b>Догляд:</b> тримайте колпачок закритим, зберігайте в горизонтальному положенні.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8501" name="Вид" valuecode="11a6b856d77e184633802db242cf3ba3">маркер</param>
+<param paramcode="8503" name="Кількість"><![CDATA[1]]></param>
+<param paramcode="8504" name="Поверхня, що маркується" valuecode="21faaeba5af2ba5995dc017c9bbd6a68">різна (універсальна)</param>
+<param paramcode="8509" name="Колір наконечника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8506" name="Тип маркера" valuecode="cba469cd8d19ff334a2ab50b7cf3171e">незмивний</param>
+<param paramcode="8502" name="Вид маркера" valuecode="49453adf59ffbe19f64aab3d747664fe">перманентний</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Толстый наконечник; Заметная широкая линия; Для разметки и надписей; Удобен в руке; Бытовое и профессиональное применение]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Товстий наконечник; Помітна широка лінія; Для розмітки та написів; Зручний у руці; Побутове та професійне застосування]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[140]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Маркер строительный толстый — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Маркер будівельний товстий — 1 шт.]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="8508" name="Товщина лінії" valuecode="d1e4cd2d9aca706fad8f45046b17037d">товста (4-10 мм)</param>
+<param paramcode="8507" name="Тип наконечника" valuecode="6a7c63fc6dfd139e34051013bba1d08b">плоский</param>
+<weight>25</weight>
+<width>25</width>
+<height>20</height>
+<length>145</length>
+</offer>
+<offer id="3639" available="true">
+<price>27.14</price>
+<price_old>28.94</price_old>
+<availability>in_stock</availability>
+<category code="2648">Маркери та олівці будівельні</category>
+<attribute_set code="2648">Маркери та олівці будівельні</attribute_set>
+<picture>https://images.prom.ua/7818695545_marker-tonkij-2.jpg</picture>
+<picture>https://images.prom.ua/358558340_marker-tonkij-2.jpg</picture>
+<vendor code="xmlid329">Centropen</vendor>
+<name lang="ru">Маркер тонкий 2 мм</name>
+<name lang="ua">Маркер тонкий 2 мм</name>
+<description lang="ru"><![CDATA[<p><b>Маркер тонкий 2 мм (Чехия)</b></p><p>Маркер с тонким наконечником 2 мм, производство Чехия. Подходит для разметки, подписей и нанесения чётких тонких линий.</p><p><b>Преимущества</b></p><ul><li>Тонкий наконечник 2 мм</li><li>Производство Чехия</li><li>Для разметки и надписей</li><li>Удобен в руке</li><li>Бытовое и профессиональное применение</li></ul><p><b>Где пригодится</b></p><ul><li>Разметка заготовок и деталей</li><li>Подпись упаковок и коробок</li><li>Обозначения на стройке и в мастерской</li><li>Офисное и бытовое использование</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: маркер</li><li>Наконечник: тонкий, 2 мм</li><li>Страна производитель: Чехия</li></ul><p><b>Уход:</b> держите колпачок закрытым, храните в горизонтальном положении.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Маркер тонкий 2 мм (Чехія)</b></p><p>Маркер з тонким наконечником 2 мм, виробництво Чехія. Підходить для розмітки, підписів і нанесення чітких тонких ліній.</p><p><b>Переваги</b></p><ul><li>Тонкий наконечник 2 мм</li><li>Виробництво Чехія</li><li>Для розмітки та написів</li><li>Зручний у руці</li><li>Побутове та професійне застосування</li></ul><p><b>Де знадобиться</b></p><ul><li>Розмітка заготовок і деталей</li><li>Підпис упаковок і коробок</li><li>Позначення на будівництві та в майстерні</li><li>Офісне та побутове використання</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: маркер</li><li>Наконечник: тонкий, 2 мм</li><li>Країна виробник: Чехія</li></ul><p><b>Догляд:</b> тримайте колпачок закритим, зберігайте в горизонтальному положенні.</p>]]></description>
+<country_of_origin code="cze">Чехія</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[2846]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8501" name="Вид" valuecode="11a6b856d77e184633802db242cf3ba3">маркер</param>
+<param paramcode="8503" name="Кількість"><![CDATA[1]]></param>
+<param paramcode="8504" name="Поверхня, що маркується" valuecode="21faaeba5af2ba5995dc017c9bbd6a68">різна (універсальна)</param>
+<param paramcode="8509" name="Колір наконечника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8506" name="Тип маркера" valuecode="cba469cd8d19ff334a2ab50b7cf3171e">незмивний</param>
+<param paramcode="8502" name="Вид маркера" valuecode="49453adf59ffbe19f64aab3d747664fe">перманентний</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Тонкий наконечник 2 мм; Производство Чехия; Для разметки и надписей; Удобен в руке; Бытовое и профессиональное применение]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Тонкий наконечник 2 мм; Виробництво Чехія; Для розмітки та написів; Зручний у руці; Побутове та професійне застосування]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[140]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Маркер тонкий 2 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Маркер тонкий 2 мм — 1 шт.]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="8508" name="Товщина лінії" valuecode="a3a3c24a45c258f680d5d54d757dc7a2">тонка (1-2 мм)</param>
+<param paramcode="8507" name="Тип наконечника" valuecode="d4622381ccbbc4f3c2aec341c32d4261">круглий</param>
+<weight>14</weight>
+<width>80</width>
+<height>150</height>
+<length>40</length>
+</offer>
+<offer id="6141" available="true">
+<price>39.83</price>
+<price_old>43.51</price_old>
+<availability>in_stock</availability>
+<category code="2648">Маркери та олівці будівельні</category>
+<attribute_set code="2648">Маркери та олівці будівельні</attribute_set>
+<picture>https://images.prom.ua/7959819882_marker-chernyj-tolstyj.jpg</picture>
+<picture>https://images.prom.ua/7046640204_marker-chernyj-tolstyj.jpg</picture>
+<vendor code="xmlid329">Centropen</vendor>
+<name lang="ru">Маркер перманентный черный толстый Centropen 8566</name>
+<name lang="ua">Маркер перманентний чорний товстий Centropen 8566</name>
+<description lang="ru"><![CDATA[<p><b>Маркер перманентный черный толстый Centropen 8566 (Чехия)</b></p><p>Маркер чешской марки Centropen с несмываемыми чернилами. Пишет почти по любой сухой поверхности: картону, бумаге, пластику, металлу, стеклу, дереву.</p><p>Толстая линия хорошо видна издалека, поэтому маркер удобен для подписи коробок, ящиков и разметки материалов. Надпись быстро сохнет и не стирается водой.</p><p><b>Преимущества</b></p><ul><li>Насыщенная черная линия</li><li>Не смывается водой</li><li>Подходит для разных материалов</li><li>Чешское производство</li></ul><p><b>Где пригодится</b></p><ul><li>Подпись коробок и посылок</li><li>Разметка на стройке и в мастерской</li><li>Маркировка труб, кабеля, инструмента</li><li>Склад, офис, школа</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: маркер перманентный</li><li>Цвет: черный</li><li>Линия: толстая</li><li>Модель: Centropen 8566</li><li>Страна: Чехия</li><li>В заводской упаковке: 10 шт.</li></ul><p><b>Совет:</b> пишите по сухой поверхности без пыли и жира, сразу закрывайте колпачок и храните маркер горизонтально. Свежую надпись с гладкой поверхности можно снять спиртом.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Маркер перманентний чорний товстий Centropen 8566 (Чехія)</b></p><p>Маркер чеської марки Centropen із незмивним чорнилом. Пише майже по будь-якій сухій поверхні: картону, паперу, пластику, металу, склу, дереву.</p><p>Товсту лінію добре видно здалеку, тому маркер зручний для підписування коробок, ящиків і розмітки матеріалів. Напис швидко сохне й не стирається водою.</p><p><b>Переваги</b></p><ul><li>Насичена чорна лінія</li><li>Не змивається водою</li><li>Підходить для різних матеріалів</li><li>Чеське виробництво</li></ul><p><b>Де знадобиться</b></p><ul><li>Підписування коробок і посилок</li><li>Розмітка на будівництві та в майстерні</li><li>Маркування труб, кабелю, інструменту</li><li>Склад, офіс, школа</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: маркер перманентний</li><li>Колір: чорний</li><li>Лінія: товста</li><li>Модель: Centropen 8566</li><li>Країна: Чехія</li><li>У заводській упаковці: 10 шт.</li></ul><p><b>Порада:</b> пишіть по сухій поверхні без пилу й жиру, одразу закривайте ковпачок і зберігайте маркер горизонтально. Свіжий напис із гладкої поверхні можна зняти спиртом.</p>]]></description>
+<country_of_origin code="cze">Чехія</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[8566]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8501" name="Вид" valuecode="11a6b856d77e184633802db242cf3ba3">маркер</param>
+<param paramcode="8503" name="Кількість"><![CDATA[1]]></param>
+<param paramcode="8504" name="Поверхня, що маркується" valuecode="fdd480eb0c91f929a5260b08ca3dd793,50993b0f44602548053d97d1cd855cb7">скло, метал</param>
+<param paramcode="8509" name="Колір наконечника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8506" name="Тип маркера" valuecode="cba469cd8d19ff334a2ab50b7cf3171e">незмивний</param>
+<param paramcode="8502" name="Вид маркера" valuecode="49453adf59ffbe19f64aab3d747664fe">перманентний</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Цвет чёрный; Пишущий узел толстый; Для разных поверхностей]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Колір чорний; Пишучий вузол товстий; Для різних поверхонь]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[140]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Маркер перманентный черный толстый Centropen 8566 — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Маркер перманентний чорний товстий Centropen 8566 — 1 шт.]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="8508" name="Товщина лінії" valuecode="16b9898041e4ebb5f9b65845a8f302f8">середня (2-4 мм)</param>
+<param paramcode="8507" name="Тип наконечника" valuecode="6a7c63fc6dfd139e34051013bba1d08b">плоский</param>
+<weight>25</weight>
+<width>25</width>
+<height>20</height>
+<length>145</length>
+</offer>
+<offer id="5687" available="true">
+<price>8.47</price>
+<price_old>8.91</price_old>
+<availability>in_stock</availability>
+<category code="2648">Маркери та олівці будівельні</category>
+<attribute_set code="2648">Маркери та олівці будівельні</attribute_set>
+<picture>https://images.prom.ua/7916410251_marker-chernyj-tonkij.jpg</picture>
+<picture>https://images.prom.ua/7034782232_marker-chernyj-tonkij.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Маркер перманентный чёрный тонкий Permanent</name>
+<name lang="ua">Маркер перманентний чорний тонкий Permanent</name>
+<description lang="ru"><![CDATA[<p><b>Маркер перманентный чёрный тонкий Permanent</b></p><p>Маркер с тонким наконечником пишет чётко и мелко там, где толстый оставит кляксу: на бирках, кабеле, инструменте.</p><p>Чернила стойкие, не смываются водой и ложатся на бумагу, картон, пластик, металл, стекло и дерево.</p><p><b>Преимущества</b></p><ul><li>Тонкая ровная линия</li><li>Стойкие чёрные чернила</li><li>Пишет на разных поверхностях</li><li>Помещается в карман</li></ul><p><b>Где пригодится</b></p><ul><li>Подпись коробок и банок</li><li>Маркировка кабеля и труб</li><li>Разметка плитки, металла, дерева</li><li>Офис, склад, школа</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: маркер перманентный</li><li>Цвет: чёрный</li><li>Наконечник: тонкий</li></ul><p><b>Совет:</b> пишите по сухой чистой поверхности и сразу закрывайте колпачок. Случайный след на гладком стекле или пластике снимет спирт.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Маркер перманентний чорний тонкий Permanent</b></p><p>Маркер із тонким наконечником пише чітко й дрібно там, де товстий лишить пляму: на бирках, кабелі, інструменті.</p><p>Чорнило стійке, не змивається водою та лягає на папір, картон, пластик, метал, скло й дерево.</p><p><b>Переваги</b></p><ul><li>Тонка рівна лінія</li><li>Стійке чорне чорнило</li><li>Пише на різних поверхнях</li><li>Вміщується в кишеню</li></ul><p><b>Де знадобиться</b></p><ul><li>Підпис коробок і банок</li><li>Маркування кабелю та труб</li><li>Розмітка плитки, металу, дерева</li><li>Офіс, склад, школа</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: маркер перманентний</li><li>Колір: чорний</li><li>Наконечник: тонкий</li></ul><p><b>Порада:</b> пишіть по сухій чистій поверхні й одразу закривайте ковпачок. Випадковий слід на гладкому склі або пластику зніме спирт.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8501" name="Вид" valuecode="11a6b856d77e184633802db242cf3ba3">маркер</param>
+<param paramcode="8503" name="Кількість"><![CDATA[1]]></param>
+<param paramcode="8504" name="Поверхня, що маркується" valuecode="fdd480eb0c91f929a5260b08ca3dd793,50993b0f44602548053d97d1cd855cb7">скло, метал</param>
+<param paramcode="8509" name="Колір наконечника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8506" name="Тип маркера" valuecode="cba469cd8d19ff334a2ab50b7cf3171e">незмивний</param>
+<param paramcode="8502" name="Вид маркера" valuecode="49453adf59ffbe19f64aab3d747664fe">перманентний</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Цвет чёрный; Тонкий наконечник; Тип Permanent; Для разных поверхностей; Стойкий след]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Колір чорний; Тонкий наконечник; Тип Permanent; Для різних поверхонь; Стійкий слід]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[140]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Маркер перманентный чёрный тонкий Permanent — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Маркер перманентний чорний тонкий Permanent — 1 шт.]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="8508" name="Товщина лінії" valuecode="a3a3c24a45c258f680d5d54d757dc7a2">тонка (1-2 мм)</param>
+<param paramcode="8507" name="Тип наконечника" valuecode="d4622381ccbbc4f3c2aec341c32d4261">круглий</param>
+<weight>15</weight>
+<width>15</width>
+<height>15</height>
+<length>145</length>
+</offer>
+<offer id="4769" available="true">
+<price>91.14</price>
+<price_old>96.54</price_old>
+<availability>in_stock</availability>
+<category code="2648">Маркери та олівці будівельні</category>
+<attribute_set code="2648">Маркери та олівці будівельні</attribute_set>
+<picture>https://images.prom.ua/7910396550_olivtsi-dlya-skla.jpg</picture>
+<picture>https://images.prom.ua/6384857738_olivtsi-dlya-skla.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Карандаши для стекла MASTERTOOL 176 мм набор 12 шт</name>
+<name lang="ua">Олівці для скла MASTERTOOL 176 мм набір 12 шт</name>
+<description lang="ru"><![CDATA[<p><b>Карандаши для стекла MASTERTOOL 176 мм, набор 12 шт.</b></p><p>Карандаши оставляют заметную линию на гладких поверхностях, где обычный карандаш не пишет: на стекле, зеркале, глазурованной плитке, керамике, металле и пластике.</p><p>Ими размечают линию реза стекла и плитки, места сверления, подписывают детали и заготовки. В наборе 12 карандашей длиной 176 мм.</p><p><b>Преимущества</b></p><ul><li>Пишут по гладким поверхностям</li><li>Заметная линия</li><li>12 штук в наборе</li><li>Длина 176 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Резка стекла и зеркал</li><li>Разметка плитки под сверление</li><li>Маркировка металла и пластика</li><li>Мастерская и стройка</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: карандаши для стекла</li><li>Длина: 176 мм</li><li>Количество в наборе: 12 шт.</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-1815</li></ul><p><b>Совет:</b> перед разметкой протрите поверхность от пыли и жира, тогда линия ляжет ровно. Цвет грифеля уточните у менеджера.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Олівці для скла MASTERTOOL 176 мм, набір 12 шт.</b></p><p>Олівці залишають помітну лінію на гладких поверхнях, де звичайний олівець не пише: на склі, дзеркалі, глазурованій плитці, кераміці, металі та пластику.</p><p>Ними розмічають лінію різу скла й плитки, місця свердління, підписують деталі та заготовки. У наборі 12 олівців завдовжки 176 мм.</p><p><b>Переваги</b></p><ul><li>Пишуть по гладких поверхнях</li><li>Помітна лінія</li><li>12 штук у наборі</li><li>Довжина 176 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Різання скла й дзеркал</li><li>Розмітка плитки під свердління</li><li>Маркування металу та пластику</li><li>Майстерня та будівництво</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: олівці для скла</li><li>Довжина: 176 мм</li><li>Кількість у наборі: 12 шт.</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-1815</li></ul><p><b>Порада:</b> перед розміткою протріть поверхню від пилу й жиру, тоді лінія ляже рівно. Колір грифеля уточніть у менеджера.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-1815]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8501" name="Вид" valuecode="2efed85a46bd1543f00a84d288e94af1">олівець</param>
+<param paramcode="8503" name="Кількість"><![CDATA[12]]></param>
+<param paramcode="8504" name="Поверхня, що маркується" valuecode="fdd480eb0c91f929a5260b08ca3dd793,ecc93bea3ef3cf879ffc2fd386c9de88">скло, кераміка</param>
+<param paramcode="8509" name="Колір наконечника" valuecode="hbrprb2v">різнокольоровий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8505" name="Тип олівця" valuecode="e6ef8f0790f487c2d77f58b4f30425a5">по склу</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Набор 12 шт; Длина 176 мм; Для стекла, керамики, плитки; Чёткий след; Разные цвета набора]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Набір 12 шт; Довжина 176 мм; Для скла, кераміки, плитки; Чіткий слід; Різні кольори набору]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[176]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Карандаши для стекла MASTERTOOL 176 мм набор 12 шт — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Олівці для скла MASTERTOOL 176 мм набір 12 шт — 1 шт.]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="8345" name="Упаковка" valuecode="ff2566e3c4d66d7388f61ced5c646afe">коробка картонна</param>
+<param paramcode="8508" name="Товщина лінії" valuecode="a3a3c24a45c258f680d5d54d757dc7a2">тонка (1-2 мм)</param>
+<param paramcode="8507" name="Тип наконечника" valuecode="d4622381ccbbc4f3c2aec341c32d4261">круглий</param>
+<weight>90</weight>
+<width>85</width>
+<height>15</height>
+<length>180</length>
+</offer>
+<offer id="5517" available="true">
+<price>52.75</price>
+<price_old>56.33</price_old>
+<availability>in_stock</availability>
+<category code="2648">Маркери та олівці будівельні</category>
+<attribute_set code="2648">Маркери та олівці будівельні</attribute_set>
+<picture>https://images.prom.ua/7910493614_karandashi-stolyarnye-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902915188_karandashi-stolyarnye-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Карандаши столярные 176 мм MASTERTOOL набор 12 шт</name>
+<name lang="ua">Олівці столярні 176 мм MASTERTOOL набір 12 шт</name>
+<description lang="ru"><![CDATA[<p><b>Карандаши столярные 176 мм, набор 12 шт., MASTERTOOL</b></p><p>Карандаши для разметки на стройке и в мастерской. Грифель толще обычного, поэтому линия хорошо видна на шершавой доске и не так быстро стирается.</p><p>В наборе 12 карандашей длиной 176 мм: хватит на бригаду или на долгий ремонт.</p><p><b>Преимущества</b></p><ul><li>Прочный грифель для грубых поверхностей</li><li>Чёткая заметная линия</li><li>12 штук в наборе</li><li>Точатся обычным ножом</li></ul><p><b>Где пригодится</b></p><ul><li>Разметка доски и бруса</li><li>Гипсокартон, фанера, ОСБ</li><li>Кирпич и бетон</li><li>Столярные и кровельные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: карандаши столярные</li><li>Длина: 176 мм</li><li>Количество в наборе: 12 шт.</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-1812</li></ul><p><b>Совет:</b> для точной разметки заточите грифель лопаткой, тогда линия вдоль угольника выходит тонкой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Олівці столярні 176 мм, набір 12 шт., MASTERTOOL</b></p><p>Олівці для розмітки на будівництві та в майстерні. Грифель товщий за звичайний, тому лінія добре видна на шорсткій дошці й не так швидко стирається.</p><p>У наборі 12 олівців завдовжки 176 мм: вистачить на бригаду або на довгий ремонт.</p><p><b>Переваги</b></p><ul><li>Міцний грифель для грубих поверхонь</li><li>Чітка помітна лінія</li><li>12 штук у наборі</li><li>Точаться звичайним ножем</li></ul><p><b>Де знадобиться</b></p><ul><li>Розмітка дошки та бруса</li><li>Гіпсокартон, фанера, ОСБ</li><li>Цегла та бетон</li><li>Столярні та покрівельні роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: олівці столярні</li><li>Довжина: 176 мм</li><li>Кількість у наборі: 12 шт.</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-1812</li></ul><p><b>Порада:</b> для точної розмітки заточіть грифель лопаткою, тоді лінія вздовж косинця виходить тонкою.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-1812]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8501" name="Вид" valuecode="2efed85a46bd1543f00a84d288e94af1">олівець</param>
+<param paramcode="8503" name="Кількість"><![CDATA[12]]></param>
+<param paramcode="8504" name="Поверхня, що маркується" valuecode="21faaeba5af2ba5995dc017c9bbd6a68">різна (універсальна)</param>
+<param paramcode="8509" name="Колір наконечника" valuecode="5uooq3p5">червоний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8505" name="Тип олівця" valuecode="d9dd64d382d88eabe4d817f1ae056303">будівельний</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 176 мм; Набор 12 шт; Для разметки; Чёткая линия]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 176 мм; Набір 12 шт; Для розмітки; Чітка лінія]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[176]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Карандаши столярные 176 мм MASTERTOOL набор 12 шт — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Олівці столярні 176 мм MASTERTOOL набір 12 шт — 1 шт.]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="8345" name="Упаковка" valuecode="ff2566e3c4d66d7388f61ced5c646afe">коробка картонна</param>
+<param paramcode="8508" name="Товщина лінії" valuecode="16b9898041e4ebb5f9b65845a8f302f8">середня (2-4 мм)</param>
+<param paramcode="8507" name="Тип наконечника" valuecode="6a7c63fc6dfd139e34051013bba1d08b">плоский</param>
+<weight>90</weight>
+<width>85</width>
+<height>15</height>
+<length>180</length>
+</offer>
+</offers>
+</yml_catalog>
