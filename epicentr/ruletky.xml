@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 00:16">
+<offers>
+<offer id="6633" available="true">
+<price>195.66</price>
+<price_old>208.1</price_old>
+<availability>in_stock</availability>
+<category code="2652">Рулетки</category>
+<attribute_set code="2652">Рулетки</attribute_set>
+<picture>https://images.prom.ua/7977044890_ruletka-10m-x.jpg</picture>
+<picture>https://images.prom.ua/7581787629_ruletka-10m-x.jpg</picture>
+<vendor code="c10cdefa091d4177a6fc989a14250a84">Geo-Lux</vendor>
+<name lang="ru">Рулетка 10 м х 22 мм Geo-lux с магнитом измерительная строительная</name>
+<name lang="ua">Рулетка 10 м х 22 мм Geo-lux з магнітом вимірювальна будівельна</name>
+<description lang="ru"><![CDATA[<p><b>Рулетка 10 м × 22 мм Geo-lux с магнитом</b></p><p>Рулетка для ежедневных замеров дома и на стройке. Магнит на зацепе держится за металлический профиль или трубу, поэтому измерять можно одному, без помощника.</p><p>Полотно 10 м шириной 22 мм меньше прогибается на вылете и хватает на стену или комнату целиком.</p><p><b>Преимущества</b></p><ul><li>Магнит держит полотно на металле</li><li>Удобно мерить одному</li><li>Длина полотна 10 м</li><li>Широкая лента 22 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж профиля и гипсокартона</li><li>Замеры мебели, окон и дверей</li><li>Слесарные и сварочные работы</li><li>Домашний набор инструментов</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: рулетка измерительная</li><li>Длина: 10 м</li><li>Ширина полотна: 22 мм</li><li>Магнит: есть</li><li>Бренд: Geo-lux</li></ul><p><b>Совет:</b> придерживайте полотно при сматывании, чтобы не выбить зацеп. Протирайте ленту от пыли и влаги, тогда шкала дольше остаётся чёткой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рулетка 10 м × 22 мм Geo-lux з магнітом</b></p><p>Рулетка для щоденних замірів удома й на будівництві. Магніт на зачепі тримається за металевий профіль чи трубу, тому вимірювати можна самому, без помічника.</p><p>Полотно 10 м завширшки 22 мм менше прогинається на вильоті, його вистачає на стіну чи кімнату цілком.</p><p><b>Переваги</b></p><ul><li>Магніт тримає полотно на металі</li><li>Зручно міряти самому</li><li>Довжина полотна 10 м</li><li>Широка стрічка 22 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж профілю та гіпсокартону</li><li>Заміри меблів, вікон і дверей</li><li>Слюсарні та зварювальні роботи</li><li>Домашній набір інструментів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рулетка вимірювальна</li><li>Довжина: 10 м</li><li>Ширина полотна: 22 мм</li><li>Магніт: є</li><li>Бренд: Geo-lux</li></ul><p><b>Порада:</b> притримуйте полотно під час змотування, щоб не вибити зачіп. Протирайте стрічку від пилу та вологи, тоді шкала довше лишається чіткою.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8953" name="Механізм змотування рулетки" valuecode="ce686bbf81b9d0dcde762e530475cd11">з поворотною пружиною</param>
+<param paramcode="8954" name="Наявність магніту на гачку" valuecode="yes">так</param>
+<param paramcode="8949" name="Довжина стрічки"><![CDATA[10]]></param>
+<param paramcode="7921" name="Вимірювальна шкала" valuecode="e3c95c2d98a140b6293d9ca7a901beda">метрична</param>
+<param paramcode="8950" name="Кількість фіксаторів стрічки"><![CDATA[1]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="68a4992f35fa9a7df382e3aabb25d55d">холдер</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 10 м; Ширина полотна 22 мм; Магнитный крючок; Фиксация на металле; Удобна для измерений]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 10 м; Ширина полотна 22 мм; Магнітний гачок; Фіксація на металі; Зручна для вимірювань]]></param>
+<param paramcode="8952" name="Матеріал стрічки рулетки" valuecode="0fa284c6d7f00745257d0002a9f40c31">метал</param>
+<param paramcode="8951" name="Корпус рулетки" valuecode="27eeb8f0528e3030252a4631a8d7e95b">металевий</param>
+<param paramcode="8349" name="Ширина стрічки"><![CDATA[22]]></param>
+<param paramcode="8955" name="Технічні особливості" valuecode="3cef7248ebe25eb905824d6fac7d6434">кліпса для кріплення на поясі</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>420</weight>
+<width>90</width>
+<height>45</height>
+<length>90</length>
+</offer>
+<offer id="6535" available="true">
+<price>66.22</price>
+<price_old>70.37</price_old>
+<availability>in_stock</availability>
+<category code="2652">Рулетки</category>
+<attribute_set code="2652">Рулетки</attribute_set>
+<picture>https://images.prom.ua/7972076280_ruletka-3m-x.jpg</picture>
+<picture>https://images.prom.ua/7581191870_ruletka-3m-x.jpg</picture>
+<vendor code="c10cdefa091d4177a6fc989a14250a84">Geo-Lux</vendor>
+<name lang="ru">Рулетка 3 м х 14 мм Geo-lux с магнитом измерительная строительная</name>
+<name lang="ua">Рулетка 3 м х 14 мм Geo-lux з магнітом вимірювальна будівельна</name>
+<description lang="ru"><![CDATA[<p><b>Рулетка 3 м × 14 мм Geo-lux с магнитом</b></p><p>Рулетка для ежедневных замеров дома и на стройке. Магнит на зацепе держится за металлический профиль или трубу, поэтому измерять можно одному, без помощника.</p><p>Полотно 3 м шириной 14 мм сматывается в небольшой корпус, который удобно носить в кармане или на поясе.</p><p><b>Преимущества</b></p><ul><li>Магнит держит полотно на металле</li><li>Удобно мерить одному</li><li>Длина полотна 3 м</li><li>Небольшой корпус для кармана</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж профиля и гипсокартона</li><li>Замеры мебели, окон и дверей</li><li>Слесарные и сварочные работы</li><li>Домашний набор инструментов</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: рулетка измерительная</li><li>Длина: 3 м</li><li>Ширина полотна: 14 мм</li><li>Магнит: есть</li><li>Бренд: Geo-lux</li></ul><p><b>Совет:</b> придерживайте полотно при сматывании, чтобы не выбить зацеп. Протирайте ленту от пыли и влаги, тогда шкала дольше остаётся чёткой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рулетка 3 м × 14 мм Geo-lux з магнітом</b></p><p>Рулетка для щоденних замірів удома й на будівництві. Магніт на зачепі тримається за металевий профіль чи трубу, тому вимірювати можна самому, без помічника.</p><p>Полотно 3 м завширшки 14 мм змотується в невеликий корпус, який зручно носити в кишені чи на поясі.</p><p><b>Переваги</b></p><ul><li>Магніт тримає полотно на металі</li><li>Зручно міряти самому</li><li>Довжина полотна 3 м</li><li>Невеликий корпус для кишені</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж профілю та гіпсокартону</li><li>Заміри меблів, вікон і дверей</li><li>Слюсарні та зварювальні роботи</li><li>Домашній набір інструментів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рулетка вимірювальна</li><li>Довжина: 3 м</li><li>Ширина полотна: 14 мм</li><li>Магніт: є</li><li>Бренд: Geo-lux</li></ul><p><b>Порада:</b> притримуйте полотно під час змотування, щоб не вибити зачіп. Протирайте стрічку від пилу та вологи, тоді шкала довше лишається чіткою.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8953" name="Механізм змотування рулетки" valuecode="ce686bbf81b9d0dcde762e530475cd11">з поворотною пружиною</param>
+<param paramcode="8954" name="Наявність магніту на гачку" valuecode="yes">так</param>
+<param paramcode="8949" name="Довжина стрічки"><![CDATA[3]]></param>
+<param paramcode="7921" name="Вимірювальна шкала" valuecode="e3c95c2d98a140b6293d9ca7a901beda">метрична</param>
+<param paramcode="8950" name="Кількість фіксаторів стрічки"><![CDATA[1]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="68a4992f35fa9a7df382e3aabb25d55d">холдер</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 3 м; Ширина полотна 14 мм; Магнитный крючок; Фиксация на металле; Удобна для измерений]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 3 м; Ширина полотна 14 мм; Магнітний гачок; Фіксація на металі; Зручна для вимірювань]]></param>
+<param paramcode="8952" name="Матеріал стрічки рулетки" valuecode="0fa284c6d7f00745257d0002a9f40c31">метал</param>
+<param paramcode="8951" name="Корпус рулетки" valuecode="27eeb8f0528e3030252a4631a8d7e95b">металевий</param>
+<param paramcode="8349" name="Ширина стрічки"><![CDATA[14]]></param>
+<param paramcode="8955" name="Технічні особливості" valuecode="3cef7248ebe25eb905824d6fac7d6434">кліпса для кріплення на поясі</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>110</weight>
+<width>65</width>
+<height>35</height>
+<length>70</length>
+</offer>
+<offer id="6563" available="true">
+<price>84.48</price>
+<price_old>90.65</price_old>
+<availability>in_stock</availability>
+<category code="2652">Рулетки</category>
+<attribute_set code="2652">Рулетки</attribute_set>
+<picture>https://images.prom.ua/7971866151_ruletka-5m-x.jpg</picture>
+<picture>https://images.prom.ua/7581764395_ruletka-5m-x.jpg</picture>
+<vendor code="c10cdefa091d4177a6fc989a14250a84">Geo-Lux</vendor>
+<name lang="ru">Рулетка 5 м х 17 мм Geo-lux с магнитом измерительная строительная</name>
+<name lang="ua">Рулетка 5 м х 17 мм Geo-lux з магнітом вимірювальна будівельна</name>
+<description lang="ru"><![CDATA[<p><b>Рулетка 5 м × 17 мм Geo-lux с магнитом</b></p><p>Рулетка для ежедневных замеров дома и на стройке. Магнит на зацепе держится за металлический профиль или трубу, поэтому измерять можно одному, без помощника.</p><p>Полотно 5 м шириной 17 мм сматывается в небольшой корпус, который удобно носить в кармане или на поясе.</p><p><b>Преимущества</b></p><ul><li>Магнит держит полотно на металле</li><li>Удобно мерить одному</li><li>Длина полотна 5 м</li><li>Небольшой корпус для кармана</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж профиля и гипсокартона</li><li>Замеры мебели, окон и дверей</li><li>Слесарные и сварочные работы</li><li>Домашний набор инструментов</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: рулетка измерительная</li><li>Длина: 5 м</li><li>Ширина полотна: 17 мм</li><li>Магнит: есть</li><li>Бренд: Geo-lux</li></ul><p><b>Совет:</b> придерживайте полотно при сматывании, чтобы не выбить зацеп. Протирайте ленту от пыли и влаги, тогда шкала дольше остаётся чёткой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рулетка 5 м × 17 мм Geo-lux з магнітом</b></p><p>Рулетка для щоденних замірів удома й на будівництві. Магніт на зачепі тримається за металевий профіль чи трубу, тому вимірювати можна самому, без помічника.</p><p>Полотно 5 м завширшки 17 мм змотується в невеликий корпус, який зручно носити в кишені чи на поясі.</p><p><b>Переваги</b></p><ul><li>Магніт тримає полотно на металі</li><li>Зручно міряти самому</li><li>Довжина полотна 5 м</li><li>Невеликий корпус для кишені</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж профілю та гіпсокартону</li><li>Заміри меблів, вікон і дверей</li><li>Слюсарні та зварювальні роботи</li><li>Домашній набір інструментів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рулетка вимірювальна</li><li>Довжина: 5 м</li><li>Ширина полотна: 17 мм</li><li>Магніт: є</li><li>Бренд: Geo-lux</li></ul><p><b>Порада:</b> притримуйте полотно під час змотування, щоб не вибити зачіп. Протирайте стрічку від пилу та вологи, тоді шкала довше лишається чіткою.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8953" name="Механізм змотування рулетки" valuecode="ce686bbf81b9d0dcde762e530475cd11">з поворотною пружиною</param>
+<param paramcode="8954" name="Наявність магніту на гачку" valuecode="yes">так</param>
+<param paramcode="8949" name="Довжина стрічки"><![CDATA[5]]></param>
+<param paramcode="7921" name="Вимірювальна шкала" valuecode="e3c95c2d98a140b6293d9ca7a901beda">метрична</param>
+<param paramcode="8950" name="Кількість фіксаторів стрічки"><![CDATA[1]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="68a4992f35fa9a7df382e3aabb25d55d">холдер</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 5 м; Ширина полотна 17 мм; Магнитный крючок; Фиксация на металле; Удобна для измерений]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 5 м; Ширина полотна 17 мм; Магнітний гачок; Фіксація на металі; Зручна для вимірювань]]></param>
+<param paramcode="8952" name="Матеріал стрічки рулетки" valuecode="0fa284c6d7f00745257d0002a9f40c31">метал</param>
+<param paramcode="8951" name="Корпус рулетки" valuecode="27eeb8f0528e3030252a4631a8d7e95b">металевий</param>
+<param paramcode="8349" name="Ширина стрічки"><![CDATA[17]]></param>
+<param paramcode="8955" name="Технічні особливості" valuecode="3cef7248ebe25eb905824d6fac7d6434">кліпса для кріплення на поясі</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>190</weight>
+<width>70</width>
+<height>40</height>
+<length>75</length>
+</offer>
+<offer id="6585" available="true">
+<price>142.13</price>
+<price_old>150.07</price_old>
+<availability>in_stock</availability>
+<category code="2652">Рулетки</category>
+<attribute_set code="2652">Рулетки</attribute_set>
+<picture>https://images.prom.ua/7977120694_ruletka-75m-x.jpg</picture>
+<picture>https://images.prom.ua/7581777052_ruletka-75m-x.jpg</picture>
+<vendor code="c10cdefa091d4177a6fc989a14250a84">Geo-Lux</vendor>
+<name lang="ru">Рулетка 7,5 м х 22 мм Geo-lux с магнитом измерительная строительная</name>
+<name lang="ua">Рулетка 7,5 м х 22 мм Geo-lux з магнітом вимірювальна будівельна</name>
+<description lang="ru"><![CDATA[<p><b>Рулетка 7,5 м × 22 мм Geo-lux с магнитом</b></p><p>Рулетка для ежедневных замеров дома и на стройке. Магнит на зацепе держится за металлический профиль или трубу, поэтому измерять можно одному, без помощника.</p><p>Полотно 7,5 м шириной 22 мм меньше прогибается на вылете и хватает на стену или комнату целиком.</p><p><b>Преимущества</b></p><ul><li>Магнит держит полотно на металле</li><li>Удобно мерить одному</li><li>Длина полотна 7,5 м</li><li>Широкая лента 22 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж профиля и гипсокартона</li><li>Замеры мебели, окон и дверей</li><li>Слесарные и сварочные работы</li><li>Домашний набор инструментов</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: рулетка измерительная</li><li>Длина: 7,5 м</li><li>Ширина полотна: 22 мм</li><li>Магнит: есть</li><li>Бренд: Geo-lux</li></ul><p><b>Совет:</b> придерживайте полотно при сматывании, чтобы не выбить зацеп. Протирайте ленту от пыли и влаги, тогда шкала дольше остаётся чёткой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рулетка 7,5 м × 22 мм Geo-lux з магнітом</b></p><p>Рулетка для щоденних замірів удома й на будівництві. Магніт на зачепі тримається за металевий профіль чи трубу, тому вимірювати можна самому, без помічника.</p><p>Полотно 7,5 м завширшки 22 мм менше прогинається на вильоті, його вистачає на стіну чи кімнату цілком.</p><p><b>Переваги</b></p><ul><li>Магніт тримає полотно на металі</li><li>Зручно міряти самому</li><li>Довжина полотна 7,5 м</li><li>Широка стрічка 22 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж профілю та гіпсокартону</li><li>Заміри меблів, вікон і дверей</li><li>Слюсарні та зварювальні роботи</li><li>Домашній набір інструментів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рулетка вимірювальна</li><li>Довжина: 7,5 м</li><li>Ширина полотна: 22 мм</li><li>Магніт: є</li><li>Бренд: Geo-lux</li></ul><p><b>Порада:</b> притримуйте полотно під час змотування, щоб не вибити зачіп. Протирайте стрічку від пилу та вологи, тоді шкала довше лишається чіткою.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8953" name="Механізм змотування рулетки" valuecode="ce686bbf81b9d0dcde762e530475cd11">з поворотною пружиною</param>
+<param paramcode="8954" name="Наявність магніту на гачку" valuecode="yes">так</param>
+<param paramcode="8949" name="Довжина стрічки"><![CDATA[7.5]]></param>
+<param paramcode="7921" name="Вимірювальна шкала" valuecode="e3c95c2d98a140b6293d9ca7a901beda">метрична</param>
+<param paramcode="8950" name="Кількість фіксаторів стрічки"><![CDATA[1]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="68a4992f35fa9a7df382e3aabb25d55d">холдер</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 7,5 м; Ширина полотна 22 мм; Магнитный крючок; Фиксация на металле; Удобна для измерений]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 7,5 м; Ширина полотна 22 мм; Магнітний гачок; Фіксація на металі; Зручна для вимірювань]]></param>
+<param paramcode="8952" name="Матеріал стрічки рулетки" valuecode="0fa284c6d7f00745257d0002a9f40c31">метал</param>
+<param paramcode="8951" name="Корпус рулетки" valuecode="27eeb8f0528e3030252a4631a8d7e95b">металевий</param>
+<param paramcode="8349" name="Ширина стрічки"><![CDATA[22]]></param>
+<param paramcode="8955" name="Технічні особливості" valuecode="3cef7248ebe25eb905824d6fac7d6434">кліпса для кріплення на поясі</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>320</weight>
+<width>85</width>
+<height>45</height>
+<length>90</length>
+</offer>
+<offer id="5440" available="true">
+<price>303.49</price>
+<price_old>324.6</price_old>
+<availability>in_stock</availability>
+<category code="2652">Рулетки</category>
+<attribute_set code="2652">Рулетки</attribute_set>
+<picture>https://images.prom.ua/7910698678_ruletka-mastertool-shiftlock.jpg</picture>
+<picture>https://images.prom.ua/6902912478_ruletka-mastertool-shiftlock.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Рулетка строительная MASTERTOOL Shiftlock 10 м х 25 мм нейлоновое покрытие</name>
+<name lang="ua">Рулетка будівельна MASTERTOOL Shiftlock 10 м х 25 мм нейлонове покриття</name>
+<description lang="ru"><![CDATA[<p><b>Рулетка MASTERTOOL Shiftlock 10 м × 25 мм</b></p><p>Рулетка для ежедневных замеров на стройке, в ремонте и мастерской. Фиксатор держит полотно на нужной длине, пока вы ставите отметку.</p><p>Нейлоновое покрытие защищает шкалу от стирания и царапин, поэтому деления дольше остаются чёткими. Длина 10 м, ширина полотна 25 мм.</p><p><b>Преимущества</b></p><ul><li>Полотно фиксируется и не убегает</li><li>Нейлон бережёт шкалу</li><li>Ширина полотна 25 мм</li><li>Удобно работать одному</li></ul><p><b>Где пригодится</b></p><ul><li>Замеры комнат, окон и дверей</li><li>Раскрой гипсокартона и доски</li><li>Сборка мебели</li><li>Стройка и ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: рулетка измерительная</li><li>Модель: Shiftlock</li><li>Длина: 10 м</li><li>Ширина полотна: 25 мм</li><li>Покрытие полотна: нейлон</li><li>Фиксатор: есть</li><li>Бренд: MASTERTOOL</li></ul><p><b>Совет:</b> придерживайте ленту при сматывании, тогда зацеп не разболтается. Мокрое полотно протрите перед тем, как убрать в корпус.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рулетка MASTERTOOL Shiftlock 10 м × 25 мм</b></p><p>Рулетка для щоденних замірів на будівництві, у ремонті та майстерні. Фіксатор тримає полотно на потрібній довжині, поки ви ставите позначку.</p><p>Нейлонове покриття захищає шкалу від стирання та подряпин, тому поділки довше лишаються чіткими. Довжина 10 м, ширина полотна 25 мм.</p><p><b>Переваги</b></p><ul><li>Полотно фіксується й не тікає</li><li>Нейлон береже шкалу</li><li>Ширина полотна 25 мм</li><li>Зручно працювати одному</li></ul><p><b>Де знадобиться</b></p><ul><li>Заміри кімнат, вікон і дверей</li><li>Розкрій гіпсокартону та дошки</li><li>Складання меблів</li><li>Будівництво та ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рулетка вимірювальна</li><li>Модель: Shiftlock</li><li>Довжина: 10 м</li><li>Ширина полотна: 25 мм</li><li>Покриття полотна: нейлон</li><li>Фіксатор: є</li><li>Бренд: MASTERTOOL</li></ul><p><b>Порада:</b> притримуйте стрічку під час змотування, тоді зачіп не розхитається. Мокре полотно протріть перед тим, як сховати в корпус.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[62-1025]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8953" name="Механізм змотування рулетки" valuecode="ce686bbf81b9d0dcde762e530475cd11">з поворотною пружиною</param>
+<param paramcode="8954" name="Наявність магніту на гачку" valuecode="no">ні</param>
+<param paramcode="8949" name="Довжина стрічки"><![CDATA[10]]></param>
+<param paramcode="7921" name="Вимірювальна шкала" valuecode="e3c95c2d98a140b6293d9ca7a901beda">метрична</param>
+<param paramcode="8950" name="Кількість фіксаторів стрічки"><![CDATA[1]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="68a4992f35fa9a7df382e3aabb25d55d">холдер</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 10 м; Ширина полотна 25 мм; Фиксатор полотна; Нейлоновое покрытие]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 10 м; Ширина полотна 25 мм; Фіксатор полотна; Нейлонове покриття]]></param>
+<param paramcode="8952" name="Матеріал стрічки рулетки" valuecode="0fa284c6d7f00745257d0002a9f40c31">метал</param>
+<param paramcode="8951" name="Корпус рулетки" valuecode="ab6f73115736c25c5afefc90caa81be0">нейлоновий</param>
+<param paramcode="8349" name="Ширина стрічки"><![CDATA[25]]></param>
+<param paramcode="8955" name="Технічні особливості" valuecode="3cef7248ebe25eb905824d6fac7d6434">кліпса для кріплення на поясі</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>480</weight>
+<width>90</width>
+<height>50</height>
+<length>95</length>
+</offer>
+<offer id="5446" available="false">
+<price>159.04</price>
+<price_old>168.78</price_old>
+<availability>out_of_stock</availability>
+<category code="2652">Рулетки</category>
+<attribute_set code="2652">Рулетки</attribute_set>
+<picture>https://images.prom.ua/7910694435_ruletka-mastertool-shiftlock.jpg</picture>
+<picture>https://images.prom.ua/6902912488_ruletka-mastertool-shiftlock.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Рулетка строительная MASTERTOOL Shiftlock 5 м х 19 мм нейлоновое покрытие</name>
+<name lang="ua">Рулетка будівельна MASTERTOOL Shiftlock 5 м х 19 мм нейлонове покриття</name>
+<description lang="ru"><![CDATA[<p><b>Рулетка MASTERTOOL Shiftlock 5 м × 19 мм</b></p><p>Рулетка для ежедневных замеров на стройке, в ремонте и мастерской. Фиксатор держит полотно на нужной длине, пока вы ставите отметку.</p><p>Нейлоновое покрытие защищает шкалу от стирания и царапин, поэтому деления дольше остаются чёткими. Длина 5 м, ширина полотна 19 мм.</p><p><b>Преимущества</b></p><ul><li>Полотно фиксируется и не убегает</li><li>Нейлон бережёт шкалу</li><li>Ширина полотна 19 мм</li><li>Удобно работать одному</li></ul><p><b>Где пригодится</b></p><ul><li>Замеры комнат, окон и дверей</li><li>Раскрой гипсокартона и доски</li><li>Сборка мебели</li><li>Стройка и ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: рулетка измерительная</li><li>Модель: Shiftlock</li><li>Длина: 5 м</li><li>Ширина полотна: 19 мм</li><li>Покрытие полотна: нейлон</li><li>Фиксатор: есть</li><li>Бренд: MASTERTOOL</li></ul><p><b>Совет:</b> придерживайте ленту при сматывании, тогда зацеп не разболтается. Мокрое полотно протрите перед тем, как убрать в корпус.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рулетка MASTERTOOL Shiftlock 5 м × 19 мм</b></p><p>Рулетка для щоденних замірів на будівництві, у ремонті та майстерні. Фіксатор тримає полотно на потрібній довжині, поки ви ставите позначку.</p><p>Нейлонове покриття захищає шкалу від стирання та подряпин, тому поділки довше лишаються чіткими. Довжина 5 м, ширина полотна 19 мм.</p><p><b>Переваги</b></p><ul><li>Полотно фіксується й не тікає</li><li>Нейлон береже шкалу</li><li>Ширина полотна 19 мм</li><li>Зручно працювати одному</li></ul><p><b>Де знадобиться</b></p><ul><li>Заміри кімнат, вікон і дверей</li><li>Розкрій гіпсокартону та дошки</li><li>Складання меблів</li><li>Будівництво та ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рулетка вимірювальна</li><li>Модель: Shiftlock</li><li>Довжина: 5 м</li><li>Ширина полотна: 19 мм</li><li>Покриття полотна: нейлон</li><li>Фіксатор: є</li><li>Бренд: MASTERTOOL</li></ul><p><b>Порада:</b> притримуйте стрічку під час змотування, тоді зачіп не розхитається. Мокре полотно протріть перед тим, як сховати в корпус.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[62-5019]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8953" name="Механізм змотування рулетки" valuecode="ce686bbf81b9d0dcde762e530475cd11">з поворотною пружиною</param>
+<param paramcode="8954" name="Наявність магніту на гачку" valuecode="no">ні</param>
+<param paramcode="8949" name="Довжина стрічки"><![CDATA[5]]></param>
+<param paramcode="7921" name="Вимірювальна шкала" valuecode="e3c95c2d98a140b6293d9ca7a901beda">метрична</param>
+<param paramcode="8950" name="Кількість фіксаторів стрічки"><![CDATA[1]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="68a4992f35fa9a7df382e3aabb25d55d">холдер</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 5 м; Ширина полотна 19 мм; Фиксатор полотна; Нейлоновое покрытие]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 5 м; Ширина полотна 19 мм; Фіксатор полотна; Нейлонове покриття]]></param>
+<param paramcode="8952" name="Матеріал стрічки рулетки" valuecode="0fa284c6d7f00745257d0002a9f40c31">метал</param>
+<param paramcode="8951" name="Корпус рулетки" valuecode="ab6f73115736c25c5afefc90caa81be0">нейлоновий</param>
+<param paramcode="8349" name="Ширина стрічки"><![CDATA[19]]></param>
+<param paramcode="8955" name="Технічні особливості" valuecode="3cef7248ebe25eb905824d6fac7d6434">кліпса для кріплення на поясі</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>230</weight>
+<width>75</width>
+<height>40</height>
+<length>80</length>
+</offer>
+<offer id="5434" available="true">
+<price>250.32</price>
+<price_old>262.99</price_old>
+<availability>in_stock</availability>
+<category code="2652">Рулетки</category>
+<attribute_set code="2652">Рулетки</attribute_set>
+<picture>https://images.prom.ua/7981295874_ruletka-mastertool-shiftlock.jpg</picture>
+<picture>https://images.prom.ua/6902910146_ruletka-mastertool-shiftlock.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Рулетка строительная MASTERTOOL Shiftlock 8 м х 25 мм нейлоновое покрытие</name>
+<name lang="ua">Рулетка будівельна MASTERTOOL Shiftlock 8 м х 25 мм нейлонове покриття</name>
+<description lang="ru"><![CDATA[<p><b>Рулетка MASTERTOOL Shiftlock 8 м × 25 мм</b></p><p>Рулетка для ежедневных замеров на стройке, в ремонте и мастерской. Фиксатор держит полотно на нужной длине, пока вы ставите отметку.</p><p>Нейлоновое покрытие защищает шкалу от стирания и царапин, поэтому деления дольше остаются чёткими. Длина 8 м, ширина полотна 25 мм.</p><p><b>Преимущества</b></p><ul><li>Полотно фиксируется и не убегает</li><li>Нейлон бережёт шкалу</li><li>Ширина полотна 25 мм</li><li>Удобно работать одному</li></ul><p><b>Где пригодится</b></p><ul><li>Замеры комнат, окон и дверей</li><li>Раскрой гипсокартона и доски</li><li>Сборка мебели</li><li>Стройка и ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: рулетка измерительная</li><li>Модель: Shiftlock</li><li>Длина: 8 м</li><li>Ширина полотна: 25 мм</li><li>Покрытие полотна: нейлон</li><li>Фиксатор: есть</li><li>Бренд: MASTERTOOL</li></ul><p><b>Совет:</b> придерживайте ленту при сматывании, тогда зацеп не разболтается. Мокрое полотно протрите перед тем, как убрать в корпус.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рулетка MASTERTOOL Shiftlock 8 м × 25 мм</b></p><p>Рулетка для щоденних замірів на будівництві, у ремонті та майстерні. Фіксатор тримає полотно на потрібній довжині, поки ви ставите позначку.</p><p>Нейлонове покриття захищає шкалу від стирання та подряпин, тому поділки довше лишаються чіткими. Довжина 8 м, ширина полотна 25 мм.</p><p><b>Переваги</b></p><ul><li>Полотно фіксується й не тікає</li><li>Нейлон береже шкалу</li><li>Ширина полотна 25 мм</li><li>Зручно працювати одному</li></ul><p><b>Де знадобиться</b></p><ul><li>Заміри кімнат, вікон і дверей</li><li>Розкрій гіпсокартону та дошки</li><li>Складання меблів</li><li>Будівництво та ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рулетка вимірювальна</li><li>Модель: Shiftlock</li><li>Довжина: 8 м</li><li>Ширина полотна: 25 мм</li><li>Покриття полотна: нейлон</li><li>Фіксатор: є</li><li>Бренд: MASTERTOOL</li></ul><p><b>Порада:</b> притримуйте стрічку під час змотування, тоді зачіп не розхитається. Мокре полотно протріть перед тим, як сховати в корпус.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[62-8025]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8953" name="Механізм змотування рулетки" valuecode="ce686bbf81b9d0dcde762e530475cd11">з поворотною пружиною</param>
+<param paramcode="8954" name="Наявність магніту на гачку" valuecode="no">ні</param>
+<param paramcode="8949" name="Довжина стрічки"><![CDATA[8]]></param>
+<param paramcode="7921" name="Вимірювальна шкала" valuecode="e3c95c2d98a140b6293d9ca7a901beda">метрична</param>
+<param paramcode="8950" name="Кількість фіксаторів стрічки"><![CDATA[1]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="68a4992f35fa9a7df382e3aabb25d55d">холдер</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 8 м; Ширина полотна 25 мм; Фиксатор полотна; Нейлоновое покрытие]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 8 м; Ширина полотна 25 мм; Фіксатор полотна; Нейлонове покриття]]></param>
+<param paramcode="8952" name="Матеріал стрічки рулетки" valuecode="0fa284c6d7f00745257d0002a9f40c31">метал</param>
+<param paramcode="8951" name="Корпус рулетки" valuecode="ab6f73115736c25c5afefc90caa81be0">нейлоновий</param>
+<param paramcode="8349" name="Ширина стрічки"><![CDATA[25]]></param>
+<param paramcode="8955" name="Технічні особливості" valuecode="3cef7248ebe25eb905824d6fac7d6434">кліпса для кріплення на поясі</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>400</weight>
+<width>85</width>
+<height>50</height>
+<length>90</length>
+</offer>
+<offer id="5642" available="true">
+<price>81.75</price>
+<price_old>88.39</price_old>
+<availability>in_stock</availability>
+<category code="2652">Рулетки</category>
+<attribute_set code="2652">Рулетки</attribute_set>
+<picture>https://images.prom.ua/7913018734_ruletka-mastertool-3.jpg</picture>
+<picture>https://images.prom.ua/6902917753_ruletka-mastertool-3.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Рулетка строительная с магнитом MASTERTOOL 3 м х 16 мм автофиксатор</name>
+<name lang="ua">Рулетка будівельна з магнітом MASTERTOOL 3 м х 16 мм автофіксатор</name>
+<description lang="ru"><![CDATA[<p><b>Рулетка MASTERTOOL 3 м × 16 мм с магнитами</b></p><p>Магниты держат рулетку на профиле, трубе или другом металле, поэтому мерить можно одному. Полотно фиксируется автоматически и не убегает назад.</p><p>Прорезиненное покрытие TPR смягчает удары и не скользит в руке. Длина 3 м, ширина полотна 16 мм.</p><p><b>Преимущества</b></p><ul><li>Магниты освобождают вторую руку</li><li>Автоматическая фиксация полотна</li><li>Противоударное покрытие TPR</li><li>Чёткая удобная шкала</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж профиля и гипсокартона</li><li>Сварочные и слесарные работы</li><li>Замеры мебели, окон и дверей</li><li>Домашний набор инструментов</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: рулетка измерительная</li><li>Длина: 3 м</li><li>Ширина полотна: 16 мм</li><li>Фиксатор: автоматический</li><li>Магниты: есть</li><li>Покрытие корпуса: TPR</li><li>Бренд: MASTERTOOL</li></ul><p><b>Совет:</b> придерживайте ленту при сматывании, тогда зацеп не разболтается. Металлическую стружку с магнитов снимайте тряпкой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рулетка MASTERTOOL 3 м × 16 мм з магнітами</b></p><p>Магніти тримають рулетку на профілі, трубі або іншому металі, тому міряти можна одному. Полотно фіксується автоматично й не тікає назад.</p><p>Прогумоване покриття TPR пом'якшує удари та не ковзає в руці. Довжина 3 м, ширина полотна 16 мм.</p><p><b>Переваги</b></p><ul><li>Магніти звільняють другу руку</li><li>Автоматична фіксація полотна</li><li>Протиударне покриття TPR</li><li>Чітка зручна шкала</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж профілю та гіпсокартону</li><li>Зварювальні та слюсарні роботи</li><li>Заміри меблів, вікон і дверей</li><li>Домашній набір інструментів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рулетка вимірювальна</li><li>Довжина: 3 м</li><li>Ширина полотна: 16 мм</li><li>Фіксатор: автоматичний</li><li>Магніти: є</li><li>Покриття корпусу: TPR</li><li>Бренд: MASTERTOOL</li></ul><p><b>Порада:</b> притримуйте стрічку під час змотування, тоді зачіп не розхитається. Металеву стружку з магнітів знімайте ганчіркою.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[61-0316]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8953" name="Механізм змотування рулетки" valuecode="ce686bbf81b9d0dcde762e530475cd11">з поворотною пружиною</param>
+<param paramcode="8954" name="Наявність магніту на гачку" valuecode="yes">так</param>
+<param paramcode="8949" name="Довжина стрічки"><![CDATA[3]]></param>
+<param paramcode="7921" name="Вимірювальна шкала" valuecode="e3c95c2d98a140b6293d9ca7a901beda">метрична</param>
+<param paramcode="8950" name="Кількість фіксаторів стрічки"><![CDATA[1]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="68a4992f35fa9a7df382e3aabb25d55d">холдер</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 3 м; Ширина полотна 16 мм; Автоматический фиксатор; Магниты на крючке; Покрытие TPR]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 3 м; Ширина полотна 16 мм; Автоматичний фіксатор; Магніти на гачку; Покриття TPR]]></param>
+<param paramcode="8952" name="Матеріал стрічки рулетки" valuecode="0fa284c6d7f00745257d0002a9f40c31">метал</param>
+<param paramcode="8951" name="Корпус рулетки" valuecode="91f0f6b74a057765a8376a991bf2910d">прогумований</param>
+<param paramcode="8349" name="Ширина стрічки"><![CDATA[16]]></param>
+<param paramcode="8955" name="Технічні особливості" valuecode="3cef7248ebe25eb905824d6fac7d6434">кліпса для кріплення на поясі</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>140</weight>
+<width>85</width>
+<height>40</height>
+<length>120</length>
+</offer>
+<offer id="4470" available="true">
+<price>99.79</price>
+<price_old>108.48</price_old>
+<availability>in_stock</availability>
+<category code="2652">Рулетки</category>
+<attribute_set code="2652">Рулетки</attribute_set>
+<picture>https://images.prom.ua/7881101893_ruletka-mastertool-3.jpg</picture>
+<picture>https://images.prom.ua/6384845218_ruletka-mastertool-3.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Рулетка строительная MASTERTOOL Shiftlock 3 м х 16 мм нейлоновое покрытие</name>
+<name lang="ua">Рулетка будівельна MASTERTOOL Shiftlock 3 м х 16 мм нейлонове покриття</name>
+<description lang="ru"><![CDATA[<p><b>Рулетка MASTERTOOL 3 м × 16 мм тип «Shiftlock» с фиксатором полотна и нейлоновым покрытием</b></p><p>Рулетка MASTERTOOL длиной 3 м и шириной полотна 16 мм типа «Shiftlock» с фиксатором полотна. Нейлоновое покрытие защищает шкалу от стирания. Фиксатор удерживает полотно в вытянутом положении, что удобно при измерениях без помощника. Компактная рулетка подходит для строительных, столярных и бытовых работ.</p><p>Рулетка 3 м с полотном шириной 16 мм и фиксатором Shiftlock. Нейлоновое покрытие защищает разметку от стирания, поэтому шкала долго остаётся чёткой. Подходит для замеров при ремонте, строительстве и сборке мебели.</p><p><b>Преимущества</b></p><ul><li>Длина 3 м, ширина полотна 16 мм</li><li>Тип «Shiftlock» — фиксатор полотна</li><li>Нейлоновое покрытие полотна</li><li>Защита шкалы от стирания</li><li>Компактная</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Измерения при ремонте</li><li>Столярные и строительные работы</li><li>Разметка</li><li>Бытовые нужды</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: рулетка</li><li>Бренд: MASTERTOOL</li><li>Длина: 3 м</li><li>Ширина полотна: 16 мм</li><li>Тип: Shiftlock</li><li>Покрытие: нейлон</li></ul><p><b>Уход:</b> оберегайте полотно от перегибов и загрязнения, храните в сухом месте.</p><p><b>Совет:</b> не отпускайте полотно резко — придерживайте его при сматывании, чтобы крючок не ударялся о корпус и не расшатывался.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рулетка MASTERTOOL 3 м × 16 мм тип «Shiftlock» з фіксатором полотна та нейлоновим покриттям</b></p><p>Рулетка MASTERTOOL довжиною 3 м і шириною полотна 16 мм типу «Shiftlock» із фіксатором полотна. Нейлонове покриття захищає шкалу від стирання. Фіксатор утримує полотно у витягнутому положенні, що зручно при вимірюваннях без помічника. Компактна рулетка підходить для будівельних, столярних і побутових робіт.</p><p>Рулетка 3 м з полотном завширшки 16 мм і фіксатором Shiftlock. Нейлонове покриття захищає розмітку від стирання, тому шкала довго залишається чіткою. Підходить для замірів під час ремонту, будівництва та складання меблів.</p><p><b>Переваги</b></p><ul><li>Довжина 3 м, ширина полотна 16 мм</li><li>Тип «Shiftlock» — фіксатор полотна</li><li>Нейлонове покриття полотна</li><li>Захист шкали від стирання</li><li>Компактна</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Вимірювання при ремонті</li><li>Столярні та будівельні роботи</li><li>Розмітка</li><li>Побутові потреби</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рулетка</li><li>Бренд: MASTERTOOL</li><li>Довжина: 3 м</li><li>Ширина полотна: 16 мм</li><li>Тип: Shiftlock</li><li>Покриття: нейлон</li></ul><p><b>Догляд:</b> оберігайте полотно від перегинів і забруднення, зберігайте в сухому місці.</p><p><b>Порада:</b> не відпускайте полотно різко — притримуйте його під час змотування, щоб гачок не бився об корпус і не розхитувався.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[62-3016]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8953" name="Механізм змотування рулетки" valuecode="ce686bbf81b9d0dcde762e530475cd11">з поворотною пружиною</param>
+<param paramcode="8954" name="Наявність магніту на гачку" valuecode="no">ні</param>
+<param paramcode="8949" name="Довжина стрічки"><![CDATA[3]]></param>
+<param paramcode="7921" name="Вимірювальна шкала" valuecode="e3c95c2d98a140b6293d9ca7a901beda">метрична</param>
+<param paramcode="8950" name="Кількість фіксаторів стрічки"><![CDATA[1]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="68a4992f35fa9a7df382e3aabb25d55d">холдер</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 3 м, ширина полотна 16 мм; Тип «Shiftlock» — фиксатор полотна; Нейлоновое покрытие полотна; Защита шкалы от стирания; Компактная]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 3 м, ширина полотна 16 мм; Тип «Shiftlock» — фіксатор полотна; Нейлонове покриття полотна; Захист шкали від стирання; Компактна]]></param>
+<param paramcode="8952" name="Матеріал стрічки рулетки" valuecode="0fa284c6d7f00745257d0002a9f40c31">метал</param>
+<param paramcode="8951" name="Корпус рулетки" valuecode="ab6f73115736c25c5afefc90caa81be0">нейлоновий</param>
+<param paramcode="8349" name="Ширина стрічки"><![CDATA[16]]></param>
+<param paramcode="8955" name="Технічні особливості" valuecode="3cef7248ebe25eb905824d6fac7d6434">кліпса для кріплення на поясі</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>137</weight>
+<width>85</width>
+<height>35</height>
+<length>120</length>
+</offer>
+<offer id="5641" available="true">
+<price>106.74</price>
+<price_old>115.54</price_old>
+<availability>in_stock</availability>
+<category code="2652">Рулетки</category>
+<attribute_set code="2652">Рулетки</attribute_set>
+<picture>https://images.prom.ua/7913020793_ruletka-mastertool-5.jpg</picture>
+<picture>https://images.prom.ua/6902917751_ruletka-mastertool-5.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Рулетка строительная с магнитом MASTERTOOL 5 м х 19 мм автофиксатор</name>
+<name lang="ua">Рулетка будівельна з магнітом MASTERTOOL 5 м х 19 мм автофіксатор</name>
+<description lang="ru"><![CDATA[<p><b>Рулетка MASTERTOOL 5 м × 19 мм с магнитами</b></p><p>Магниты держат рулетку на профиле, трубе или другом металле, поэтому мерить можно одному. Полотно фиксируется автоматически и не убегает назад.</p><p>Прорезиненное покрытие TPR смягчает удары и не скользит в руке. Длина 5 м, ширина полотна 19 мм.</p><p><b>Преимущества</b></p><ul><li>Магниты освобождают вторую руку</li><li>Автоматическая фиксация полотна</li><li>Противоударное покрытие TPR</li><li>Чёткая удобная шкала</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж профиля и гипсокартона</li><li>Сварочные и слесарные работы</li><li>Замеры мебели, окон и дверей</li><li>Домашний набор инструментов</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: рулетка измерительная</li><li>Длина: 5 м</li><li>Ширина полотна: 19 мм</li><li>Фиксатор: автоматический</li><li>Магниты: есть</li><li>Покрытие корпуса: TPR</li><li>Бренд: MASTERTOOL</li></ul><p><b>Совет:</b> придерживайте ленту при сматывании, тогда зацеп не разболтается. Металлическую стружку с магнитов снимайте тряпкой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рулетка MASTERTOOL 5 м × 19 мм з магнітами</b></p><p>Магніти тримають рулетку на профілі, трубі або іншому металі, тому міряти можна одному. Полотно фіксується автоматично й не тікає назад.</p><p>Прогумоване покриття TPR пом'якшує удари та не ковзає в руці. Довжина 5 м, ширина полотна 19 мм.</p><p><b>Переваги</b></p><ul><li>Магніти звільняють другу руку</li><li>Автоматична фіксація полотна</li><li>Протиударне покриття TPR</li><li>Чітка зручна шкала</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж профілю та гіпсокартону</li><li>Зварювальні та слюсарні роботи</li><li>Заміри меблів, вікон і дверей</li><li>Домашній набір інструментів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рулетка вимірювальна</li><li>Довжина: 5 м</li><li>Ширина полотна: 19 мм</li><li>Фіксатор: автоматичний</li><li>Магніти: є</li><li>Покриття корпусу: TPR</li><li>Бренд: MASTERTOOL</li></ul><p><b>Порада:</b> притримуйте стрічку під час змотування, тоді зачіп не розхитається. Металеву стружку з магнітів знімайте ганчіркою.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[61-0519]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8953" name="Механізм змотування рулетки" valuecode="ce686bbf81b9d0dcde762e530475cd11">з поворотною пружиною</param>
+<param paramcode="8954" name="Наявність магніту на гачку" valuecode="yes">так</param>
+<param paramcode="8949" name="Довжина стрічки"><![CDATA[5]]></param>
+<param paramcode="7921" name="Вимірювальна шкала" valuecode="e3c95c2d98a140b6293d9ca7a901beda">метрична</param>
+<param paramcode="8950" name="Кількість фіксаторів стрічки"><![CDATA[1]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="68a4992f35fa9a7df382e3aabb25d55d">холдер</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 5 м; Ширина полотна 19 мм; Автоматический фиксатор; Магниты на крючке; Покрытие TPR]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 5 м; Ширина полотна 19 мм; Автоматичний фіксатор; Магніти на гачку; Покриття TPR]]></param>
+<param paramcode="8952" name="Матеріал стрічки рулетки" valuecode="0fa284c6d7f00745257d0002a9f40c31">метал</param>
+<param paramcode="8951" name="Корпус рулетки" valuecode="91f0f6b74a057765a8376a991bf2910d">прогумований</param>
+<param paramcode="8349" name="Ширина стрічки"><![CDATA[19]]></param>
+<param paramcode="8955" name="Технічні особливості" valuecode="3cef7248ebe25eb905824d6fac7d6434">кліпса для кріплення на поясі</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>240</weight>
+<width>90</width>
+<height>45</height>
+<length>130</length>
+</offer>
+<offer id="5640" available="false">
+<price>171.99</price>
+<price_old>180.87</price_old>
+<availability>out_of_stock</availability>
+<category code="2652">Рулетки</category>
+<attribute_set code="2652">Рулетки</attribute_set>
+<picture>https://images.prom.ua/7913023367_ruletka-mastertool-75.jpg</picture>
+<picture>https://images.prom.ua/6902917748_ruletka-mastertool-75.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Рулетка строительная с магнитом MASTERTOOL 7,5 м х 25 мм автофиксатор</name>
+<name lang="ua">Рулетка будівельна з магнітом MASTERTOOL 7,5 м х 25 мм автофіксатор</name>
+<description lang="ru"><![CDATA[<p><b>Рулетка MASTERTOOL 7,5 м × 25 мм с магнитами</b></p><p>Магниты держат рулетку на профиле, трубе или другом металле, поэтому мерить можно одному. Полотно фиксируется автоматически и не убегает назад.</p><p>Прорезиненное покрытие TPR смягчает удары и не скользит в руке. Длина 7,5 м, ширина полотна 25 мм.</p><p><b>Преимущества</b></p><ul><li>Магниты освобождают вторую руку</li><li>Автоматическая фиксация полотна</li><li>Противоударное покрытие TPR</li><li>Чёткая удобная шкала</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж профиля и гипсокартона</li><li>Сварочные и слесарные работы</li><li>Замеры мебели, окон и дверей</li><li>Домашний набор инструментов</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: рулетка измерительная</li><li>Длина: 7,5 м</li><li>Ширина полотна: 25 мм</li><li>Фиксатор: автоматический</li><li>Магниты: есть</li><li>Покрытие корпуса: TPR</li><li>Бренд: MASTERTOOL</li></ul><p><b>Совет:</b> придерживайте ленту при сматывании, тогда зацеп не разболтается. Металлическую стружку с магнитов снимайте тряпкой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рулетка MASTERTOOL 7,5 м × 25 мм з магнітами</b></p><p>Магніти тримають рулетку на профілі, трубі або іншому металі, тому міряти можна одному. Полотно фіксується автоматично й не тікає назад.</p><p>Прогумоване покриття TPR пом'якшує удари та не ковзає в руці. Довжина 7,5 м, ширина полотна 25 мм.</p><p><b>Переваги</b></p><ul><li>Магніти звільняють другу руку</li><li>Автоматична фіксація полотна</li><li>Протиударне покриття TPR</li><li>Чітка зручна шкала</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж профілю та гіпсокартону</li><li>Зварювальні та слюсарні роботи</li><li>Заміри меблів, вікон і дверей</li><li>Домашній набір інструментів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рулетка вимірювальна</li><li>Довжина: 7,5 м</li><li>Ширина полотна: 25 мм</li><li>Фіксатор: автоматичний</li><li>Магніти: є</li><li>Покриття корпусу: TPR</li><li>Бренд: MASTERTOOL</li></ul><p><b>Порада:</b> притримуйте стрічку під час змотування, тоді зачіп не розхитається. Металеву стружку з магнітів знімайте ганчіркою.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[61-0725]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8953" name="Механізм змотування рулетки" valuecode="ce686bbf81b9d0dcde762e530475cd11">з поворотною пружиною</param>
+<param paramcode="8954" name="Наявність магніту на гачку" valuecode="yes">так</param>
+<param paramcode="8949" name="Довжина стрічки"><![CDATA[7.5]]></param>
+<param paramcode="7921" name="Вимірювальна шкала" valuecode="e3c95c2d98a140b6293d9ca7a901beda">метрична</param>
+<param paramcode="8950" name="Кількість фіксаторів стрічки"><![CDATA[1]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="68a4992f35fa9a7df382e3aabb25d55d">холдер</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 7,5 м; Ширина полотна 25 мм; Автоматический фиксатор; Магниты на крючке; Покрытие TPR]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 7,5 м; Ширина полотна 25 мм; Автоматичний фіксатор; Магніти на гачку; Покриття TPR]]></param>
+<param paramcode="8952" name="Матеріал стрічки рулетки" valuecode="0fa284c6d7f00745257d0002a9f40c31">метал</param>
+<param paramcode="8951" name="Корпус рулетки" valuecode="91f0f6b74a057765a8376a991bf2910d">прогумований</param>
+<param paramcode="8349" name="Ширина стрічки"><![CDATA[25]]></param>
+<param paramcode="8955" name="Технічні особливості" valuecode="3cef7248ebe25eb905824d6fac7d6434">кліпса для кріплення на поясі</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>400</weight>
+<width>95</width>
+<height>50</height>
+<length>140</length>
+</offer>
+<offer id="5617" available="true">
+<price>200.43</price>
+<price_old>217.42</price_old>
+<availability>in_stock</availability>
+<category code="2652">Рулетки</category>
+<attribute_set code="2652">Рулетки</attribute_set>
+<picture>https://images.prom.ua/7913118019_ruletka-mastertool-8.jpg</picture>
+<picture>https://images.prom.ua/6902917192_ruletka-mastertool-8.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Рулетка 8 м х 25 мм MASTERTOOL с автоматическим фиксатором полотна измерительная строительная</name>
+<name lang="ua">Рулетка 8 м х 25 мм MASTERTOOL з автоматичним фіксатором полотна вимірювальна будівельна</name>
+<description lang="ru"><![CDATA[<p><b>Рулетка MASTERTOOL 8 м × 25 мм с автофиксатором</b></p><p>Рулетка сама удерживает выдвинутое полотно: не нужно искать кнопку, когда вторая рука занята карандашом. Для возврата ленты нажмите кнопку.</p><p>Длины 8 м хватает на большую комнату, а широкая лента 25 мм меньше сгибается на вылете.</p><p><b>Преимущества</b></p><ul><li>Автоматическая фиксация полотна</li><li>Широкая лента 25 мм</li><li>Длина 8 м для больших помещений</li><li>Удобно мерить одному</li></ul><p><b>Где пригодится</b></p><ul><li>Ремонт и отделка</li><li>Замеры мебели, окон и дверей</li><li>Стройка и кровля</li><li>Домашний набор инструментов</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: рулетка измерительная</li><li>Длина: 8 м</li><li>Ширина полотна: 25 мм</li><li>Фиксатор: автоматический</li><li>Бренд: MASTERTOOL</li><li>Артикул: 68-0825</li></ul><p><b>Совет:</b> придерживайте ленту при сматывании, тогда зацеп не разболтается. Влажное полотно протрите перед возвратом в корпус.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рулетка MASTERTOOL 8 м × 25 мм з автофіксатором</b></p><p>Рулетка сама утримує висунуте полотно: не треба шукати кнопку, коли друга рука зайнята олівцем. Щоб повернути стрічку, натисніть кнопку.</p><p>Довжини 8 м вистачає на велику кімнату, а широка стрічка 25 мм менше згинається на вильоті.</p><p><b>Переваги</b></p><ul><li>Автоматична фіксація полотна</li><li>Широка стрічка 25 мм</li><li>Довжина 8 м для великих приміщень</li><li>Зручно міряти одному</li></ul><p><b>Де знадобиться</b></p><ul><li>Ремонт і оздоблення</li><li>Заміри меблів, вікон і дверей</li><li>Будівництво та покрівля</li><li>Домашній набір інструментів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рулетка вимірювальна</li><li>Довжина: 8 м</li><li>Ширина полотна: 25 мм</li><li>Фіксатор: автоматичний</li><li>Бренд: MASTERTOOL</li><li>Артикул: 68-0825</li></ul><p><b>Порада:</b> притримуйте стрічку під час змотування, тоді зачіп не розхитається. Вологе полотно протріть перед поверненням у корпус.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[68-0825]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8953" name="Механізм змотування рулетки" valuecode="ce686bbf81b9d0dcde762e530475cd11">з поворотною пружиною</param>
+<param paramcode="8954" name="Наявність магніту на гачку" valuecode="no">ні</param>
+<param paramcode="8949" name="Довжина стрічки"><![CDATA[8]]></param>
+<param paramcode="7921" name="Вимірювальна шкала" valuecode="e3c95c2d98a140b6293d9ca7a901beda">метрична</param>
+<param paramcode="8950" name="Кількість фіксаторів стрічки"><![CDATA[1]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="68a4992f35fa9a7df382e3aabb25d55d">холдер</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 8 м; Ширина полотна 25 мм; Автоматический фиксатор]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 8 м; Ширина полотна 25 мм; Автоматичний фіксатор]]></param>
+<param paramcode="8952" name="Матеріал стрічки рулетки" valuecode="0fa284c6d7f00745257d0002a9f40c31">метал</param>
+<param paramcode="8951" name="Корпус рулетки" valuecode="d984c62c8a115d79e9d6a728808dc9d7">пластиковий</param>
+<param paramcode="8349" name="Ширина стрічки"><![CDATA[25]]></param>
+<param paramcode="8955" name="Технічні особливості" valuecode="3cef7248ebe25eb905824d6fac7d6434">кліпса для кріплення на поясі</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>400</weight>
+<width>95</width>
+<height>50</height>
+<length>140</length>
+</offer>
+<offer id="5510" available="true">
+<price>267.9</price>
+<price_old>287.15</price_old>
+<availability>in_stock</availability>
+<category code="2652">Рулетки</category>
+<attribute_set code="2652">Рулетки</attribute_set>
+<picture>https://images.prom.ua/7910499512_ruletka-mastertool-8.jpg</picture>
+<picture>https://images.prom.ua/6902914953_ruletka-mastertool-8.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Рулетка строительная MASTERTOOL 8 м х 25 мм кнопка STOP нейлоновое покрытие</name>
+<name lang="ua">Рулетка будівельна MASTERTOOL 8 м х 25 мм кнопка STOP нейлонове покриття</name>
+<description lang="ru"><![CDATA[<p><b>Рулетка MASTERTOOL STOP 8 м × 25 мм</b></p><p>Рулетка для ежедневных замеров на стройке, в ремонте и мастерской. Кнопка STOP держит полотно на нужной длине, пока вы ставите отметку.</p><p>Нейлоновое покрытие защищает шкалу от стирания и царапин, поэтому деления дольше остаются чёткими. Длина 8 м, ширина полотна 25 мм.</p><p><b>Преимущества</b></p><ul><li>Полотно фиксируется и не убегает</li><li>Нейлон бережёт шкалу</li><li>Ширина полотна 25 мм</li><li>Металлическая накладка на корпусе</li></ul><p><b>Где пригодится</b></p><ul><li>Замеры комнат, окон и дверей</li><li>Раскрой гипсокартона и доски</li><li>Сборка мебели</li><li>Стройка и ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: рулетка измерительная</li><li>Кнопка: STOP</li><li>Длина: 8 м</li><li>Ширина полотна: 25 мм</li><li>Покрытие полотна: нейлон</li><li>Фиксатор: есть</li><li>Бренд: MASTERTOOL</li></ul><p><b>Совет:</b> придерживайте ленту при сматывании, тогда зацеп не разболтается. Мокрое полотно протрите перед тем, как убрать в корпус.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рулетка MASTERTOOL STOP 8 м × 25 мм</b></p><p>Рулетка для щоденних замірів на будівництві, у ремонті та майстерні. Кнопка STOP тримає полотно на потрібній довжині, поки ви ставите позначку.</p><p>Нейлонове покриття захищає шкалу від стирання та подряпин, тому поділки довше лишаються чіткими. Довжина 8 м, ширина полотна 25 мм.</p><p><b>Переваги</b></p><ul><li>Полотно фіксується й не тікає</li><li>Нейлон береже шкалу</li><li>Ширина полотна 25 мм</li><li>Металева накладка на корпусі</li></ul><p><b>Де знадобиться</b></p><ul><li>Заміри кімнат, вікон і дверей</li><li>Розкрій гіпсокартону та дошки</li><li>Складання меблів</li><li>Будівництво та ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рулетка вимірювальна</li><li>Кнопка: STOP</li><li>Довжина: 8 м</li><li>Ширина полотна: 25 мм</li><li>Покриття полотна: нейлон</li><li>Фіксатор: є</li><li>Бренд: MASTERTOOL</li></ul><p><b>Порада:</b> притримуйте стрічку під час змотування, тоді зачіп не розхитається. Мокре полотно протріть перед тим, як сховати в корпус.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[60-8025]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8953" name="Механізм змотування рулетки" valuecode="ce686bbf81b9d0dcde762e530475cd11">з поворотною пружиною</param>
+<param paramcode="8954" name="Наявність магніту на гачку" valuecode="no">ні</param>
+<param paramcode="8949" name="Довжина стрічки"><![CDATA[8]]></param>
+<param paramcode="7921" name="Вимірювальна шкала" valuecode="e3c95c2d98a140b6293d9ca7a901beda">метрична</param>
+<param paramcode="8950" name="Кількість фіксаторів стрічки"><![CDATA[1]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="68a4992f35fa9a7df382e3aabb25d55d">холдер</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 8 м; Ширина полотна 25 мм; Кнопка STOP; Нейлоновое покрытие; Металлическая накладка]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 8 м; Ширина полотна 25 мм; Кнопка STOP; Нейлонове покриття; Металева накладка]]></param>
+<param paramcode="8952" name="Матеріал стрічки рулетки" valuecode="0fa284c6d7f00745257d0002a9f40c31">метал</param>
+<param paramcode="8951" name="Корпус рулетки" valuecode="ab6f73115736c25c5afefc90caa81be0">нейлоновий</param>
+<param paramcode="8349" name="Ширина стрічки"><![CDATA[25]]></param>
+<param paramcode="8955" name="Технічні особливості" valuecode="3cef7248ebe25eb905824d6fac7d6434">кліпса для кріплення на поясі</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>400</weight>
+<width>95</width>
+<height>50</height>
+<length>140</length>
+</offer>
+<offer id="3288" available="true">
+<price>88.15</price>
+<price_old>96.3</price_old>
+<availability>in_stock</availability>
+<category code="2652">Рулетки</category>
+<attribute_set code="2652">Рулетки</attribute_set>
+<picture>https://images.prom.ua/7804941622_ruletka-geodezicheskaya-sparta.jpg</picture>
+<picture>https://images.prom.ua/207387150_ruletka-geodezicheskaya-sparta.jpg</picture>
+<vendor code="ve8yzzuzjfe9uq2w">Sparta</vendor>
+<name lang="ru">Рулетка геодезическая Sparta 10 м х 12,5 мм лента ПВХ закрытый корпус</name>
+<name lang="ua">Рулетка геодезична Sparta 10 м х 12,5 мм стрічка ПВХ закритий корпус</name>
+<description lang="ru"><![CDATA[<p><b>Рулетка геодезическая Sparta 10 м × 12,5 мм</b></p><p>Геодезическая рулетка Sparta длиной 10 м и шириной ленты 12,5 мм. Лента из ПВХ размещена в закрытом круглом корпусе, который защищает её от пыли и грязи. Подходит для измерений на объекте, участке и строительстве.</p><p><b>Преимущества</b></p><ul><li>Длина 10 м</li><li>Ширина ленты 12,5 мм</li><li>Лента из ПВХ</li><li>Закрытый круглый корпус — защита от пыли и грязи</li><li>Бренд Sparta</li><li>Пригодна для строительства и измерений на участке</li></ul><p><b>Где пригодится</b></p><ul><li>Измерения на строительной площадке</li><li>Разметка участка, грядок и фундамента</li><li>Замер помещений и расстояний</li><li>Геодезические и землемерные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: рулетка геодезическая</li><li>Бренд: Sparta</li><li>Длина: 10 м</li><li>Ширина ленты: 12,5 мм</li><li>Лента: ПВХ</li><li>Корпус: закрытый круглый</li></ul><p><b>Уход:</b> после использования протирайте ленту от грязи, сматывайте полностью, храните в сухом месте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рулетка геодезична Sparta 10 м × 12,5 мм</b></p><p>Геодезична рулетка Sparta довжиною 10 м і шириною стрічки 12,5 мм. Стрічка з ПВХ розміщена в закритому круглому корпусі, який захищає її від пилу й бруду. Підходить для вимірювань на об'єкті, ділянці та будівництві.</p><p><b>Переваги</b></p><ul><li>Довжина 10 м</li><li>Ширина стрічки 12,5 мм</li><li>Стрічка з ПВХ</li><li>Закритий круглий корпус — захист від пилу й бруду</li><li>Бренд Sparta</li><li>Придатна для будівництва й вимірювань на ділянці</li></ul><p><b>Де знадобиться</b></p><ul><li>Вимірювання на будівельному майданчику</li><li>Розмітка ділянки, грядок і фундаменту</li><li>Замір приміщень і відстаней</li><li>Геодезичні та землемірні роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рулетка геодезична</li><li>Бренд: Sparta</li><li>Довжина: 10 м</li><li>Ширина стрічки: 12,5 мм</li><li>Стрічка: ПВХ</li><li>Корпус: закритий круглий</li></ul><p><b>Догляд:</b> після використання протирайте стрічку від бруду, змотуйте повністю, зберігайте в сухому місці.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[312115]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8953" name="Механізм змотування рулетки" valuecode="677325177cd02533625d3e841bc9e31b">за допомогою ручки</param>
+<param paramcode="8954" name="Наявність магніту на гачку" valuecode="no">ні</param>
+<param paramcode="8949" name="Довжина стрічки"><![CDATA[10]]></param>
+<param paramcode="7921" name="Вимірювальна шкала" valuecode="e3c95c2d98a140b6293d9ca7a901beda">метрична</param>
+<param paramcode="8950" name="Кількість фіксаторів стрічки"><![CDATA[0]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="68a4992f35fa9a7df382e3aabb25d55d">холдер</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 10 м; Ширина ленты 12,5 мм; Лента из ПВХ; Закрытый круглый корпус — защита от пыли и грязи; Пригодна для строительства и измерений на участке]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 10 м; Ширина стрічки 12,5 мм; Стрічка з ПВХ; Закритий круглий корпус — захист від пилу й бруду; Придатна для будівництва й вимірювань на ділянці]]></param>
+<param paramcode="8952" name="Матеріал стрічки рулетки" valuecode="73bafc14515172f5a20978cab9ae395d">ПВХ</param>
+<param paramcode="8951" name="Корпус рулетки" valuecode="d984c62c8a115d79e9d6a728808dc9d7">пластиковий</param>
+<param paramcode="8349" name="Ширина стрічки"><![CDATA[12.5]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>300</weight>
+<width>130</width>
+<height>45</height>
+<length>190</length>
+</offer>
+</offers>
+</yml_catalog>
