@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-30 23:50">
+<offers>
+<offer id="6641" available="true">
+<price>181.97</price>
+<price_old>192.75</price_old>
+<availability>in_stock</availability>
+<category code="2645">Кутники</category>
+<attribute_set code="2645">Кутники</attribute_set>
+<picture>https://images.prom.ua/7977250521_kutnik-budivelnij-alyuminiyevij.jpg</picture>
+<picture>https://images.prom.ua/7581788095_kutnik-budivelnij-alyuminiyevij.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Угольник строительный алюминиевый 300 мм 90 градусов</name>
+<name lang="ua">Кутник будівельний алюмінієвий 300 мм 90 градусів</name>
+<description lang="ru"><![CDATA[<p><b>Угольник строительный алюминиевый 300 мм</b></p><p>Угольник показывает, ровный ли прямой угол, и помогает провести линию отреза под 90°. Ручку прижимают к кромке детали, а по полотну ведут карандаш.</p><p>Длины 300 мм хватает для досок, профиля, плитки и мебельных щитов. Ручка тоже из алюминия.</p><p><b>Преимущества</b></p><ul><li>Точная разметка под 90°</li><li>Не ржавеет</li><li>Ручка плотно ложится на кромку</li><li>Удобная длина 300 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Столярные и плотницкие работы</li><li>Резка профиля и гипсокартона</li><li>Укладка плитки</li><li>Проверка углов при сборке мебели</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: угольник строительный</li><li>Длина: 300 мм</li><li>Полотно: алюминиевый сплав</li><li>Ручка: алюминиевая</li></ul><p><b>Совет:</b> берегите угольник от падений. Для проверки проведите линию, переверните угольник и проведите ещё раз: линии должны совпасть.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Кутник будівельний алюмінієвий 300 мм</b></p><p>Кутник показує, чи рівний прямий кут, і допомагає провести лінію відрізу під 90°. Ручку притискають до крайки деталі, а по полотну ведуть олівець.</p><p>Довжини 300 мм вистачає для дощок, профілю, плитки та меблевих щитів. Ручка теж з алюмінію.</p><p><b>Переваги</b></p><ul><li>Точна розмітка під 90°</li><li>Не іржавіє</li><li>Ручка щільно лягає на крайку</li><li>Зручна довжина 300 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Столярні та теслярські роботи</li><li>Різання профілю й гіпсокартону</li><li>Укладання плитки</li><li>Перевірка кутів під час складання меблів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: кутник будівельний</li><li>Довжина: 300 мм</li><li>Полотно: алюмінієвий сплав</li><li>Ручка: алюмінієва</li></ul><p><b>Порада:</b> бережіть кутник від падінь. Для перевірки проведіть лінію, переверніть кутник і проведіть ще раз: лінії мають збігтися.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[30-2300]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param lang="ru" paramcode="10833" name="Розмір"><![CDATA[300]]></param>
+<param lang="ua" paramcode="10833" name="Розмір"><![CDATA[300]]></param>
+<param paramcode="8434" name="Вид кутника" valuecode="d74c9a064d902f436d304777162fde56">кутник</param>
+<param paramcode="8436" name="Вимірювальна шкала" valuecode="9e8d44356b2a05d379dfad4d06b1cffd">метрична</param>
+<param paramcode="8296" name="Матеріал корпусу" valuecode="44ec42fa02e3a503637bfd34a7e7877c">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: угольник строительный; Длина: 300 мм; Материал: алюминиевый; Ручка: Al]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: кутник будівельний; Довжина: 300 мм; Матеріал: алюмінієвий; Ручка: Al]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[300]]></param>
+<param paramcode="7919" name="Діапазон вимірювань, від 0 до"><![CDATA[90]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="7924" name="Кількість вимірювальних капсул"><![CDATA[0]]></param>
+<param paramcode="8437" name="Технічні особливості" valuecode="7f36d5f0e4b40bfaf238d04e28da26f1">наявність тримача</param>
+<weight>180</weight>
+<width>160</width>
+<height>15</height>
+<length>310</length>
+</offer>
+<offer id="6649" available="true">
+<price>215.91</price>
+<price_old>232.2</price_old>
+<availability>in_stock</availability>
+<category code="2645">Кутники</category>
+<attribute_set code="2645">Кутники</attribute_set>
+<picture>https://images.prom.ua/7977206368_kutnik-budivelnij-alyuminiyevij.jpg</picture>
+<picture>https://images.prom.ua/7581788844_kutnik-budivelnij-alyuminiyevij.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Угольник строительный алюминиевый 350 мм 90 градусов</name>
+<name lang="ua">Кутник будівельний алюмінієвий 350 мм 90 градусів</name>
+<description lang="ru"><![CDATA[<p><b>Угольник строительный алюминиевый 350 мм</b></p><p>Угольник показывает, ровный ли прямой угол, и помогает провести линию отреза под 90°. Ручку прижимают к кромке детали, а по полотну ведут карандаш.</p><p>Длины 350 мм хватает для досок, профиля, плитки и мебельных щитов. Ручка тоже из алюминия.</p><p><b>Преимущества</b></p><ul><li>Точная разметка под 90°</li><li>Не ржавеет</li><li>Ручка плотно ложится на кромку</li><li>Удобная длина 350 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Столярные и плотницкие работы</li><li>Резка профиля и гипсокартона</li><li>Укладка плитки</li><li>Проверка углов при сборке мебели</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: угольник строительный</li><li>Длина: 350 мм</li><li>Полотно: алюминиевый сплав</li><li>Ручка: алюминиевая</li></ul><p><b>Совет:</b> берегите угольник от падений. Для проверки проведите линию, переверните угольник и проведите ещё раз: линии должны совпасть.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Кутник будівельний алюмінієвий 350 мм</b></p><p>Кутник показує, чи рівний прямий кут, і допомагає провести лінію відрізу під 90°. Ручку притискають до крайки деталі, а по полотну ведуть олівець.</p><p>Довжини 350 мм вистачає для дощок, профілю, плитки та меблевих щитів. Ручка теж з алюмінію.</p><p><b>Переваги</b></p><ul><li>Точна розмітка під 90°</li><li>Не іржавіє</li><li>Ручка щільно лягає на крайку</li><li>Зручна довжина 350 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Столярні та теслярські роботи</li><li>Різання профілю й гіпсокартону</li><li>Укладання плитки</li><li>Перевірка кутів під час складання меблів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: кутник будівельний</li><li>Довжина: 350 мм</li><li>Полотно: алюмінієвий сплав</li><li>Ручка: алюмінієва</li></ul><p><b>Порада:</b> бережіть кутник від падінь. Для перевірки проведіть лінію, переверніть кутник і проведіть ще раз: лінії мають збігтися.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[30-2350]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param lang="ru" paramcode="10833" name="Розмір"><![CDATA[350]]></param>
+<param lang="ua" paramcode="10833" name="Розмір"><![CDATA[350]]></param>
+<param paramcode="8434" name="Вид кутника" valuecode="d74c9a064d902f436d304777162fde56">кутник</param>
+<param paramcode="8436" name="Вимірювальна шкала" valuecode="9e8d44356b2a05d379dfad4d06b1cffd">метрична</param>
+<param paramcode="8296" name="Матеріал корпусу" valuecode="44ec42fa02e3a503637bfd34a7e7877c">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: угольник строительный; Длина: 350 мм; Материал: алюминиевый; Ручка: Al]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: кутник будівельний; Довжина: 350 мм; Матеріал: алюмінієвий; Ручка: Al]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[350]]></param>
+<param paramcode="7919" name="Діапазон вимірювань, від 0 до"><![CDATA[90]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="7924" name="Кількість вимірювальних капсул"><![CDATA[0]]></param>
+<param paramcode="8437" name="Технічні особливості" valuecode="7f36d5f0e4b40bfaf238d04e28da26f1">наявність тримача</param>
+<weight>220</weight>
+<width>180</width>
+<height>15</height>
+<length>360</length>
+</offer>
+<offer id="4404" available="true">
+<price>169.57</price>
+<price_old>183.21</price_old>
+<availability>in_stock</availability>
+<category code="2645">Кутники</category>
+<attribute_set code="2645">Кутники</attribute_set>
+<picture>https://images.prom.ua/7881114857_kutnik-budivelnij-alyuminiyevij.jpg</picture>
+<picture>https://images.prom.ua/6384841805_kutnik-budivelnij-alyuminiyevij.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Угольник строительный алюминиевый MASTERTOOL 250 мм с упором</name>
+<name lang="ua">Кутник будівельний алюмінієвий MASTERTOOL 250 мм з ручкою Al</name>
+<description lang="ru"><![CDATA[<p><b>Угольник строительный алюминиевый MASTERTOOL 250 мм с ручкой Al</b></p><p>Алюминиевый строительный угольник MASTERTOOL длиной 250 мм с алюминиевой ручкой (упором). Лёгкий угольник удобен для разметки и проверки прямых углов, а также для быстрых измерений на стройке и в мастерской. Алюминий не ржавеет.</p><p>Алюминиевый строительный угольник 250 мм с алюминиевой ручкой-упором для разметки и проверки прямых углов на досках, брусе, фанере, гипсокартоне и плитке. Лёгкий, не ржавеет и удобно ложится на кромку заготовки.</p><p><b>Преимущества</b></p><ul><li>Точная разметка углов</li><li>Прочная конструкция</li><li>Чёткая шкала</li><li>Для строительных и столярных работ</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Разметка прямых углов</li><li>Столярные и плотницкие работы</li><li>Монтаж каркасов и конструкций</li><li>Строительство и ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: угольник строительный алюминиевый</li><li>Бренд: MASTERTOOL</li><li>Длина: 250 мм</li><li>Материал: алюминий</li><li>Ручка: Al</li></ul><p><b>Уход:</b> после работы протрите от грязи, храните в сухом месте.</p><p><b>Совет:</b> прижимайте угольник к кромке всей плоскостью и размечайте острым карандашом — так ошибка разметки будет минимальной.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Кутник будівельний алюмінієвий MASTERTOOL 250 мм з ручкою Al</b></p><p>Алюмінієвий будівельний кутник MASTERTOOL довжиною 250 мм з алюмінієвою ручкою (упором). Легкий кутник зручний для розмітки та перевірки прямих кутів, а також для швидких вимірювань на будівництві та в майстерні. Алюміній не ржавіє.</p><p>Алюмінієвий будівельний кутник 250 мм з алюмінієвою ручкою-упором для розмітки й перевірки прямих кутів на дошках, брусі, фанері, гіпсокартоні та плитці. Легкий, не іржавіє і зручно лягає на кромку заготовки.</p><p><b>Переваги</b></p><ul><li>Точна розмітка кутів</li><li>Міцна конструкція</li><li>Чітка шкала</li><li>Для будівельних і столярних робіт</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Розмітка прямих кутів</li><li>Столярні та теслярські роботи</li><li>Монтаж каркасів і конструкцій</li><li>Будівництво та ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: кутник будівельний алюмінієвий</li><li>Бренд: MASTERTOOL</li><li>Довжина: 250 мм</li><li>Матеріал: алюміній</li><li>Ручка: Al</li></ul><p><b>Догляд:</b> після роботи протріть від бруду, зберігайте в сухому місці.</p><p><b>Порада:</b> притискайте кутник до кромки всією площиною й розмічайте гострим олівцем — так похибка розмітки буде мінімальною.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[30-2250]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param lang="ru" paramcode="10833" name="Розмір"><![CDATA[250]]></param>
+<param lang="ua" paramcode="10833" name="Розмір"><![CDATA[250]]></param>
+<param paramcode="8434" name="Вид кутника" valuecode="d74c9a064d902f436d304777162fde56">кутник</param>
+<param paramcode="8436" name="Вимірювальна шкала" valuecode="9e8d44356b2a05d379dfad4d06b1cffd">метрична</param>
+<param paramcode="8296" name="Матеріал корпусу" valuecode="44ec42fa02e3a503637bfd34a7e7877c">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: угольник строительный алюминиевый; Длина: 250 мм; Материал: алюминий; Ручка: Al]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: кутник будівельний алюмінієвий; Довжина: 250 мм; Матеріал: алюміній; Ручка: Al]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[250]]></param>
+<param paramcode="7919" name="Діапазон вимірювань, від 0 до"><![CDATA[90]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="7924" name="Кількість вимірювальних капсул"><![CDATA[0]]></param>
+<param paramcode="8437" name="Технічні особливості" valuecode="7f36d5f0e4b40bfaf238d04e28da26f1">наявність тримача</param>
+<weight>161</weight>
+<width>152</width>
+<height>10</height>
+<length>258</length>
+</offer>
+<offer id="5632" available="true">
+<price>198.13</price>
+<price_old>217.23</price_old>
+<availability>in_stock</availability>
+<category code="2645">Кутники</category>
+<attribute_set code="2645">Кутники</attribute_set>
+<picture>https://images.prom.ua/7913033251_ugolnik-stroitelnyj-alyuminievyj.jpg</picture>
+<picture>https://images.prom.ua/6902917537_ugolnik-stroitelnyj-alyuminievyj.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Угольник строительный алюминиевый 300 мм MASTERTOOL с капсулой уровня</name>
+<name lang="ua">Кутник будівельний алюмінієвий 300 мм MASTERTOOL з капсулою рівня</name>
+<description lang="ru"><![CDATA[<p><b>Угольник строительный MASTERTOOL 300 мм с капсулой уровня</b></p><p>Угольник проверяет прямой угол и помогает провести ровную линию под распил. Капсула уровня в ручке сразу показывает, стоит ли деталь горизонтально или вертикально.</p><p>Длина 300 мм, ручка алюминиевая, точность капсулы 0,5 мм на 1 м.</p><p><b>Преимущества</b></p><ul><li>Два инструмента в одном: угольник и уровень</li><li>Точность капсулы 0,5 мм/1 м</li><li>Лёгкий алюминий не ржавеет</li><li>Прочная ручка плотно ложится на кромку</li></ul><p><b>Где пригодится</b></p><ul><li>Разметка доски и бруса под распил</li><li>Установка дверей и окон</li><li>Сборка мебели</li><li>Плитка, профиль, каркас</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: угольник строительный</li><li>Длина: 300 мм</li><li>Ручка: алюминиевая с капсулой уровня</li><li>Точность капсулы: 0,5 мм/1 м</li><li>Бренд: MASTERTOOL</li><li>Артикул: 30-4300</li></ul><p><b>Совет:</b> не бросайте угольник, от удара угол сбивается. Проверить его просто: проведите линию, переверните и проведите ещё раз, линии должны совпасть.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Кутник будівельний MASTERTOOL 300 мм з капсулою рівня</b></p><p>Кутник перевіряє прямий кут і допомагає провести рівну лінію під розпил. Капсула рівня в ручці одразу показує, чи стоїть деталь горизонтально або вертикально.</p><p>Довжина 300 мм, ручка алюмінієва, точність капсули 0,5 мм на 1 м.</p><p><b>Переваги</b></p><ul><li>Два інструменти в одному: кутник і рівень</li><li>Точність капсули 0,5 мм/1 м</li><li>Легкий алюміній не іржавіє</li><li>Міцна ручка щільно лягає на крайку</li></ul><p><b>Де знадобиться</b></p><ul><li>Розмітка дошки та бруса під розпил</li><li>Встановлення дверей і вікон</li><li>Складання меблів</li><li>Плитка, профіль, каркас</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: кутник будівельний</li><li>Довжина: 300 мм</li><li>Ручка: алюмінієва з капсулою рівня</li><li>Точність капсули: 0,5 мм/1 м</li><li>Бренд: MASTERTOOL</li><li>Артикул: 30-4300</li></ul><p><b>Порада:</b> не кидайте кутник, від удару кут збивається. Перевірити його просто: проведіть лінію, переверніть і проведіть ще раз, лінії мають збігтися.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[30-4300]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param lang="ru" paramcode="10833" name="Розмір"><![CDATA[300]]></param>
+<param lang="ua" paramcode="10833" name="Розмір"><![CDATA[300]]></param>
+<param paramcode="8434" name="Вид кутника" valuecode="d74c9a064d902f436d304777162fde56">кутник</param>
+<param paramcode="8436" name="Вимірювальна шкала" valuecode="9e8d44356b2a05d379dfad4d06b1cffd">метрична</param>
+<param paramcode="8296" name="Матеріал корпусу" valuecode="44ec42fa02e3a503637bfd34a7e7877c">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: угольник строительный; Длина: 300 мм; Материал: алюминий; Капсула уровня: 0,5 мм/1 м]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: кутник будівельний; Довжина: 300 мм; Матеріал: алюміній; Капсула рівня: 0,5 мм/1 м]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[300]]></param>
+<param paramcode="7919" name="Діапазон вимірювань, від 0 до"><![CDATA[90]]></param>
+<param paramcode="8435" name="Додаткові можливості використання" valuecode="4df4e429a1c5cdb60cc86d846ec593f5">рівень</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="7924" name="Кількість вимірювальних капсул"><![CDATA[1]]></param>
+<param paramcode="8437" name="Технічні особливості" valuecode="7f36d5f0e4b40bfaf238d04e28da26f1">наявність тримача</param>
+<weight>190</weight>
+<width>160</width>
+<height>15</height>
+<length>310</length>
+</offer>
+<offer id="4158" available="true">
+<price>278.05</price>
+<price_old>304.69</price_old>
+<availability>in_stock</availability>
+<category code="2645">Кутники</category>
+<attribute_set code="2645">Кутники</attribute_set>
+<picture>https://images.prom.ua/7863472606_kutnik-budivelnij-alyuminiyevij.jpg</picture>
+<picture>https://images.prom.ua/6384845712_kutnik-budivelnij-alyuminiyevij.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Угольник строительный алюминиевый MASTERTOOL 500 мм с ручкой Al</name>
+<name lang="ua">Кутник будівельний алюмінієвий MASTERTOOL 500 мм з ручкою Al</name>
+<description lang="ru"><![CDATA[<p><b>Угольник строительный алюминиевый MASTERTOOL 500 мм с ручкой Al</b></p><p>Алюминиевый строительный угольник MASTERTOOL длиной 500 мм с алюминиевой ручкой (упором). Лёгкий угольник удобен для разметки и проверки прямых углов, а также для быстрых измерений на стройке и в мастерской. Алюминий не ржавеет.</p><p>Лёгкий алюминиевый угольник длиной 500 мм с упором (ручкой) служит для разметки и проверки прямых углов на досках, брусе, фанере, гипсокартоне и плитке. Алюминий не ржавеет, а упор плотно прилегает к кромке заготовки, поэтому линия получается точно под 90°.</p><p><b>Преимущества</b></p><ul><li>Точная разметка углов</li><li>Прочная конструкция</li><li>Чёткая шкала</li><li>Для строительных и столярных работ</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Разметка прямых углов</li><li>Столярные и плотницкие работы</li><li>Монтаж каркасов и конструкций</li><li>Строительство и ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: угольник строительный алюминиевый</li><li>Бренд: MASTERTOOL</li><li>Длина: 500 мм</li><li>Материал: алюминий</li><li>Ручка: Al</li></ul><p><b>Уход:</b> после работы протрите от грязи, храните в сухом месте.</p><p><b>Совет:</b> прижимайте упор к кромке всей плоскостью и размечайте острым карандашом или ножом — так ошибка разметки будет минимальной.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Кутник будівельний алюмінієвий MASTERTOOL 500 мм з ручкою Al</b></p><p>Алюмінієвий будівельний кутник MASTERTOOL довжиною 500 мм з алюмінієвою ручкою (упором). Легкий кутник зручний для розмітки та перевірки прямих кутів, а також для швидких вимірювань на будівництві та в майстерні. Алюміній не ржавіє.</p><p>Легкий алюмінієвий кутник довжиною 500 мм з упором (ручкою) служить для розмітки й перевірки прямих кутів на дошках, брусі, фанері, гіпсокартоні й плитці. Алюміній не іржавіє, а упор щільно прилягає до кромки заготовки, тому лінія виходить точно під 90°.</p><p><b>Переваги</b></p><ul><li>Точна розмітка кутів</li><li>Міцна конструкція</li><li>Чітка шкала</li><li>Для будівельних і столярних робіт</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Розмітка прямих кутів</li><li>Столярні та теслярські роботи</li><li>Монтаж каркасів і конструкцій</li><li>Будівництво та ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: кутник будівельний алюмінієвий</li><li>Бренд: MASTERTOOL</li><li>Довжина: 500 мм</li><li>Матеріал: алюміній</li><li>Ручка: Al</li></ul><p><b>Догляд:</b> після роботи протріть від бруду, зберігайте в сухому місці.</p><p><b>Порада:</b> притискайте упор до кромки всією площиною й розмічайте гострим олівцем або ножем — так похибка розмітки буде мінімальною.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[30-2500]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param lang="ru" paramcode="10833" name="Розмір"><![CDATA[500]]></param>
+<param lang="ua" paramcode="10833" name="Розмір"><![CDATA[500]]></param>
+<param paramcode="8434" name="Вид кутника" valuecode="d74c9a064d902f436d304777162fde56">кутник</param>
+<param paramcode="8436" name="Вимірювальна шкала" valuecode="9e8d44356b2a05d379dfad4d06b1cffd">метрична</param>
+<param paramcode="8296" name="Матеріал корпусу" valuecode="44ec42fa02e3a503637bfd34a7e7877c">алюміній</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: угольник строительный алюминиевый; Длина: 500 мм; Материал: алюминий; Ручка: Al]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: кутник будівельний алюмінієвий; Довжина: 500 мм; Матеріал: алюміній; Ручка: Al]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[500]]></param>
+<param paramcode="7919" name="Діапазон вимірювань, від 0 до"><![CDATA[90]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="7924" name="Кількість вимірювальних капсул"><![CDATA[0]]></param>
+<param paramcode="8437" name="Технічні особливості" valuecode="7f36d5f0e4b40bfaf238d04e28da26f1">наявність тримача</param>
+<weight>330</weight>
+<width>260</width>
+<height>20</height>
+<length>510</length>
+</offer>
+<offer id="6685" available="true">
+<price>341.62</price>
+<price_old>373.2</price_old>
+<availability>in_stock</availability>
+<category code="2645">Кутники</category>
+<attribute_set code="2645">Кутники</attribute_set>
+<picture>https://images.prom.ua/7977173908_kutnik-budivelnij-z.jpg</picture>
+<picture>https://images.prom.ua/7582001492_kutnik-budivelnij-z.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Угольник строительный из нержавеющей стали 500 мм алюминиевая ручка</name>
+<name lang="ua">Кутник будівельний з нержавіючої сталі 500 мм алюмінієва ручка</name>
+<description lang="ru"><![CDATA[<p><b>Угольник строительный из нержавеющей стали 500 мм</b></p><p>Угольник показывает, ровный ли прямой угол, и помогает провести линию отреза под 90°. Ручку прижимают к кромке детали, а по полотну ведут карандаш.</p><p>Длины 500 мм хватает для досок, профиля, плитки и мебельных щитов. Полотно из нержавеющей стали, ручка алюминиевая.</p><p><b>Преимущества</b></p><ul><li>Точная разметка под 90°</li><li>Не ржавеет</li><li>Ручка плотно ложится на кромку</li><li>Длинное полотно 500 мм для больших деталей</li></ul><p><b>Где пригодится</b></p><ul><li>Столярные и плотницкие работы</li><li>Резка профиля и гипсокартона</li><li>Укладка плитки</li><li>Проверка углов при сборке мебели</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: угольник строительный</li><li>Длина: 500 мм</li><li>Полотно: нержавеющая сталь</li><li>Ручка: алюминиевая</li></ul><p><b>Совет:</b> берегите угольник от падений. Для проверки проведите линию, переверните угольник и проведите ещё раз: линии должны совпасть.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Кутник будівельний з нержавіючої сталі 500 мм</b></p><p>Кутник показує, чи рівний прямий кут, і допомагає провести лінію відрізу під 90°. Ручку притискають до крайки деталі, а по полотну ведуть олівець.</p><p>Довжини 500 мм вистачає для дощок, профілю, плитки та меблевих щитів. Полотно з нержавіючої сталі, ручка алюмінієва.</p><p><b>Переваги</b></p><ul><li>Точна розмітка під 90°</li><li>Не іржавіє</li><li>Ручка щільно лягає на крайку</li><li>Довге полотно 500 мм для великих деталей</li></ul><p><b>Де знадобиться</b></p><ul><li>Столярні та теслярські роботи</li><li>Різання профілю й гіпсокартону</li><li>Укладання плитки</li><li>Перевірка кутів під час складання меблів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: кутник будівельний</li><li>Довжина: 500 мм</li><li>Полотно: нержавіюча сталь</li><li>Ручка: алюмінієва</li></ul><p><b>Порада:</b> бережіть кутник від падінь. Для перевірки проведіть лінію, переверніть кутник і проведіть ще раз: лінії мають збігтися.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[30-1500]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param lang="ru" paramcode="10833" name="Розмір"><![CDATA[500]]></param>
+<param lang="ua" paramcode="10833" name="Розмір"><![CDATA[500]]></param>
+<param paramcode="8434" name="Вид кутника" valuecode="d74c9a064d902f436d304777162fde56">кутник</param>
+<param paramcode="8436" name="Вимірювальна шкала" valuecode="9e8d44356b2a05d379dfad4d06b1cffd">метрична</param>
+<param paramcode="8296" name="Матеріал корпусу" valuecode="d032cc0176fa468715faed4c4b287430">метал</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: угольник строительный; Длина: 500 мм; Материал: из нержавеющей стали; Ручка: Al]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: кутник будівельний; Довжина: 500 мм; Матеріал: з нержавіючої сталі; Ручка: Al]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[500]]></param>
+<param paramcode="7919" name="Діапазон вимірювань, від 0 до"><![CDATA[90]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="7924" name="Кількість вимірювальних капсул"><![CDATA[0]]></param>
+<param paramcode="8437" name="Технічні особливості" valuecode="7f36d5f0e4b40bfaf238d04e28da26f1">наявність тримача</param>
+<weight>420</weight>
+<width>260</width>
+<height>20</height>
+<length>510</length>
+</offer>
+<offer id="4235" available="true">
+<price>65.11</price>
+<price_old>68.82</price_old>
+<availability>in_stock</availability>
+<category code="2645">Кутники</category>
+<attribute_set code="2645">Кутники</attribute_set>
+<picture>https://images.prom.ua/7868306840_kutnik-budivelnij-stalevij.jpg</picture>
+<picture>https://images.prom.ua/6384847462_kutnik-budivelnij-stalevij.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Угольник строительный стальной MASTERTOOL 250 мм</name>
+<name lang="ua">Кутник будівельний сталевий MASTERTOOL 250 мм</name>
+<description lang="ru"><![CDATA[<p><b>Угольник строительный стальной MASTERTOOL 250 мм</b></p><p>Стальной строительный угольник MASTERTOOL длиной 250 мм. Угольник нужен для разметки и проверки прямых углов при кладке, монтаже каркасов, укладке плитки, столярных и плотницких работах. Стальной корпус прочный и долго сохраняет точность.</p><p>Стальной строительный угольник 250 мм служит для разметки и проверки прямых углов на досках, брусе, фанере, гипсокартоне и металле. Пригодится при столярных и слесарных работах, монтаже каркасов и укладке плитки.</p><p><b>Преимущества</b></p><ul><li>Точная разметка углов</li><li>Стальная конструкция — прочная</li><li>Длина 250 мм</li><li>Для строительных и столярных работ</li><li>Для плитки и каркасов</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Разметка прямых углов</li><li>Столярные и плотницкие работы</li><li>Монтаж каркасов и конструкций</li><li>Строительство и ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: угольник строительный</li><li>Бренд: MASTERTOOL</li><li>Длина: 250 мм</li><li>Материал: сталь</li></ul><p><b>Уход:</b> после работы протрите от грязи, храните в сухом месте.</p><p><b>Совет:</b> прижимайте угольник к кромке всей плоскостью и размечайте острым карандашом — так ошибка разметки будет минимальной.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Кутник будівельний сталевий MASTERTOOL 250 мм</b></p><p>Сталевий будівельний кутник MASTERTOOL довжиною 250 мм. Кутник потрібен для розмітки та перевірки прямих кутів при кладці, монтажі каркасів, укладанні плитки, столярних і теслярських роботах. Сталевий корпус міцний і довго зберігає точність.</p><p>Сталевий будівельний кутник 250 мм служить для розмітки й перевірки прямих кутів на дошках, брусі, фанері, гіпсокартоні й металі. Знадобиться під час столярних і слюсарних робіт, монтажу каркасів і укладання плитки.</p><p><b>Переваги</b></p><ul><li>Точна розмітка кутів</li><li>Сталева конструкція — міцна</li><li>Довжина 250 мм</li><li>Для будівельних і столярних робіт</li><li>Для плитки та каркасів</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Розмітка прямих кутів</li><li>Столярні та теслярські роботи</li><li>Монтаж каркасів і конструкцій</li><li>Будівництво та ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: кутник будівельний</li><li>Бренд: MASTERTOOL</li><li>Довжина: 250 мм</li><li>Матеріал: сталь</li></ul><p><b>Догляд:</b> після роботи протріть від бруду, зберігайте в сухому місці.</p><p><b>Порада:</b> притискайте кутник до кромки всією площиною й розмічайте гострим олівцем — так похибка розмітки буде мінімальною.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[30-0250]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param lang="ru" paramcode="10833" name="Розмір"><![CDATA[250]]></param>
+<param lang="ua" paramcode="10833" name="Розмір"><![CDATA[250]]></param>
+<param paramcode="8434" name="Вид кутника" valuecode="d74c9a064d902f436d304777162fde56">кутник</param>
+<param paramcode="8436" name="Вимірювальна шкала" valuecode="9e8d44356b2a05d379dfad4d06b1cffd">метрична</param>
+<param paramcode="8296" name="Матеріал корпусу" valuecode="d032cc0176fa468715faed4c4b287430">метал</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: угольник строительный; Длина: 250 мм; Материал: сталь]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: кутник будівельний; Довжина: 250 мм; Матеріал: сталь]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[250]]></param>
+<param paramcode="7919" name="Діапазон вимірювань, від 0 до"><![CDATA[90]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="7924" name="Кількість вимірювальних капсул"><![CDATA[0]]></param>
+<weight>88</weight>
+<width>125</width>
+<height>15</height>
+<length>255</length>
+</offer>
+<offer id="4275" available="true">
+<price>71.11</price>
+<price_old>77.62</price_old>
+<availability>in_stock</availability>
+<category code="2645">Кутники</category>
+<attribute_set code="2645">Кутники</attribute_set>
+<picture>https://images.prom.ua/7868083339_kutnik-budivelnij-stalevij.jpg</picture>
+<picture>https://images.prom.ua/6384848431_kutnik-budivelnij-stalevij.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Угольник строительный стальной MASTERTOOL 300 мм</name>
+<name lang="ua">Кутник будівельний сталевий MASTERTOOL 300 мм</name>
+<description lang="ru"><![CDATA[<p><b>Угольник строительный стальной MASTERTOOL 300 мм</b></p><p>Стальной строительный угольник MASTERTOOL длиной 300 мм. Угольник нужен для разметки и проверки прямых углов при кладке, монтаже каркасов, укладке плитки, столярных и плотницких работах. Стальной корпус прочный и долго сохраняет точность.</p><p>Стальной строительный угольник служит для разметки и проверки прямых углов на досках, брусе, фанере, гипсокартоне и металле. Пригодится при столярных и слесарных работах, монтаже каркасов и укладке плитки.</p><p><b>Преимущества</b></p><ul><li>Точная разметка углов</li><li>Стальная конструкция — прочная</li><li>Длина 300 мм</li><li>Для строительных и столярных работ</li><li>Для плитки и каркасов</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Разметка прямых углов</li><li>Столярные и плотницкие работы</li><li>Монтаж каркасов и конструкций</li><li>Строительство и ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: угольник строительный</li><li>Бренд: MASTERTOOL</li><li>Длина: 300 мм</li><li>Материал: сталь</li></ul><p><b>Уход:</b> после работы протрите от грязи, храните в сухом месте.</p><p><b>Совет:</b> прижимайте угольник к кромке всей плоскостью и размечайте острым карандашом — так ошибка разметки будет минимальной.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Кутник будівельний сталевий MASTERTOOL 300 мм</b></p><p>Сталевий будівельний кутник MASTERTOOL довжиною 300 мм. Кутник потрібен для розмітки та перевірки прямих кутів при кладці, монтажі каркасів, укладанні плитки, столярних і теслярських роботах. Сталевий корпус міцний і довго зберігає точність.</p><p>Сталевий будівельний кутник служить для розмітки й перевірки прямих кутів на дошках, брусі, фанері, гіпсокартоні й металі. Знадобиться під час столярних і слюсарних робіт, монтажу каркасів і укладання плитки.</p><p><b>Переваги</b></p><ul><li>Точна розмітка кутів</li><li>Сталева конструкція — міцна</li><li>Довжина 300 мм</li><li>Для будівельних і столярних робіт</li><li>Для плитки та каркасів</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Розмітка прямих кутів</li><li>Столярні та теслярські роботи</li><li>Монтаж каркасів і конструкцій</li><li>Будівництво та ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: кутник будівельний</li><li>Бренд: MASTERTOOL</li><li>Довжина: 300 мм</li><li>Матеріал: сталь</li></ul><p><b>Догляд:</b> після роботи протріть від бруду, зберігайте в сухому місці.</p><p><b>Порада:</b> притискайте кутник до кромки всією площиною й розмічайте гострим олівцем — так похибка розмітки буде мінімальною.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[30-0300]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param lang="ru" paramcode="10833" name="Розмір"><![CDATA[300]]></param>
+<param lang="ua" paramcode="10833" name="Розмір"><![CDATA[300]]></param>
+<param paramcode="8434" name="Вид кутника" valuecode="d74c9a064d902f436d304777162fde56">кутник</param>
+<param paramcode="8436" name="Вимірювальна шкала" valuecode="9e8d44356b2a05d379dfad4d06b1cffd">метрична</param>
+<param paramcode="8296" name="Матеріал корпусу" valuecode="d032cc0176fa468715faed4c4b287430">метал</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: угольник строительный; Длина: 300 мм; Материал: сталь]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: кутник будівельний; Довжина: 300 мм; Матеріал: сталь]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[300]]></param>
+<param paramcode="7919" name="Діапазон вимірювань, від 0 до"><![CDATA[90]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="7924" name="Кількість вимірювальних капсул"><![CDATA[0]]></param>
+<weight>98</weight>
+<width>125</width>
+<height>15</height>
+<length>305</length>
+</offer>
+<offer id="4427" available="true">
+<price>81.92</price>
+<price_old>89.21</price_old>
+<availability>in_stock</availability>
+<category code="2645">Кутники</category>
+<attribute_set code="2645">Кутники</attribute_set>
+<picture>https://images.prom.ua/7881152945_kutnik-budivelnij-stalevij.jpg</picture>
+<picture>https://images.prom.ua/6384842421_kutnik-budivelnij-stalevij.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Угольник строительный стальной MASTERTOOL 350 мм</name>
+<name lang="ua">Кутник будівельний сталевий MASTERTOOL 350 мм</name>
+<description lang="ru"><![CDATA[<p><b>Угольник строительный стальной MASTERTOOL 350 мм</b></p><p>Стальной строительный угольник MASTERTOOL длиной 350 мм. Угольник нужен для разметки и проверки прямых углов при кладке, монтаже каркасов, укладке плитки, столярных и плотницких работах. Стальной корпус прочный и долго сохраняет точность.</p><p>Стальной строительный угольник служит для разметки и проверки прямых углов на досках, брусе, фанере, гипсокартоне и металле. Пригодится при столярных и слесарных работах, монтаже каркасов и укладке плитки.</p><p><b>Преимущества</b></p><ul><li>Точная разметка углов</li><li>Стальная конструкция — прочная</li><li>Длина 350 мм</li><li>Для строительных и столярных работ</li><li>Для плитки и каркасов</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Разметка прямых углов</li><li>Столярные и плотницкие работы</li><li>Монтаж каркасов и конструкций</li><li>Строительство и ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: угольник строительный</li><li>Бренд: MASTERTOOL</li><li>Длина: 350 мм</li><li>Материал: сталь</li></ul><p><b>Уход:</b> после работы протрите от грязи, храните в сухом месте.</p><p><b>Совет:</b> прижимайте угольник к кромке всей плоскостью и размечайте острым карандашом — так ошибка разметки будет минимальной.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Кутник будівельний сталевий MASTERTOOL 350 мм</b></p><p>Сталевий будівельний кутник MASTERTOOL довжиною 350 мм. Кутник потрібен для розмітки та перевірки прямих кутів при кладці, монтажі каркасів, укладанні плитки, столярних і теслярських роботах. Сталевий корпус міцний і довго зберігає точність.</p><p>Сталевий будівельний кутник служить для розмітки й перевірки прямих кутів на дошках, брусі, фанері, гіпсокартоні й металі. Знадобиться під час столярних і слюсарних робіт, монтажу каркасів і укладання плитки.</p><p><b>Переваги</b></p><ul><li>Точна розмітка кутів</li><li>Сталева конструкція — міцна</li><li>Довжина 350 мм</li><li>Для будівельних і столярних робіт</li><li>Для плитки та каркасів</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Розмітка прямих кутів</li><li>Столярні та теслярські роботи</li><li>Монтаж каркасів і конструкцій</li><li>Будівництво та ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: кутник будівельний</li><li>Бренд: MASTERTOOL</li><li>Довжина: 350 мм</li><li>Матеріал: сталь</li></ul><p><b>Догляд:</b> після роботи протріть від бруду, зберігайте в сухому місці.</p><p><b>Порада:</b> притискайте кутник до кромки всією площиною й розмічайте гострим олівцем — так похибка розмітки буде мінімальною.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[30-0350]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param lang="ru" paramcode="10833" name="Розмір"><![CDATA[350]]></param>
+<param lang="ua" paramcode="10833" name="Розмір"><![CDATA[350]]></param>
+<param paramcode="8434" name="Вид кутника" valuecode="d74c9a064d902f436d304777162fde56">кутник</param>
+<param paramcode="8436" name="Вимірювальна шкала" valuecode="9e8d44356b2a05d379dfad4d06b1cffd">метрична</param>
+<param paramcode="8296" name="Матеріал корпусу" valuecode="d032cc0176fa468715faed4c4b287430">метал</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: угольник строительный; Длина: 350 мм; Материал: сталь]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: кутник будівельний; Довжина: 350 мм; Матеріал: сталь]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[350]]></param>
+<param paramcode="7919" name="Діапазон вимірювань, від 0 до"><![CDATA[90]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="7924" name="Кількість вимірювальних капсул"><![CDATA[0]]></param>
+<weight>123</weight>
+<width>155</width>
+<height>15</height>
+<length>350</length>
+</offer>
+<offer id="4263" available="true">
+<price>94.25</price>
+<price_old>102.98</price_old>
+<availability>in_stock</availability>
+<category code="2645">Кутники</category>
+<attribute_set code="2645">Кутники</attribute_set>
+<picture>https://images.prom.ua/7868097149_kutnik-budivelnij-stalevij.jpg</picture>
+<picture>https://images.prom.ua/6384848004_kutnik-budivelnij-stalevij.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Угольник строительный стальной MASTERTOOL 500 мм</name>
+<name lang="ua">Кутник будівельний сталевий MASTERTOOL 500 мм</name>
+<description lang="ru"><![CDATA[<p><b>Угольник строительный стальной MASTERTOOL 500 мм</b></p><p>Стальной строительный угольник MASTERTOOL длиной 500 мм. Угольник нужен для разметки и проверки прямых углов при кладке, монтаже каркасов, укладке плитки, столярных и плотницких работах. Стальной корпус прочный и долго сохраняет точность.</p><p>Стальной строительный угольник служит для разметки и проверки прямых углов на досках, брусе, фанере, гипсокартоне и металле. Пригодится при столярных и слесарных работах, монтаже каркасов и укладке плитки.</p><p><b>Преимущества</b></p><ul><li>Точная разметка углов</li><li>Стальная конструкция — прочная</li><li>Длина 500 мм</li><li>Для строительных и столярных работ</li><li>Для плитки и каркасов</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Разметка прямых углов</li><li>Столярные и плотницкие работы</li><li>Монтаж каркасов и конструкций</li><li>Строительство и ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: угольник строительный</li><li>Бренд: MASTERTOOL</li><li>Длина: 500 мм</li><li>Материал: сталь</li></ul><p><b>Уход:</b> после работы протрите от грязи, храните в сухом месте.</p><p><b>Совет:</b> прижимайте угольник к кромке всей плоскостью и размечайте острым карандашом — так ошибка разметки будет минимальной.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Кутник будівельний сталевий MASTERTOOL 500 мм</b></p><p>Сталевий будівельний кутник MASTERTOOL довжиною 500 мм. Кутник потрібен для розмітки та перевірки прямих кутів при кладці, монтажі каркасів, укладанні плитки, столярних і теслярських роботах. Сталевий корпус міцний і довго зберігає точність.</p><p>Сталевий будівельний кутник служить для розмітки й перевірки прямих кутів на дошках, брусі, фанері, гіпсокартоні й металі. Знадобиться під час столярних і слюсарних робіт, монтажу каркасів і укладання плитки.</p><p><b>Переваги</b></p><ul><li>Точна розмітка кутів</li><li>Сталева конструкція — міцна</li><li>Довжина 500 мм</li><li>Для будівельних і столярних робіт</li><li>Для плитки та каркасів</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Розмітка прямих кутів</li><li>Столярні та теслярські роботи</li><li>Монтаж каркасів і конструкцій</li><li>Будівництво та ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: кутник будівельний</li><li>Бренд: MASTERTOOL</li><li>Довжина: 500 мм</li><li>Матеріал: сталь</li></ul><p><b>Догляд:</b> після роботи протріть від бруду, зберігайте в сухому місці.</p><p><b>Порада:</b> притискайте кутник до кромки всією площиною й розмічайте гострим олівцем — так похибка розмітки буде мінімальною.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[30-0500]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param lang="ru" paramcode="10833" name="Розмір"><![CDATA[500]]></param>
+<param lang="ua" paramcode="10833" name="Розмір"><![CDATA[500]]></param>
+<param paramcode="8434" name="Вид кутника" valuecode="d74c9a064d902f436d304777162fde56">кутник</param>
+<param paramcode="8436" name="Вимірювальна шкала" valuecode="9e8d44356b2a05d379dfad4d06b1cffd">метрична</param>
+<param paramcode="8296" name="Матеріал корпусу" valuecode="d032cc0176fa468715faed4c4b287430">метал</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: угольник строительный; Длина: 500 мм; Материал: сталь]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: кутник будівельний; Довжина: 500 мм; Матеріал: сталь]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[500]]></param>
+<param paramcode="7919" name="Діапазон вимірювань, від 0 до"><![CDATA[90]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="7924" name="Кількість вимірювальних капсул"><![CDATA[0]]></param>
+<weight>158</weight>
+<width>155</width>
+<height>15</height>
+<length>505</length>
+</offer>
+<offer id="4127" available="true">
+<price>222.61</price>
+<price_old>233.94</price_old>
+<availability>in_stock</availability>
+<category code="2645">Кутники</category>
+<attribute_set code="2645">Кутники</attribute_set>
+<picture>https://images.prom.ua/7863471839_kutnik-budivelnij-stalevij.jpg</picture>
+<picture>https://images.prom.ua/6384852464_kutnik-budivelnij-stalevij.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Угольник строительный двусторонний MASTERTOOL 400х600 мм стальной</name>
+<name lang="ua">Кутник будівельний двосторонній MASTERTOOL 400х600 мм сталевий</name>
+<description lang="ru"><![CDATA[<p><b>Угольник строительный стальной двусторонний MASTERTOOL 400×600 мм</b></p><p>Стальной двусторонний строительный угольник MASTERTOOL со сторонами 400 и 600 мм. Угольник нужен для разметки и проверки прямых углов при кладке, монтаже каркасов, укладке плитки, столярных и плотницких работах. Двусторонняя шкала удобна для измерений.</p><p>Двусторонний стальной угольник 400×600 мм нужен для разметки и проверки прямых углов на больших заготовках: листах фанеры, ДСП и гипсокартона, при укладке плитки, монтаже каркасов и столярных работах. Шкалы нанесены с двух сторон, поэтому угольник удобно использовать любой стороной.</p><p><b>Преимущества</b></p><ul><li>Точная разметка углов</li><li>Прочная конструкция</li><li>Чёткая шкала</li><li>Для строительных и столярных работ</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Разметка прямых углов</li><li>Столярные и плотницкие работы</li><li>Монтаж каркасов и конструкций</li><li>Строительство и ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: угольник строительный двусторонний</li><li>Бренд: MASTERTOOL</li><li>Размер: 400×600 мм</li><li>Материал: сталь</li></ul><p><b>Уход:</b> после работы протрите от грязи, храните в сухом месте.</p><p><b>Совет:</b> храните угольник подвешенным или на ровной поверхности: после падения проверьте его по заведомо прямому углу, чтобы не ошибиться в разметке.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Кутник будівельний сталевий двосторонній MASTERTOOL 400×600 мм</b></p><p>Сталевий двосторонній будівельний кутник MASTERTOOL зі сторонами 400 і 600 мм. Кутник потрібен для розмітки та перевірки прямих кутів при кладці, монтажі каркасів, укладанні плитки, столярних і теслярських роботах. Двостороння шкала зручна для вимірювань.</p><p>Двосторонній сталевий кутник 400×600 мм потрібен для розмітки й перевірки прямих кутів на великих заготовках: листах фанери, ДСП і гіпсокартону, під час укладання плитки, монтажу каркасів і столярних робіт. Шкали нанесено з двох боків, тому кутником зручно користуватися будь-яким боком.</p><p><b>Переваги</b></p><ul><li>Точна розмітка кутів</li><li>Міцна конструкція</li><li>Чітка шкала</li><li>Для будівельних і столярних робіт</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Розмітка прямих кутів</li><li>Столярні та теслярські роботи</li><li>Монтаж каркасів і конструкцій</li><li>Будівництво та ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: кутник будівельний двосторонній</li><li>Бренд: MASTERTOOL</li><li>Розмір: 400×600 мм</li><li>Матеріал: сталь</li></ul><p><b>Догляд:</b> після роботи протріть від бруду, зберігайте в сухому місці.</p><p><b>Порада:</b> зберігайте кутник підвішеним або на рівній поверхні: після падіння перевірте його за свідомо прямим кутом, щоб не помилитися в розмітці.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[30-3600]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param lang="ru" paramcode="10833" name="Розмір"><![CDATA[400 × 600]]></param>
+<param lang="ua" paramcode="10833" name="Розмір"><![CDATA[400 × 600]]></param>
+<param paramcode="8434" name="Вид кутника" valuecode="d74c9a064d902f436d304777162fde56">кутник</param>
+<param paramcode="8436" name="Вимірювальна шкала" valuecode="5f58e4ad6ccf00b4aa80041e2fdab26f">двостороння</param>
+<param paramcode="8296" name="Матеріал корпусу" valuecode="d032cc0176fa468715faed4c4b287430">метал</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: угольник строительный двусторонний; Размер: 400×600 мм; Материал: сталь]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: кутник будівельний двосторонній; Розмір: 400×600 мм; Матеріал: сталь]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[600]]></param>
+<param paramcode="7919" name="Діапазон вимірювань, від 0 до"><![CDATA[90]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="b3daf4a4f75439ccefee99583b29aa17">без упаковки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="7924" name="Кількість вимірювальних капсул"><![CDATA[0]]></param>
+<weight>681</weight>
+<width>410</width>
+<height>2</height>
+<length>615</length>
+</offer>
+</offers>
+</yml_catalog>
