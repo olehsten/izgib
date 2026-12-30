@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-30 23:18">
+<offers>
+<offer id="3545" available="false">
+<price>92.11</price>
+<price_old>96.85</price_old>
+<availability>out_of_stock</availability>
+<category code="2799">Детектори прихованої проводки</category>
+<attribute_set code="2799">Детектори прихованої проводки</attribute_set>
+<picture>https://images.prom.ua/7816545458_indikator-skrytoj-provodki.jpg</picture>
+<picture>https://images.prom.ua/278038389_indikator-skrytoj-provodki.jpg</picture>
+<picture>https://images.prom.ua/251905740_indikator-skrytoj-provodki.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Индикатор скрытой проводки</name>
+<name lang="ua">Індикатор прихованої проводки</name>
+<description lang="ru"><![CDATA[<p><b>Индикатор скрытой проводки</b></p><p>Индикатор для обнаружения скрытой электропроводки. Помогает найти кабель в стене перед сверлением, штроблением или забиванием гвоздей, чтобы не повредить проводку и избежать опасности поражения током.</p><p><b>Преимущества</b></p><ul><li>Обнаружение скрытой проводки</li><li>Безопасное сверление стен</li><li>Защита кабеля от повреждения</li><li>Компактный прибор</li><li>Для бытового использования</li><li>Удобен в работе</li></ul><p><b>Где пригодится</b></p><ul><li>Проверка стен перед сверлением и монтажом</li><li>Поиск проводки перед штроблением</li><li>Электромонтажные работы</li><li>Ремонт в квартире и доме</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: индикатор скрытой проводки</li><li>Назначение: обнаружение электропроводки</li></ul><p><b>Уход:</b> храните в сухом месте, оберегайте от ударов и влаги.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Індикатор прихованої проводки</b></p><p>Індикатор для виявлення прихованої електропроводки. Допомагає знайти кабель у стіні перед свердлінням, штробленням чи забиванням цвяхів, щоб не пошкодити проводку та уникнути небезпеки ураження струмом.</p><p><b>Переваги</b></p><ul><li>Виявлення прихованої проводки</li><li>Безпечне свердління стін</li><li>Захист кабелю від пошкодження</li><li>Компактний прилад</li><li>Для побутового використання</li><li>Зручний у роботі</li></ul><p><b>Де знадобиться</b></p><ul><li>Перевірка стін перед свердлінням і монтажем</li><li>Пошук проводки перед штробленням</li><li>Електромонтажні роботи</li><li>Ремонт у квартирі та будинку</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: індикатор прихованої проводки</li><li>Призначення: виявлення електропроводки</li></ul><p><b>Догляд:</b> зберігайте в сухому місці, оберігайте від ударів і вологи.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2496" name="Тип товару" valuecode="ci91jopff9itgd6i">сигналізатор прихованої електромережі</param>
+<param paramcode="8112" name="Діапазон робочих температур, від"><![CDATA[-10]]></param>
+<param paramcode="8110" name="Автономна робота"><![CDATA[10]]></param>
+<param paramcode="8896" name="Технічні особливості" valuecode="16f66c7da499578a3262db2f0e4c2092,1316ea8084373c6815fd00fe556180a7,5d029bf4758dc9f3d64f44121f7765ee,30aceaf6e02dd6396cdabd87d9de8abb,e9ba2dba15462b4df0e241795dda4187">знаходження фази, перевірка ланцюга на цілісність, виявлення проводки лише під напругою, звукова індикація, світлова індикація</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8111" name="Діапазон робочих температур, до"><![CDATA[40]]></param>
+<param paramcode="8892" name="Глибина виявлення проводки під напругою"><![CDATA[20]]></param>
+<param lang="ru" paramcode="10923" name="Особливості"><![CDATA[Обнаружение скрытой проводки; Безопасное сверление стен; Защита кабеля от повреждения; Компактный прибор; Для бытового использования; Удобен в работе]]></param>
+<param lang="ua" paramcode="10923" name="Особливості"><![CDATA[Виявлення прихованої проводки; Безпечне свердління стін; Захист кабелю від пошкодження; Компактний прилад; Для побутового використання; Зручний у роботі]]></param>
+<param paramcode="8894" name="Комплектація" valuecode="5913b5f6e619cece7b62f851a3a71f2d">комплект батарейок</param>
+<param paramcode="8895" name="Матеріали, що виявляються" valuecode="a7bd7d680e0a152924d186ed89eeb33c">проводка під напругою</param>
+<param paramcode="7923" name="Кількість батарей"><![CDATA[3]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="8336" name="Ступінь пиловологозахисту"><![CDATA[IP20]]></param>
+<param lang="ua" paramcode="8336" name="Ступінь пиловологозахисту"><![CDATA[IP20]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="7930" name="Зв'язок із комп'ютером" valuecode="no">ні</param>
+<param paramcode="8113" name="Джерело живлення" valuecode="c810b77729c7bba0a22213296177d6be">LR44</param>
+<param paramcode="8309" name="Напруга" valuecode="33b5aa101f60bfef60d2bf254ef1b4cc">230</param>
+<param paramcode="8345" name="Упаковка" valuecode="6f8b0886c513ce9b7d950c0c256bbb4a">блістерна упаковка</param>
+<param paramcode="8888" name="Вид" valuecode="5084f044176987b08c1a7bf77aefc05d">електромагнітний</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Индикатор скрытой проводки — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Індикатор прихованої проводки — 1 шт.]]></param>
+<weight>80</weight>
+<width>60</width>
+<height>30</height>
+<length>200</length>
+</offer>
+<offer id="3283" available="true">
+<price>388.07</price>
+<price_old>407.68</price_old>
+<availability>in_stock</availability>
+<category code="2799">Детектори прихованої проводки</category>
+<attribute_set code="2799">Детектори прихованої проводки</attribute_set>
+<picture>https://images.prom.ua/7794853432_detektor-skrytoj-provodki.jpg</picture>
+<picture>https://images.prom.ua/207387055_detektor-skrytoj-provodki.jpg</picture>
+<vendor code="ve8yzzuzjfe9uq2w">Sparta</vendor>
+<name lang="ru">Детектор скрытой проводки и металла Sparta</name>
+<name lang="ua">Детектор прихованої проводки та металу Sparta</name>
+<description lang="ru"><![CDATA[<p><b>Детектор скрытой проводки и металла Sparta</b></p><p>Прибор Sparta для обнаружения скрытой электропроводки и металлических предметов в стенах. Используется перед сверлением и забиванием: помогает избежать повреждения проводки и попадания в арматуру или трубы.</p><p><b>Преимущества</b></p><ul><li>Обнаруживает скрытый металл и проводку</li><li>Помогает избежать повреждения проводки при сверлении</li><li>Бренд Sparta</li><li>Компактный прибор для ремонта</li><li>Подходит для домашнего использования и мастерской</li><li>Удобен при монтаже и ремонте</li></ul><p><b>Где пригодится</b></p><ul><li>Поиск проводки перед сверлением стен</li><li>Обнаружение металла (арматура, трубы) в стенах</li><li>Монтаж полок, карнизов, розеток</li><li>Ремонт и электромонтажные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: детектор скрытой проводки и металла</li><li>Бренд: Sparta</li></ul><p><b>Хранение:</b> храните в сухом месте, извлеките элемент питания при длительном хранении (если он есть).</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Детектор прихованої проводки і металу Sparta</b></p><p>Прилад Sparta для виявлення прихованої електропроводки та металевих предметів у стінах. Використовується перед свердлінням і прибиванням: допомагає уникнути пошкодження проводки та влучання в арматуру чи труби.</p><p><b>Переваги</b></p><ul><li>Виявляє прихований метал і проводку</li><li>Допомагає уникнути пошкодження проводки при свердлінні</li><li>Бренд Sparta</li><li>Компактний прилад для ремонту</li><li>Підходить для домашнього використання й майстерні</li><li>Зручний при монтажі та ремонті</li></ul><p><b>Де знадобиться</b></p><ul><li>Пошук проводки перед свердлінням стін</li><li>Виявлення металу (арматура, труби) у стінах</li><li>Монтаж полиць, карнизів, розеток</li><li>Ремонт і електромонтажні роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: детектор прихованої проводки і металу</li><li>Бренд: Sparta</li></ul><p><b>Зберігання:</b> зберігайте в сухому місці, вийміть елемент живлення при тривалому зберіганні (якщо він є).</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[938225]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2496" name="Тип товару" valuecode="0l0yyrhjdqdrdxlm">Прилад для виявлення прихованої проводки і металу</param>
+<param paramcode="8112" name="Діапазон робочих температур, від"><![CDATA[-10]]></param>
+<param paramcode="8110" name="Автономна робота"><![CDATA[10]]></param>
+<param paramcode="8896" name="Технічні особливості" valuecode="30aceaf6e02dd6396cdabd87d9de8abb,e9ba2dba15462b4df0e241795dda4187">звукова індикація, світлова індикація</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8111" name="Діапазон робочих температур, до"><![CDATA[40]]></param>
+<param paramcode="8893" name="Глибина виявлення сталі"><![CDATA[20]]></param>
+<param paramcode="8892" name="Глибина виявлення проводки під напругою"><![CDATA[30]]></param>
+<param paramcode="8889" name="Глибина виявлення алюмінію"><![CDATA[15]]></param>
+<param paramcode="8891" name="Глибина виявлення міді"><![CDATA[15]]></param>
+<param lang="ru" paramcode="10923" name="Особливості"><![CDATA[Обнаруживает скрытый металл и проводку; Помогает избежать повреждения проводки при сверлении; Компактный прибор для ремонта; Подходит для домашнего использования и мастерской; Удобен при монтаже и ремонте]]></param>
+<param lang="ua" paramcode="10923" name="Особливості"><![CDATA[Виявляє прихований метал і проводку; Допомагає уникнути пошкодження проводки при свердлінні; Компактний прилад для ремонту; Підходить для домашнього використання й майстерні; Зручний при монтажі та ремонті]]></param>
+<param paramcode="8894" name="Комплектація" valuecode="5913b5f6e619cece7b62f851a3a71f2d">комплект батарейок</param>
+<param paramcode="8895" name="Матеріали, що виявляються" valuecode="a7bd7d680e0a152924d186ed89eeb33c,f99c6203ecb7c13e1b8c3b878772914d,4e49d564d2fcbf77a02d10bca2278ea5,f761830603f4529a329f9bb72512fd80">проводка під напругою, сталь, мідь, алюміній</param>
+<param paramcode="7923" name="Кількість батарей"><![CDATA[4]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="8336" name="Ступінь пиловологозахисту"><![CDATA[IP20]]></param>
+<param lang="ua" paramcode="8336" name="Ступінь пиловологозахисту"><![CDATA[IP20]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param paramcode="7930" name="Зв'язок із комп'ютером" valuecode="no">ні</param>
+<param paramcode="8113" name="Джерело живлення" valuecode="c810b77729c7bba0a22213296177d6be">LR44</param>
+<param paramcode="8309" name="Напруга" valuecode="512eb72b1f486279d51556125082ccfb">1,5</param>
+<param paramcode="8345" name="Упаковка" valuecode="6f8b0886c513ce9b7d950c0c256bbb4a">блістерна упаковка</param>
+<param paramcode="8888" name="Вид" valuecode="3eee9363b0b0b138a48f651025f6ac9a">комбінований</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Детектор скрытой проводки и металла Sparta — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Детектор прихованої проводки та металу Sparta — 1 шт.]]></param>
+<weight>200</weight>
+<width>90</width>
+<height>40</height>
+<length>200</length>
+</offer>
+</offers>
+</yml_catalog>
