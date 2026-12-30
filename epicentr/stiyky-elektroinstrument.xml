@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 01:46">
+<offers>
+<offer id="3407" available="true">
+<price>1175.05</price>
+<price_old>1259.73</price_old>
+<availability>in_stock</availability>
+<category code="9588">Стійки для електроінструменту</category>
+<attribute_set code="9588">Стійки для електроінструменту</attribute_set>
+<picture>https://images.prom.ua/7816706697_stanok-stojka-dlya.jpg</picture>
+<picture>https://images.prom.ua/207391990_stanok-stojka-dlya.jpg</picture>
+<vendor code="ve8yzzuzjfe9uq2w">Sparta</vendor>
+<name lang="ru">Стойка для болгарки Sparta COS-115 115 мм</name>
+<name lang="ua">Стійка для болгарки Sparta COS-115 115 мм</name>
+<description lang="ru"><![CDATA[<p><b>Станок для крепления УШМ Sparta COS-115</b></p><p>Станок (стойка) Sparta COS-115 для крепления угловой шлифовальной машины (болгарки). Позволяет зафиксировать УШМ в стационарном положении и выполнять резку под контролируемым углом и с опорой, что делает работу точнее и безопаснее по сравнению с резкой «с рук».</p><p><b>Преимущества</b></p><ul><li>Закрепление УШМ в стационарном положении</li><li>Более точная резка с опорой</li><li>Более безопасная работа, чем «с рук»</li><li>Пригоден для мастерской и гаража</li></ul><p><b>Где пригодится</b></p><ul><li>Резка металлических труб, профилей и прутков</li><li>Резка под углом</li><li>Распиловка заготовок в мастерской</li><li>Слесарные и ремонтные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: станок (стойка) для крепления УШМ</li><li>Бренд: Sparta</li><li>Модель: COS-115</li><li>Диаметр диска УШМ: 115 мм</li><li>Угол реза: 0–45°</li></ul><p><b>Уход:</b> храните в сухом месте; очищайте от пыли и стружки, смазывайте подвижные части при необходимости.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Верстат для кріплення УШМ Sparta COS-115</b></p><p>Верстат (стійка) Sparta COS-115 для кріплення кутової шліфувальної машини (болгарки). Дозволяє зафіксувати УШМ у стаціонарному положенні й виконувати різання під контрольованим кутом та з опорою, що робить роботу точнішою й безпечнішою порівняно з різанням «з рук».</p><p><b>Переваги</b></p><ul><li>Закріплення УШМ у стаціонарному положенні</li><li>Точніше різання з опорою</li><li>Безпечніша робота, ніж «з рук»</li><li>Придатний для майстерні та гаража</li></ul><p><b>Де знадобиться</b></p><ul><li>Різання металевих труб, профілів і прутків</li><li>Різання під кутом</li><li>Розпилювання заготовок у майстерні</li><li>Слюсарні та ремонтні роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: верстат (стійка) для кріплення УШМ</li><li>Бренд: Sparta</li><li>Модель: COS-115</li><li>Діаметр диска КШМ: 115 мм</li><li>Кут різання: 0–45°</li></ul><p><b>Догляд:</b> зберігайте в сухому місці; очищайте від пилу й стружки, змащуйте рухомі частини при необхідності.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[934155]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="15408" name="Регулювання глибини" valuecode="yes">так</param>
+<param paramcode="15392" name="Для шліфувальної машини" valuecode="yes">так</param>
+<param paramcode="15395" name="Матеріал корпусу" valuecode="430eadbdbf8d39356d0f6f26c90e5d84">сталь</param>
+<param paramcode="15389" name="Для дриля" valuecode="no">ні</param>
+<param paramcode="15388" name="Для болгарки" valuecode="yes">так</param>
+<param paramcode="15390" name="Для перфоратора" valuecode="no">ні</param>
+<param paramcode="15391" name="Для шуруповерта" valuecode="no">ні</param>
+<param paramcode="15386" name="Тип монтажу" valuecode="d380713fe2619d8f9c7fd68f43da0dd1">настільний</param>
+<param paramcode="15399" name="Наявність лещат" valuecode="yes">так</param>
+<param paramcode="15398" name="Тип фіксації інструменту" valuecode="275a084bd8e80d5cfe0f61a50d3f53e5">гвинтовий затиск</param>
+<param paramcode="15396" name="Матеріал основи" valuecode="7ea7cd1725a7a8765611f86b0a622994">сталь</param>
+<param paramcode="15393" name="Для відрізної пили" valuecode="no">ні</param>
+<param paramcode="15394" name="Для торцювальної пили" valuecode="no">ні</param>
+<param paramcode="15387" name="Тип конструкції" valuecode="2c9860c4793de48f6a4da810642815a1">стаціонарна</param>
+<param paramcode="15406" name="Вертикальная работа" valuecode="yes">так</param>
+<param paramcode="15407" name="Регулювання кута" valuecode="yes">так</param>
+<param paramcode="15400" name="Лазерний покажчик" valuecode="no">ні</param>
+<param paramcode="15401" name="Підсвітка" valuecode="no">ні</param>
+<param paramcode="15402" name="Швидкознімне кріплення" valuecode="no">ні</param>
+<param paramcode="15403" name="Фіксація положень" valuecode="yes">так</param>
+<param paramcode="15404" name="Обмежувач глибини" valuecode="yes">так</param>
+<param paramcode="15405" name="Горизонтальна робота" valuecode="no">ні</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="10159" name="Гарантія" valuecode="290b632088923c5dd75dcc6e1d6df9cb">12 місяців</param>
+<param paramcode="6101" name="Максимальний діаметр диска"><![CDATA[115]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Стойка для болгарки Sparta COS-115 115 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Стійка для болгарки Sparta COS-115 115 мм — 1 шт.]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param paramcode="15397" name="Тип основи" valuecode="16812968d56e787e800b0928c847c1f2">суцільна</param>
+<weight>2200</weight>
+<width>110</width>
+<height>260</height>
+<length>255</length>
+</offer>
+</offers>
+</yml_catalog>
