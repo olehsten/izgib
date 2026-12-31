@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 07:00">
+<offers>
+<offer id="6843" available="true">
+<price>68.29</price>
+<price_old>74.15</price_old>
+<availability>in_stock</availability>
+<category code="4030">Герметики</category>
+<attribute_set code="4030">Герметики</attribute_set>
+<picture>https://images.prom.ua/7978265114_germetik-akrilovyj-belyj.jpg</picture>
+<picture>https://images.prom.ua/7739359582_germetik-akrilovyj-belyj.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Герметик акриловый белый 280 мл 420 г DroGO под покраску</name>
+<name lang="ua">Герметик акриловий білий 280 мл 420 г DroGO під фарбування</name>
+<description lang="ru"><![CDATA[<p><b>Герметик акриловый белый 280 мл (420 г) DroGO</b></p><p>Акриловый герметик для внутренней отделки. Им закрывают щели между стеной и плинтусом, трещины в штукатурке, стыки у окон и дверных наличников.</p><p>После высыхания акрил можно красить, поэтому шов сливается со стеной. Это его главное отличие от силикона.</p><p><b>Преимущества</b></p><ul><li>Можно красить после высыхания</li><li>Не имеет резкого запаха</li><li>Легко разглаживается и смывается водой</li><li>Белый цвет для светлой отделки</li></ul><p><b>Где пригодится</b></p><ul><li>Плинтусы и молдинги</li><li>Трещины в стенах и потолке</li><li>Стыки у окон и дверей</li><li>Дерево, гипсокартон, бетон</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: герметик акриловый</li><li>Цвет: белый</li><li>Объём: 280 мл</li><li>Вес: 420 г</li><li>Бренд: DroGO</li></ul><p><b>Совет:</b> для ванной и мест с постоянной водой возьмите силикон, акрил рассчитан на сухие помещения. Храните тубу при плюсовой температуре.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Герметик акриловий білий 280 мл (420 г) DroGO</b></p><p>Акриловий герметик для внутрішнього оздоблення. Ним закривають щілини між стіною та плінтусом, тріщини в штукатурці, стики біля вікон і дверних лиштв.</p><p>Після висихання акрил можна фарбувати, тому шов зливається зі стіною. Це його головна відмінність від силікону.</p><p><b>Переваги</b></p><ul><li>Можна фарбувати після висихання</li><li>Не має різкого запаху</li><li>Легко розгладжується та змивається водою</li><li>Білий колір для світлого оздоблення</li></ul><p><b>Де знадобиться</b></p><ul><li>Плінтуси та молдинги</li><li>Тріщини в стінах і стелі</li><li>Стики біля вікон і дверей</li><li>Дерево, гіпсокартон, бетон</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: герметик акриловий</li><li>Колір: білий</li><li>Об'єм: 280 мл</li><li>Вага: 420 г</li><li>Бренд: DroGO</li></ul><p><b>Порада:</b> для ванної та місць із постійною водою візьміть силікон, акрил розрахований на сухі приміщення. Зберігайте тубу за плюсової температури.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10022" name="Основа" valuecode="e34576cf9eba80cd42ce03639925ebc4">акрил</param>
+<param paramcode="10024" name="Тип" valuecode="8be0793b0191cd421003eabc07659a2d">малярний</param>
+<param paramcode="9993" name="Колір" valuecode="kih3zi26">білий</param>
+<param paramcode="2129" name="Особливості" valuecode="0c435da5b5eafb0cf71cb204a4e61b2a,3bfe77a1cb644cf0a3314329e0f4e416">еластичний, можна фарбувати</param>
+<param paramcode="11227" name="Призначення" valuecode="d617b50139bf607a69d25eec9e157325,d3ee51193e7d2672594069a0cd8ed6ce">для герметизації, для ремонту</param>
+<param paramcode="10066" name="Вага"><![CDATA[420]]></param>
+<param paramcode="9986" name="Сфера застосування" valuecode="9e4fc2fcc2d385343edb9e0f0d63cc27">для внутрішніх робіт</param>
+<param paramcode="10064" name="Об'єм"><![CDATA[280]]></param>
+<param paramcode="9991" name="Упаковка" valuecode="1c87888cc2da364c6ec3c3e7c5732a02">картридж</param>
+<param paramcode="762" name="Вага"><![CDATA[0.42]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: герметик акриловый; Цвет: белый; Вес: 420 г; Объём: 280 мл]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: герметик акриловий; Колір: білий; Вага: 420 г; Об'єм: 280 мл]]></param>
+<param paramcode="9932" name="Об'єм"><![CDATA[0.28]]></param>
+<param lang="ru" paramcode="12880" name="Застосування"><![CDATA[Внутренняя отделка; Герметизация швов; Ремонт квартиры; Отделочные работы]]></param>
+<param lang="ua" paramcode="12880" name="Застосування"><![CDATA[Внутрішнє оздоблення; Герметизація швів; Ремонт квартири; Оздоблювальні роботи]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>460</weight>
+<width>50</width>
+<height>230</height>
+<length>50</length>
+</offer>
+<offer id="4602" available="false">
+<price>165.34</price>
+<price_old>173.81</price_old>
+<availability>out_of_stock</availability>
+<category code="4030">Герметики</category>
+<attribute_set code="4030">Герметики</attribute_set>
+<picture>https://images.prom.ua/8015390257_germetiki-fix-bitugum.jpg</picture>
+<picture>https://images.prom.ua/6401452575_germetiki-fix-bitugum.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Герметик битумный FIX BITUGUM холодного применения 310 мл</name>
+<name lang="ua">Герметик бітумний FIX BITUGUM холодного застосування 310 мл</name>
+<description lang="ru"><![CDATA[<p><b>Герметик битумный FIX BITUGUM холодного применения 310 мл</b></p><p>Битумный герметик FIX BITUGUM холодного применения в тубе 310 мл. Герметик наносят без нагрева (с помощью пистолета для герметика). Применяется для герметизации стыков и швов, ремонта кровли, примыканий, водостоков и гидроизоляции мелких дефектов.</p><p><b>Преимущества</b></p><ul><li>Холодное нанесение — без нагрева</li><li>Объём 310 мл</li><li>Битумная основа</li><li>Для кровли и швов</li><li>Для гидроизоляции мелких дефектов</li><li>Бренд FIX</li></ul><p><b>Где пригодится</b></p><ul><li>Ремонт кровли и примыканий</li><li>Герметизация швов и стыков</li><li>Гидроизоляция мелких дефектов</li><li>Водостоки и кровельные элементы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: герметик битумный</li><li>Бренд: FIX BITUGUM</li><li>Нанесение: холодное</li><li>Объём: 310 мл</li></ul><p><b>Безопасность и хранение:</b> работайте в перчатках в проветриваемом помещении, храните в закрытой тубе в сухом месте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Герметик бітумний FIX BITUGUM холодного застосування 310 мл</b></p><p>Бітумний герметик FIX BITUGUM холодного застосування в тубі 310 мл. Герметик наносять без нагрівання (за допомогою пістолета для герметика). Застосовується для герметизації стиків і швів, ремонту покрівлі, примикань, водостоків та гідроізоляції дрібних дефектів.</p><p><b>Переваги</b></p><ul><li>Холодне нанесення — без нагріву</li><li>Об'єм 310 мл</li><li>Бітумна основа</li><li>Для покрівлі та швів</li><li>Для гідроізоляції дрібних дефектів</li><li>Бренд FIX</li></ul><p><b>Де знадобиться</b></p><ul><li>Ремонт покрівлі та примикань</li><li>Герметизація швів і стиків</li><li>Гідроізоляція дрібних дефектів</li><li>Водостоки та покрівельні елементи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: герметик бітумний</li><li>Бренд: FIX BITUGUM</li><li>Нанесення: холодне</li><li>Об'єм: 310 мл</li></ul><p><b>Безпека та зберігання:</b> працюйте в рукавичках у провітрюваному приміщенні, зберігайте в закритій тубі в сухому місці.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10022" name="Основа" valuecode="5a1ec4e4b5236eaa89c279bcd9642fe5">бітум</param>
+<param paramcode="10024" name="Тип" valuecode="ebac771d07bf60e68c7843af619706cb">покрівельний</param>
+<param paramcode="9993" name="Колір" valuecode="dthtgp8p">чорний</param>
+<param paramcode="2129" name="Особливості" valuecode="5a12839742774e43a068c6cb5b8dddee,e405270c4751295ab5ff050ad39887d3">водостійкість, атмосферостійкий</param>
+<param paramcode="11227" name="Призначення" valuecode="a24dc625dec316332554375d8deb9a31,73e76d69d55f6aab260907673ebc3c2d">для покрівлі, для гідроізоляції</param>
+<param paramcode="10066" name="Вага"><![CDATA[300]]></param>
+<param paramcode="9986" name="Сфера застосування" valuecode="a9384b9aca43e37938e61aa4c42d5d63">для внутрішніх і зовнішніх робіт</param>
+<param paramcode="10064" name="Об'єм"><![CDATA[310]]></param>
+<param paramcode="9991" name="Упаковка" valuecode="0824fe72645468429fb4b1cd7d5d9c92">туба</param>
+<param paramcode="762" name="Вага"><![CDATA[0.3]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: герметик битумный; Нанесение: холодное; Объём: 310 мл]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: герметик бітумний; Нанесення: холодне; Об'єм: 310 мл]]></param>
+<param paramcode="9932" name="Об'єм"><![CDATA[0.31]]></param>
+<param lang="ru" paramcode="12880" name="Застосування"><![CDATA[Ремонт кровли и примыканий; Герметизация швов и стыков; Гидроизоляция мелких дефектов; Водостоки и кровельные элементы]]></param>
+<param lang="ua" paramcode="12880" name="Застосування"><![CDATA[Ремонт покрівлі та примикань; Герметизація швів і стиків; Гідроізоляція дрібних дефектів; Водостоки та покрівельні елементи]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>440</weight>
+<width>70</width>
+<height>230</height>
+<length>60</length>
+</offer>
+<offer id="6927" available="true">
+<price>315.53</price>
+<price_old>341.62</price_old>
+<availability>in_stock</availability>
+<category code="4030">Герметики</category>
+<attribute_set code="4030">Герметики</attribute_set>
+<picture>https://images.prom.ua/7979788209_germetik-poliuretanovyj-selsil.jpg</picture>
+<picture>https://images.prom.ua/7919249937_germetik-poliuretanovyj-selsil.jpg</picture>
+<vendor code="cedca1f9681c4138a87914ccea7ef9f9">Selsil</vendor>
+<name lang="ru">Герметик полиуретановый SELSIL PU 50 белый 280 мл</name>
+<name lang="ua">Герметик поліуретановий SELSIL PU 50 білий 280 мл</name>
+<description lang="ru"><![CDATA[<p><b>Герметик полиуретановый SELSIL PU 50, белый, 280 мл</b></p><p>Прочный эластичный герметик для швов, которые работают под нагрузкой: крыша, водосток, стыки металла, кузов авто. Он одновременно уплотняет и склеивает.</p><p>Полиуретан не трескается при вибрации и перепадах температуры, а после высыхания его можно красить. Туба 280 мл ставится в пистолет для герметика.</p><p><b>Преимущества</b></p><ul><li>Держит вибрацию и нагрузку</li><li>Клеит и уплотняет сразу</li><li>Можно красить после высыхания</li><li>Не пропускает воду</li></ul><p><b>Где пригодится</b></p><ul><li>Кровля, водосток, примыкания</li><li>Швы в бетоне и металле</li><li>Кузовные работы, фургоны, прицепы</li><li>Окна и фасад</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: герметик полиуретановый</li><li>Марка: SELSIL PU 50</li><li>Цвет: белый</li><li>Объём: 280 мл</li></ul><p><b>Безопасность:</b> работайте в перчатках и с вентиляцией. Поверхность должна быть сухой, чистой и обезжиренной. Свежий герметик с рук вытирайте сразу, застывший снимается трудно.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Герметик поліуретановий SELSIL PU 50, білий, 280 мл</b></p><p>Міцний еластичний герметик для швів, які працюють під навантаженням: дах, водостік, стики металу, кузов авто. Він одночасно ущільнює та склеює.</p><p>Поліуретан не тріскається від вібрації та перепадів температури, а після висихання його можна фарбувати. Туба 280 мл ставиться в пістолет для герметика.</p><p><b>Переваги</b></p><ul><li>Тримає вібрацію та навантаження</li><li>Клеїть і ущільнює одразу</li><li>Можна фарбувати після висихання</li><li>Не пропускає воду</li></ul><p><b>Де знадобиться</b></p><ul><li>Покрівля, водостік, примикання</li><li>Шви в бетоні та металі</li><li>Кузовні роботи, фургони, причепи</li><li>Вікна та фасад</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: герметик поліуретановий</li><li>Марка: SELSIL PU 50</li><li>Колір: білий</li><li>Об'єм: 280 мл</li></ul><p><b>Безпека:</b> працюйте в рукавичках і з вентиляцією. Поверхня має бути сухою, чистою та знежиреною. Свіжий герметик із рук витирайте одразу, застиглий знімається важко.</p>]]></description>
+<country_of_origin code="tur">Туреччина</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[PU 50]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10022" name="Основа" valuecode="7310086a8024198990fc0a8e6b432e26">поліуретан</param>
+<param paramcode="10024" name="Тип" valuecode="4d920ed2cea541519493fb461223d911">універсальний</param>
+<param paramcode="9993" name="Колір" valuecode="kih3zi26">білий</param>
+<param paramcode="2129" name="Особливості" valuecode="0c435da5b5eafb0cf71cb204a4e61b2a,5a12839742774e43a068c6cb5b8dddee,e405270c4751295ab5ff050ad39887d3">еластичний, водостійкість, атмосферостійкий</param>
+<param paramcode="11227" name="Призначення" valuecode="2beb7c082c5f442f682f342f4af2d3ac">для даху</param>
+<param paramcode="10066" name="Вага"><![CDATA[280]]></param>
+<param paramcode="9986" name="Сфера застосування" valuecode="a9384b9aca43e37938e61aa4c42d5d63">для внутрішніх і зовнішніх робіт</param>
+<param paramcode="10064" name="Об'єм"><![CDATA[280]]></param>
+<param paramcode="9991" name="Упаковка" valuecode="1c87888cc2da364c6ec3c3e7c5732a02">картридж</param>
+<param paramcode="762" name="Вага"><![CDATA[0.28]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: герметик полиуретановый; Марка: SELSIL PU 50; Цвет: белый; Объём: 280 мл]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: герметик поліуретановий; Марка: SELSIL PU 50; Колір: білий; Об'єм: 280 мл]]></param>
+<param paramcode="9932" name="Об'єм"><![CDATA[0.28]]></param>
+<param lang="ru" paramcode="12880" name="Застосування"><![CDATA[Герметизация крыш; Строительные работы; Автопромышленность; Ремонт]]></param>
+<param lang="ua" paramcode="12880" name="Застосування"><![CDATA[Герметизація дахів; Будівельні роботи; Автопромисловість; Ремонт]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>400</weight>
+<width>50</width>
+<height>230</height>
+<length>50</length>
+</offer>
+<offer id="4607" available="false">
+<price>85.17</price>
+<price_old>92.8</price_old>
+<availability>out_of_stock</availability>
+<category code="4030">Герметики</category>
+<attribute_set code="4030">Герметики</attribute_set>
+<picture>https://images.prom.ua/8015383481_germetik-sanitarnyj-silikonovyj.jpg</picture>
+<picture>https://images.prom.ua/6401455347_germetik-sanitarnyj-silikonovyj.jpg</picture>
+<vendor code="1f24cbd323434aa4872d778d85e50453">Bestfix</vendor>
+<name lang="ru">Герметик санитарный силиконовый белый BESTFIX GP Acetic Silicone Sealant EuroStandart 280 мл</name>
+<name lang="ua">Герметик санітарний силіконовий білий BESTFIX GP Acetic Silicone Sealant EuroStandart 280 мл</name>
+<description lang="ru"><![CDATA[<p><b>Герметик санитарный силиконовый белый BESTFIX GP Acetic Silicone Sealant EuroStandart, 280 мл</b></p><p>Санитарный силиконовый герметик BESTFIX GP Acetic Silicone Sealant (EuroStandart) белый в тубе 280 мл на ацетатной основе. Герметик предназначен для герметизации швов и стыков в ванной, на кухне, в санузле, вокруг раковин, ванн, душевых кабин, стекла и керамики. После застывания создаёт гибкий влагостойкий шов.</p><p><b>Преимущества</b></p><ul><li>Цвет: белый</li><li>Объём 280 мл</li><li>Ацетатный силикон</li><li>Для ванной, кухни, санузла</li><li>Гибкий влагостойкий шов</li><li>Бренд BESTFIX</li></ul><p><b>Где пригодится</b></p><ul><li>Герметизация швов в ванной</li><li>Швы вокруг раковин и ванн</li><li>Кухонные стыки</li><li>Стекло, керамика, душевые кабины</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: герметик санитарный силиконовый</li><li>Бренд: BESTFIX</li><li>Серия: GP Acetic Silicone Sealant (EuroStandart)</li><li>Цвет: белый</li><li>Объём: 280 мл</li><li>Основа: ацетатная</li></ul><p><b>Применение и хранение:</b> наносите на сухую очищенную поверхность, работайте в проветриваемом помещении, храните в закрытой тубе в сухом месте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Герметик санітарний силіконовий білий BESTFIX GP Acetic Silicone Sealant EuroStandart, 280 мл</b></p><p>Санітарний силіконовий герметик BESTFIX GP Acetic Silicone Sealant (EuroStandart) білий у тубі 280 мл на ацетатній основі. Герметик призначений для герметизації швів і стиків у ванній, на кухні, у санвузлі, навколо раковин, ванн, душових кабін, скла й кераміки. Після застигання створює гнучкий вологостійкий шов.</p><p><b>Переваги</b></p><ul><li>Колір: білий</li><li>Об'єм 280 мл</li><li>Ацетатний силікон</li><li>Для ванної, кухні, санвузла</li><li>Гнучкий вологостійкий шов</li><li>Бренд BESTFIX</li></ul><p><b>Де знадобиться</b></p><ul><li>Герметизація швів у ванній</li><li>Шви навколо раковин і ванн</li><li>Кухонні стики</li><li>Скло, кераміка, душові кабіни</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: герметик санітарний силіконовий</li><li>Бренд: BESTFIX</li><li>Серія: GP Acetic Silicone Sealant (EuroStandart)</li><li>Колір: білий</li><li>Об'єм: 280 мл</li><li>Основа: ацетатна</li></ul><p><b>Застосування та зберігання:</b> наносьте на суху очищену поверхню, працюйте в провітрюваному приміщенні, зберігайте в закритій тубі в сухому місці.</p>]]></description>
+<country_of_origin code="tur">Туреччина</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10022" name="Основа" valuecode="78d0f24a0e55ba149ae2d1824748cc6a">силікон</param>
+<param paramcode="10024" name="Тип" valuecode="06f92e201070eaebeb7b69e448643593">санітарний</param>
+<param paramcode="9993" name="Колір" valuecode="kih3zi26">білий</param>
+<param paramcode="2129" name="Особливості" valuecode="0291d85d7da1560a47dd2770deb0ace6,5a12839742774e43a068c6cb5b8dddee,0c435da5b5eafb0cf71cb204a4e61b2a">протигрибковий, водостійкість, еластичний</param>
+<param paramcode="11227" name="Призначення" valuecode="842a2d5af9364c2ad60fe404d57877a5">для кухні</param>
+<param paramcode="10066" name="Вага"><![CDATA[280]]></param>
+<param paramcode="9986" name="Сфера застосування" valuecode="9e4fc2fcc2d385343edb9e0f0d63cc27">для внутрішніх робіт</param>
+<param paramcode="10064" name="Об'єм"><![CDATA[280]]></param>
+<param paramcode="9991" name="Упаковка" valuecode="0824fe72645468429fb4b1cd7d5d9c92">туба</param>
+<param paramcode="762" name="Вага"><![CDATA[0.28]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: герметик санитарный силиконовый; Серия: GP Acetic Silicone Sealant (EuroStandart); Цвет: белый; Объём: 280 мл; Основа: ацетатная]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: герметик санітарний силіконовий; Серія: GP Acetic Silicone Sealant (EuroStandart); Колір: білий; Об'єм: 280 мл; Основа: ацетатна]]></param>
+<param paramcode="9932" name="Об'єм"><![CDATA[0.28]]></param>
+<param lang="ru" paramcode="12880" name="Застосування"><![CDATA[Герметизация швов в ванной; Швы вокруг раковин и ванн; Кухонные стыки; Стекло, керамика, душевые кабины]]></param>
+<param lang="ua" paramcode="12880" name="Застосування"><![CDATA[Герметизація швів у ванній; Шви навколо раковин і ванн; Кухонні стики; Скло, кераміка, душові кабіни]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>260</weight>
+<width>600</width>
+<height>240</height>
+<length>600</length>
+</offer>
+<offer id="4606" available="false">
+<price>85.17</price>
+<price_old>89.94</price_old>
+<availability>out_of_stock</availability>
+<category code="4030">Герметики</category>
+<attribute_set code="4030">Герметики</attribute_set>
+<picture>https://images.prom.ua/8015386875_germetik-sanitarnyj-silikonovyj.jpg</picture>
+<picture>https://images.prom.ua/6401454384_germetik-sanitarnyj-silikonovyj.jpg</picture>
+<vendor code="1f24cbd323434aa4872d778d85e50453">Bestfix</vendor>
+<name lang="ru">Герметик санитарный силиконовый прозрачный BESTFIX GP Acetic Silicone Sealant Clear 280 мл</name>
+<name lang="ua">Герметик санітарний силіконовий прозорий BESTFIX GP Acetic Silicone Sealant Clear 280 мл</name>
+<description lang="ru"><![CDATA[<p><b>Герметик санитарный силиконовый прозрачный BESTFIX GP Acetic Silicone Sealant Clear, 280 мл</b></p><p>Санитарный силиконовый герметик BESTFIX GP Acetic Silicone Sealant (Clear) прозрачный в тубе 280 мл на ацетатной основе. Герметик предназначен для герметизации швов и стыков в ванной, на кухне, в санузле, вокруг раковин, ванн, душевых кабин, стекла и керамики. После застывания создаёт гибкий влагостойкий шов.</p><p><b>Преимущества</b></p><ul><li>Цвет: прозрачный</li><li>Объём 280 мл</li><li>Ацетатный силикон</li><li>Для ванной, кухни, санузла</li><li>Гибкий влагостойкий шов</li><li>Бренд BESTFIX</li></ul><p><b>Где пригодится</b></p><ul><li>Герметизация швов в ванной</li><li>Швы вокруг раковин и ванн</li><li>Кухонные стыки</li><li>Стекло, керамика, душевые кабины</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: герметик санитарный силиконовый</li><li>Бренд: BESTFIX</li><li>Серия: GP Acetic Silicone Sealant (Clear)</li><li>Цвет: прозрачный</li><li>Объём: 280 мл</li><li>Основа: ацетатная</li></ul><p><b>Применение и хранение:</b> наносите на сухую очищенную поверхность, работайте в проветриваемом помещении, храните в закрытой тубе в сухом месте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Герметик санітарний силіконовий прозорий BESTFIX GP Acetic Silicone Sealant Clear, 280 мл</b></p><p>Санітарний силіконовий герметик BESTFIX GP Acetic Silicone Sealant (Clear) прозорий у тубі 280 мл на ацетатній основі. Герметик призначений для герметизації швів і стиків у ванній, на кухні, у санвузлі, навколо раковин, ванн, душових кабін, скла й кераміки. Після застигання створює гнучкий вологостійкий шов.</p><p><b>Переваги</b></p><ul><li>Колір: прозорий</li><li>Об'єм 280 мл</li><li>Ацетатний силікон</li><li>Для ванної, кухні, санвузла</li><li>Гнучкий вологостійкий шов</li><li>Бренд BESTFIX</li></ul><p><b>Де знадобиться</b></p><ul><li>Герметизація швів у ванній</li><li>Шви навколо раковин і ванн</li><li>Кухонні стики</li><li>Скло, кераміка, душові кабіни</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: герметик санітарний силіконовий</li><li>Бренд: BESTFIX</li><li>Серія: GP Acetic Silicone Sealant (Clear)</li><li>Колір: прозорий</li><li>Об'єм: 280 мл</li><li>Основа: ацетатна</li></ul><p><b>Застосування та зберігання:</b> наносьте на суху очищену поверхню, працюйте в провітрюваному приміщенні, зберігайте в закритій тубі в сухому місці.</p>]]></description>
+<country_of_origin code="tur">Туреччина</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10022" name="Основа" valuecode="78d0f24a0e55ba149ae2d1824748cc6a">силікон</param>
+<param paramcode="10024" name="Тип" valuecode="06f92e201070eaebeb7b69e448643593">санітарний</param>
+<param paramcode="9993" name="Колір" valuecode="cs4bekin">прозорий</param>
+<param paramcode="2129" name="Особливості" valuecode="0291d85d7da1560a47dd2770deb0ace6,5a12839742774e43a068c6cb5b8dddee,0c435da5b5eafb0cf71cb204a4e61b2a">протигрибковий, водостійкість, еластичний</param>
+<param paramcode="11227" name="Призначення" valuecode="842a2d5af9364c2ad60fe404d57877a5">для кухні</param>
+<param paramcode="10066" name="Вага"><![CDATA[280]]></param>
+<param paramcode="9986" name="Сфера застосування" valuecode="9e4fc2fcc2d385343edb9e0f0d63cc27">для внутрішніх робіт</param>
+<param paramcode="10064" name="Об'єм"><![CDATA[280]]></param>
+<param paramcode="9991" name="Упаковка" valuecode="0824fe72645468429fb4b1cd7d5d9c92">туба</param>
+<param paramcode="762" name="Вага"><![CDATA[0.28]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12097" name="Базовий колір" valuecode="b633f5f7a9520a741a27545590361885">прозорий</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: герметик санитарный силиконовый; Серия: GP Acetic Silicone Sealant (Clear); Цвет: прозрачный; Объём: 280 мл; Основа: ацетатная]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: герметик санітарний силіконовий; Серія: GP Acetic Silicone Sealant (Clear); Колір: прозорий; Об'єм: 280 мл; Основа: ацетатна]]></param>
+<param paramcode="9932" name="Об'єм"><![CDATA[0.28]]></param>
+<param lang="ru" paramcode="12880" name="Застосування"><![CDATA[Герметизация швов в ванной; Швы вокруг раковин и ванн; Кухонные стыки; Стекло, керамика, душевые кабины]]></param>
+<param lang="ua" paramcode="12880" name="Застосування"><![CDATA[Герметизація швів у ванній; Шви навколо раковин і ванн; Кухонні стики; Скло, кераміка, душові кабіни]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>261</weight>
+<width>50</width>
+<height>230</height>
+<length>50</length>
+</offer>
+<offer id="6966" available="false">
+<price>130.76</price>
+<price_old>137.41</price_old>
+<availability>out_of_stock</availability>
+<category code="4030">Герметики</category>
+<attribute_set code="4030">Герметики</attribute_set>
+<picture>https://images.prom.ua/7979763730_germetik-silikonovyj-sanitarnyj.jpg</picture>
+<picture>https://images.prom.ua/7926476824_germetik-silikonovyj-sanitarnyj.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Герметик силиконовый санитарный белый 300 мл BAUFLEX Silicone Sanitary</name>
+<name lang="ua">Герметик силіконовий санітарний білий 300 мл BAUFLEX Silicone Sanitary</name>
+<description lang="ru"><![CDATA[<p><b>Герметик силиконовый санитарный белый 300 мл BAUFLEX Silicone Sanitary</b></p><p>Санитарный силикон для влажных помещений: ванной, душа, кухни. После застывания остаётся эластичным, не пропускает воду и закрывает щели, через которые идёт холод и влага.</p><p>Белый шов аккуратно смотрится на светлой плитке, сантехнике и рамах. Туба 300 мл ставится в обычный пистолет для герметика.</p><p><b>Преимущества</b></p><ul><li>Эластичный шов не трескается</li><li>Не пропускает воду</li><li>Белый цвет под сантехнику и рамы</li><li>Стандартная туба под пистолет</li></ul><p><b>Где пригодится</b></p><ul><li>Ванная, душ, раковина</li><li>Кухонная столешница и мойка</li><li>Унитаз, душевая кабина, бортик ванны</li><li>Мелкие щели и стыки</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: герметик силиконовый</li><li>Назначение: санитарный</li><li>Цвет: белый</li><li>Объём: 300 мл</li><li>Бренд: BAUFLEX</li></ul><p><b>Совет:</b> наносите на сухую обезжиренную поверхность и разгладьте шов влажным пальцем или шпателем. Старый силикон снимите полностью, новый на него не держится. Силикон нельзя красить.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Герметик силіконовий санітарний білий 300 мл BAUFLEX Silicone Sanitary</b></p><p>Санітарний силікон для вологих приміщень: ванної, душу, кухні. Після застигання лишається еластичним, не пропускає воду й закриває щілини, крізь які йде холод і волога.</p><p>Білий шов акуратно виглядає на світлій плитці, сантехніці та рамах. Туба 300 мл ставиться у звичайний пістолет для герметика.</p><p><b>Переваги</b></p><ul><li>Еластичний шов не тріскається</li><li>Не пропускає воду</li><li>Білий колір під сантехніку та рами</li><li>Стандартна туба під пістолет</li></ul><p><b>Де знадобиться</b></p><ul><li>Ванна, душ, раковина</li><li>Кухонна стільниця та мийка</li><li>Унітаз, душова кабіна, бортик ванни</li><li>Дрібні щілини та стики</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: герметик силіконовий</li><li>Призначення: санітарний</li><li>Колір: білий</li><li>Об'єм: 300 мл</li><li>Бренд: BAUFLEX</li></ul><p><b>Порада:</b> наносьте на суху знежирену поверхню й розгладьте шов вологим пальцем або шпателем. Старий силікон зніміть повністю, новий на нього не тримається. Силікон не можна фарбувати.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10022" name="Основа" valuecode="78d0f24a0e55ba149ae2d1824748cc6a">силікон</param>
+<param paramcode="10024" name="Тип" valuecode="06f92e201070eaebeb7b69e448643593">санітарний</param>
+<param paramcode="9993" name="Колір" valuecode="kih3zi26">білий</param>
+<param paramcode="2129" name="Особливості" valuecode="0291d85d7da1560a47dd2770deb0ace6,5a12839742774e43a068c6cb5b8dddee,0c435da5b5eafb0cf71cb204a4e61b2a">протигрибковий, водостійкість, еластичний</param>
+<param paramcode="11227" name="Призначення" valuecode="842a2d5af9364c2ad60fe404d57877a5">для кухні</param>
+<param paramcode="10066" name="Вага"><![CDATA[300]]></param>
+<param paramcode="9986" name="Сфера застосування" valuecode="9e4fc2fcc2d385343edb9e0f0d63cc27">для внутрішніх робіт</param>
+<param paramcode="10064" name="Об'єм"><![CDATA[300]]></param>
+<param paramcode="9991" name="Упаковка" valuecode="1c87888cc2da364c6ec3c3e7c5732a02">картридж</param>
+<param paramcode="762" name="Вага"><![CDATA[0.3]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: герметик силиконовый санитарный; Цвет: белый; Объём: 300 мл]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: герметик силіконовий санітарний; Колір: білий; Об'єм: 300 мл]]></param>
+<param paramcode="9932" name="Об'єм"><![CDATA[0.3]]></param>
+<param lang="ru" paramcode="12880" name="Застосування"><![CDATA[Герметизация ванной; Герметизация кухни; Швы во влажных помещениях; Сантехнические работы]]></param>
+<param lang="ua" paramcode="12880" name="Застосування"><![CDATA[Герметизація ванної; Герметизація кухні; Шви у вологих приміщеннях; Сантехнічні роботи]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>340</weight>
+<width>50</width>
+<height>240</height>
+<length>50</length>
+</offer>
+<offer id="6844" available="true">
+<price>98.79</price>
+<price_old>106.84</price_old>
+<availability>in_stock</availability>
+<category code="4030">Герметики</category>
+<attribute_set code="4030">Герметики</attribute_set>
+<picture>https://images.prom.ua/7978263271_germetik-silikonovyj-universalnyj.jpg</picture>
+<picture>https://images.prom.ua/7739359066_germetik-silikonovyj-universalnyj.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Герметик силиконовый универсальный белый 280 мл DroGO</name>
+<name lang="ua">Герметик силіконовий універсальний білий 280 мл DroGO</name>
+<description lang="ru"><![CDATA[<p><b>Герметик силиконовый универсальный белый 280 мл DroGO</b></p><p>Универсальный силикон для уплотнения швов в доме и на стройке. После застывания остаётся эластичным, не пропускает воду и закрывает щели, через которые идёт холод и влага.</p><p>Белый шов аккуратно смотрится на светлой плитке, сантехнике и рамах. Туба 280 мл ставится в обычный пистолет для герметика.</p><p><b>Преимущества</b></p><ul><li>Эластичный шов не трескается</li><li>Не пропускает воду</li><li>Белый цвет под сантехнику и рамы</li><li>Стандартная туба под пистолет</li></ul><p><b>Где пригодится</b></p><ul><li>Ванная, душ, раковина</li><li>Кухонная столешница и мойка</li><li>Окна, стекло, витрины</li><li>Мелкие щели и стыки</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: герметик силиконовый</li><li>Назначение: универсальный</li><li>Цвет: белый</li><li>Объём: 280 мл</li><li>Бренд: DroGO</li></ul><p><b>Совет:</b> наносите на сухую обезжиренную поверхность и разгладьте шов влажным пальцем или шпателем. Старый силикон снимите полностью, новый на него не держится. Силикон нельзя красить.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Герметик силіконовий універсальний білий 280 мл DroGO</b></p><p>Універсальний силікон для ущільнення швів у домі та на будівництві. Після застигання лишається еластичним, не пропускає воду й закриває щілини, крізь які йде холод і волога.</p><p>Білий шов акуратно виглядає на світлій плитці, сантехніці та рамах. Туба 280 мл ставиться у звичайний пістолет для герметика.</p><p><b>Переваги</b></p><ul><li>Еластичний шов не тріскається</li><li>Не пропускає воду</li><li>Білий колір під сантехніку та рами</li><li>Стандартна туба під пістолет</li></ul><p><b>Де знадобиться</b></p><ul><li>Ванна, душ, раковина</li><li>Кухонна стільниця та мийка</li><li>Вікна, скло, вітрини</li><li>Дрібні щілини та стики</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: герметик силіконовий</li><li>Призначення: універсальний</li><li>Колір: білий</li><li>Об'єм: 280 мл</li><li>Бренд: DroGO</li></ul><p><b>Порада:</b> наносьте на суху знежирену поверхню й розгладьте шов вологим пальцем або шпателем. Старий силікон зніміть повністю, новий на нього не тримається. Силікон не можна фарбувати.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10022" name="Основа" valuecode="78d0f24a0e55ba149ae2d1824748cc6a">силікон</param>
+<param paramcode="10024" name="Тип" valuecode="4d920ed2cea541519493fb461223d911">універсальний</param>
+<param paramcode="9993" name="Колір" valuecode="kih3zi26">білий</param>
+<param paramcode="2129" name="Особливості" valuecode="0c435da5b5eafb0cf71cb204a4e61b2a,5a12839742774e43a068c6cb5b8dddee,e405270c4751295ab5ff050ad39887d3">еластичний, водостійкість, атмосферостійкий</param>
+<param paramcode="11227" name="Призначення" valuecode="d617b50139bf607a69d25eec9e157325">для герметизації</param>
+<param paramcode="10066" name="Вага"><![CDATA[280]]></param>
+<param paramcode="9986" name="Сфера застосування" valuecode="a9384b9aca43e37938e61aa4c42d5d63">для внутрішніх і зовнішніх робіт</param>
+<param paramcode="10064" name="Об'єм"><![CDATA[280]]></param>
+<param paramcode="9991" name="Упаковка" valuecode="1c87888cc2da364c6ec3c3e7c5732a02">картридж</param>
+<param paramcode="762" name="Вага"><![CDATA[0.28]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: герметик силиконовый; Назначение: универсальный; Объём: 280 мл; Цвет: белый]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: герметик силіконовий; Призначення: універсальний; Об'єм: 280 мл; Колір: білий]]></param>
+<param paramcode="9932" name="Об'єм"><![CDATA[0.28]]></param>
+<param lang="ru" paramcode="12880" name="Застосування"><![CDATA[Герметизация швов; Герметизация стыков; Строительные работы; Ремонт]]></param>
+<param lang="ua" paramcode="12880" name="Застосування"><![CDATA[Герметизація швів; Герметизація стиків; Будівельні роботи; Ремонт]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>310</weight>
+<width>50</width>
+<height>230</height>
+<length>50</length>
+</offer>
+<offer id="6842" available="true">
+<price>98.79</price>
+<price_old>106.82</price_old>
+<availability>in_stock</availability>
+<category code="4030">Герметики</category>
+<attribute_set code="4030">Герметики</attribute_set>
+<picture>https://images.prom.ua/7978267595_germetik-silikonovyj-universalnyj.jpg</picture>
+<picture>https://images.prom.ua/7739359066_germetik-silikonovyj-universalnyj.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Герметик силиконовый универсальный прозрачный 280 мл DroGO</name>
+<name lang="ua">Герметик силіконовий універсальний прозорий 280 мл DroGO</name>
+<description lang="ru"><![CDATA[<p><b>Герметик силиконовый универсальный прозрачный 280 мл DroGO</b></p><p>Универсальный силикон для уплотнения швов в доме и на стройке. После застывания остаётся эластичным, не пропускает воду и закрывает щели, через которые идёт холод и влага.</p><p>Прозрачный шов почти не виден на стекле, плитке и металле. Туба 280 мл ставится в обычный пистолет для герметика.</p><p><b>Преимущества</b></p><ul><li>Эластичный шов не трескается</li><li>Не пропускает воду</li><li>Прозрачный, незаметен на поверхности</li><li>Стандартная туба под пистолет</li></ul><p><b>Где пригодится</b></p><ul><li>Ванная, душ, раковина</li><li>Кухонная столешница и мойка</li><li>Окна, стекло, витрины</li><li>Мелкие щели и стыки</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: герметик силиконовый</li><li>Назначение: универсальный</li><li>Цвет: прозрачный</li><li>Объём: 280 мл</li><li>Бренд: DroGO</li></ul><p><b>Совет:</b> наносите на сухую обезжиренную поверхность и разгладьте шов влажным пальцем или шпателем. Старый силикон снимите полностью, новый на него не держится. Силикон нельзя красить.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Герметик силіконовий універсальний прозорий 280 мл DroGO</b></p><p>Універсальний силікон для ущільнення швів у домі та на будівництві. Після застигання лишається еластичним, не пропускає воду й закриває щілини, крізь які йде холод і волога.</p><p>Прозорий шов майже не видно на склі, плитці та металі. Туба 280 мл ставиться у звичайний пістолет для герметика.</p><p><b>Переваги</b></p><ul><li>Еластичний шов не тріскається</li><li>Не пропускає воду</li><li>Прозорий, непомітний на поверхні</li><li>Стандартна туба під пістолет</li></ul><p><b>Де знадобиться</b></p><ul><li>Ванна, душ, раковина</li><li>Кухонна стільниця та мийка</li><li>Вікна, скло, вітрини</li><li>Дрібні щілини та стики</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: герметик силіконовий</li><li>Призначення: універсальний</li><li>Колір: прозорий</li><li>Об'єм: 280 мл</li><li>Бренд: DroGO</li></ul><p><b>Порада:</b> наносьте на суху знежирену поверхню й розгладьте шов вологим пальцем або шпателем. Старий силікон зніміть повністю, новий на нього не тримається. Силікон не можна фарбувати.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10022" name="Основа" valuecode="78d0f24a0e55ba149ae2d1824748cc6a">силікон</param>
+<param paramcode="10024" name="Тип" valuecode="4d920ed2cea541519493fb461223d911">універсальний</param>
+<param paramcode="9993" name="Колір" valuecode="cs4bekin">прозорий</param>
+<param paramcode="2129" name="Особливості" valuecode="0c435da5b5eafb0cf71cb204a4e61b2a,5a12839742774e43a068c6cb5b8dddee,e405270c4751295ab5ff050ad39887d3">еластичний, водостійкість, атмосферостійкий</param>
+<param paramcode="11227" name="Призначення" valuecode="d617b50139bf607a69d25eec9e157325">для герметизації</param>
+<param paramcode="10066" name="Вага"><![CDATA[280]]></param>
+<param paramcode="9986" name="Сфера застосування" valuecode="a9384b9aca43e37938e61aa4c42d5d63">для внутрішніх і зовнішніх робіт</param>
+<param paramcode="10064" name="Об'єм"><![CDATA[280]]></param>
+<param paramcode="9991" name="Упаковка" valuecode="1c87888cc2da364c6ec3c3e7c5732a02">картридж</param>
+<param paramcode="762" name="Вага"><![CDATA[0.28]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="12097" name="Базовий колір" valuecode="b633f5f7a9520a741a27545590361885">прозорий</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: герметик силиконовый; Назначение: универсальный; Объём: 280 мл; Цвет: прозрачный]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: герметик силіконовий; Призначення: універсальний; Об'єм: 280 мл; Колір: прозорий]]></param>
+<param paramcode="9932" name="Об'єм"><![CDATA[0.28]]></param>
+<param lang="ru" paramcode="12880" name="Застосування"><![CDATA[Герметизация швов; Герметизация стыков; Строительные работы; Ремонт]]></param>
+<param lang="ua" paramcode="12880" name="Застосування"><![CDATA[Герметизація швів; Герметизація стиків; Будівельні роботи; Ремонт]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>310</weight>
+<width>50</width>
+<height>230</height>
+<length>50</length>
+</offer>
+</offers>
+</yml_catalog>
