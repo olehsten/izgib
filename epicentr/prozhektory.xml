@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 09:18">
+<offers>
+<offer id="6879" available="false">
+<price>432.79</price>
+<price_old>461.7</price_old>
+<availability>out_of_stock</availability>
+<category code="5883">Прожектори</category>
+<attribute_set code="5883">Прожектори</attribute_set>
+<picture>https://images.prom.ua/7979889754_prozhektor-svetodiodnyj-50w.jpg</picture>
+<picture>https://images.prom.ua/7940214896_prozhektor-svetodiodnyj-50w.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Прожектор светодиодный 50 Вт LED</name>
+<name lang="ua">Прожектор світлодіодний 50 Вт LED</name>
+<description lang="ru"><![CDATA[<p><b>Прожектор светодиодный 50 Вт</b></p><p>LED-прожектор даёт яркий направленный свет и расходует мало электричества. Мощности 50 Вт хватает, чтобы осветить двор, въезд в гараж или рабочую площадку.</p><p>Светодиоды включаются сразу, без прогрева, и служат намного дольше галогенных ламп. Цветовую температуру и степень защиты от влаги уточните у менеджера.</p><p><b>Преимущества</b></p><ul><li>Экономный расход электричества</li><li>Яркий свет сразу после включения</li><li>Не нужно менять лампы</li><li>Мощность 50 Вт</li></ul><p><b>Где пригодится</b></p><ul><li>Двор, дача, парковка</li><li>Фасад и вывеска</li><li>Гараж, мастерская, склад</li><li>Стройплощадка</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: прожектор светодиодный</li><li>Мощность: 50 Вт</li><li>Источник света: LED</li></ul><p><b>Безопасность:</b> подключайте прожектор при выключенном напряжении, желательно силами электрика. Не накрывайте корпус, ему нужно охлаждение.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Прожектор світлодіодний 50 Вт</b></p><p>LED-прожектор дає яскраве спрямоване світло й витрачає мало електрики. Потужності 50 Вт вистачає, щоб освітити двір, в'їзд у гараж або робочий майданчик.</p><p>Світлодіоди вмикаються одразу, без прогрівання, і служать набагато довше за галогенні лампи. Колірну температуру та ступінь захисту від вологи уточніть у менеджера.</p><p><b>Переваги</b></p><ul><li>Економна витрата електрики</li><li>Яскраве світло одразу після ввімкнення</li><li>Не треба міняти лампи</li><li>Потужність 50 Вт</li></ul><p><b>Де знадобиться</b></p><ul><li>Двір, дача, паркування</li><li>Фасад і вивіска</li><li>Гараж, майстерня, склад</li><li>Будівельний майданчик</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: прожектор світлодіодний</li><li>Потужність: 50 Вт</li><li>Джерело світла: LED</li></ul><p><b>Безпека:</b> підключайте прожектор за вимкненої напруги, бажано силами електрика. Не накривайте корпус, йому потрібне охолодження.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6232" name="Спосіб монтажу" valuecode="8d6e1daf5ab0a348309815eb2617f204">кронштейн</param>
+<param paramcode="5728" name="Ступінь захисту (IP)"><![CDATA[65]]></param>
+<param paramcode="2496" name="Тип товару" valuecode="c7hwg34unkobqoye">Прожектор</param>
+<param paramcode="1120" name="Призначення" valuecode="13b89a3c5ecd8389f130e11b5c9c457b">для гаража</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="6044" name="Матеріал виробу" valuecode="bc1b11986a50207c675a4817c06daffe">алюміній</param>
+<param paramcode="5370" name="Форма" valuecode="ae7b0cae4a6030007f01db32527b739f">прямокутна</param>
+<param paramcode="6286" name="Тип лампи" valuecode="461a1c2e8b380ae056d18a7248fbb5db">світлодіодна (LED)</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="6077" name="Потужність"><![CDATA[50]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Прожектор светодиодный 50 Вт LED — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Прожектор світлодіодний 50 Вт LED — 1 шт.]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: прожектор светодиодный; Мощность: 50 Вт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: прожектор світлодіодний; Потужність: 50 Вт]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<weight>450</weight>
+<width>160</width>
+<height>40</height>
+<length>200</length>
+</offer>
+</offers>
+</yml_catalog>
