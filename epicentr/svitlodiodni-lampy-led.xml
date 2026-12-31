@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 09:19">
+<offers>
+<offer id="6670" available="false">
+<price>289.4</price>
+<price_old>307.41</price_old>
+<availability>out_of_stock</availability>
+<category code="5884">Світлодіодні лампи (LED)</category>
+<attribute_set code="5884">Світлодіодні лампи (LED)</attribute_set>
+<picture>https://images.prom.ua/7977185707_lampa-akumulyatorna-20w.jpg</picture>
+<picture>https://images.prom.ua/7581980239_lampa-akumulyatorna-20w.jpg</picture>
+<vendor code="51fcf283fda44fd298ac3d3f6204c0cc">Almina</vendor>
+<name lang="ru">Лампа аккумуляторная светодиодная ALMINA DL 20 Вт E27</name>
+<name lang="ua">Лампа акумуляторна світлодіодна ALMINA DL 20 Вт E27</name>
+<description lang="ru"><![CDATA[<p><b>Лампа аккумуляторная 20W E27 ALMINA DL</b></p><p>Лампа вкручивается в обычный патрон E27 и работает как простая лампочка. Внутри есть аккумулятор: он заряжается от сети, а когда свет отключают, лампа продолжает светить.</p><p>Не нужно искать фонарик и менять проводку. Время работы от аккумулятора уточните у менеджера.</p><p><b>Преимущества</b></p><ul><li>Светит, когда нет электричества</li><li>Обычный цоколь E27</li><li>Заряжается прямо в патроне</li><li>Не нужен отдельный фонарь</li></ul><p><b>Где пригодится</b></p><ul><li>Кухня, коридор, ванная</li><li>Подъезд, кладовая, гараж</li><li>Небольшой магазин или офис</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лампа аккумуляторная</li><li>Мощность: 20 Вт</li><li>Цоколь: E27</li><li>Питание: сеть и встроенный аккумулятор</li><li>Бренд: ALMINA DL</li></ul><p><b>Совет:</b> перед первым использованием дайте лампе полностью зарядиться. Не подключайте её через диммер и берегите от воды.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Лампа акумуляторна 20W E27 ALMINA DL</b></p><p>Лампа вкручується у звичайний патрон E27 і працює як проста лампочка. Усередині є акумулятор: він заряджається від мережі, а коли світло вимикають, лампа продовжує світити.</p><p>Не треба шукати ліхтарик і міняти проводку. Час роботи від акумулятора уточніть у менеджера.</p><p><b>Переваги</b></p><ul><li>Світить, коли немає електрики</li><li>Звичайний цоколь E27</li><li>Заряджається просто в патроні</li><li>Не потрібен окремий ліхтар</li></ul><p><b>Де знадобиться</b></p><ul><li>Кухня, коридор, ванна</li><li>Під'їзд, комора, гараж</li><li>Невеликий магазин чи офіс</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: лампа акумуляторна</li><li>Потужність: 20 Вт</li><li>Цоколь: E27</li><li>Живлення: мережа та вбудований акумулятор</li><li>Бренд: ALMINA DL</li></ul><p><b>Порада:</b> перед першим використанням дайте лампі повністю зарядитися. Не підключайте її через димер і бережіть від води.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="5609" name="Напруга"><![CDATA[230]]></param>
+<param paramcode="6077" name="Потужність"><![CDATA[20]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="4553" name="Тип живлення" valuecode="b05558f1ef2dd4306e91b3160fa59b16">акумулятор</param>
+<param paramcode="2496" name="Тип товару" valuecode="d0z3kohsbewjumom">Лампа акумуляторна LED</param>
+<param paramcode="6286" name="Тип лампи" valuecode="461a1c2e8b380ae056d18a7248fbb5db">світлодіодна (LED)</param>
+<param paramcode="6397" name="Тип цоколя" valuecode="xftsft25">E27</param>
+<param paramcode="6447" name="Колір світіння" valuecode="ddc43cdb0acec8973d42bbcabd508d51">білий</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лампа аккумуляторная; Мощность: 20 Вт; Цоколь: E27; Питание: встроенный аккумулятор]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лампа акумуляторна; Потужність: 20 Вт; Цоколь: E27; Живлення: вбудований акумулятор]]></param>
+<param paramcode="51" name="Вид" valuecode="1b8294ab56629bdefa587eb6658e909d">лампа</param>
+<param paramcode="7165" name="Популярні запити" valuecode="0fc27fe128e8b217a0fcf951e9a19f75,0a3fdff6353c1d17e35e6dba789a79d6">для дому, енергозберігаючі</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Лампа аккумуляторная светодиодная ALMINA DL 20 Вт E27 — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Лампа акумуляторна світлодіодна ALMINA DL 20 Вт E27 — 1 шт.]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>160</weight>
+<width>75</width>
+<height>75</height>
+<length>150</length>
+</offer>
+</offers>
+</yml_catalog>
