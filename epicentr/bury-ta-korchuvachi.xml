@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 08:42">
+<offers>
+<offer id="5005" available="false">
+<price>573.57</price>
+<price_old>628.82</price_old>
+<availability>out_of_stock</availability>
+<category code="3829">Бури та корчувачі</category>
+<attribute_set code="3829">Бури та корчувачі</attribute_set>
+<picture>https://images.prom.ua/8014288486_sadovyj-bur-124m.jpg</picture>
+<picture>https://images.prom.ua/6424844573_sadovyj-bur-124m.jpg</picture>
+<picture>https://images.prom.ua/7708237327_sadovyj-bur-124m.jpg</picture>
+<picture>https://images.prom.ua/7708237329_sadovyj-bur-124m.jpg</picture>
+<picture>https://images.prom.ua/7708237328_sadovyj-bur-124m.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Бур садовый ручной 1,24 м диаметр 200/150 мм</name>
+<name lang="ua">Бур садовий ручний 1,24 м діаметр 200/150 мм</name>
+<description lang="ru"><![CDATA[<p><b>Бур садовый ручной 1,24 м, диаметр 200 и 150 мм</b></p><p>Ручной бур делает ровную круглую яму быстрее, чем лопата, и вынимает меньше лишней земли. Не нужны бензин и электричество.</p><p>Длина 1,24 м позволяет работать почти без наклона. Диаметр 150 мм удобен для столбов забора, 200 мм для саженцев. Комплектацию уточните у менеджера.</p><p><b>Преимущества</b></p><ul><li>Ровные ямы нужного диаметра</li><li>Работает без топлива и сети</li><li>Два диаметра: 200 и 150 мм</li><li>Экономит время и силы</li></ul><p><b>Где пригодится</b></p><ul><li>Посадка деревьев и кустов</li><li>Столбы забора и навеса</li><li>Виноград, малина, шпалеры</li><li>Столбчатый фундамент</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: бур садовый ручной</li><li>Длина: 1,24 м</li><li>Диаметр: 200 мм и 150 мм</li></ul><p><b>Совет:</b> снимите дёрн лопатой и бурите по 10–15 см, каждый раз вынимая землю. Сухой грунт заранее полейте водой. Перед работой убедитесь, что под землёй нет кабеля и труб.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Бур садовий ручний 1,24 м, діаметр 200 і 150 мм</b></p><p>Ручний бур робить рівну круглу яму швидше, ніж лопата, і виймає менше зайвої землі. Не потрібні бензин та електрика.</p><p>Довжина 1,24 м дає змогу працювати майже без нахилу. Діаметр 150 мм зручний для стовпів паркану, 200 мм для саджанців. Комплектацію уточніть у менеджера.</p><p><b>Переваги</b></p><ul><li>Рівні ями потрібного діаметра</li><li>Працює без пального та мережі</li><li>Два діаметри: 200 і 150 мм</li><li>Економить час і сили</li></ul><p><b>Де знадобиться</b></p><ul><li>Садіння дерев і кущів</li><li>Стовпи паркану та навісу</li><li>Виноград, малина, шпалери</li><li>Стовпчастий фундамент</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: бур садовий ручний</li><li>Довжина: 1,24 м</li><li>Діаметр: 200 мм і 150 мм</li></ul><p><b>Порада:</b> зніміть дерен лопатою й буріть по 10–15 см, щоразу виймаючи землю. Сухий ґрунт заздалегідь полийте водою. Перед роботою переконайтеся, що під землею немає кабелю та труб.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10347" name="Призначення" valuecode="b7d033cd93ca9b1657d0e1fdaf491739,f3e06f37bf92efbe13f9111187782c92,5c3bf6b9e6efac8b1c753698315f7148">для саду, для ям, для стовпів</param>
+<param paramcode="11044" name="Діаметр бура"><![CDATA[20]]></param>
+<param paramcode="51" name="Вид" valuecode="ng2yjxqwcvjz9btz">бур садовий</param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="a8d187f0fe0a6caf04b267a29a354235">метал</param>
+<param paramcode="2481" name="Матеріал" valuecode="8k6pfzvd">сталь</param>
+<param paramcode="1172" name="Довжина"><![CDATA[1.24]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[124]]></param>
+<param paramcode="2195" name="Діаметр"><![CDATA[20]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[уточните у менеджера.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[уточніть у менеджера.]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: садовый бур; Длина: 1,24 м; Диаметры: Ø200 мм и Ø150 мм]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: садовий бур; Довжина: 1,24 м; Діаметри: Ø200 мм та Ø150 мм]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>950</weight>
+<width>420</width>
+<height>30</height>
+<length>1240</length>
+</offer>
+</offers>
+</yml_catalog>
