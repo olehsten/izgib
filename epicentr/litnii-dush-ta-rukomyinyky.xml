@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 08:15">
+<offers>
+<offer id="6671" available="true">
+<price>273.27</price>
+<price_old>287.64</price_old>
+<availability>in_stock</availability>
+<category code="533">Літній душ та рукомийники</category>
+<attribute_set code="533">Літній душ та рукомийники</attribute_set>
+<picture>https://images.prom.ua/7977184547_rukomijnik-plastikovij-z.jpg</picture>
+<picture>https://images.prom.ua/7940171989_rukomijnik-plastikovij-z.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Рукомойник пластиковый 10 л с краном дачный умывальник</name>
+<name lang="ua">Рукомийник пластиковий 10 л з краном дачний умивальник</name>
+<description lang="ru"><![CDATA[<p><b>Рукомойник пластиковый с краном, 10 л</b></p><p>Простое решение там, где нет водопровода. Налейте воду в бак, откройте кран и мойте руки, посуду или овощи прямо во дворе.</p><p>Объема 10 л достаточно для семьи, а бак легко снять и наполнить. Пластик не ржавеет и легко моется.</p><p><b>Преимущества</b></p><ul><li>Удобный объем 10 л</li><li>Удобный кран</li><li>Не ржавеет</li><li>Не нужен водопровод</li></ul><p><b>Где пригодится</b></p><ul><li>Дача и огород</li><li>Двор и летняя кухня</li><li>Гараж и мастерская</li><li>Стройка, отдых на природе</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: рукомойник</li><li>Материал: пластик</li><li>Объем: 10 л</li><li>Кран: есть</li></ul><p><b>Совет:</b> полный бак весит около 10 кг, поэтому крепите его на прочную опору. На солнце вода быстро нагреется. На зиму слейте воду, чтобы лед не повредил бак и кран.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рукомийник пластиковий з краном, 10 л</b></p><p>Просте рішення там, де немає водопроводу. Налийте воду в бак, відкрийте кран і мийте руки, посуд чи овочі просто у дворі.</p><p>Об'єму 10 л достатньо для родини, а бак легко зняти й наповнити. Пластик не іржавіє та легко миється.</p><p><b>Переваги</b></p><ul><li>Зручний об'єм 10 л</li><li>Зручний кран</li><li>Не іржавіє</li><li>Не потрібен водопровід</li></ul><p><b>Де знадобиться</b></p><ul><li>Дача й город</li><li>Двір і літня кухня</li><li>Гараж і майстерня</li><li>Будівництво, відпочинок на природі</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рукомийник</li><li>Матеріал: пластик</li><li>Об'єм: 10 л</li><li>Кран: є</li></ul><p><b>Порада:</b> повний бак важить близько 10 кг, тому кріпіть його на міцну опору. На сонці вода швидко нагріється. На зиму злийте воду, щоб лід не пошкодив бак і кран.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11076" name="Тип" valuecode="534544e82839eb29cb6c0de38a17f449">рукомийник</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
+<param paramcode="2481" name="Матеріал" valuecode="cwcwxpvb">пластик</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Рукомойник пластиковый 10 л с краном дачный умывальник — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Рукомийник пластиковий 10 л з краном дачний умивальник — 1 шт.]]></param>
+<param paramcode="104" name="Об'єм"><![CDATA[10]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: рукомойник; Объём: 10 л; Материал: пластик; Кран: есть]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: рукомийник; Об'єм: 10 л; Матеріал: пластик; Кран: є]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>600</weight>
+<width>260</width>
+<height>300</height>
+<length>270</length>
+</offer>
+<offer id="6676" available="true">
+<price>308.43</price>
+<price_old>331.82</price_old>
+<availability>in_stock</availability>
+<category code="533">Літній душ та рукомийники</category>
+<attribute_set code="533">Літній душ та рукомийники</attribute_set>
+<picture>https://images.prom.ua/7977183166_rukomijnik-plastikovyj-s.jpg</picture>
+<picture>https://images.prom.ua/7053355429_rukomijnik-plastikovyj-s.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Рукомойник пластиковый 15 л с краном дачный умывальник</name>
+<name lang="ua">Рукомийник пластиковий 15 л з краном дачний умивальник</name>
+<description lang="ru"><![CDATA[<p><b>Рукомойник пластиковый с краном, 15 л</b></p><p>Простое решение там, где нет водопровода. Налейте воду в бак, откройте кран и мойте руки, посуду или овощи прямо во дворе.</p><p>Объема 15 л хватает надолго, не нужно часто доливать. Пластик не ржавеет и легко моется.</p><p><b>Преимущества</b></p><ul><li>Большой объем 15 л</li><li>Удобный кран</li><li>Не ржавеет</li><li>Не нужен водопровод</li></ul><p><b>Где пригодится</b></p><ul><li>Дача и огород</li><li>Двор и летняя кухня</li><li>Гараж и мастерская</li><li>Стройка, отдых на природе</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: рукомойник</li><li>Материал: пластик</li><li>Объем: 15 л</li><li>Кран: есть</li></ul><p><b>Совет:</b> полный бак весит около 15 кг, поэтому крепите его на прочную опору. На солнце вода быстро нагреется. На зиму слейте воду, чтобы лед не повредил бак и кран.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рукомийник пластиковий з краном, 15 л</b></p><p>Просте рішення там, де немає водопроводу. Налийте воду в бак, відкрийте кран і мийте руки, посуд чи овочі просто у дворі.</p><p>Об'єму 15 л вистачає надовго, не треба часто доливати. Пластик не іржавіє та легко миється.</p><p><b>Переваги</b></p><ul><li>Великий об'єм 15 л</li><li>Зручний кран</li><li>Не іржавіє</li><li>Не потрібен водопровід</li></ul><p><b>Де знадобиться</b></p><ul><li>Дача й город</li><li>Двір і літня кухня</li><li>Гараж і майстерня</li><li>Будівництво, відпочинок на природі</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рукомийник</li><li>Матеріал: пластик</li><li>Об'єм: 15 л</li><li>Кран: є</li></ul><p><b>Порада:</b> повний бак важить близько 15 кг, тому кріпіть його на міцну опору. На сонці вода швидко нагріється. На зиму злийте воду, щоб лід не пошкодив бак і кран.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11076" name="Тип" valuecode="534544e82839eb29cb6c0de38a17f449">рукомийник</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
+<param paramcode="2481" name="Матеріал" valuecode="cwcwxpvb">пластик</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Рукомойник пластиковый 15 л с краном дачный умывальник — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Рукомийник пластиковий 15 л з краном дачний умивальник — 1 шт.]]></param>
+<param paramcode="104" name="Об'єм"><![CDATA[15]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: рукомойник; Объём: 15 л; Материал: пластик; Кран: есть]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: рукомийник; Об'єм: 15 л; Матеріал: пластик; Кран: є]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>750</weight>
+<width>290</width>
+<height>340</height>
+<length>300</length>
+</offer>
+<offer id="6377" available="false">
+<price>377.57</price>
+<price_old>411.64</price_old>
+<availability>out_of_stock</availability>
+<category code="533">Літній душ та рукомийники</category>
+<attribute_set code="533">Літній душ та рукомийники</attribute_set>
+<picture>https://images.prom.ua/7967444178_rukomojnik-plastikovyj-s.jpg</picture>
+<picture>https://images.prom.ua/7053355429_rukomojnik-plastikovyj-s.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Рукомойник пластиковый 20 л с краном дачный умывальник</name>
+<name lang="ua">Рукомийник пластиковий 20 л з краном дачний умивальник</name>
+<description lang="ru"><![CDATA[<p><b>Рукомойник пластиковый с краном, 20 л</b></p><p>Простое решение там, где нет водопровода. Налейте воду в бак, откройте кран и мойте руки, посуду или овощи прямо во дворе.</p><p>Объема 20 л хватает надолго, не нужно часто доливать. Пластик не ржавеет и легко моется.</p><p><b>Преимущества</b></p><ul><li>Большой объем 20 л</li><li>Удобный кран</li><li>Не ржавеет</li><li>Не нужен водопровод</li></ul><p><b>Где пригодится</b></p><ul><li>Дача и огород</li><li>Двор и летняя кухня</li><li>Гараж и мастерская</li><li>Стройка, отдых на природе</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: рукомойник</li><li>Материал: пластик</li><li>Объем: 20 л</li><li>Кран: есть</li></ul><p><b>Совет:</b> полный бак весит около 20 кг, поэтому крепите его на прочную опору. На солнце вода быстро нагреется. На зиму слейте воду, чтобы лед не повредил бак и кран.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рукомийник пластиковий з краном, 20 л</b></p><p>Просте рішення там, де немає водопроводу. Налийте воду в бак, відкрийте кран і мийте руки, посуд чи овочі просто у дворі.</p><p>Об'єму 20 л вистачає надовго, не треба часто доливати. Пластик не іржавіє та легко миється.</p><p><b>Переваги</b></p><ul><li>Великий об'єм 20 л</li><li>Зручний кран</li><li>Не іржавіє</li><li>Не потрібен водопровід</li></ul><p><b>Де знадобиться</b></p><ul><li>Дача й город</li><li>Двір і літня кухня</li><li>Гараж і майстерня</li><li>Будівництво, відпочинок на природі</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рукомийник</li><li>Матеріал: пластик</li><li>Об'єм: 20 л</li><li>Кран: є</li></ul><p><b>Порада:</b> повний бак важить близько 20 кг, тому кріпіть його на міцну опору. На сонці вода швидко нагріється. На зиму злийте воду, щоб лід не пошкодив бак і кран.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11076" name="Тип" valuecode="534544e82839eb29cb6c0de38a17f449">рукомийник</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
+<param paramcode="2481" name="Матеріал" valuecode="cwcwxpvb">пластик</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Рукомойник пластиковый 20 л с краном дачный умывальник — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Рукомийник пластиковий 20 л з краном дачний умивальник — 1 шт.]]></param>
+<param paramcode="104" name="Об'єм"><![CDATA[20]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: рукомойник; Материал: пластик; Объём: 20 л]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: рукомийник; Матеріал: пластик; Об'єм: 20 л]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>900</weight>
+<width>310</width>
+<height>380</height>
+<length>320</length>
+</offer>
+</offers>
+</yml_catalog>
