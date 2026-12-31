@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 06:33">
+<offers>
+<offer id="5817" available="true">
+<price>40.66</price>
+<price_old>44.48</price_old>
+<availability>in_stock</availability>
+<category code="8811">Пружини</category>
+<attribute_set code="8811">Пружини</attribute_set>
+<picture>https://images.prom.ua/7935473113_pruzhina-dvernaya-otsinkovannaya.jpg</picture>
+<picture>https://images.prom.ua/7051932298_pruzhina-dvernaya-otsinkovannaya.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Пружина дверная оцинкованная доводчик</name>
+<name lang="ua">Пружина дверна оцинкована доводчик</name>
+<description lang="ru"><![CDATA[<p><b>Пружина дверная оцинкованная</b></p><p>Простой и дешёвый способ, чтобы дверь закрывалась сама. Пружина тянет полотно обратно, поэтому в доме теплее, а во двор не забегают чужие животные.</p><p>Цинковое покрытие защищает от ржавчины, пружина подходит для улицы.</p><p><b>Преимущества</b></p><ul><li>Дверь закрывается сама</li><li>Цинк защищает от ржавчины</li><li>Монтаж за несколько минут</li><li>Не требует настройки</li></ul><p><b>Где пригодится</b></p><ul><li>Калитка и ворота</li><li>Входная и подъездная дверь</li><li>Сарай, летняя кухня, веранда</li><li>Дверь с москитной сеткой</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: пружина дверная</li><li>Покрытие: цинк</li></ul><p><b>Совет:</b> закрепите пружину со стороны петель с небольшим натяжением при закрытой двери. Если дверь хлопает, наклейте на раму уплотнитель.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Пружина дверна оцинкована</b></p><p>Простий і дешевий спосіб, щоб двері зачинялися самі. Пружина тягне полотно назад, тому в домі тепліше, а у двір не забігають чужі тварини.</p><p>Цинкове покриття захищає від іржі, пружина підходить для вулиці.</p><p><b>Переваги</b></p><ul><li>Двері зачиняються самі</li><li>Цинк захищає від іржі</li><li>Монтаж за кілька хвилин</li><li>Не потребує налаштування</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртка та ворота</li><li>Вхідні та під'їзні двері</li><li>Сарай, літня кухня, веранда</li><li>Двері з москітною сіткою</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: пружина дверна</li><li>Покриття: цинк</li></ul><p><b>Порада:</b> закріпіть пружину з боку петель із невеликим натягом за зачинених дверей. Якщо двері грюкають, наклейте на раму ущільнювач.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="4427" name="Покриття" valuecode="26c3d8e71ad538dfd5aa800903d341dd">білий цинк</param>
+<param paramcode="13154" name="Призначення" valuecode="d7239c8f8f344bcfa8bfffd11ab1e3c5">для дверей</param>
+<param paramcode="10776" name="Тип" valuecode="4uppjdkbpydccjv8">розтягнення</param>
+<param paramcode="5899" name="Зовнішній діаметр"><![CDATA[20]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10116" name="Вид" valuecode="e72d2b73bea6dfcf3452c09c63b6effe">циліндрична</param>
+<param paramcode="2471" name="Довжина"><![CDATA[237.5]]></param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: пружина дверная; Покрытие: цинк]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: пружина дверна; Покриття: цинк]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>110</weight>
+<width>30</width>
+<height>25</height>
+<length>250</length>
+</offer>
+</offers>
+</yml_catalog>
