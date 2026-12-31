@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 08:38">
+<offers>
+<offer id="6624" available="false">
+<price>159.01</price>
+<price_old>170.33</price_old>
+<availability>out_of_stock</availability>
+<category code="9242">Підв'язки для рослин</category>
+<attribute_set code="9242">Підв'язки для рослин</attribute_set>
+<picture>https://images.prom.ua/7977091840_strichka-dlya-steplera-tapenera.jpg</picture>
+<picture>https://images.prom.ua/7581786450_strichka-dlya-steplera-tapenera.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Лента для тапенера 25 м 10 шт</name>
+<name lang="ua">Стрічка для тапенера 25 м 10 шт</name>
+<description lang="ru"><![CDATA[<p><b>Лента для тапенера 25 м, упаковка 10 шт.</b></p><p>Сменная лента для садового степлера. Тапенер обхватывает ею стебель и опору, скрепляет скобой и отрезает: одно растение подвязывается за секунду.</p><p>Мягкая лента не режет стебель, как проволока или шпагат, и тянется, когда он толстеет. В упаковке 10 рулонов по 25 м, вместе 250 м.</p><p><b>Преимущества</b></p><ul><li>250 м ленты в упаковке</li><li>Не травмирует стебель</li><li>Намного быстрее подвязки вручную</li><li>Стандартный рулон для тапенера</li></ul><p><b>Где пригодится</b></p><ul><li>Виноград и малина</li><li>Томаты, огурцы, перец</li><li>Цветы и вьющиеся растения</li><li>Теплица, сад, виноградник</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лента для тапенера</li><li>Длина рулона: 25 м</li><li>Количество: 10 шт.</li></ul><p><b>Совет:</b> оставляйте петлю свободной, чтобы стебель мог расти. Храните рулоны в тени: на солнце лента теряет эластичность.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стрічка для тапенера 25 м, упаковка 10 шт.</b></p><p>Змінна стрічка для садового степлера. Тапенер обхоплює нею стебло й опору, скріплює скобою та відрізає: одна рослина підв'язується за секунду.</p><p>М'яка стрічка не ріже стебло, як дріт чи шпагат, і тягнеться, коли воно товщає. В упаковці 10 рулонів по 25 м, разом 250 м.</p><p><b>Переваги</b></p><ul><li>250 м стрічки в упаковці</li><li>Не травмує стебло</li><li>Набагато швидше за підв'язування вручну</li><li>Стандартний рулон для тапенера</li></ul><p><b>Де знадобиться</b></p><ul><li>Виноград і малина</li><li>Томати, огірки, перець</li><li>Квіти та виткі рослини</li><li>Теплиця, сад, виноградник</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: стрічка для тапенера</li><li>Довжина рулону: 25 м</li><li>Кількість: 10 шт.</li></ul><p><b>Порада:</b> лишайте петлю вільною, щоб стебло могло рости. Зберігайте рулони в затінку: на сонці стрічка втрачає еластичність.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-6152]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10030" name="Специфіка використання" valuecode="1c66bff5ab053e2c873d2ef07aab69db">багаторазові</param>
+<param paramcode="5820" name="Ширина"><![CDATA[11]]></param>
+<param paramcode="2427" name="Кількість в упаковці"><![CDATA[10]]></param>
+<param paramcode="11439" name="Призначення" valuecode="6521d2e4ea82e4c3f495335c577e415f,656692f0c91361426fd48d854fab1d52,7c1899d4f502a456282772d1e3246ef2">для саджанців, для дерев, для лози</param>
+<param paramcode="3012" name="Вид" valuecode="6613e9446d5e79b38a7f66b68beca61b">стрічки</param>
+<param paramcode="1172" name="Довжина"><![CDATA[25]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="uicraof88usshofx">поліетилен</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лента для тапенера; Длина: 25 м; Количество: 10 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: стрічка для тапенера; Довжина: 25 м; Кількість: 10 шт]]></param>
+<weight>260</weight>
+<width>100</width>
+<height>30</height>
+<length>110</length>
+</offer>
+</offers>
+</yml_catalog>
