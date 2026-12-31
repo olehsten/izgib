@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 02:48">
+<offers>
+<offer id="6764" available="true">
+<price>2295.67</price>
+<price_old>2417.73</price_old>
+<availability>in_stock</availability>
+<category code="2583">Фарборозпилювачі</category>
+<attribute_set code="2583">Фарборозпилювачі</attribute_set>
+<picture>https://images.prom.ua/7977511267_farbopult-elektrichnij-zenit.jpg</picture>
+<picture>https://images.prom.ua/7617104488_farbopult-elektrichnij-zenit.jpg</picture>
+<vendor code="uzk4duizragoy7xs">Зеніт</vendor>
+<name lang="ru">Краскопульт электрический Зенит ЗКП-750 К профи</name>
+<name lang="ua">Фарбопульт електричний Зеніт ЗКП-750 К профі</name>
+<description lang="ru"><![CDATA[<p><b>Краскопульт электрический Зенит ЗКП-750 К профи</b></p><p>Электрический краскопульт распыляет краску ровным слоем, без следов кисти и ворса от валика. Большой забор или стену с ним покрасить намного быстрее.</p><p>Модель ЗКП-750 К серии «профи» работает от сети, отдельный компрессор не нужен. Подходит для красок, лаков и других жидких материалов нужной густоты.</p><p><b>Преимущества</b></p><ul><li>Ровное покрытие без полос</li><li>Быстрее кисти и валика</li><li>Не нужен компрессор</li><li>Легко прокрасить решётки, углы, рельеф</li></ul><p><b>Где пригодится</b></p><ul><li>Покраска стен и потолков</li><li>Заборы, ворота, беседки</li><li>Мебель и двери</li><li>Металлические конструкции</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: краскопульт электрический</li><li>Бренд: Зенит</li><li>Модель: ЗКП-750 К</li><li>Серия: профи</li></ul><p><b>Совет:</b> процедите краску и разведите до густоты из инструкции. Сразу после работы промойте бачок и сопло. Работайте в респираторе и очках.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Фарбопульт електричний Зеніт ЗКП-750 К профі</b></p><p>Електричний фарбопульт розпилює фарбу рівним шаром, без слідів пензля та ворсу від валика. Великий паркан або стіну з ним пофарбувати набагато швидше.</p><p>Модель ЗКП-750 К серії «профі» працює від мережі, окремий компресор не потрібен. Підходить для фарб, лаків та інших рідких матеріалів потрібної густоти.</p><p><b>Переваги</b></p><ul><li>Рівне покриття без смуг</li><li>Швидше за пензель і валик</li><li>Не потрібен компресор</li><li>Легко профарбувати решітки, кути, рельєф</li></ul><p><b>Де знадобиться</b></p><ul><li>Фарбування стін і стель</li><li>Паркани, ворота, альтанки</li><li>Меблі та двері</li><li>Металеві конструкції</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: фарбопульт електричний</li><li>Бренд: Зеніт</li><li>Модель: ЗКП-750 К</li><li>Серія: профі</li></ul><p><b>Порада:</b> процідіть фарбу й розведіть до густоти з інструкції. Одразу після роботи промийте бачок і сопло. Працюйте в респіраторі та окулярах.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[ЗКП-750 К]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8153" name="Вид живлення" valuecode="8e50e2f8cce03d5e38faa1be03566b17">мережевий</param>
+<param paramcode="9299" name="Вид" valuecode="16543db3b87f635cba6fa350f9531854">фарбопульт</param>
+<param paramcode="9302" name="Діаметр сопла"><![CDATA[2.6]]></param>
+<param paramcode="9308" name="Тип електрофарборозпилювача" valuecode="2f43f248603adf32429ee1a323e1b162">із виносним компресором</param>
+<param paramcode="9307" name="Технологія розпилення" valuecode="a3907bf8b2a915f42f3e0ae5c97e38c4">HVLP</param>
+<param paramcode="8308" name="Призначення інструмента" valuecode="c080c9b76ba04785f4e5788bd642b3b3">побутовий</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Электрический; Модель ЗКП-750 К; Серия профи; Для окраски]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Електричний; Модель ЗКП-750 К; Серія профі; Для фарбування]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Краскопульт электрический Зенит ЗКП-750 К профи — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Фарбопульт електричний Зеніт ЗКП-750 К профі — 1 шт.]]></param>
+<param paramcode="8312" name="Об'єм бака"><![CDATA[0.8]]></param>
+<param paramcode="8310" name="Напруга живлення" valuecode="085ca31caf529faef01cfc1720bfdde6">230</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8309" name="Напруга" valuecode="33b5aa101f60bfef60d2bf254ef1b4cc">230</param>
+<param paramcode="6844" name="Потужність" valuecode="181c923bb9280a59a3b4e7df735b6a01">501-800</param>
+<param paramcode="8305" name="Потужність"><![CDATA[750]]></param>
+<weight>2800</weight>
+<width>300</width>
+<height>200</height>
+<length>330</length>
+</offer>
+</offers>
+</yml_catalog>
