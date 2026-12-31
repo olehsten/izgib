@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 02:52">
+<offers>
+<offer id="6780" available="true">
+<price>3665.69</price>
+<price_old>3932.16</price_old>
+<availability>in_stock</availability>
+<category code="2585">Шуруповерти</category>
+<attribute_set code="2585">Шуруповерти</attribute_set>
+<picture>https://images.prom.ua/7978423425_dril-shurupokrut-akumulyatornij-vitals.jpg</picture>
+<picture>https://images.prom.ua/7582059868_dril-shurupokrut-akumulyatornij-vitals.jpg</picture>
+<vendor code="lzda42dgu6wpnyjx">Vitals</vendor>
+<name lang="ru">Дрель-шуруповёрт аккумуляторный Vitals AU 18/2KP QC</name>
+<name lang="ua">Дриль-шурупокрут акумуляторний Vitals AU 18/2KP QC</name>
+<description lang="ru"><![CDATA[<p><b>Дрель-шуруповёрт аккумуляторный Vitals AU 18/2KP QC</b></p><p>Один инструмент для двух задач: сверлит отверстия и закручивает саморезы, винты и шурупы. Работает от аккумулятора, поэтому провод не мешает на лестнице, чердаке или во дворе.</p><p>Модель Vitals AU 18/2KP QC подходит для дома, мастерской и мелкого строительства: сборки мебели, монтажа гипсокартона, крепления полок.</p><p><b>Преимущества</b></p><ul><li>Дрель и шуруповёрт в одном корпусе</li><li>Работает без провода</li><li>Экономит силы при большом числе саморезов</li><li>Известный бренд инструмента Vitals</li></ul><p><b>Где пригодится</b></p><ul><li>Сборка и ремонт мебели</li><li>Монтаж гипсокартона и профиля</li><li>Сверление дерева, металла, пластика</li><li>Полки, карнизы, заборы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: дрель-шуруповёрт аккумуляторный</li><li>Бренд: Vitals</li><li>Модель: AU 18/2KP QC</li><li>Комплектация: уточните у менеджера</li></ul><p><b>Совет:</b> для закручивания ставьте меньшую скорость, для сверления большую. Не храните аккумулятор полностью разряженным.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Дриль-шурупокрут акумуляторний Vitals AU 18/2KP QC</b></p><p>Один інструмент для двох завдань: свердлить отвори й закручує саморізи, гвинти та шурупи. Працює від акумулятора, тому дріт не заважає на драбині, горищі чи у дворі.</p><p>Модель Vitals AU 18/2KP QC підходить для дому, майстерні та дрібного будівництва: складання меблів, монтажу гіпсокартону, кріплення полиць.</p><p><b>Переваги</b></p><ul><li>Дриль і шурупокрут в одному корпусі</li><li>Працює без дроту</li><li>Економить сили при великій кількості саморізів</li><li>Відомий бренд інструменту Vitals</li></ul><p><b>Де знадобиться</b></p><ul><li>Складання та ремонт меблів</li><li>Монтаж гіпсокартону та профілю</li><li>Свердління дерева, металу, пластику</li><li>Полиці, карнизи, паркани</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: дриль-шурупокрут акумуляторний</li><li>Бренд: Vitals</li><li>Модель: AU 18/2KP QC</li><li>Комплектація: уточніть у менеджера</li></ul><p><b>Порада:</b> для закручування ставте меншу швидкість, для свердління більшу. Не зберігайте акумулятор повністю розрядженим.</p>]]></description>
+<country_of_origin code="lva">Латвія</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[AU 18/2KP QC]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="17394" name="Захист двигуна" valuecode="no">ні</param>
+<param paramcode="17403" name="Сумка" valuecode="no">ні</param>
+<param paramcode="17404" name="Картонна коробка" valuecode="yes">так</param>
+<param paramcode="8545" name="Матеріал корпусу" valuecode="59474de511ea0">пластик</param>
+<param paramcode="8293" name="Максимальний обертовий момент"><![CDATA[35]]></param>
+<param paramcode="10642" name="Реверс" valuecode="yes">так</param>
+<param paramcode="16698" name="Тип конструкції" valuecode="18e6e848c93d2ccb12900aeda89743c0">класичний</param>
+<param paramcode="17236" name="Свердління" valuecode="yes">так</param>
+<param paramcode="17376" name="Свердління з ударом" valuecode="no">ні</param>
+<param paramcode="17381" name="Швидкозмінний патрон" valuecode="no">ні</param>
+<param paramcode="17386" name="Максимальний Ø свердління в дереві"><![CDATA[20]]></param>
+<param paramcode="17387" name="Максимальний Ø свердління в металі"><![CDATA[10]]></param>
+<param paramcode="17389" name="Максимальний Ø свердління в коронкою"><![CDATA[20]]></param>
+<param paramcode="17390" name="Макс. число обертів перша швидкість"><![CDATA[400]]></param>
+<param paramcode="17391" name="Макс. число обертів друга швидкість"><![CDATA[1400]]></param>
+<param paramcode="17393" name="Блокування шпинделя (ASL)" valuecode="no">ні</param>
+<param paramcode="17395" name="Швидка зарядка" valuecode="yes">так</param>
+<param paramcode="17396" name="Торцеві головки" valuecode="no">ні</param>
+<param paramcode="17397" name="Біти" valuecode="no">ні</param>
+<param paramcode="17401" name="Кріплення на пояс (скоба)" valuecode="no">ні</param>
+<param paramcode="17402" name="Магнітний тримач для біт" valuecode="no">ні</param>
+<param paramcode="8309" name="Напруга" valuecode="604719591b69ebf2a2924323342309c5">18,0</param>
+<param paramcode="9420" name="Вид живлення" valuecode="af2637b6e7bfd294d1d89baee9872fcd">акумуляторний</param>
+<param paramcode="9424" name="Режим роботи" valuecode="e5e6c371d4989e3d2a97f65ff122138a,9d090721f6eeed81b4c1836fd39cd567">свердління, загвинчування</param>
+<param paramcode="17398" name="Свердла" valuecode="yes">так</param>
+<param paramcode="8339" name="Тип патрона" valuecode="f4dfd93cf3fac1a4e652cf652e516901">самозатискний одномуфтовий</param>
+<param paramcode="8308" name="Призначення інструмента" valuecode="c080c9b76ba04785f4e5788bd642b3b3">побутовий</param>
+<param paramcode="17383" name="Максимальний Ø свердла"><![CDATA[10]]></param>
+<param paramcode="17378" name="Призначення патрона" valuecode="327c286788b37e30fa52aaf50d8de944">універсальний</param>
+<param paramcode="17382" name="Максимальний крутний момент"><![CDATA[35]]></param>
+<param paramcode="17385" name="Кількість ступенів крутного моменту"><![CDATA[18]]></param>
+<param paramcode="17377" name="Закручування" valuecode="yes">так</param>
+<param paramcode="17384" name="Мінімальний Ø свердла"><![CDATA[0.8]]></param>
+<param paramcode="17400" name="Додаткова ручка" valuecode="no">ні</param>
+<param paramcode="9411" name="Тип двигуна" valuecode="89cf07b159610d2f0da89c6132f167f2">колекторний</param>
+<param paramcode="8310" name="Напруга живлення" valuecode="6f2e58c607d63c54b008312e11a6bea2">18</param>
+<param paramcode="9670" name="Варіант пропозиції" valuecode="e778436075a28e0dd8be917e4c7f1da0">комплект з акумулятором</param>
+<param paramcode="9929" name="Напруга акумулятора" valuecode="0c16c0c1d78fc9fd42063cdce13798b0">18 В</param>
+<param paramcode="10952" name="Гарантія" valuecode="801e459b707f33ecb403135af2a002f9">6 місяців</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="17252" name="Кейс" valuecode="yes">так</param>
+<param paramcode="17380" name="Тип патрона" valuecode="54e6de96bc75d728f843b82afe5cacba">швидкозатискний</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="lva">Латвія</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: дрель-шуруповёрт аккумуляторный; Модель: AU 18/2KP QC]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: дриль-шурупокрут акумуляторний; Модель: AU 18/2KP QC]]></param>
+<param paramcode="8166" name="Кількість швидкостей"><![CDATA[2]]></param>
+<param paramcode="8281" name="Max число обертів (холостий хід)"><![CDATA[1400]]></param>
+<weight>2300</weight>
+<width>270</width>
+<height>110</height>
+<length>320</length>
+</offer>
+</offers>
+</yml_catalog>
