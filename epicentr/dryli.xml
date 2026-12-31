@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 02:42">
+<offers>
+<offer id="6881" available="true">
+<price>1344.74</price>
+<price_old>1412.27</price_old>
+<availability>in_stock</availability>
+<category code="2569">Дрилі</category>
+<attribute_set code="2569">Дрилі</attribute_set>
+<picture>https://images.prom.ua/7979871617_drel-udarnaya-craft.jpg</picture>
+<picture>https://images.prom.ua/7919287903_drel-udarnaya-craft.jpg</picture>
+<vendor code="hknszvl3to8zkttw">Craft</vendor>
+<name lang="ru">Дрель ударная Craft CPD 13/950 950 Вт 0-3000 об/мин патрон 13 мм</name>
+<name lang="ua">Дриль ударний Craft CPD 13/950 950 Вт 0-3000 об/хв патрон 13 мм</name>
+<description lang="ru"><![CDATA[<p><b>Дрель ударная Craft CPD 13/950, 950 Вт</b></p><p>Мощная сетевая дрель для дома и ремонта. С ударом она сверлит бетон и кирпич, без удара работает по дереву, металлу и пластику.</p><p>Обороты от 0 до 3000 в минуту: начинайте медленно, чтобы сверло не соскочило, потом добавляйте скорость. Патрон 13 мм держит большинство бытовых свёрл, буров и насадок.</p><p><b>Преимущества</b></p><ul><li>Мощность 950 Вт</li><li>Обороты 0–3000 в минуту</li><li>Патрон до 13 мм</li><li>Работа с ударом и без удара</li></ul><p><b>Где пригодится</b></p><ul><li>Отверстия под дюбель в бетоне и кирпиче</li><li>Монтаж полок, карнизов, мебели</li><li>Сверление металла и дерева</li><li>Замес небольшого объёма смеси насадкой</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: дрель ударная</li><li>Модель: Craft CPD 13/950</li><li>Мощность: 950 Вт</li><li>Скорость: 0–3000 об/мин</li><li>Патрон: 13 мм</li></ul><p><b>Безопасность:</b> работайте в очках, держите дрель двумя руками. Перед сверлением стены проверьте, нет ли в ней проводки. Меняйте сверло только при вынутой из розетки вилке.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Дриль ударний Craft CPD 13/950, 950 Вт</b></p><p>Потужний мережевий дриль для дому та ремонту. З ударом він свердлить бетон і цеглу, без удару працює по дереву, металу та пластику.</p><p>Оберти від 0 до 3000 за хвилину: починайте повільно, щоб свердло не зісковзнуло, потім додавайте швидкість. Патрон 13 мм тримає більшість побутових свердл, бурів і насадок.</p><p><b>Переваги</b></p><ul><li>Потужність 950 Вт</li><li>Оберти 0–3000 за хвилину</li><li>Патрон до 13 мм</li><li>Робота з ударом і без удару</li></ul><p><b>Де знадобиться</b></p><ul><li>Отвори під дюбель у бетоні та цеглі</li><li>Монтаж полиць, карнизів, меблів</li><li>Свердління металу й дерева</li><li>Замішування невеликого об'єму суміші насадкою</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: дриль ударний</li><li>Модель: Craft CPD 13/950</li><li>Потужність: 950 Вт</li><li>Швидкість: 0–3000 об/хв</li><li>Патрон: 13 мм</li></ul><p><b>Безпека:</b> працюйте в окулярах, тримайте дриль двома руками. Перед свердлінням стіни перевірте, чи немає в ній проводки. Міняйте свердло лише тоді, коли вилку вийнято з розетки.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[CPD 13/950]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8308" name="Призначення інструмента" valuecode="c080c9b76ba04785f4e5788bd642b3b3">побутовий</param>
+<param paramcode="8166" name="Кількість швидкостей"><![CDATA[1]]></param>
+<param paramcode="8153" name="Вид живлення" valuecode="8e50e2f8cce03d5e38faa1be03566b17">мережевий</param>
+<param paramcode="8138" name="Вид дриля" valuecode="4d8953369cc7e514413ab7b69c534fc7">дриль ударний</param>
+<param paramcode="8142" name="Режим роботи" valuecode="0cf8777456e9ce8b50ecf7e89f6f4a63,cf442e72fb57bac012b7675a8257c587">свердління, свердління з ударом</param>
+<param paramcode="4599" name="Потужність" valuecode="e206e7f35c0f4964ad8434765a1570a0">701-1000 Вт</param>
+<param paramcode="8339" name="Тип патрона" valuecode="be71d6bdd7e19d89e7c33f145379de66">під зубчастий ключ</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param paramcode="8165" name="Кількість рукояток" valuecode="1d80089ea18a0bdb4cf0117a2335852d">дворучна</param>
+<param paramcode="8310" name="Напруга живлення" valuecode="085ca31caf529faef01cfc1720bfdde6">230</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8309" name="Напруга" valuecode="33b5aa101f60bfef60d2bf254ef1b4cc">230</param>
+<param paramcode="8281" name="Max число обертів (холостий хід)"><![CDATA[3000]]></param>
+<param lang="ru" paramcode="4066" name="Додаткові характеристики"><![CDATA[Тип: дрель ударная; Модель: Craft CPD 13/950; Мощность: 950 Вт; Скорость: 0 3000 об/мин; Патрон: 13 мм]]></param>
+<param lang="ua" paramcode="4066" name="Додаткові характеристики"><![CDATA[Тип: дриль ударний; Модель: Craft CPD 13/950; Потужність: 950 Вт; Швидкість: 0 3000 об/хв; Патрон: 13 мм]]></param>
+<param paramcode="8181" name="Технічні особливості" valuecode="60785e458c79649119fa09d61e48d791,11e788fdb6761ae6be740e0471a06c29">ударний механізм, регулювання частоти обертання</param>
+<param paramcode="8179" name="Регулювання частоти обертання" valuecode="dc183095a792d7ec5506a591d1d6dd2b">натисканням на кнопку пуску</param>
+<param paramcode="8345" name="Упаковка" valuecode="ff2566e3c4d66d7388f61ced5c646afe">коробка картонна</param>
+<param paramcode="8156" name="Діаметр затискача патрона" valuecode="ae4e4c70b9ce843c67dde1644c7ef8f4">13</param>
+<param paramcode="8305" name="Потужність"><![CDATA[950]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Дрель ударная Craft CPD 13/950 950 Вт 0-3000 об/мин патрон 13 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Дриль ударний Craft CPD 13/950 950 Вт 0-3000 об/хв патрон 13 мм — 1 шт.]]></param>
+<weight>2600</weight>
+<width>270</width>
+<height>100</height>
+<length>330</length>
+</offer>
+</offers>
+</yml_catalog>
