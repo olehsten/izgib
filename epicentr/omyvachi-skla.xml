@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 06:09">
+<offers>
+<offer id="4633" available="false">
+<price>156.16</price>
+<price_old>168.53</price_old>
+<availability>out_of_stock</availability>
+<category code="2896">Омивачі скла</category>
+<attribute_set code="2896">Омивачі скла</attribute_set>
+<picture>https://images.prom.ua/7903941444_stekloomyvatel-zimnij-aromat.jpg</picture>
+<picture>https://images.prom.ua/6403300718_stekloomyvatel-zimnij-aromat.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Стеклоомыватель зимний FLOX Вишня -22 °C 5 л упаковка 4 шт</name>
+<name lang="ua">Омивач скла зимовий FLOX Вишня -22 °C 5 л упаковка 4 шт</name>
+<description lang="ru"><![CDATA[<p><b>Стеклоомыватель зимний FLOX «Вишня» -22 °C, 5 л</b></p><p>Зимний стеклоомыватель FLOX с ароматом «Вишня» для использования при температуре до -22 °C, канистра 5 л. Омыватель не замерзает в бачке и форсунках в мороз, хорошо очищает лобовое стекло от грязи, реагентов и дорожной плёнки. Приятный аромат «Вишня» минимизирует запах в салоне. В заводской упаковке 4 шт,</p><p><b>Преимущества</b></p><ul><li>До -22 °C — не замерзает зимой</li><li>Объём 5 л</li><li>Аромат «Вишня»</li><li>Очищает от грязи и реагентов</li><li>В заводской упаковке 4 шт.</li><li>Бренд FLOX</li></ul><p><b>Где пригодится</b></p><ul><li>Зимняя эксплуатация авто</li><li>Очистка лобового стекла</li><li>Заправка бачка омывателя</li><li>Автопарки и СТО</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: стеклоомыватель зимний</li><li>Бренд: FLOX</li><li>Аромат: «Вишня»</li><li>Температура: до -22 °C</li><li>Объём: 5 л</li><li>Упаковка: 4 шт.</li></ul><p><b>Безопасность и хранение:</b> храните в закрытой канистре вдали от источников огня и детей, не пить.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Омивач скла зимовий FLOX «Вишня» -22 °C, 5 л</b></p><p>Зимовий омивач скла FLOX з ароматом «Вишня» для використання при температурі до -22 °C, каністра 5 л. Омивач не замерзає в бачку й форсунках у мороз, добре очищає лобове скло від бруду, реагентів і дорожньої плівки. Приємний аромат «Вишня» мінімізує запах у салоні. У заводській упаковці 4 шт,</p><p><b>Переваги</b></p><ul><li>До -22 °C — не замерзає взимку</li><li>Об'єм 5 л</li><li>Аромат «Вишня»</li><li>Очищає від бруду й реагентів</li><li>У заводській упаковці 4 шт.</li><li>Бренд FLOX</li></ul><p><b>Де знадобиться</b></p><ul><li>Зимова експлуатація авто</li><li>Очищення лобового скла</li><li>Заправка бачка омивача</li><li>Автопарки та СТО</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: омивач скла зимовий</li><li>Бренд: FLOX</li><li>Аромат: «Вишня»</li><li>Температура: до -22 °C</li><li>Об'єм: 5 л</li><li>Упаковка: 4 шт.</li></ul><p><b>Безпека та зберігання:</b> зберігайте в закритій каністрі подалі від джерел вогню й дітей, не пити.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="17338" name="Без метанолу" valuecode="yes">так</param>
+<param paramcode="17339" name="Деіонізована вода" valuecode="no">ні</param>
+<param paramcode="17335" name="Тип основи" valuecode="77f8e5cae62ecd43aea09ddf65415378">водно-спиртова</param>
+<param paramcode="17333" name="Обʼєм" valuecode="d0e9a20c2b04a9dc0aab7b0272dd2b33">5 л</param>
+<param paramcode="17346" name="Тип пакунку" valuecode="417ade506f5a9f27e37ce525017eda08">каністра</param>
+<param paramcode="17340" name="Антикорозійні добавки" valuecode="no">ні</param>
+<param paramcode="17334" name="Аромат" valuecode="eb64961e95e67f6413deb4987dec3ec9">лісові ягоди</param>
+<param paramcode="17331" name="Форма випуску" valuecode="ff859d96047448c5e37416004dde80f4">готовий до використання</param>
+<param paramcode="104" name="Об'єм"><![CDATA[5]]></param>
+<param paramcode="17341" name="Протижировий ефект" valuecode="yes">так</param>
+<param paramcode="17332" name="Мінімальна температура застосування" valuecode="6d4b7b1855b36bdee15f8b9cb78dc5b8">-20°C</param>
+<param paramcode="17344" name="Сумісність з полікарбонатом" valuecode="no">ні</param>
+<param paramcode="17345" name="Наявність лійки" valuecode="no">ні</param>
+<param paramcode="6633" name="Сезон" valuecode="b49daf43e93cbaa38590286fb940ee7e">зима</param>
+<param paramcode="17342" name="Антимоскітний ефект" valuecode="no">ні</param>
+<param paramcode="17343" name="Без розводів" valuecode="yes">так</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: стеклоомыватель зимний; Аромат: «Вишня»; Температура: до -22 °C; Объём: 5 л; Упаковка: 4 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: омивач скла зимовий; Аромат: «Вишня»; Температура: до -22 °C; Об'єм: 5 л; Упаковка: 4 шт]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="10952" name="Гарантія" valuecode="801e459b707f33ecb403135af2a002f9">6 місяців</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Стеклоомыватель зимний FLOX Вишня -22 °C 5 л упаковка 4 шт — 1 уп. (4 шт.)]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Омивач скла зимовий FLOX Вишня -22 °C 5 л упаковка 4 шт — 1 уп. (4 шт.)]]></param>
+<weight>20400</weight>
+<width>280</width>
+<height>310</height>
+<length>370</length>
+</offer>
+<offer id="4634" available="false">
+<price>156.16</price>
+<price_old>168.72</price_old>
+<availability>out_of_stock</availability>
+<category code="2896">Омивачі скла</category>
+<attribute_set code="2896">Омивачі скла</attribute_set>
+<picture>https://images.prom.ua/7903936225_stekloomyvatel-zimnij-aromat.jpg</picture>
+<picture>https://images.prom.ua/6403310719_stekloomyvatel-zimnij-aromat.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Стеклоомыватель зимний FLOX Лимон -22 °C 5 л упаковка 4 шт</name>
+<name lang="ua">Омивач скла зимовий FLOX Лимон -22 °C 5 л упаковка 4 шт</name>
+<description lang="ru"><![CDATA[<p><b>Стеклоомыватель зимний FLOX «Лимон» -22 °C, 5 л</b></p><p>Зимний стеклоомыватель FLOX с ароматом «Лимон» для использования при температуре до -22 °C, канистра 5 л. Омыватель не замерзает в бачке и форсунках в мороз, хорошо очищает лобовое стекло от грязи, реагентов и дорожной плёнки. Приятный аромат «Лимон» минимизирует запах в салоне. В заводской упаковке 4 шт,</p><p><b>Преимущества</b></p><ul><li>До -22 °C — не замерзает зимой</li><li>Объём 5 л</li><li>Аромат «Лимон»</li><li>Очищает от грязи и реагентов</li><li>В заводской упаковке 4 шт.</li><li>Бренд FLOX</li></ul><p><b>Где пригодится</b></p><ul><li>Зимняя эксплуатация авто</li><li>Очистка лобового стекла</li><li>Заправка бачка омывателя</li><li>Автопарки и СТО</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: стеклоомыватель зимний</li><li>Бренд: FLOX</li><li>Аромат: «Лимон»</li><li>Температура: до -22 °C</li><li>Объём: 5 л</li><li>Упаковка: 4 шт.</li></ul><p><b>Безопасность и хранение:</b> храните в закрытой канистре вдали от источников огня и детей, не пить.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Омивач скла зимовий FLOX «Лимон» -22 °C, 5 л</b></p><p>Зимовий омивач скла FLOX з ароматом «Лимон» для використання при температурі до -22 °C, каністра 5 л. Омивач не замерзає в бачку й форсунках у мороз, добре очищає лобове скло від бруду, реагентів і дорожньої плівки. Приємний аромат «Лимон» мінімізує запах у салоні. У заводській упаковці 4 шт,</p><p><b>Переваги</b></p><ul><li>До -22 °C — не замерзає взимку</li><li>Об'єм 5 л</li><li>Аромат «Лимон»</li><li>Очищає від бруду й реагентів</li><li>У заводській упаковці 4 шт.</li><li>Бренд FLOX</li></ul><p><b>Де знадобиться</b></p><ul><li>Зимова експлуатація авто</li><li>Очищення лобового скла</li><li>Заправка бачка омивача</li><li>Автопарки та СТО</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: омивач скла зимовий</li><li>Бренд: FLOX</li><li>Аромат: «Лимон»</li><li>Температура: до -22 °C</li><li>Об'єм: 5 л</li><li>Упаковка: 4 шт.</li></ul><p><b>Безпека та зберігання:</b> зберігайте в закритій каністрі подалі від джерел вогню й дітей, не пити.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="17338" name="Без метанолу" valuecode="yes">так</param>
+<param paramcode="17339" name="Деіонізована вода" valuecode="no">ні</param>
+<param paramcode="17335" name="Тип основи" valuecode="77f8e5cae62ecd43aea09ddf65415378">водно-спиртова</param>
+<param paramcode="17333" name="Обʼєм" valuecode="d0e9a20c2b04a9dc0aab7b0272dd2b33">5 л</param>
+<param paramcode="17346" name="Тип пакунку" valuecode="417ade506f5a9f27e37ce525017eda08">каністра</param>
+<param paramcode="17340" name="Антикорозійні добавки" valuecode="no">ні</param>
+<param paramcode="17334" name="Аромат" valuecode="cf0949082a3595314632586f86bf99e3">лимон</param>
+<param paramcode="17331" name="Форма випуску" valuecode="ff859d96047448c5e37416004dde80f4">готовий до використання</param>
+<param paramcode="104" name="Об'єм"><![CDATA[5]]></param>
+<param paramcode="17341" name="Протижировий ефект" valuecode="yes">так</param>
+<param paramcode="17332" name="Мінімальна температура застосування" valuecode="6d4b7b1855b36bdee15f8b9cb78dc5b8">-20°C</param>
+<param paramcode="17344" name="Сумісність з полікарбонатом" valuecode="no">ні</param>
+<param paramcode="17345" name="Наявність лійки" valuecode="no">ні</param>
+<param paramcode="6633" name="Сезон" valuecode="b49daf43e93cbaa38590286fb940ee7e">зима</param>
+<param paramcode="17342" name="Антимоскітний ефект" valuecode="no">ні</param>
+<param paramcode="17343" name="Без розводів" valuecode="yes">так</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: стеклоомыватель зимний; Аромат: «Лимон»; Температура: до -22 °C; Объём: 5 л; Упаковка: 4 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: омивач скла зимовий; Аромат: «Лимон»; Температура: до -22 °C; Об'єм: 5 л; Упаковка: 4 шт]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="10952" name="Гарантія" valuecode="801e459b707f33ecb403135af2a002f9">6 місяців</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Стеклоомыватель зимний FLOX Лимон -22 °C 5 л упаковка 4 шт — 1 уп. (4 шт.)]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Омивач скла зимовий FLOX Лимон -22 °C 5 л упаковка 4 шт — 1 уп. (4 шт.)]]></param>
+<weight>20400</weight>
+<width>280</width>
+<height>310</height>
+<length>370</length>
+</offer>
+<offer id="4635" available="false">
+<price>156.16</price>
+<price_old>166.49</price_old>
+<availability>out_of_stock</availability>
+<category code="2896">Омивачі скла</category>
+<attribute_set code="2896">Омивачі скла</attribute_set>
+<picture>https://images.prom.ua/7903940574_stekloomyvatel-zimnij-aromat.jpg</picture>
+<picture>https://images.prom.ua/6403312497_stekloomyvatel-zimnij-aromat.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Стеклоомыватель зимний FLOX Океан -22 °C 5 л упаковка 4 шт</name>
+<name lang="ua">Омивач скла зимовий FLOX Океан -22 °C 5 л упаковка 4 шт</name>
+<description lang="ru"><![CDATA[<p><b>Стеклоомыватель зимний FLOX «Океан» -22 °C, 5 л</b></p><p>Зимний стеклоомыватель FLOX с ароматом «Океан» для использования при температуре до -22 °C, канистра 5 л. Омыватель не замерзает в бачке и форсунках в мороз, хорошо очищает лобовое стекло от грязи, реагентов и дорожной плёнки. Приятный аромат «Океан» минимизирует запах в салоне. В заводской упаковке 4 шт,</p><p><b>Преимущества</b></p><ul><li>До -22 °C — не замерзает зимой</li><li>Объём 5 л</li><li>Аромат «Океан»</li><li>Очищает от грязи и реагентов</li><li>В заводской упаковке 4 шт.</li><li>Бренд FLOX</li></ul><p><b>Где пригодится</b></p><ul><li>Зимняя эксплуатация авто</li><li>Очистка лобового стекла</li><li>Заправка бачка омывателя</li><li>Автопарки и СТО</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: стеклоомыватель зимний</li><li>Бренд: FLOX</li><li>Аромат: «Океан»</li><li>Температура: до -22 °C</li><li>Объём: 5 л</li><li>Упаковка: 4 шт.</li></ul><p><b>Безопасность и хранение:</b> храните в закрытой канистре вдали от источников огня и детей, не пить.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Омивач скла зимовий FLOX «Океан» -22 °C, 5 л</b></p><p>Зимовий омивач скла FLOX з ароматом «Океан» для використання при температурі до -22 °C, каністра 5 л. Омивач не замерзає в бачку й форсунках у мороз, добре очищає лобове скло від бруду, реагентів і дорожньої плівки. Приємний аромат «Океан» мінімізує запах у салоні. У заводській упаковці 4 шт,</p><p><b>Переваги</b></p><ul><li>До -22 °C — не замерзає взимку</li><li>Об'єм 5 л</li><li>Аромат «Океан»</li><li>Очищає від бруду й реагентів</li><li>У заводській упаковці 4 шт.</li><li>Бренд FLOX</li></ul><p><b>Де знадобиться</b></p><ul><li>Зимова експлуатація авто</li><li>Очищення лобового скла</li><li>Заправка бачка омивача</li><li>Автопарки та СТО</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: омивач скла зимовий</li><li>Бренд: FLOX</li><li>Аромат: «Океан»</li><li>Температура: до -22 °C</li><li>Об'єм: 5 л</li><li>Упаковка: 4 шт.</li></ul><p><b>Безпека та зберігання:</b> зберігайте в закритій каністрі подалі від джерел вогню й дітей, не пити.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="17338" name="Без метанолу" valuecode="yes">так</param>
+<param paramcode="17339" name="Деіонізована вода" valuecode="no">ні</param>
+<param paramcode="17335" name="Тип основи" valuecode="77f8e5cae62ecd43aea09ddf65415378">водно-спиртова</param>
+<param paramcode="17333" name="Обʼєм" valuecode="d0e9a20c2b04a9dc0aab7b0272dd2b33">5 л</param>
+<param paramcode="17346" name="Тип пакунку" valuecode="417ade506f5a9f27e37ce525017eda08">каністра</param>
+<param paramcode="17340" name="Антикорозійні добавки" valuecode="no">ні</param>
+<param paramcode="17334" name="Аромат" valuecode="968c16d8ba536159f8e338eecdc3bc92">морський</param>
+<param paramcode="17331" name="Форма випуску" valuecode="ff859d96047448c5e37416004dde80f4">готовий до використання</param>
+<param paramcode="104" name="Об'єм"><![CDATA[5]]></param>
+<param paramcode="17341" name="Протижировий ефект" valuecode="yes">так</param>
+<param paramcode="17332" name="Мінімальна температура застосування" valuecode="6d4b7b1855b36bdee15f8b9cb78dc5b8">-20°C</param>
+<param paramcode="17344" name="Сумісність з полікарбонатом" valuecode="no">ні</param>
+<param paramcode="17345" name="Наявність лійки" valuecode="no">ні</param>
+<param paramcode="6633" name="Сезон" valuecode="b49daf43e93cbaa38590286fb940ee7e">зима</param>
+<param paramcode="17342" name="Антимоскітний ефект" valuecode="no">ні</param>
+<param paramcode="17343" name="Без розводів" valuecode="yes">так</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: стеклоомыватель зимний; Аромат: «Океан»; Температура: до -22 °C; Объём: 5 л; Упаковка: 4 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: омивач скла зимовий; Аромат: «Океан»; Температура: до -22 °C; Об'єм: 5 л; Упаковка: 4 шт]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="10952" name="Гарантія" valuecode="801e459b707f33ecb403135af2a002f9">6 місяців</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Стеклоомыватель зимний FLOX Океан -22 °C 5 л упаковка 4 шт — 1 уп. (4 шт.)]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Омивач скла зимовий FLOX Океан -22 °C 5 л упаковка 4 шт — 1 уп. (4 шт.)]]></param>
+<weight>20400</weight>
+<width>280</width>
+<height>310</height>
+<length>370</length>
+</offer>
+<offer id="4636" available="false">
+<price>156.16</price>
+<price_old>165.72</price_old>
+<availability>out_of_stock</availability>
+<category code="2896">Омивачі скла</category>
+<attribute_set code="2896">Омивачі скла</attribute_set>
+<picture>https://images.prom.ua/7903937627_stekloomyvatel-zimnij-aromat.jpg</picture>
+<picture>https://images.prom.ua/6403314152_stekloomyvatel-zimnij-aromat.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Стеклоомыватель зимний FLOX Яблоко -22 °C 5 л упаковка 4 шт</name>
+<name lang="ua">Омивач скла зимовий FLOX Яблуко -22 °C 5 л упаковка 4 шт</name>
+<description lang="ru"><![CDATA[<p><b>Стеклоомыватель зимний FLOX «Яблоко» -22 °C, 5 л</b></p><p>Зимний стеклоомыватель FLOX с ароматом «Яблоко» для использования при температуре до -22 °C, канистра 5 л. Омыватель не замерзает в бачке и форсунках в мороз, хорошо очищает лобовое стекло от грязи, реагентов и дорожной плёнки. Приятный аромат «Яблоко» минимизирует запах в салоне. В заводской упаковке 4 шт,</p><p><b>Преимущества</b></p><ul><li>До -22 °C — не замерзает зимой</li><li>Объём 5 л</li><li>Аромат «Яблоко»</li><li>Очищает от грязи и реагентов</li><li>В заводской упаковке 4 шт.</li><li>Бренд FLOX</li></ul><p><b>Где пригодится</b></p><ul><li>Зимняя эксплуатация авто</li><li>Очистка лобового стекла</li><li>Заправка бачка омывателя</li><li>Автопарки и СТО</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: стеклоомыватель зимний</li><li>Бренд: FLOX</li><li>Аромат: «Яблоко»</li><li>Температура: до -22 °C</li><li>Объём: 5 л</li><li>Упаковка: 4 шт.</li></ul><p><b>Безопасность и хранение:</b> храните в закрытой канистре вдали от источников огня и детей, не пить.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Омивач скла зимовий FLOX «Яблуко» -22 °C, 5 л</b></p><p>Зимовий омивач скла FLOX з ароматом «Яблуко» для використання при температурі до -22 °C, каністра 5 л. Омивач не замерзає в бачку й форсунках у мороз, добре очищає лобове скло від бруду, реагентів і дорожньої плівки. Приємний аромат «Яблуко» мінімізує запах у салоні. У заводській упаковці 4 шт,</p><p><b>Переваги</b></p><ul><li>До -22 °C — не замерзає взимку</li><li>Об'єм 5 л</li><li>Аромат «Яблуко»</li><li>Очищає від бруду й реагентів</li><li>У заводській упаковці 4 шт.</li><li>Бренд FLOX</li></ul><p><b>Де знадобиться</b></p><ul><li>Зимова експлуатація авто</li><li>Очищення лобового скла</li><li>Заправка бачка омивача</li><li>Автопарки та СТО</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: омивач скла зимовий</li><li>Бренд: FLOX</li><li>Аромат: «Яблуко»</li><li>Температура: до -22 °C</li><li>Об'єм: 5 л</li><li>Упаковка: 4 шт.</li></ul><p><b>Безпека та зберігання:</b> зберігайте в закритій каністрі подалі від джерел вогню й дітей, не пити.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="17338" name="Без метанолу" valuecode="yes">так</param>
+<param paramcode="17339" name="Деіонізована вода" valuecode="no">ні</param>
+<param paramcode="17335" name="Тип основи" valuecode="77f8e5cae62ecd43aea09ddf65415378">водно-спиртова</param>
+<param paramcode="17333" name="Обʼєм" valuecode="d0e9a20c2b04a9dc0aab7b0272dd2b33">5 л</param>
+<param paramcode="17346" name="Тип пакунку" valuecode="417ade506f5a9f27e37ce525017eda08">каністра</param>
+<param paramcode="17340" name="Антикорозійні добавки" valuecode="no">ні</param>
+<param paramcode="17334" name="Аромат" valuecode="e7d11d23043a868e55bc26fe85d8d8a3">яблуко</param>
+<param paramcode="17331" name="Форма випуску" valuecode="ff859d96047448c5e37416004dde80f4">готовий до використання</param>
+<param paramcode="104" name="Об'єм"><![CDATA[5]]></param>
+<param paramcode="17341" name="Протижировий ефект" valuecode="yes">так</param>
+<param paramcode="17332" name="Мінімальна температура застосування" valuecode="6d4b7b1855b36bdee15f8b9cb78dc5b8">-20°C</param>
+<param paramcode="17344" name="Сумісність з полікарбонатом" valuecode="no">ні</param>
+<param paramcode="17345" name="Наявність лійки" valuecode="no">ні</param>
+<param paramcode="6633" name="Сезон" valuecode="b49daf43e93cbaa38590286fb940ee7e">зима</param>
+<param paramcode="17342" name="Антимоскітний ефект" valuecode="no">ні</param>
+<param paramcode="17343" name="Без розводів" valuecode="yes">так</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: стеклоомыватель зимний; Аромат: «Яблоко»; Температура: до -22 °C; Объём: 5 л; Упаковка: 4 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: омивач скла зимовий; Аромат: «Яблуко»; Температура: до -22 °C; Об'єм: 5 л; Упаковка: 4 шт]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="10952" name="Гарантія" valuecode="801e459b707f33ecb403135af2a002f9">6 місяців</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Стеклоомыватель зимний FLOX Яблоко -22 °C 5 л упаковка 4 шт — 1 уп. (4 шт.)]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Омивач скла зимовий FLOX Яблуко -22 °C 5 л упаковка 4 шт — 1 уп. (4 шт.)]]></param>
+<weight>20400</weight>
+<width>280</width>
+<height>310</height>
+<length>370</length>
+</offer>
+<offer id="5378" available="false">
+<price>64.44</price>
+<price_old>70.08</price_old>
+<availability>out_of_stock</availability>
+<category code="2896">Омивачі скла</category>
+<attribute_set code="2896">Омивачі скла</attribute_set>
+<picture>https://images.prom.ua/7981472259_omyvatel-stekla-letnij.jpg</picture>
+<picture>https://images.prom.ua/5125934969_omyvatel-stekla-letnij.jpg</picture>
+<picture>https://images.prom.ua/5125944321_omyvatel-stekla-letnij.jpg</picture>
+<picture>https://images.prom.ua/5125944322_omyvatel-stekla-letnij.jpg</picture>
+<picture>https://images.prom.ua/5125944323_omyvatel-stekla-letnij.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Стеклоомыватель летний FLOX 5 л упаковка 4 шт</name>
+<name lang="ua">Омивач скла літній FLOX 5 л упаковка 4 шт</name>
+<description lang="ru"><![CDATA[<p><b>Омыватель стекла летний FLOX 5 л</b></p><p>Летняя жидкость для бачка омывателя помогает щёткам убрать со стекла пыль, следы насекомых и дорожную грязь. Обычная вода с этим справляется хуже и оставляет разводы.</p><p>Канистры 5 л хватает, чтобы наполнить бачок большинства легковых авто и оставить запас. Бренд FLOX.</p><p><b>Преимущества</b></p><ul><li>Моет лучше обычной воды</li><li>Помогает убрать следы насекомых</li><li>Большая канистра 5 л</li><li>Меньше разводов на стекле</li></ul><p><b>Где пригодится</b></p><ul><li>Бачок омывателя легкового авто</li><li>Микроавтобусы и грузовой транспорт</li><li>Дальние поездки летом</li><li>Гараж и СТО</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: омыватель стекла летний</li><li>Объём: 5 л</li><li>Назначение: лобовое стекло и бачок омывателя</li><li>Бренд: FLOX</li></ul><p><b>Совет:</b> летний омыватель замерзает, поэтому до первых морозов израсходуйте его и залейте зимний. Не смешивайте с моющими средствами для посуды.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Омивач скла літній FLOX 5 л</b></p><p>Літня рідина для бачка омивача допомагає щіткам прибрати зі скла пил, сліди комах і дорожній бруд. Звичайна вода з цим справляється гірше й лишає розводи.</p><p>Каністри 5 л вистачає, щоб наповнити бачок більшості легкових авто й лишити запас. Бренд FLOX.</p><p><b>Переваги</b></p><ul><li>Миє краще за звичайну воду</li><li>Допомагає прибрати сліди комах</li><li>Велика каністра 5 л</li><li>Менше розводів на склі</li></ul><p><b>Де знадобиться</b></p><ul><li>Бачок омивача легкового авто</li><li>Мікроавтобуси та вантажний транспорт</li><li>Далекі поїздки влітку</li><li>Гараж і СТО</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: омивач скла літній</li><li>Об'єм: 5 л</li><li>Призначення: лобове скло та бачок омивача</li><li>Бренд: FLOX</li></ul><p><b>Порада:</b> літній омивач замерзає, тому до перших морозів використайте його й залийте зимовий. Не змішуйте із засобами для миття посуду.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="17338" name="Без метанолу" valuecode="yes">так</param>
+<param paramcode="17339" name="Деіонізована вода" valuecode="no">ні</param>
+<param paramcode="17335" name="Тип основи" valuecode="73c70d332822394c6d798572b1ee34e7">водна</param>
+<param paramcode="17333" name="Обʼєм" valuecode="d0e9a20c2b04a9dc0aab7b0272dd2b33">5 л</param>
+<param paramcode="17346" name="Тип пакунку" valuecode="417ade506f5a9f27e37ce525017eda08">каністра</param>
+<param paramcode="17340" name="Антикорозійні добавки" valuecode="no">ні</param>
+<param paramcode="17334" name="Аромат" valuecode="127c49933fd0973e2ea021d9af82aa14">без аромату</param>
+<param paramcode="17331" name="Форма випуску" valuecode="ff859d96047448c5e37416004dde80f4">готовий до використання</param>
+<param paramcode="104" name="Об'єм"><![CDATA[5]]></param>
+<param paramcode="17341" name="Протижировий ефект" valuecode="yes">так</param>
+<param paramcode="17332" name="Мінімальна температура застосування" valuecode="ae8f19d00aa9b912ceb017a2e4d804d1">5°C</param>
+<param paramcode="17344" name="Сумісність з полікарбонатом" valuecode="no">ні</param>
+<param paramcode="17345" name="Наявність лійки" valuecode="no">ні</param>
+<param paramcode="6633" name="Сезон" valuecode="1e4955b22738f3bfeab4fc7529f03d61">літо</param>
+<param paramcode="17342" name="Антимоскітний ефект" valuecode="yes">так</param>
+<param paramcode="17343" name="Без розводів" valuecode="yes">так</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: омыватель стекла летний; Объём: 5 л; Упаковка: 4 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: омивач скла літній; Об'єм: 5 л; Упаковка: 4 шт]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="10952" name="Гарантія" valuecode="801e459b707f33ecb403135af2a002f9">6 місяців</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Стеклоомыватель летний FLOX 5 л упаковка 4 шт — 1 уп. (4 шт.)]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Омивач скла літній FLOX 5 л упаковка 4 шт — 1 уп. (4 шт.)]]></param>
+<weight>5000</weight>
+<width>100</width>
+<height>100</height>
+<length>100</length>
+</offer>
+<offer id="6532" available="false">
+<price>64.44</price>
+<price_old>67.89</price_old>
+<availability>out_of_stock</availability>
+<category code="2896">Омивачі скла</category>
+<attribute_set code="2896">Омивачі скла</attribute_set>
+<picture>https://images.prom.ua/7972092765_omyvatel-stekla-letnij.jpg</picture>
+<picture>https://images.prom.ua/7581187245_omyvatel-stekla-letnij.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Стеклоомыватель летний FLOX Summer Вишня 5 л</name>
+<name lang="ua">Омивач скла літній FLOX Summer Вишня 5 л</name>
+<description lang="ru"><![CDATA[<p><b>Омыватель стекла летний «Вишня» SUMMER 5 л, FLOX</b></p><p>Летняя жидкость для бачка омывателя помогает щёткам убрать со стекла пыль, следы насекомых и дорожную грязь. Обычная вода с этим справляется хуже и оставляет разводы.</p><p>Канистры 5 л хватает, чтобы наполнить бачок большинства легковых авто и оставить запас. Серия «Вишня», бренд FLOX.</p><p><b>Преимущества</b></p><ul><li>Моет лучше обычной воды</li><li>Помогает убрать следы насекомых</li><li>Большая канистра 5 л</li><li>Меньше разводов на стекле</li></ul><p><b>Где пригодится</b></p><ul><li>Бачок омывателя легкового авто</li><li>Микроавтобусы и грузовой транспорт</li><li>Дальние поездки летом</li><li>Гараж и СТО</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: омыватель стекла летний</li><li>Объём: 5 л</li><li>Серия: SUMMER «Вишня»</li><li>Бренд: FLOX</li></ul><p><b>Совет:</b> летний омыватель замерзает, поэтому до первых морозов израсходуйте его и залейте зимний. Не смешивайте с моющими средствами для посуды.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Омивач скла літній «Вишня» SUMMER 5 л, FLOX</b></p><p>Літня рідина для бачка омивача допомагає щіткам прибрати зі скла пил, сліди комах і дорожній бруд. Звичайна вода з цим справляється гірше й лишає розводи.</p><p>Каністри 5 л вистачає, щоб наповнити бачок більшості легкових авто й лишити запас. Серія «Вишня», бренд FLOX.</p><p><b>Переваги</b></p><ul><li>Миє краще за звичайну воду</li><li>Допомагає прибрати сліди комах</li><li>Велика каністра 5 л</li><li>Менше розводів на склі</li></ul><p><b>Де знадобиться</b></p><ul><li>Бачок омивача легкового авто</li><li>Мікроавтобуси та вантажний транспорт</li><li>Далекі поїздки влітку</li><li>Гараж і СТО</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: омивач скла літній</li><li>Об'єм: 5 л</li><li>Серія: SUMMER «Вишня»</li><li>Бренд: FLOX</li></ul><p><b>Порада:</b> літній омивач замерзає, тому до перших морозів використайте його й залийте зимовий. Не змішуйте із засобами для миття посуду.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="17338" name="Без метанолу" valuecode="yes">так</param>
+<param paramcode="17339" name="Деіонізована вода" valuecode="no">ні</param>
+<param paramcode="17335" name="Тип основи" valuecode="73c70d332822394c6d798572b1ee34e7">водна</param>
+<param paramcode="17333" name="Обʼєм" valuecode="d0e9a20c2b04a9dc0aab7b0272dd2b33">5 л</param>
+<param paramcode="17346" name="Тип пакунку" valuecode="417ade506f5a9f27e37ce525017eda08">каністра</param>
+<param paramcode="17340" name="Антикорозійні добавки" valuecode="no">ні</param>
+<param paramcode="17334" name="Аромат" valuecode="eb64961e95e67f6413deb4987dec3ec9">лісові ягоди</param>
+<param paramcode="17331" name="Форма випуску" valuecode="ff859d96047448c5e37416004dde80f4">готовий до використання</param>
+<param paramcode="104" name="Об'єм"><![CDATA[5]]></param>
+<param paramcode="17341" name="Протижировий ефект" valuecode="yes">так</param>
+<param paramcode="17332" name="Мінімальна температура застосування" valuecode="ae8f19d00aa9b912ceb017a2e4d804d1">5°C</param>
+<param paramcode="17344" name="Сумісність з полікарбонатом" valuecode="no">ні</param>
+<param paramcode="17345" name="Наявність лійки" valuecode="no">ні</param>
+<param paramcode="6633" name="Сезон" valuecode="1e4955b22738f3bfeab4fc7529f03d61">літо</param>
+<param paramcode="17342" name="Антимоскітний ефект" valuecode="yes">так</param>
+<param paramcode="17343" name="Без розводів" valuecode="yes">так</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: омыватель стекла летний; Объём: 5 л; Серия: Вишня]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: омивач скла літній; Об'єм: 5 л; Серія: Вишня]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="10952" name="Гарантія" valuecode="801e459b707f33ecb403135af2a002f9">6 місяців</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Стеклоомыватель летний FLOX Summer Вишня 5 л — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Омивач скла літній FLOX Summer Вишня 5 л — 1 шт.]]></param>
+<weight>5150</weight>
+<width>140</width>
+<height>310</height>
+<length>190</length>
+</offer>
+<offer id="6531" available="true">
+<price>64.44</price>
+<price_old>67.78</price_old>
+<availability>in_stock</availability>
+<category code="2896">Омивачі скла</category>
+<attribute_set code="2896">Омивачі скла</attribute_set>
+<picture>https://images.prom.ua/7972097237_omyvatel-stekla-letnij.jpg</picture>
+<picture>https://images.prom.ua/7581186267_omyvatel-stekla-letnij.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Стеклоомыватель летний FLOX Summer Яблоко 5 л</name>
+<name lang="ua">Омивач скла літній FLOX Summer Яблуко 5 л</name>
+<description lang="ru"><![CDATA[<p><b>Омыватель стекла летний «Яблоко» SUMMER 5 л, FLOX</b></p><p>Летняя жидкость для бачка омывателя помогает щёткам убрать со стекла пыль, следы насекомых и дорожную грязь. Обычная вода с этим справляется хуже и оставляет разводы.</p><p>Канистры 5 л хватает, чтобы наполнить бачок большинства легковых авто и оставить запас. Серия «Яблоко», бренд FLOX.</p><p><b>Преимущества</b></p><ul><li>Моет лучше обычной воды</li><li>Помогает убрать следы насекомых</li><li>Большая канистра 5 л</li><li>Меньше разводов на стекле</li></ul><p><b>Где пригодится</b></p><ul><li>Бачок омывателя легкового авто</li><li>Микроавтобусы и грузовой транспорт</li><li>Дальние поездки летом</li><li>Гараж и СТО</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: омыватель стекла летний</li><li>Объём: 5 л</li><li>Серия: SUMMER «Яблоко»</li><li>Бренд: FLOX</li></ul><p><b>Совет:</b> летний омыватель замерзает, поэтому до первых морозов израсходуйте его и залейте зимний. Не смешивайте с моющими средствами для посуды.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Омивач скла літній «Яблуко» SUMMER 5 л, FLOX</b></p><p>Літня рідина для бачка омивача допомагає щіткам прибрати зі скла пил, сліди комах і дорожній бруд. Звичайна вода з цим справляється гірше й лишає розводи.</p><p>Каністри 5 л вистачає, щоб наповнити бачок більшості легкових авто й лишити запас. Серія «Яблуко», бренд FLOX.</p><p><b>Переваги</b></p><ul><li>Миє краще за звичайну воду</li><li>Допомагає прибрати сліди комах</li><li>Велика каністра 5 л</li><li>Менше розводів на склі</li></ul><p><b>Де знадобиться</b></p><ul><li>Бачок омивача легкового авто</li><li>Мікроавтобуси та вантажний транспорт</li><li>Далекі поїздки влітку</li><li>Гараж і СТО</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: омивач скла літній</li><li>Об'єм: 5 л</li><li>Серія: SUMMER «Яблуко»</li><li>Бренд: FLOX</li></ul><p><b>Порада:</b> літній омивач замерзає, тому до перших морозів використайте його й залийте зимовий. Не змішуйте із засобами для миття посуду.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="17338" name="Без метанолу" valuecode="yes">так</param>
+<param paramcode="17339" name="Деіонізована вода" valuecode="no">ні</param>
+<param paramcode="17335" name="Тип основи" valuecode="73c70d332822394c6d798572b1ee34e7">водна</param>
+<param paramcode="17333" name="Обʼєм" valuecode="d0e9a20c2b04a9dc0aab7b0272dd2b33">5 л</param>
+<param paramcode="17346" name="Тип пакунку" valuecode="417ade506f5a9f27e37ce525017eda08">каністра</param>
+<param paramcode="17340" name="Антикорозійні добавки" valuecode="no">ні</param>
+<param paramcode="17334" name="Аромат" valuecode="e7d11d23043a868e55bc26fe85d8d8a3">яблуко</param>
+<param paramcode="17331" name="Форма випуску" valuecode="ff859d96047448c5e37416004dde80f4">готовий до використання</param>
+<param paramcode="104" name="Об'єм"><![CDATA[5]]></param>
+<param paramcode="17341" name="Протижировий ефект" valuecode="yes">так</param>
+<param paramcode="17332" name="Мінімальна температура застосування" valuecode="ae8f19d00aa9b912ceb017a2e4d804d1">5°C</param>
+<param paramcode="17344" name="Сумісність з полікарбонатом" valuecode="no">ні</param>
+<param paramcode="17345" name="Наявність лійки" valuecode="no">ні</param>
+<param paramcode="6633" name="Сезон" valuecode="1e4955b22738f3bfeab4fc7529f03d61">літо</param>
+<param paramcode="17342" name="Антимоскітний ефект" valuecode="yes">так</param>
+<param paramcode="17343" name="Без розводів" valuecode="yes">так</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: омыватель стекла летний; Объём: 5 л; Серия: Яблоко]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: омивач скла літній; Об'єм: 5 л; Серія: Яблуко]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="10952" name="Гарантія" valuecode="801e459b707f33ecb403135af2a002f9">6 місяців</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Стеклоомыватель летний FLOX Summer Яблоко 5 л — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Омивач скла літній FLOX Summer Яблуко 5 л — 1 шт.]]></param>
+<weight>5150</weight>
+<width>140</width>
+<height>310</height>
+<length>190</length>
+</offer>
+</offers>
+</yml_catalog>
