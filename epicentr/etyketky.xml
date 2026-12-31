@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 09:16">
+<offers>
+<offer id="6930" available="true">
+<price>4.92</price>
+<price_old>5.4</price_old>
+<availability>in_stock</availability>
+<category code="1915">Етикетки</category>
+<attribute_set code="1915">Етикетки</attribute_set>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Этикетка FLOX-22</name>
+<name lang="ua">Етикетка FLOX-22</name>
+<description lang="ru"><![CDATA[<p><b>Этикетка FLOX-22</b></p><p>Этикетка помогает быстро подписать товар, коробку или полку. С маркировкой проще искать нужное на складе, делать учёт и показывать цену покупателю.</p><p>Размер, материал и способ крепления уточните у менеджера перед заказом, чтобы этикетка точно подошла для вашей задачи.</p><p><b>Преимущества</b></p><ul><li>Порядок на складе и в магазине</li><li>Быстрый поиск товара</li><li>Аккуратный вид упаковки</li><li>Низкая цена</li></ul><p><b>Где пригодится</b></p><ul><li>Ценники и полки</li><li>Коробки и пакеты</li><li>Склад и мастерская</li><li>Домашнее хранение вещей</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: этикетка</li><li>Обозначение: FLOX-22</li></ul><p><b>Совет:</b> храните этикетки в сухом месте вдали от солнца, чтобы они не выцвели и не покоробились.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Етикетка FLOX-22</b></p><p>Етикетка допомагає швидко підписати товар, коробку чи полицю. З маркуванням простіше шукати потрібне на складі, вести облік і показувати ціну покупцеві.</p><p>Розмір, матеріал і спосіб кріплення уточніть у менеджера перед замовленням, щоб етикетка точно підійшла для вашого завдання.</p><p><b>Переваги</b></p><ul><li>Порядок на складі та в магазині</li><li>Швидкий пошук товару</li><li>Охайний вигляд упаковки</li><li>Низька ціна</li></ul><p><b>Де знадобиться</b></p><ul><li>Цінники та полиці</li><li>Коробки й пакети</li><li>Склад і майстерня</li><li>Домашнє зберігання речей</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: етикетка</li><li>Позначення: FLOX-22</li></ul><p><b>Порада:</b> зберігайте етикетки в сухому місці подалі від сонця, щоб вони не вицвіли й не покоробилися.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[FLOX-22]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="111" name="Ширина"><![CDATA[10]]></param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[1]]></param>
+<param paramcode="110" name="Висота"><![CDATA[15]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="hbrprb2v">різнокольоровий</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Этикетка FLOX-22 — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Етикетка FLOX-22 — 1 шт.]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: этикетка; Обозначение: FLOX -22]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: етикетка; Позначення: FLOX -22]]></param>
+<param paramcode="50" name="Тип" valuecode="kkvvh55dzo9kwz8o">етикетка</param>
+<weight>2</weight>
+<width>100</width>
+<height>2</height>
+<length>150</length>
+</offer>
+</offers>
+</yml_catalog>
