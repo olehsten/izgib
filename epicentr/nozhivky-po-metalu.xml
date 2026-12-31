@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 05:05">
+<offers>
+<offer id="4463" available="true">
+<price>111.23</price>
+<price_old>120.93</price_old>
+<availability>in_stock</availability>
+<category code="2620">Ножівки по металу</category>
+<attribute_set code="2620">Ножівки по металу</attribute_set>
+<picture>https://images.prom.ua/7881039659_nozhivka-po-metalu.jpg</picture>
+<picture>https://images.prom.ua/6384845027_nozhivka-po-metalu.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Ножовка по металлу MASTERTOOL 300 мм 24 TPI деревянная ручка</name>
+<name lang="ua">Ножівка по металу MASTERTOOL 300 мм 24 TPI дерев'яна ручка</name>
+<description lang="ru"><![CDATA[<p><b>Ножовка по металлу MASTERTOOL 300 мм с деревянной ручкой, полотно 12,5 мм, 24 TPI</b></p><p>Ножовка по металлу MASTERTOOL с полотном длиной 300 мм, шириной 12,5 мм и шагом зубьев 24 TPI. Мелкий зуб подходит для резки труб, профиля, прутков, металлических уголков и тонкого листового металла. Деревянная ручка удобно ложится в ладонь.</p><p>Ножовка по металлу с деревянной ручкой для полотна 300 мм шириной 12,5 мм с шагом 24 TPI. Подходит для резки стальных и медных труб, профиля, уголка, арматуры, болтов и пластика.</p><p><b>Преимущества</b></p><ul><li>Полотно 300 мм, ширина 12,5 мм</li><li>Шаг зуба 24 TPI</li><li>Деревянная ручка</li><li>Для труб, профиля, прутков</li><li>Для тонкого листового металла</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Резка труб и профиля</li><li>Резка металлических прутков и уголков</li><li>Слесарные и гаражные работы</li><li>Монтаж и ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ножовка по металлу</li><li>Бренд: MASTERTOOL</li><li>Длина полотна: 300 мм</li><li>Ширина полотна: 12,5 мм</li><li>Шаг зуба: 24 TPI</li><li>Ручка: деревянная</li></ul><p><b>Уход:</b> после работы протрите полотно, храните в сухом месте.</p><p><b>Совет:</b> ставьте полотно зубьями вперёд и натягивайте его как следует — слабое полотно гнётся и быстро ломается.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ножівка по металу MASTERTOOL 300 мм з дерев'яною ручкою, полотно 12,5 мм, 24 TPI</b></p><p>Ножівка по металу MASTERTOOL із полотном довжиною 300 мм, шириною 12,5 мм і кроком зубів 24 TPI. Дрібний зуб підходить для різання труб, профілю, прутів, металевих куточків і тонкого листового металу. Дерев'яна ручка зручно лягає в долоню.</p><p>Ножівка по металу з дерев'яною ручкою для полотна 300 мм завширшки 12,5 мм із кроком 24 TPI. Підходить для різання сталевих і мідних труб, профілю, кутника, арматури, болтів і пластику.</p><p><b>Переваги</b></p><ul><li>Полотно 300 мм, ширина 12,5 мм</li><li>Крок зуба 24 TPI</li><li>Дерев'яна ручка</li><li>Для труб, профілю, прутів</li><li>Для тонкого листового металу</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Різання труб і профілю</li><li>Різання металевих прутів і куточків</li><li>Слюсарні та гаражні роботи</li><li>Монтаж і ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ножівка по металу</li><li>Бренд: MASTERTOOL</li><li>Довжина полотна: 300 мм</li><li>Ширина полотна: 12,5 мм</li><li>Крок зуба: 24 TPI</li><li>Ручка: дерев'яна</li></ul><p><b>Догляд:</b> після роботи протріть полотно, зберігайте в сухому місці.</p><p><b>Порада:</b> ставте полотно зубами вперед і добре натягуйте його — слабке полотно гнеться й швидко ламається.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-2235]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="zbjmtjbl">коричневий</param>
+<param paramcode="2481" name="Матеріал" valuecode="8k6pfzvd">сталь</param>
+<param paramcode="8705" name="Довжина"><![CDATA[300]]></param>
+<param paramcode="8710" name="Полотно" valuecode="33239bee64a7c29ea35efe5befa01537">загартований зуб</param>
+<param paramcode="8706" name="Призначення" valuecode="d0a59ea7d19ffac5a360ba113f9cd918">метал</param>
+<param paramcode="8704" name="Тип" valuecode="feb8168282ae3e480ce8419c189607cb">одностороннє</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Ножовка по металлу MASTERTOOL 300 мм 24 TPI деревянная ручка — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Ножівка по металу MASTERTOOL 300 мм 24 TPI дерев'яна ручка — 1 шт.]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Полотно 300 мм, ширина 12,5 мм; Шаг зуба 24 TPI; Деревянная ручка; Для труб, профиля, прутков; Для тонкого листового металла]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Полотно 300 мм, ширина 12,5 мм; Крок зуба 24 TPI; Дерев'яна ручка; Для труб, профілю, прутів; Для тонкого листового металу]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8297" name="Матеріал рукоятки" valuecode="15fa7264f69859fba39928be927a57c4">дерево</param>
+<param paramcode="8662" name="Ручка" valuecode="d7fe5ce7aab598de4e544095ea5d47ad">з ручкою</param>
+<param lang="ru" paramcode="11770" name="Крок зубців"><![CDATA[24 TPI]]></param>
+<param lang="ua" paramcode="11770" name="Крок зубців"><![CDATA[24 TPI]]></param>
+<weight>375</weight>
+<width>30</width>
+<height>110</height>
+<length>490</length>
+</offer>
+<offer id="4183" available="true">
+<price>119.66</price>
+<price_old>130.61</price_old>
+<availability>in_stock</availability>
+<category code="2620">Ножівки по металу</category>
+<attribute_set code="2620">Ножівки по металу</attribute_set>
+<picture>https://images.prom.ua/7868149691_nozhivka-po-metalu.jpg</picture>
+<picture>https://images.prom.ua/6384846333_nozhivka-po-metalu.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Ножовка по металлу MASTERTOOL 300 мм 24 TPI пластиковая ручка</name>
+<name lang="ua">Ножівка по металу MASTERTOOL 300 мм 24 TPI пластикова ручка</name>
+<description lang="ru"><![CDATA[<p><b>Ножовка по металлу MASTERTOOL 300 мм с пластиковой ручкой, полотно 12,5 мм, 24 TPI</b></p><p>Ножовка по металлу MASTERTOOL с полотном длиной 300 мм, шириной 12,5 мм и шагом зубьев 24 TPI. Мелкий зуб подходит для резки труб, профиля, прутков, металлических уголков и тонкого листового металла. Пластиковая ручка удобно ложится в ладонь.</p><p>Ножовка по металлу с полотном 300 мм и шагом зуба 24 TPI режет стальные трубы, профиль, уголок, арматуру, болты, а также медь, алюминий и пластик. Мелкий зуб даёт ровный рез тонкостенного металла, а пластиковая ручка удобно лежит в руке.</p><p><b>Преимущества</b></p><ul><li>Полотно 300 мм, ширина 12,5 мм</li><li>Шаг зуба 24 TPI</li><li>Пластиковая ручка</li><li>Для труб, профиля, прутков</li><li>Для тонкого листового металла</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Резка труб и профиля</li><li>Резка металлических прутков и уголков</li><li>Слесарные и гаражные работы</li><li>Монтаж и ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ножовка по металлу</li><li>Бренд: MASTERTOOL</li><li>Длина полотна: 300 мм</li><li>Ширина полотна: 12,5 мм</li><li>Шаг зуба: 24 TPI</li><li>Ручка: пластиковая</li></ul><p><b>Уход:</b> после работы протрите полотно, храните в сухом месте.</p><p><b>Совет:</b> натягивайте полотно так, чтобы оно не прогибалось, и режьте с лёгким нажимом на ходе вперёд — так зубья не крошатся.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ножівка по металу MASTERTOOL 300 мм з пластиковою ручкою, полотно 12,5 мм, 24 TPI</b></p><p>Ножівка по металу MASTERTOOL із полотном довжиною 300 мм, шириною 12,5 мм і кроком зубів 24 TPI. Дрібний зуб підходить для різання труб, профілю, прутів, металевих куточків і тонкого листового металу. Пластикова ручка зручно лягає в долоню.</p><p>Ножівка по металу з полотном 300 мм і кроком зуба 24 TPI ріже сталеві труби, профіль, кутник, арматуру, болти, а також мідь, алюміній і пластик. Дрібний зуб дає рівний різ тонкостінного металу, а пластикова ручка зручно лежить у руці.</p><p><b>Переваги</b></p><ul><li>Полотно 300 мм, ширина 12,5 мм</li><li>Крок зуба 24 TPI</li><li>Пластикова ручка</li><li>Для труб, профілю, прутів</li><li>Для тонкого листового металу</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Різання труб і профілю</li><li>Різання металевих прутів і куточків</li><li>Слюсарні та гаражні роботи</li><li>Монтаж і ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ножівка по металу</li><li>Бренд: MASTERTOOL</li><li>Довжина полотна: 300 мм</li><li>Ширина полотна: 12,5 мм</li><li>Крок зуба: 24 TPI</li><li>Ручка: пластикова</li></ul><p><b>Догляд:</b> після роботи протріть полотно, зберігайте в сухому місці.</p><p><b>Порада:</b> натягуйте полотно так, щоб воно не прогиналося, і ріжте з легким натиском на ході вперед — так зуби не кришаться.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-2230]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ji7xemhv">жовтий</param>
+<param paramcode="2481" name="Матеріал" valuecode="8k6pfzvd">сталь</param>
+<param paramcode="8705" name="Довжина"><![CDATA[300]]></param>
+<param paramcode="8710" name="Полотно" valuecode="33239bee64a7c29ea35efe5befa01537">загартований зуб</param>
+<param paramcode="8706" name="Призначення" valuecode="d0a59ea7d19ffac5a360ba113f9cd918">метал</param>
+<param paramcode="8704" name="Тип" valuecode="feb8168282ae3e480ce8419c189607cb">одностороннє</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Ножовка по металлу MASTERTOOL 300 мм 24 TPI пластиковая ручка — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Ножівка по металу MASTERTOOL 300 мм 24 TPI пластикова ручка — 1 шт.]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Полотно 300 мм, ширина 12,5 мм; Шаг зуба 24 TPI; Пластиковая ручка; Для труб, профиля, прутков; Для тонкого листового металла]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Полотно 300 мм, ширина 12,5 мм; Крок зуба 24 TPI; Пластикова ручка; Для труб, профілю, прутів; Для тонкого листового металу]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="8297" name="Матеріал рукоятки" valuecode="0fcb3f119f513e9dbce4e9563647e60d">пластик</param>
+<param paramcode="8662" name="Ручка" valuecode="d7fe5ce7aab598de4e544095ea5d47ad">з ручкою</param>
+<param lang="ru" paramcode="11770" name="Крок зубців"><![CDATA[24 TPI]]></param>
+<param lang="ua" paramcode="11770" name="Крок зубців"><![CDATA[24 TPI]]></param>
+<weight>277</weight>
+<width>140</width>
+<height>25</height>
+<length>430</length>
+</offer>
+</offers>
+</yml_catalog>
