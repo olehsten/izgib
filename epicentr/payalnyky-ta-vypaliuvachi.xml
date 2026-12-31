@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 02:44">
+<offers>
+<offer id="4708" available="true">
+<price>305.23</price>
+<price_old>321.05</price_old>
+<availability>in_stock</availability>
+<category code="2575">Паяльники та випалювачі</category>
+<attribute_set code="2575">Паяльники та випалювачі</attribute_set>
+<picture>https://images.prom.ua/8015355979_payalnik-elektrichnij-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6384854062_payalnik-elektrichnij-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Паяльник электрический MASTERTOOL 40 Вт 220 В 300 °C</name>
+<name lang="ua">Паяльник електричний MASTERTOOL 40 Вт 220 В 300 °C</name>
+<description lang="ru"><![CDATA[<p><b>Паяльник электрический MASTERTOOL 40 Вт, 300 °C</b></p><p>Простой бытовой паяльник для домашнего ремонта: припаять провод, разъем, контакт в зарядке, игрушке, наушниках или автомобильной проводке.</p><p>Мощность 40 Вт и нагрев до 300 °C подходят для тонких проводов, контактов и плат: жало прогревает место пайки и не перегревает мелкие детали.</p><p><b>Преимущества</b></p><ul><li>Мощность 40 Вт для точной работы</li><li>Нагрев до 300 °C</li><li>Простая надежная конструкция</li><li>Работает от обычной розетки</li></ul><p><b>Где пригодится</b></p><ul><li>Пайка проводов и разъемов</li><li>Ремонт бытовой техники</li><li>Автомобильная проводка</li><li>Радиолюбительство и учеба</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: паяльник электрический</li><li>Мощность: 40 Вт</li><li>Напряжение: 220 В</li><li>Температура: до 300 °C</li><li>Бренд: MASTERTOOL</li><li>Артикул: 44-0007</li></ul><p><b>Безопасность:</b> ставьте горячий паяльник на негорючую подставку и отключайте от сети после работы. Паяйте в проветриваемом месте. Перед первой пайкой залудите жало: разогрейте, окуните в канифоль и нанесите припой. Мелкие микросхемы легко перегреть.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Паяльник електричний MASTERTOOL 40 Вт, 300 °C</b></p><p>Простий побутовий паяльник для домашнього ремонту: припаяти провід, роз'єм, контакт у зарядці, іграшці, навушниках або автомобільній проводці.</p><p>Потужність 40 Вт і нагрів до 300 °C підходять для тонких проводів, контактів і плат: жало прогріває місце паяння й не перегріває дрібні деталі.</p><p><b>Переваги</b></p><ul><li>Потужність 40 Вт для точної роботи</li><li>Нагрів до 300 °C</li><li>Проста надійна конструкція</li><li>Працює від звичайної розетки</li></ul><p><b>Де знадобиться</b></p><ul><li>Паяння проводів і роз'ємів</li><li>Ремонт побутової техніки</li><li>Автомобільна проводка</li><li>Радіоаматорство та навчання</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: паяльник електричний</li><li>Потужність: 40 Вт</li><li>Напруга: 220 В</li><li>Температура: до 300 °C</li><li>Бренд: MASTERTOOL</li><li>Артикул: 44-0007</li></ul><p><b>Безпека:</b> ставте гарячий паяльник на негорючу підставку й вимикайте з мережі після роботи. Паяйте в провітрюваному місці. Перед першим паянням залудіть жало: розігрійте, вмочіть у каніфоль і нанесіть припій. Дрібні мікросхеми легко перегріти.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[44-0007]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8746" name="Регулювання потужності" valuecode="no">ні</param>
+<param paramcode="8737" name="Вид" valuecode="3d69db996edba5113b5d3b4fde2b78ac">паяльник</param>
+<param paramcode="8305" name="Потужність"><![CDATA[40]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="8741" name="Максимальна температура"><![CDATA[300]]></param>
+<param paramcode="8153" name="Вид живлення" valuecode="8e50e2f8cce03d5e38faa1be03566b17">мережевий</param>
+<param paramcode="8178" name="Регулювання температури" valuecode="no">ні</param>
+<param paramcode="8748" name="Тип паяльника" valuecode="cba25d2d6de367ae284d5784ac0b7de6">безперервного нагрівання</param>
+<param paramcode="8747" name="Тип жала" valuecode="bc5d364bf9652bcd22dd587bf8f5b2d8">змінне</param>
+<param paramcode="8308" name="Призначення інструмента" valuecode="c080c9b76ba04785f4e5788bd642b3b3">побутовий</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8740" name="Компонування паяльника" valuecode="f0af693a64a35785bfaa006ba8d46c8d">пряма</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Мощность 40 Вт; 220 В/50 Гц; Температура до 300 °C; Для проводов и плат; Быстрый нагрев]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Потужність 40 Вт; 220 В/50 Гц; Температура до 300 °C; Для проводів і плат; Швидкий нагрів]]></param>
+<param paramcode="8310" name="Напруга живлення" valuecode="085ca31caf529faef01cfc1720bfdde6">230</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Паяльник электрический MASTERTOOL 40 Вт 220 В 300 °C — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Паяльник електричний MASTERTOOL 40 Вт 220 В 300 °C — 1 шт.]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>232</weight>
+<width>85</width>
+<height>40</height>
+<length>330</length>
+</offer>
+<offer id="4206" available="true">
+<price>328.38</price>
+<price_old>354.52</price_old>
+<availability>in_stock</availability>
+<category code="2575">Паяльники та випалювачі</category>
+<attribute_set code="2575">Паяльники та випалювачі</attribute_set>
+<picture>https://images.prom.ua/7868078728_payalnik-elektrichnij-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6384846705_payalnik-elektrichnij-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Паяльник электрический MASTERTOOL 60 Вт 220 В/50 Гц 350 °C</name>
+<name lang="ua">Паяльник електричний MASTERTOOL 60 Вт 220 В/50 Гц 350 °C</name>
+<description lang="ru"><![CDATA[<p><b>Паяльник электрический MASTERTOOL 60 Вт, 220 В/50 Гц, 350 °C</b></p><p>Электрический паяльник MASTERTOOL мощностью 60 Вт с питанием 220 В/50 Гц и рабочей температурой 350 °C. Паяльник нагревается от сети и подходит для пайки проводов, клемм, радиоэлементов, мелкого ремонта электроники и электропроводки. Мощности 60 Вт хватает для бытовых работ.</p><p><b>Преимущества</b></p><ul><li>Мощность 60 Вт</li><li>Напряжение 220 В/50 Гц</li><li>Температура 350 °C</li><li>Для проводов, клемм, радиоэлементов</li><li>Для бытовой пайки</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Пайка проводов и клемм</li><li>Ремонт электроники</li><li>Электромонтаж</li><li>Бытовые ремонты</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: паяльник электрический</li><li>Бренд: MASTERTOOL</li><li>Мощность: 60 Вт</li><li>Напряжение: 220 В/50 Гц</li><li>Температура: 350 °C</li></ul><p><b>Безопасность и хранение:</b> не касайтесь нагретого жала, после работы отключайте от сети и оставляйте остывать на подставке.</p><p><b>Совет:</b> держите паяльник на подставке и перед работой залудите жало припоем — так оно не окисляется и дольше служит.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Паяльник електричний MASTERTOOL 60 Вт, 220 В/50 Гц, 350 °C</b></p><p>Електричний паяльник MASTERTOOL потужністю 60 Вт з живленням 220 В/50 Гц і робочою температурою 350 °C. Паяльник нагрівається від мережі та підходить для паяння проводів, клем, радіоелементів, дрібного ремонту електроніки й електропроводки. Потужності 60 Вт вистачає для побутових робіт.</p><p><b>Переваги</b></p><ul><li>Потужність 60 Вт</li><li>Напруга 220 В/50 Гц</li><li>Температура 350 °C</li><li>Для проводів, клем, радіоелементів</li><li>Для побутової пайки</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Пайка проводів і клем</li><li>Ремонт електроніки</li><li>Електромонтаж</li><li>Побутові ремонти</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: паяльник електричний</li><li>Бренд: MASTERTOOL</li><li>Потужність: 60 Вт</li><li>Напруга: 220 В/50 Гц</li><li>Температура: 350 °C</li></ul><p><b>Безпека та зберігання:</b> не торкайтесь нагрітого жала, після роботи відключайте від мережі й залишайте остигати на підставці.</p><p><b>Порада:</b> тримайте паяльник на підставці й перед роботою залудіть жало припоєм — так воно не окиснюється й довше служить.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[44-0008]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8746" name="Регулювання потужності" valuecode="no">ні</param>
+<param paramcode="8737" name="Вид" valuecode="3d69db996edba5113b5d3b4fde2b78ac">паяльник</param>
+<param paramcode="8305" name="Потужність"><![CDATA[60]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="8741" name="Максимальна температура"><![CDATA[350]]></param>
+<param paramcode="8153" name="Вид живлення" valuecode="8e50e2f8cce03d5e38faa1be03566b17">мережевий</param>
+<param paramcode="8178" name="Регулювання температури" valuecode="no">ні</param>
+<param paramcode="8748" name="Тип паяльника" valuecode="cba25d2d6de367ae284d5784ac0b7de6">безперервного нагрівання</param>
+<param paramcode="8747" name="Тип жала" valuecode="bc5d364bf9652bcd22dd587bf8f5b2d8">змінне</param>
+<param paramcode="8308" name="Призначення інструмента" valuecode="c080c9b76ba04785f4e5788bd642b3b3">побутовий</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8740" name="Компонування паяльника" valuecode="f0af693a64a35785bfaa006ba8d46c8d">пряма</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Мощность 60 Вт; Напряжение 220 В/50 Гц; Температура 350 °C; Для проводов, клемм, радиоэлементов; Для бытовой пайки]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Потужність 60 Вт; Напруга 220 В/50 Гц; Температура 350 °C; Для проводів, клем, радіоелементів; Для побутової пайки]]></param>
+<param paramcode="8310" name="Напруга живлення" valuecode="085ca31caf529faef01cfc1720bfdde6">230</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Паяльник электрический MASTERTOOL 60 Вт 220 В/50 Гц 350 °C — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Паяльник електричний MASTERTOOL 60 Вт 220 В/50 Гц 350 °C — 1 шт.]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>300</weight>
+<width>85</width>
+<height>40</height>
+<length>300</length>
+</offer>
+<offer id="6184" available="false">
+<price>67.28</price>
+<price_old>71.4</price_old>
+<availability>out_of_stock</availability>
+<category code="2575">Паяльники та випалювачі</category>
+<attribute_set code="2575">Паяльники та випалювачі</attribute_set>
+<picture>https://images.prom.ua/7959743768_payalnik-s-derevyannoj.jpg</picture>
+<picture>https://images.prom.ua/7046650414_payalnik-s-derevyannoj.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Паяльник электрический 60 Вт с деревянной ручкой</name>
+<name lang="ua">Паяльник електричний 60 Вт з дерев'яною ручкою</name>
+<description lang="ru"><![CDATA[<p><b>Паяльник электрический 60 Вт с деревянной ручкой</b></p><p>Простой бытовой паяльник для домашнего ремонта: припаять провод, разъем, контакт в зарядке, игрушке, наушниках или автомобильной проводке.</p><p>Мощности 60 Вт хватает и для тонких проводов, и для более толстых жил и клемм, которые маломощный паяльник не прогревает. Деревянная ручка медленно нагревается, поэтому паяльник удобно держать во время работы.</p><p><b>Преимущества</b></p><ul><li>Универсальная мощность 60 Вт</li><li>Деревянная ручка не обжигает</li><li>Простая надежная конструкция</li><li>Работает от обычной розетки</li></ul><p><b>Где пригодится</b></p><ul><li>Пайка проводов и разъемов</li><li>Ремонт бытовой техники</li><li>Автомобильная проводка</li><li>Радиолюбительство и учеба</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: паяльник электрический</li><li>Мощность: 60 Вт</li><li>Ручка: дерево</li></ul><p><b>Безопасность:</b> ставьте горячий паяльник на негорючую подставку и отключайте от сети после работы. Паяйте в проветриваемом месте. Перед первой пайкой залудите жало: разогрейте, окуните в канифоль и нанесите припой. Мелкие микросхемы легко перегреть.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Паяльник електричний 60 Вт з дерев'яною ручкою</b></p><p>Простий побутовий паяльник для домашнього ремонту: припаяти провід, роз'єм, контакт у зарядці, іграшці, навушниках або автомобільній проводці.</p><p>Потужності 60 Вт вистачає і для тонких проводів, і для товщих жил та клем, які малопотужний паяльник не прогріває. Дерев'яна ручка повільно нагрівається, тому паяльник зручно тримати під час роботи.</p><p><b>Переваги</b></p><ul><li>Універсальна потужність 60 Вт</li><li>Дерев'яна ручка не обпікає</li><li>Проста надійна конструкція</li><li>Працює від звичайної розетки</li></ul><p><b>Де знадобиться</b></p><ul><li>Паяння проводів і роз'ємів</li><li>Ремонт побутової техніки</li><li>Автомобільна проводка</li><li>Радіоаматорство та навчання</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: паяльник електричний</li><li>Потужність: 60 Вт</li><li>Ручка: дерево</li></ul><p><b>Безпека:</b> ставте гарячий паяльник на негорючу підставку й вимикайте з мережі після роботи. Паяйте в провітрюваному місці. Перед першим паянням залудіть жало: розігрійте, вмочіть у каніфоль і нанесіть припій. Дрібні мікросхеми легко перегріти.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8746" name="Регулювання потужності" valuecode="no">ні</param>
+<param paramcode="8737" name="Вид" valuecode="3d69db996edba5113b5d3b4fde2b78ac">паяльник</param>
+<param paramcode="8305" name="Потужність"><![CDATA[60]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="zbjmtjbl">коричневий</param>
+<param paramcode="8741" name="Максимальна температура"><![CDATA[350]]></param>
+<param paramcode="8153" name="Вид живлення" valuecode="8e50e2f8cce03d5e38faa1be03566b17">мережевий</param>
+<param paramcode="8178" name="Регулювання температури" valuecode="no">ні</param>
+<param paramcode="8748" name="Тип паяльника" valuecode="cba25d2d6de367ae284d5784ac0b7de6">безперервного нагрівання</param>
+<param paramcode="8747" name="Тип жала" valuecode="bc5d364bf9652bcd22dd587bf8f5b2d8">змінне</param>
+<param paramcode="8308" name="Призначення інструмента" valuecode="c080c9b76ba04785f4e5788bd642b3b3">побутовий</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8740" name="Компонування паяльника" valuecode="f0af693a64a35785bfaa006ba8d46c8d">пряма</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Мощность 60 Вт; Деревянная ручка; Для пайки проводов; Для радиоэлектроники; Простой и надёжный]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Потужність 60 Вт; Дерев'яна ручка; Для пайки проводів; Для радіоелектроніки; Простий і надійний]]></param>
+<param paramcode="8310" name="Напруга живлення" valuecode="085ca31caf529faef01cfc1720bfdde6">230</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Паяльник электрический 60 Вт с деревянной ручкой — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Паяльник електричний 60 Вт з дерев'яною ручкою — 1 шт.]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>180</weight>
+<width>60</width>
+<height>40</height>
+<length>280</length>
+</offer>
+<offer id="6985" available="true">
+<price>1107.84</price>
+<price_old>1185.27</price_old>
+<availability>in_stock</availability>
+<category code="2575">Паяльники та випалювачі</category>
+<attribute_set code="2575">Паяльники та випалювачі</attribute_set>
+<vendor code="to37i7thqyyp4ave">YATO</vendor>
+<name lang="ru">Паяльник сетевой YATO YT-82701 80 Вт с регулировкой температуры 50-480 °C</name>
+<name lang="ua">Паяльник мережевий YATO YT-82701 80 Вт з регулюванням температури 50-480 °C</name>
+<description lang="ru"><![CDATA[<p><b>Паяльник сетевой YATO YT-82701 80 Вт с регулировкой температуры</b></p><p>Сетевой паяльник YATO YT-82701 мощностью 80 Вт позволяет выставить температуру под конкретную работу в диапазоне 50–480 °C. Для мелких радиодеталей и плат нагрев уменьшают, чтобы не перегреть компоненты, а для толстых проводов и массивных контактов — увеличивают.</p><p>Один регулируемый паяльник заменяет несколько обычных разной мощности, поэтому подходит и для домашней мастерской, и для сервисного ремонта.</p><p><b>Преимущества</b></p><ul><li>Регулировка температуры от 50 до 480 °C</li><li>Мощность 80 Вт — запас нагрева для проводов и контактов</li><li>Подходит и для тонкой, и для более грубой пайки</li><li>Работает от сети, не нужны батареи или газ</li></ul><p><b>Где пригодится</b></p><ul><li>Пайка проводов, клемм и разъёмов</li><li>Ремонт электроники, плат и бытовой техники</li><li>Монтаж радиодеталей и светодиодных лент</li><li>Домашняя мастерская, радиокружок, автоэлектрика</li></ul><p><b>Основные характеристики</b></p><ul><li>Бренд: YATO</li><li>Модель: YT-82701</li><li>Мощность: 80 Вт</li><li>Температура: 50–480 °C</li><li>Питание: от сети</li></ul><p><b>Безопасность:</b> не касайтесь нагретого жала, кладите паяльник на подставку и работайте в проветриваемом помещении.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Паяльник мережевий YATO YT-82701 80 Вт з регулюванням температури</b></p><p>Мережевий паяльник YATO YT-82701 потужністю 80 Вт дає змогу виставити температуру під конкретну роботу в діапазоні 50–480 °C. Для дрібних радіодеталей і плат нагрів зменшують, щоб не перегріти компоненти, а для товстих проводів і масивних контактів — збільшують.</p><p>Один регульований паяльник замінює кілька звичайних різної потужності, тому підходить і для домашньої майстерні, і для сервісного ремонту.</p><p><b>Переваги</b></p><ul><li>Регулювання температури від 50 до 480 °C</li><li>Потужність 80 Вт — запас нагріву для проводів і контактів</li><li>Підходить і для тонкого, і для грубішого паяння</li><li>Працює від мережі, не потрібні батареї чи газ</li></ul><p><b>Де знадобиться</b></p><ul><li>Паяння проводів, клем і роз'ємів</li><li>Ремонт електроніки, плат і побутової техніки</li><li>Монтаж радіодеталей і світлодіодних стрічок</li><li>Домашня майстерня, радіогурток, автоелектрика</li></ul><p><b>Основні характеристики</b></p><ul><li>Бренд: YATO</li><li>Модель: YT-82701</li><li>Потужність: 80 Вт</li><li>Температура: 50–480 °C</li><li>Живлення: від мережі</li></ul><p><b>Безпека:</b> не торкайтеся нагрітого жала, кладіть паяльник на підставку і працюйте у провітрюваному приміщенні.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[YT-82701]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8746" name="Регулювання потужності" valuecode="yes">так</param>
+<param paramcode="8737" name="Вид" valuecode="3d69db996edba5113b5d3b4fde2b78ac">паяльник</param>
+<param paramcode="8305" name="Потужність"><![CDATA[80]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="8741" name="Максимальна температура"><![CDATA[480]]></param>
+<param paramcode="8153" name="Вид живлення" valuecode="8e50e2f8cce03d5e38faa1be03566b17">мережевий</param>
+<param paramcode="8178" name="Регулювання температури" valuecode="yes">так</param>
+<param paramcode="8748" name="Тип паяльника" valuecode="c6dda9c425f2c7c201d2fcbb0dd4c180">терморегульований</param>
+<param paramcode="8747" name="Тип жала" valuecode="bc5d364bf9652bcd22dd587bf8f5b2d8">змінне</param>
+<param paramcode="8308" name="Призначення інструмента" valuecode="d919cc1f087076f900c9569a9a756944">професійний</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="pol">Польща</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="8740" name="Компонування паяльника" valuecode="f0af693a64a35785bfaa006ba8d46c8d">пряма</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Тип: паяльник; Мощность: 80 Вт; Температура: 50–480 °C; Питание: от сети]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Тип: паяльник; Потужність: 80 Вт; Температура: 50–480 °C; Живлення: від мережі]]></param>
+<param paramcode="8310" name="Напруга живлення" valuecode="085ca31caf529faef01cfc1720bfdde6">230</param>
+<param paramcode="8181" name="Технічні особливості" valuecode="09af3c25ea992b290b833ad9ee398236">регулятор температури</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Паяльник сетевой YATO YT-82701 80 Вт с регулировкой температуры 50-480 °C — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Паяльник мережевий YATO YT-82701 80 Вт з регулюванням температури 50-480 °C — 1 шт.]]></param>
+<param paramcode="5551" name="Максимальна потужність"><![CDATA[80]]></param>
+<param paramcode="8743" name="Мінімальна температура"><![CDATA[50]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>300</weight>
+<width>85</width>
+<height>40</height>
+<length>300</length>
+</offer>
+</offers>
+</yml_catalog>
