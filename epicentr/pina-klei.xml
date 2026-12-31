@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 07:18">
+<offers>
+<offer id="6851" available="true">
+<price>227.62</price>
+<price_old>240.22</price_old>
+<availability>in_stock</availability>
+<category code="4052">Піна-клей</category>
+<attribute_set code="4052">Піна-клей</attribute_set>
+<picture>https://images.prom.ua/7979996643_klej-pena-poliuretanovaya-x-fix.jpg</picture>
+<picture>https://images.prom.ua/7739338712_klej-pena-poliuretanovaya-x-fix.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Клей-пена полиуретановая DroGO X-Fix 800 г до 14 м²</name>
+<name lang="ua">Клей-піна поліуретанова DroGO X-Fix 800 г до 14 м²</name>
+<description lang="ru"><![CDATA[<p><b>Клей-пена полиуретановая DroGO X-Fix 800 г</b></p><p>Клей в баллоне заменяет мешок сухой смеси. Не нужны вода, ведро и миксер: наносите полосы на плиту, прижимаете к стене и выравниваете.</p><p>Одного баллона хватает на площадь до 14 м², точный расход зависит от основания и толщины полосы. Клей хорошо держит пенопласт и экструдированный пенополистирол.</p><p><b>Преимущества</b></p><ul><li>Без замеса, воды и пыли</li><li>До 14 м² с одного баллона</li><li>Быстрый монтаж плит</li><li>Легче носить, чем мешки с клеем</li></ul><p><b>Где пригодится</b></p><ul><li>Утепление фасада и цоколя</li><li>Утепление балкона и лоджии</li><li>Приклеивание пенопласта и XPS</li><li>Заполнение швов между плитами</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: клей-пена</li><li>Нанесение: под пистолет</li><li>Вес: 800 г</li><li>Расход: до 14 м² с баллона</li><li>Бренд: DroGO X-Fix</li></ul><p><b>Безопасность:</b> работайте в перчатках и очках, проветривайте помещение, держите баллон подальше от огня. Основание очистите от пыли, баллон перед работой встряхните.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Клей-піна поліуретанова DroGO X-Fix 800 г</b></p><p>Клей у балоні замінює мішок сухої суміші. Не потрібні вода, відро й міксер: наносите смуги на плиту, притискаєте до стіни та вирівнюєте.</p><p>Одного балона вистачає на площу до 14 м², точна витрата залежить від основи й товщини смуги. Клей добре тримає пінопласт та екструдований пінополістирол.</p><p><b>Переваги</b></p><ul><li>Без замішування, води та пилу</li><li>До 14 м² з одного балона</li><li>Швидкий монтаж плит</li><li>Легше носити, ніж мішки з клеєм</li></ul><p><b>Де знадобиться</b></p><ul><li>Утеплення фасаду й цоколя</li><li>Утеплення балкона та лоджії</li><li>Приклеювання пінопласту й XPS</li><li>Заповнення швів між плитами</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: клей-піна</li><li>Нанесення: під пістолет</li><li>Вага: 800 г</li><li>Витрата: до 14 м² з балона</li><li>Бренд: DroGO X-Fix</li></ul><p><b>Безпека:</b> працюйте в рукавичках та окулярах, провітрюйте приміщення, тримайте балон подалі від вогню. Основу очистіть від пилу, балон перед роботою струсніть.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[X-Fix]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10064" name="Об'єм"><![CDATA[750]]></param>
+<param paramcode="10174" name="Вид піни" valuecode="f4e9b074b8db7fff2c7ce90dcf8cda91">професійна</param>
+<param paramcode="10177" name="Сезонність" valuecode="2c8dace3b501c09292015901cf76062b">всесезонна</param>
+<param paramcode="9991" name="Упаковка" valuecode="51a5cff994e5d4263f1495d9f69fde4f">балон</param>
+<param paramcode="10175" name="Призначення піни" valuecode="099c2f2ad1b6bbbd678469a5edafdfa7,a6a5cb7422302e99757a4f88554f025a">для приклеювання, заповнення швів</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: клей-пена; Основа: полиуретан; Вес: 800 г; Тип нанесения: пистолетный]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: клей-піна; Основа: поліуретан; Вага: 800 г; Тип нанесення: пістолетний]]></param>
+<param paramcode="10178" name="Тип" valuecode="61624d8b3e337fbba61ae669ab0a4476">піна-клей</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="10179" name="Площа приклеювання"><![CDATA[14]]></param>
+<weight>950</weight>
+<width>70</width>
+<height>330</height>
+<length>70</length>
+</offer>
+<offer id="6679" available="true">
+<price>343.04</price>
+<price_old>361.6</price_old>
+<availability>in_stock</availability>
+<category code="4052">Піна-клей</category>
+<attribute_set code="4052">Піна-клей</attribute_set>
+<picture>https://images.prom.ua/7977179743_klej-pina-profesijna-850ml.jpg</picture>
+<picture>https://images.prom.ua/7581992781_klej-pina-profesijna-850ml.jpg</picture>
+<vendor code="483cbfdcdbda4785862d7dd7b13f74ab">Unifix</vendor>
+<name lang="ru">Клей-пена профессиональная UNIFIX 850 мл до 14 м²</name>
+<name lang="ua">Клей-піна професійна UNIFIX 850 мл до 14 м²</name>
+<description lang="ru"><![CDATA[<p><b>Клей-пена профессиональная UNIFIX 850 мл</b></p><p>Клей в баллоне заменяет мешок сухой смеси. Не нужны вода, ведро и миксер: наносите полосы на плиту, прижимаете к стене и выравниваете.</p><p>Одного баллона хватает на площадь до 14 м², точный расход зависит от основания и толщины полосы. Клей хорошо держит пенопласт и экструдированный пенополистирол.</p><p><b>Преимущества</b></p><ul><li>Без замеса, воды и пыли</li><li>До 14 м² с одного баллона</li><li>Быстрый монтаж плит</li><li>Легче носить, чем мешки с клеем</li></ul><p><b>Где пригодится</b></p><ul><li>Утепление фасада и цоколя</li><li>Утепление балкона и лоджии</li><li>Приклеивание пенопласта и XPS</li><li>Заполнение швов между плитами</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: клей-пена</li><li>Класс: профессиональная</li><li>Объём: 850 мл</li><li>Расход: до 14 м² с баллона</li><li>Бренд: UNIFIX</li></ul><p><b>Безопасность:</b> работайте в перчатках и очках, проветривайте помещение, держите баллон подальше от огня. Основание очистите от пыли, баллон перед работой встряхните.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Клей-піна професійна UNIFIX 850 мл</b></p><p>Клей у балоні замінює мішок сухої суміші. Не потрібні вода, відро й міксер: наносите смуги на плиту, притискаєте до стіни та вирівнюєте.</p><p>Одного балона вистачає на площу до 14 м², точна витрата залежить від основи й товщини смуги. Клей добре тримає пінопласт та екструдований пінополістирол.</p><p><b>Переваги</b></p><ul><li>Без замішування, води та пилу</li><li>До 14 м² з одного балона</li><li>Швидкий монтаж плит</li><li>Легше носити, ніж мішки з клеєм</li></ul><p><b>Де знадобиться</b></p><ul><li>Утеплення фасаду й цоколя</li><li>Утеплення балкона та лоджії</li><li>Приклеювання пінопласту й XPS</li><li>Заповнення швів між плитами</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: клей-піна</li><li>Клас: професійна</li><li>Об'єм: 850 мл</li><li>Витрата: до 14 м² з балона</li><li>Бренд: UNIFIX</li></ul><p><b>Безпека:</b> працюйте в рукавичках та окулярах, провітрюйте приміщення, тримайте балон подалі від вогню. Основу очистіть від пилу, балон перед роботою струсніть.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10064" name="Об'єм"><![CDATA[850]]></param>
+<param paramcode="10174" name="Вид піни" valuecode="f4e9b074b8db7fff2c7ce90dcf8cda91">професійна</param>
+<param paramcode="10177" name="Сезонність" valuecode="2c8dace3b501c09292015901cf76062b">всесезонна</param>
+<param paramcode="9991" name="Упаковка" valuecode="51a5cff994e5d4263f1495d9f69fde4f">балон</param>
+<param paramcode="10175" name="Призначення піни" valuecode="583e9421156d07af1735f7362fad63bf,099c2f2ad1b6bbbd678469a5edafdfa7">для монтажу, для приклеювання</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: клей-пена; Объём: 850 мл; Покрытие: 14 м²; Класс: профессиональная]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: клей-піна; Об'єм: 850 мл; Покриття: 14 м²; Клас: професійна]]></param>
+<param paramcode="10178" name="Тип" valuecode="61624d8b3e337fbba61ae669ab0a4476">піна-клей</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="10179" name="Площа приклеювання"><![CDATA[14]]></param>
+<weight>950</weight>
+<width>70</width>
+<height>330</height>
+<length>70</length>
+</offer>
+<offer id="5673" available="false">
+<price>207.12</price>
+<price_old>219.35</price_old>
+<availability>out_of_stock</availability>
+<category code="4052">Піна-клей</category>
+<attribute_set code="4052">Піна-клей</attribute_set>
+<picture>https://images.prom.ua/7912937343_pena-klej-profi-900.jpg</picture>
+<picture>https://images.prom.ua/6979407358_pena-klej-profi-900.jpg</picture>
+<vendor code="56479c962a5f4627ad2e6c413a750c43">Fugenlux</vendor>
+<name lang="ru">Клей-пена Profi 900 мл Fugenlux</name>
+<name lang="ua">Клей-піна Profi 900 мл Fugenlux</name>
+<description lang="ru"><![CDATA[<p><b>Клей-пена Profi 900 мл, Fugenlux</b></p><p>Клей-пена держит листы утеплителя на стене без ведра, воды и миксера. Наносится полосой из баллона, схватывается быстрее обычной клеевой смеси.</p><p>Подходит для пенопласта, экструдированного пенополистирола и гипсокартона. Ею же заделывают щели между листами. Баллон 900 мл,</p><p><b>Преимущества</b></p><ul><li>Не нужна вода и миксер</li><li>Быстро схватывается</li><li>Мало мусора и пыли</li><li>Клеит и заполняет стыки</li></ul><p><b>Где пригодится</b></p><ul><li>Утепление фасада и цоколя</li><li>Пенопласт и пеноплекс</li><li>Гипсокартон на ровную стену</li><li>Щели между листами утеплителя</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: клей-пена</li><li>Объём: 900 мл</li><li>Серия: Profi</li><li>Бренд: Fugenlux</li></ul><p><b>Безопасность:</b> работайте в перчатках и очках, проветривайте помещение, держите баллон подальше от огня. Перед началом встряхните его 20–30 раз и смочите поверхность.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Клей-піна Profi 900 мл, Fugenlux</b></p><p>Клей-піна тримає листи утеплювача на стіні без відра, води та міксера. Наноситься смугою з балона, схоплюється швидше за звичайну клейову суміш.</p><p>Підходить для пінопласту, екструдованого пінополістиролу та гіпсокартону. Нею ж закладають щілини між листами. Балон 900 мл,</p><p><b>Переваги</b></p><ul><li>Не потрібні вода та міксер</li><li>Швидко схоплюється</li><li>Мало сміття та пилу</li><li>Клеїть і заповнює стики</li></ul><p><b>Де знадобиться</b></p><ul><li>Утеплення фасаду та цоколя</li><li>Пінопласт і пінополістирол</li><li>Гіпсокартон на рівну стіну</li><li>Щілини між листами утеплювача</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: клей-піна</li><li>Об'єм: 900 мл</li><li>Серія: Profi</li><li>Бренд: Fugenlux</li></ul><p><b>Безпека:</b> працюйте в рукавицях і окулярах, провітрюйте приміщення, тримайте балон подалі від вогню. Перед початком струсіть його 20–30 разів і зволожте поверхню.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10064" name="Об'єм"><![CDATA[900]]></param>
+<param paramcode="10174" name="Вид піни" valuecode="f4e9b074b8db7fff2c7ce90dcf8cda91">професійна</param>
+<param paramcode="10177" name="Сезонність" valuecode="2c8dace3b501c09292015901cf76062b">всесезонна</param>
+<param paramcode="9991" name="Упаковка" valuecode="51a5cff994e5d4263f1495d9f69fde4f">балон</param>
+<param paramcode="10175" name="Призначення піни" valuecode="099c2f2ad1b6bbbd678469a5edafdfa7">для приклеювання</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: пена-клей; Объём: 900 мл; Серия: Profi]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: піна-клей; Об'єм: 900 мл; Серія: Profi]]></param>
+<param paramcode="10178" name="Тип" valuecode="61624d8b3e337fbba61ae669ab0a4476">піна-клей</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="2252d7a7d020a80f0a9db58a4db477b5">поверненню не підлягає</param>
+<weight>1000</weight>
+<width>70</width>
+<height>330</height>
+<length>70</length>
+</offer>
+</offers>
+</yml_catalog>
