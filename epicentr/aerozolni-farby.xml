@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 07:50">
+<offers>
+<offer id="4685" available="false">
+<price>219.69</price>
+<price_old>238.07</price_old>
+<availability>out_of_stock</availability>
+<category code="3205">Аерозольні фарби</category>
+<attribute_set code="3205">Аерозольні фарби</attribute_set>
+<picture>https://images.prom.ua/8015360001_emal-aerozolnaya-universalnaya.jpg</picture>
+<picture>https://images.prom.ua/6407229962_emal-aerozolnaya-universalnaya.jpg</picture>
+<vendor code="3y7mrqbzh3sm4sos">New Ton</vendor>
+<name lang="ru">Эмаль аэрозольная универсальная NEW TON RAL 1023 жёлтая 400 мл краска-спрей</name>
+<name lang="ua">Емаль аерозольна універсальна NEW TON RAL 1023 жовта 400 мл фарба-спрей</name>
+<description lang="ru"><![CDATA[<p><b>Эмаль аэрозольная универсальная NEW TON RAL 1023, жёлтая, 400 мл</b></p><p>Краска в баллончике для быстрой покраски без кисти и валика. Подходит для металла, дерева, многих видов пластика и керамики, ложится ровным слоем.</p><p>Цвет жёлтый по каталогу RAL 1023. Баллона 400 мл хватает на подновление ворот, мебели, деталей и небольших предметов.</p><p><b>Преимущества</b></p><ul><li>Не нужны кисть и валик</li><li>Ровный слой</li><li>Цвет по каталогу RAL</li><li>Баллон 400 мл</li></ul><p><b>Где пригодится</b></p><ul><li>Металлические детали и решётки</li><li>Мебель и декор</li><li>Мелкий ремонт авто и техники</li><li>Поделки и хобби</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: эмаль аэрозольная универсальная</li><li>Цвет: жёлтый, RAL 1023</li><li>Блеск: уточните у менеджера</li><li>Объём: 400 мл</li><li>Бренд: NEW TON</li><li>Артикул: 87-145</li></ul><p><b>Совет:</b> встряхивайте баллон 1–2 минуты, распыляйте с расстояния 25–30 см тонкими слоями. Металл заранее очистите от ржавчины и обезжирьте. Работайте на улице или с проветриванием, вдали от огня.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Емаль аерозольна універсальна NEW TON RAL 1023, жовта, 400 мл</b></p><p>Фарба в балончику для швидкого фарбування без пензля й валика. Підходить для металу, дерева, багатьох видів пластику та кераміки, лягає рівним шаром.</p><p>Колір жовтий за каталогом RAL 1023. Балона 400 мл вистачає на підновлення воріт, меблів, деталей і невеликих предметів.</p><p><b>Переваги</b></p><ul><li>Не потрібні пензель і валик</li><li>Рівний шар</li><li>Колір за каталогом RAL</li><li>Балон 400 мл</li></ul><p><b>Де знадобиться</b></p><ul><li>Металеві деталі та ґрати</li><li>Меблі та декор</li><li>Дрібний ремонт авто й техніки</li><li>Вироби та хобі</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: емаль аерозольна універсальна</li><li>Колір: жовтий, RAL 1023</li><li>Блиск: уточніть у менеджера</li><li>Об'єм: 400 мл</li><li>Бренд: NEW TON</li><li>Артикул: 87-145</li></ul><p><b>Порада:</b> струшуйте балон 1–2 хвилини, розпилюйте з відстані 25–30 см тонкими шарами. Метал заздалегідь очистіть від іржі та знежирте. Працюйте надворі або з провітрюванням, подалі від вогню.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="14672" name="ДСП, ДВП, МДФ" valuecode="yes">так</param>
+<param paramcode="2879" name="Застосування" valuecode="0c6f2c899a3051280d39347294255c58">для внутрішніх та зовнішніх робіт</param>
+<param paramcode="12097" name="Базовий колір" valuecode="bb2cdbcc657af3ddad8c2eed3c72859c">жовтий</param>
+<param paramcode="2894" name="Ступінь блиску" valuecode="73b43f332edc187a335a25550be76f0e">глянець</param>
+<param paramcode="14929" name="Алюміній" valuecode="yes">так</param>
+<param paramcode="14930" name="OSB" valuecode="yes">так</param>
+<param paramcode="3155" name="Вид" valuecode="5855e68baa386bf4d9de45b20027abed">емаль</param>
+<param lang="ru" paramcode="2889" name="Відтінок"><![CDATA[RAL 1023 жёлтый]]></param>
+<param lang="ua" paramcode="2889" name="Відтінок"><![CDATA[RAL 1023 жовтий]]></param>
+<param paramcode="14934" name="Об'єм" valuecode="96543b44c96607758a0b269d36f79ac3">0,4 л</param>
+<param paramcode="14698" name="Без запаху" valuecode="no">ні</param>
+<param paramcode="14671" name="Камінь" valuecode="yes">так</param>
+<param paramcode="14670" name="Кераміка" valuecode="yes">так</param>
+<param paramcode="14700" name="Вологостійка" valuecode="yes">так</param>
+<param paramcode="14666" name="Штукатурка" valuecode="yes">так</param>
+<param paramcode="14665" name="Гіпсокартон" valuecode="yes">так</param>
+<param paramcode="14660" name="Дерево" valuecode="yes">так</param>
+<param paramcode="14659" name="Декоративний ефект" valuecode="81bc2e80b0627c4ff0d299c93f6f6985">без ефекту</param>
+<param paramcode="14657" name="Загальне призначення" valuecode="d1a17b2cd31982516d345e79c72d81e9">універсальна</param>
+<param paramcode="17432" name="Текстиль" valuecode="no">ні</param>
+<param paramcode="3158" name="Декоративний ефект" valuecode="f3b91061f291891ff23d510a67422ea4">глянцевий</param>
+<param paramcode="14661" name="Метал" valuecode="yes">так</param>
+<param paramcode="14662" name="Бетон" valuecode="yes">так</param>
+<param paramcode="14663" name="Цегла" valuecode="yes">так</param>
+<param paramcode="14664" name="Гіпс" valuecode="yes">так</param>
+<param paramcode="14667" name="Декоративна штукатурка" valuecode="yes">так</param>
+<param paramcode="14668" name="Пластик" valuecode="yes">так</param>
+<param paramcode="14673" name="ПВХ" valuecode="yes">так</param>
+<param paramcode="14696" name="Морозостійка" valuecode="yes">так</param>
+<param paramcode="14931" name="Шифер" valuecode="yes">так</param>
+<param paramcode="14695" name="Антикорозійна" valuecode="no">ні</param>
+<param paramcode="14694" name="Швидковисихаюча" valuecode="yes">так</param>
+<param paramcode="14669" name="Скло" valuecode="yes">так</param>
+<param paramcode="1098" name="Об'єм"><![CDATA[400]]></param>
+<param paramcode="9993" name="Колір" valuecode="hnewgetarxtj4w3b">жовтий (RAL 1023)</param>
+<param paramcode="3171" name="Тип поверхні" valuecode="jsz0kz4g,pxmg5ckfpr7ghucl">метал, деревина</param>
+<param paramcode="10159" name="Гарантія" valuecode="f5a93270f2ea68e7393f65fcc48bb461">6 місяців</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="2252d7a7d020a80f0a9db58a4db477b5">поверненню не підлягає</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Эмаль аэрозольная универсальная NEW TON RAL 1023 жёлтая 400 мл краска-спрей — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Емаль аерозольна універсальна NEW TON RAL 1023 жовта 400 мл фарба-спрей — 1 шт.]]></param>
+<weight>370</weight>
+<width>66</width>
+<height>200</height>
+<length>66</length>
+</offer>
+<offer id="4689" available="true">
+<price>188.04</price>
+<price_old>198.29</price_old>
+<availability>in_stock</availability>
+<category code="3205">Аерозольні фарби</category>
+<attribute_set code="3205">Аерозольні фарби</attribute_set>
+<picture>https://images.prom.ua/7903964554_emal-aerozolnaya-universalnaya.jpg</picture>
+<picture>https://images.prom.ua/6407229962_emal-aerozolnaya-universalnaya.jpg</picture>
+<vendor code="3y7mrqbzh3sm4sos">New Ton</vendor>
+<name lang="ru">Эмаль аэрозольная универсальная NEW TON RAL 7046 серая глянцевая 400 мл краска-спрей</name>
+<name lang="ua">Емаль аерозольна універсальна NEW TON RAL 7046 сіра глянцева 400 мл фарба-спрей</name>
+<description lang="ru"><![CDATA[<p><b>Эмаль аэрозольная универсальная NEW TON RAL 7046, серая глянцевая, 400 мл</b></p><p>Краска в баллончике для быстрой покраски без кисти и валика. Подходит для металла, дерева, многих видов пластика и керамики, ложится ровным слоем и даёт глянцевую поверхность.</p><p>Цвет серый по каталогу RAL 7046. Баллона 400 мл хватает на подновление ворот, мебели, деталей и небольших предметов.</p><p><b>Преимущества</b></p><ul><li>Не нужны кисть и валик</li><li>Ровный глянцевый слой</li><li>Цвет по каталогу RAL</li><li>Баллон 400 мл</li></ul><p><b>Где пригодится</b></p><ul><li>Металлические детали и решётки</li><li>Мебель и декор</li><li>Мелкий ремонт авто и техники</li><li>Поделки и хобби</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: эмаль аэрозольная универсальная</li><li>Цвет: серый, RAL 7046</li><li>Блеск: глянцевая</li><li>Объём: 400 мл</li><li>Бренд: NEW TON</li><li>Артикул: 87-149</li></ul><p><b>Совет:</b> встряхивайте баллон 1–2 минуты, распыляйте с расстояния 25–30 см тонкими слоями. Металл заранее очистите от ржавчины и обезжирьте. Работайте на улице или с проветриванием, вдали от огня.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Емаль аерозольна універсальна NEW TON RAL 7046, сіра глянцева, 400 мл</b></p><p>Фарба в балончику для швидкого фарбування без пензля й валика. Підходить для металу, дерева, багатьох видів пластику та кераміки, лягає рівним шаром і дає глянцеву поверхню.</p><p>Колір сірий за каталогом RAL 7046. Балона 400 мл вистачає на підновлення воріт, меблів, деталей і невеликих предметів.</p><p><b>Переваги</b></p><ul><li>Не потрібні пензель і валик</li><li>Рівний глянцевий шар</li><li>Колір за каталогом RAL</li><li>Балон 400 мл</li></ul><p><b>Де знадобиться</b></p><ul><li>Металеві деталі та ґрати</li><li>Меблі та декор</li><li>Дрібний ремонт авто й техніки</li><li>Вироби та хобі</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: емаль аерозольна універсальна</li><li>Колір: сірий, RAL 7046</li><li>Блиск: глянцева</li><li>Об'єм: 400 мл</li><li>Бренд: NEW TON</li><li>Артикул: 87-149</li></ul><p><b>Порада:</b> струшуйте балон 1–2 хвилини, розпилюйте з відстані 25–30 см тонкими шарами. Метал заздалегідь очистіть від іржі та знежирте. Працюйте надворі або з провітрюванням, подалі від вогню.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="14672" name="ДСП, ДВП, МДФ" valuecode="yes">так</param>
+<param paramcode="2879" name="Застосування" valuecode="0c6f2c899a3051280d39347294255c58">для внутрішніх та зовнішніх робіт</param>
+<param paramcode="12097" name="Базовий колір" valuecode="59474de51f852">сірий</param>
+<param paramcode="2894" name="Ступінь блиску" valuecode="73b43f332edc187a335a25550be76f0e">глянець</param>
+<param paramcode="14929" name="Алюміній" valuecode="yes">так</param>
+<param paramcode="14930" name="OSB" valuecode="yes">так</param>
+<param paramcode="3155" name="Вид" valuecode="5855e68baa386bf4d9de45b20027abed">емаль</param>
+<param lang="ru" paramcode="2889" name="Відтінок"><![CDATA[RAL 7046 серый]]></param>
+<param lang="ua" paramcode="2889" name="Відтінок"><![CDATA[RAL 7046 сірий]]></param>
+<param paramcode="14934" name="Об'єм" valuecode="96543b44c96607758a0b269d36f79ac3">0,4 л</param>
+<param paramcode="14698" name="Без запаху" valuecode="no">ні</param>
+<param paramcode="14671" name="Камінь" valuecode="yes">так</param>
+<param paramcode="14670" name="Кераміка" valuecode="yes">так</param>
+<param paramcode="14700" name="Вологостійка" valuecode="yes">так</param>
+<param paramcode="14666" name="Штукатурка" valuecode="yes">так</param>
+<param paramcode="14665" name="Гіпсокартон" valuecode="yes">так</param>
+<param paramcode="14660" name="Дерево" valuecode="yes">так</param>
+<param paramcode="14659" name="Декоративний ефект" valuecode="81bc2e80b0627c4ff0d299c93f6f6985">без ефекту</param>
+<param paramcode="14657" name="Загальне призначення" valuecode="d1a17b2cd31982516d345e79c72d81e9">універсальна</param>
+<param paramcode="17432" name="Текстиль" valuecode="no">ні</param>
+<param paramcode="3158" name="Декоративний ефект" valuecode="f3b91061f291891ff23d510a67422ea4">глянцевий</param>
+<param paramcode="14661" name="Метал" valuecode="yes">так</param>
+<param paramcode="14662" name="Бетон" valuecode="yes">так</param>
+<param paramcode="14663" name="Цегла" valuecode="yes">так</param>
+<param paramcode="14664" name="Гіпс" valuecode="yes">так</param>
+<param paramcode="14667" name="Декоративна штукатурка" valuecode="yes">так</param>
+<param paramcode="14668" name="Пластик" valuecode="yes">так</param>
+<param paramcode="14673" name="ПВХ" valuecode="yes">так</param>
+<param paramcode="14696" name="Морозостійка" valuecode="yes">так</param>
+<param paramcode="14931" name="Шифер" valuecode="yes">так</param>
+<param paramcode="14695" name="Антикорозійна" valuecode="no">ні</param>
+<param paramcode="14694" name="Швидковисихаюча" valuecode="yes">так</param>
+<param paramcode="14669" name="Скло" valuecode="yes">так</param>
+<param paramcode="1098" name="Об'єм"><![CDATA[400]]></param>
+<param paramcode="9993" name="Колір" valuecode="olc1g9pl">сірий</param>
+<param paramcode="3171" name="Тип поверхні" valuecode="jsz0kz4g,pxmg5ckfpr7ghucl">метал, деревина</param>
+<param paramcode="10159" name="Гарантія" valuecode="f5a93270f2ea68e7393f65fcc48bb461">6 місяців</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="2252d7a7d020a80f0a9db58a4db477b5">поверненню не підлягає</param>
+<param paramcode="73" name="Колір RAL" valuecode="7046">7046</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Эмаль аэрозольная универсальная NEW TON RAL 7046 серая глянцевая 400 мл краска-спрей — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Емаль аерозольна універсальна NEW TON RAL 7046 сіра глянцева 400 мл фарба-спрей — 1 шт.]]></param>
+<weight>370</weight>
+<width>66</width>
+<height>200</height>
+<length>66</length>
+</offer>
+<offer id="4690" available="true">
+<price>199.33</price>
+<price_old>217.65</price_old>
+<availability>in_stock</availability>
+<category code="3205">Аерозольні фарби</category>
+<attribute_set code="3205">Аерозольні фарби</attribute_set>
+<picture>https://images.prom.ua/7903966781_emal-aerozolnaya-universalnaya.jpg</picture>
+<picture>https://images.prom.ua/6407229962_emal-aerozolnaya-universalnaya.jpg</picture>
+<vendor code="3y7mrqbzh3sm4sos">New Ton</vendor>
+<name lang="ru">Эмаль аэрозольная универсальная NEW TON RAL 9005 чёрная матовая 400 мл краска-спрей</name>
+<name lang="ua">Емаль аерозольна універсальна NEW TON RAL 9005 чорна матова 400 мл фарба-спрей</name>
+<description lang="ru"><![CDATA[<p><b>Эмаль аэрозольная универсальная NEW TON RAL 9005, чёрная матовая, 400 мл</b></p><p>Краска в баллончике для быстрой покраски без кисти и валика. Подходит для металла, дерева, многих видов пластика и керамики, ложится ровным слоем и даёт матовую поверхность без бликов.</p><p>Цвет чёрный по каталогу RAL 9005. Баллона 400 мл хватает на подновление ворот, мебели, деталей и небольших предметов.</p><p><b>Преимущества</b></p><ul><li>Не нужны кисть и валик</li><li>Ровный матовый слой</li><li>Цвет по каталогу RAL</li><li>Баллон 400 мл</li></ul><p><b>Где пригодится</b></p><ul><li>Металлические детали и решётки</li><li>Мебель и декор</li><li>Мелкий ремонт авто и техники</li><li>Поделки и хобби</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: эмаль аэрозольная универсальная</li><li>Цвет: чёрный, RAL 9005</li><li>Блеск: матовая</li><li>Объём: 400 мл</li><li>Бренд: NEW TON</li><li>Артикул: 87-158-1</li></ul><p><b>Совет:</b> встряхивайте баллон 1–2 минуты, распыляйте с расстояния 25–30 см тонкими слоями. Металл заранее очистите от ржавчины и обезжирьте. Работайте на улице или с проветриванием, вдали от огня.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Емаль аерозольна універсальна NEW TON RAL 9005, чорна матова, 400 мл</b></p><p>Фарба в балончику для швидкого фарбування без пензля й валика. Підходить для металу, дерева, багатьох видів пластику та кераміки, лягає рівним шаром і дає матову поверхню без відблисків.</p><p>Колір чорний за каталогом RAL 9005. Балона 400 мл вистачає на підновлення воріт, меблів, деталей і невеликих предметів.</p><p><b>Переваги</b></p><ul><li>Не потрібні пензель і валик</li><li>Рівний матовий шар</li><li>Колір за каталогом RAL</li><li>Балон 400 мл</li></ul><p><b>Де знадобиться</b></p><ul><li>Металеві деталі та ґрати</li><li>Меблі та декор</li><li>Дрібний ремонт авто й техніки</li><li>Вироби та хобі</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: емаль аерозольна універсальна</li><li>Колір: чорний, RAL 9005</li><li>Блиск: матова</li><li>Об'єм: 400 мл</li><li>Бренд: NEW TON</li><li>Артикул: 87-158-1</li></ul><p><b>Порада:</b> струшуйте балон 1–2 хвилини, розпилюйте з відстані 25–30 см тонкими шарами. Метал заздалегідь очистіть від іржі та знежирте. Працюйте надворі або з провітрюванням, подалі від вогню.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="14672" name="ДСП, ДВП, МДФ" valuecode="yes">так</param>
+<param paramcode="2879" name="Застосування" valuecode="0c6f2c899a3051280d39347294255c58">для внутрішніх та зовнішніх робіт</param>
+<param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
+<param paramcode="2894" name="Ступінь блиску" valuecode="8ebeb2f8b1accd5dddf7ac67f222ddc2">мат</param>
+<param paramcode="14929" name="Алюміній" valuecode="yes">так</param>
+<param paramcode="14930" name="OSB" valuecode="yes">так</param>
+<param paramcode="3155" name="Вид" valuecode="5855e68baa386bf4d9de45b20027abed">емаль</param>
+<param lang="ru" paramcode="2889" name="Відтінок"><![CDATA[RAL 9005 чёрный]]></param>
+<param lang="ua" paramcode="2889" name="Відтінок"><![CDATA[RAL 9005 чорний]]></param>
+<param paramcode="14934" name="Об'єм" valuecode="96543b44c96607758a0b269d36f79ac3">0,4 л</param>
+<param paramcode="14698" name="Без запаху" valuecode="no">ні</param>
+<param paramcode="14671" name="Камінь" valuecode="yes">так</param>
+<param paramcode="14670" name="Кераміка" valuecode="yes">так</param>
+<param paramcode="14700" name="Вологостійка" valuecode="yes">так</param>
+<param paramcode="14666" name="Штукатурка" valuecode="yes">так</param>
+<param paramcode="14665" name="Гіпсокартон" valuecode="yes">так</param>
+<param paramcode="14660" name="Дерево" valuecode="yes">так</param>
+<param paramcode="14659" name="Декоративний ефект" valuecode="81bc2e80b0627c4ff0d299c93f6f6985">без ефекту</param>
+<param paramcode="14657" name="Загальне призначення" valuecode="d1a17b2cd31982516d345e79c72d81e9">універсальна</param>
+<param paramcode="17432" name="Текстиль" valuecode="no">ні</param>
+<param paramcode="3158" name="Декоративний ефект" valuecode="79a3c1a6dea49a247092e3ab860c8c7e">матовий</param>
+<param paramcode="14661" name="Метал" valuecode="yes">так</param>
+<param paramcode="14662" name="Бетон" valuecode="yes">так</param>
+<param paramcode="14663" name="Цегла" valuecode="yes">так</param>
+<param paramcode="14664" name="Гіпс" valuecode="yes">так</param>
+<param paramcode="14667" name="Декоративна штукатурка" valuecode="yes">так</param>
+<param paramcode="14668" name="Пластик" valuecode="yes">так</param>
+<param paramcode="14673" name="ПВХ" valuecode="yes">так</param>
+<param paramcode="14696" name="Морозостійка" valuecode="yes">так</param>
+<param paramcode="14931" name="Шифер" valuecode="yes">так</param>
+<param paramcode="14695" name="Антикорозійна" valuecode="no">ні</param>
+<param paramcode="14694" name="Швидковисихаюча" valuecode="yes">так</param>
+<param paramcode="14669" name="Скло" valuecode="yes">так</param>
+<param paramcode="1098" name="Об'єм"><![CDATA[400]]></param>
+<param paramcode="9993" name="Колір" valuecode="trbexhc6ymbthssy">чорний (RAL 9005)</param>
+<param paramcode="3171" name="Тип поверхні" valuecode="jsz0kz4g,pxmg5ckfpr7ghucl">метал, деревина</param>
+<param paramcode="10159" name="Гарантія" valuecode="f5a93270f2ea68e7393f65fcc48bb461">6 місяців</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="2252d7a7d020a80f0a9db58a4db477b5">поверненню не підлягає</param>
+<param paramcode="73" name="Колір RAL" valuecode="63790">9005</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Эмаль аэрозольная универсальная NEW TON RAL 9005 чёрная матовая 400 мл краска-спрей — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Емаль аерозольна універсальна NEW TON RAL 9005 чорна матова 400 мл фарба-спрей — 1 шт.]]></param>
+<weight>371</weight>
+<width>70</width>
+<height>70</height>
+<length>200</length>
+</offer>
+</offers>
+</yml_catalog>
