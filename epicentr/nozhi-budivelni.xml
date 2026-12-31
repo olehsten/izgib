@@ -1,0 +1,852 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 04:10">
+<offers>
+<offer id="5588" available="true">
+<price>45.94</price>
+<price_old>50.21</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7912746920_lezvie-dlya-stroitelnogo.jpg</picture>
+<picture>https://images.prom.ua/6902916627_lezvie-dlya-stroitelnogo.jpg</picture>
+<picture>https://images.prom.ua/7912747026_lezvie-dlya-stroitelnogo.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Лезвия для ножа 18 мм MASTERTOOL 10 шт сменные отламные сегментные</name>
+<name lang="ua">Леза для ножа 18 мм MASTERTOOL 10 шт змінні відламні сегментні</name>
+<description lang="ru"><![CDATA[<p><b>Лезвия сменные 18 мм MASTERTOOL, 10 шт.</b></p><p>Отламные лезвия для обычного строительного ножа шириной 18 мм. Затупился кончик, отломили сегмент, и нож снова острый.</p><p>Лезвие 18 мм жёстче узкого, поэтому подходит для гипсокартона, пенопласта и линолеума. В упаковке 10 лезвий,</p><p><b>Преимущества</b></p><ul><li>Стандартная ширина 18 мм</li><li>Новая кромка за секунду</li><li>10 лезвий в упаковке</li><li>Сталь SK5</li></ul><p><b>Где пригодится</b></p><ul><li>Обои и линолеум</li><li>Гипсокартон и пенопласт</li><li>Картон и упаковка</li><li>Ремонт и монтаж</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лезвия отламные</li><li>Ширина: 18 мм</li><li>Количество: 10 шт., по 7 сегментов, сталь SK5</li><li>Бренд: MASTERTOOL, артикул 17-0546</li></ul><p><b>Безопасность:</b> отламывайте сегмент плоскогубцами, в очках и от себя. Старые куски складывайте в закрытую баночку.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Леза змінні 18 мм MASTERTOOL, 10 шт.</b></p><p>Відламні леза для звичайного будівельного ножа завширшки 18 мм. Затупився кінчик, відламали сегмент, і ніж знову гострий.</p><p>Лезо 18 мм жорсткіше за вузьке, тому підходить для гіпсокартону, пінопласту та лінолеуму. В упаковці 10 лез,</p><p><b>Переваги</b></p><ul><li>Стандартна ширина 18 мм</li><li>Нова крайка за секунду</li><li>10 лез в упаковці</li><li>Сталь SK5</li></ul><p><b>Де знадобиться</b></p><ul><li>Шпалери та лінолеум</li><li>Гіпсокартон і пінопласт</li><li>Картон та упаковка</li><li>Ремонт і монтаж</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: леза відламні</li><li>Ширина: 18 мм</li><li>Кількість: 10 шт., по 7 сегментів, сталь SK5</li><li>Бренд: MASTERTOOL, артикул 17-0546</li></ul><p><b>Безпека:</b> відламуйте сегмент плоскогубцями, в окулярах і від себе. Старі шматки складайте в закриту баночку.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[17-0546]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="2a93bd58be747b2c4bea4936cb14af92">лезо</param>
+<param paramcode="8696" name="Тип леза" valuecode="641b0a7b57c13e00e3b984a7e7fd8da9">сегментне</param>
+<param paramcode="8697" name="Тип ножа" valuecode="8c65b6aa6157814da47f0bb54dd41403">сегментний</param>
+<param paramcode="8698" name="Ширина" valuecode="e12b4807d0199e3b1b1b35b2a7756a15">18</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Ширина 18 мм; 7 сегментов; Набор 10 шт; Сталь SK5]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Ширина 18 мм; 7 сегментів; Набір 10 шт; Сталь SK5]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лезвия отламывающиеся; Ширина: 18 мм; Сегментов: 7; Количество: 10 шт; Сталь: SK5]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: леза відламні; Ширина: 18 мм; Сегментів: 7; Кількість: 10 шт; Сталь: SK5]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Лезвия для ножа 18 мм MASTERTOOL 10 шт сменные отламные сегментные — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Леза для ножа 18 мм MASTERTOOL 10 шт змінні відламні сегментні — 1 шт.]]></param>
+<param paramcode="7938" name="Кількість"><![CDATA[10]]></param>
+<weight>300</weight>
+<width>30</width>
+<height>30</height>
+<length>100</length>
+</offer>
+<offer id="5594" available="true">
+<price>85.36</price>
+<price_old>93.3</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7912735721_lezvie-dlya-stroitelnogo.jpg</picture>
+<picture>https://images.prom.ua/6902916756_lezvie-dlya-stroitelnogo.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Лезвия для ножа 25 мм MASTERTOOL 10 шт сменные отламные сегментные</name>
+<name lang="ua">Леза для ножа 25 мм MASTERTOOL 10 шт змінні відламні сегментні</name>
+<description lang="ru"><![CDATA[<p><b>Лезвия сменные 25 мм MASTERTOOL, 10 шт.</b></p><p>Отламные лезвия для усиленного строительного ножа шириной 25 мм. Затупился кончик, отломили сегмент, и нож снова острый.</p><p>Лезвие 25 мм жёстче узкого, поэтому подходит для гипсокартона, пенопласта и линолеума. В упаковке 10 лезвий,</p><p><b>Преимущества</b></p><ul><li>Широкое жёсткое лезвие 25 мм</li><li>Новая кромка за секунду</li><li>10 лезвий в упаковке</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Обои и линолеум</li><li>Гипсокартон и пенопласт</li><li>Картон и упаковка</li><li>Ремонт и монтаж</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лезвия отламные</li><li>Ширина: 25 мм</li><li>Количество: 10 шт., по 6 сегментов</li><li>Бренд: MASTERTOOL, артикул 17-0543</li></ul><p><b>Безопасность:</b> отламывайте сегмент плоскогубцами, в очках и от себя. Старые куски складывайте в закрытую баночку.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Леза змінні 25 мм MASTERTOOL, 10 шт.</b></p><p>Відламні леза для посиленого будівельного ножа завширшки 25 мм. Затупився кінчик, відламали сегмент, і ніж знову гострий.</p><p>Лезо 25 мм жорсткіше за вузьке, тому підходить для гіпсокартону, пінопласту та лінолеуму. В упаковці 10 лез,</p><p><b>Переваги</b></p><ul><li>Широке жорстке лезо 25 мм</li><li>Нова крайка за секунду</li><li>10 лез в упаковці</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Шпалери та лінолеум</li><li>Гіпсокартон і пінопласт</li><li>Картон та упаковка</li><li>Ремонт і монтаж</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: леза відламні</li><li>Ширина: 25 мм</li><li>Кількість: 10 шт., по 6 сегментів</li><li>Бренд: MASTERTOOL, артикул 17-0543</li></ul><p><b>Безпека:</b> відламуйте сегмент плоскогубцями, в окулярах і від себе. Старі шматки складайте в закриту баночку.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[17-0543]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="2a93bd58be747b2c4bea4936cb14af92">лезо</param>
+<param paramcode="8696" name="Тип леза" valuecode="641b0a7b57c13e00e3b984a7e7fd8da9">сегментне</param>
+<param paramcode="8697" name="Тип ножа" valuecode="8c65b6aa6157814da47f0bb54dd41403">сегментний</param>
+<param paramcode="8698" name="Ширина" valuecode="52e7d21a760df35b6e0f27d868482945">25</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Ширина 25 мм; 6 сегментов; Набор 10 шт]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Ширина 25 мм; 6 сегментів; Набір 10 шт]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лезвия отламывающиеся; Ширина: 25 мм; Сегментов: 6; Количество: 10 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: леза відламні; Ширина: 25 мм; Сегментів: 6; Кількість: 10 шт]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Лезвия для ножа 25 мм MASTERTOOL 10 шт сменные отламные сегментные — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Леза для ножа 25 мм MASTERTOOL 10 шт змінні відламні сегментні — 1 шт.]]></param>
+<param paramcode="7938" name="Кількість"><![CDATA[10]]></param>
+<weight>300</weight>
+<width>30</width>
+<height>30</height>
+<length>100</length>
+</offer>
+<offer id="5525" available="true">
+<price>14.8</price>
+<price_old>15.58</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7910480764_lezvie-dlya-stroitelnogo.jpg</picture>
+<picture>https://images.prom.ua/6902915374_lezvie-dlya-stroitelnogo.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Лезвия для ножа 9 мм MASTERTOOL 10 шт сменные отламные сегментные</name>
+<name lang="ua">Леза для ножа 9 мм MASTERTOOL 10 шт змінні відламні сегментні</name>
+<description lang="ru"><![CDATA[<p><b>Лезвия сменные 9 мм MASTERTOOL, 10 шт.</b></p><p>Отламные лезвия для обычного строительного ножа шириной 9 мм. Затупился кончик, отломили сегмент, и нож снова острый.</p><p>Узкое лезвие 9 мм удобно для точных резов: бумага, плёнка, обои, тонкий картон. В упаковке 10 лезвий,</p><p><b>Преимущества</b></p><ul><li>Стандартная ширина 9 мм</li><li>Новая кромка за секунду</li><li>10 лезвий в упаковке</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Обои и декор</li><li>Бумага и плёнка</li><li>Картон и упаковка</li><li>Ремонт и монтаж</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лезвия отламные</li><li>Ширина: 9 мм</li><li>Количество: 10 шт., по 12 сегментов</li><li>Бренд: MASTERTOOL, артикул 17-0542</li></ul><p><b>Безопасность:</b> отламывайте сегмент плоскогубцами, в очках и от себя. Старые куски складывайте в закрытую баночку.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Леза змінні 9 мм MASTERTOOL, 10 шт.</b></p><p>Відламні леза для звичайного будівельного ножа завширшки 9 мм. Затупився кінчик, відламали сегмент, і ніж знову гострий.</p><p>Вузьке лезо 9 мм зручне для точних різів: папір, плівка, шпалери, тонкий картон. В упаковці 10 лез,</p><p><b>Переваги</b></p><ul><li>Стандартна ширина 9 мм</li><li>Нова крайка за секунду</li><li>10 лез в упаковці</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Шпалери та декор</li><li>Папір і плівка</li><li>Картон та упаковка</li><li>Ремонт і монтаж</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: леза відламні</li><li>Ширина: 9 мм</li><li>Кількість: 10 шт., по 12 сегментів</li><li>Бренд: MASTERTOOL, артикул 17-0542</li></ul><p><b>Безпека:</b> відламуйте сегмент плоскогубцями, в окулярах і від себе. Старі шматки складайте в закриту баночку.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[17-0542]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="2a93bd58be747b2c4bea4936cb14af92">лезо</param>
+<param paramcode="8696" name="Тип леза" valuecode="641b0a7b57c13e00e3b984a7e7fd8da9">сегментне</param>
+<param paramcode="8697" name="Тип ножа" valuecode="8c65b6aa6157814da47f0bb54dd41403">сегментний</param>
+<param paramcode="8698" name="Ширина" valuecode="2caa2fc208e345cee170a2b3b15b5ca2">9</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Ширина 9 мм; 12 сегментов; Набор 10 шт; Для ножей 9 мм]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Ширина 9 мм; 12 сегментів; Набір 10 шт; Для ножів 9 мм]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лезвия отламывающиеся; Ширина: 9 мм; Сегментов: 12; Количество: 10 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: леза відламні; Ширина: 9 мм; Сегментів: 12; Кількість: 10 шт]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Лезвия для ножа 9 мм MASTERTOOL 10 шт сменные отламные сегментные — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Леза для ножа 9 мм MASTERTOOL 10 шт змінні відламні сегментні — 1 шт.]]></param>
+<param paramcode="7938" name="Кількість"><![CDATA[10]]></param>
+<weight>300</weight>
+<width>30</width>
+<height>30</height>
+<length>100</length>
+</offer>
+<offer id="4133" available="true">
+<price>26.93</price>
+<price_old>29.22</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7863538050_lezo-mastertool-trapetsiya.jpg</picture>
+<picture>https://images.prom.ua/6384852603_lezo-mastertool-trapetsiya.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Лезвия MASTERTOOL трапеция 19х60 мм 10 шт для строительных ножей</name>
+<name lang="ua">Лезо MASTERTOOL трапеція 19х60 мм 10 шт для будівельних ножів</name>
+<description lang="ru"><![CDATA[<p><b>Лезвие MASTERTOOL трапеция 19×60 мм, 10 шт</b></p><p>Трапециевидные лезвия MASTERTOOL размером 19×60 мм, 10 штук в упаковке. Лезвия предназначены для строительных (монтажных) ножей с трапециевидным лезвием и пригодны для резки картона, линолеума, гипсокартона, плёнки и обоев. Запасные лезвия удобно иметь под рукой.</p><p>Трапециевидные лезвия 19×60 мм подходят для большинства строительных и монтажных ножей под лезвие-трапецию. Ими режут гипсокартон, линолеум, ковролин, кровельные материалы, картон и плёнку. В наборе 10 шт., поэтому затупившееся лезвие легко сразу заменить.</p><p><b>Преимущества</b></p><ul><li>Размер 19×60 мм</li><li>10 лезвий в упаковке</li><li>Форма «трапеция»</li><li>Для строительных ножей</li><li>Для резки картона, линолеума, плёнки</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Резка картона и линолеума</li><li>Обрезка гипсокартона</li><li>Работа с обоями и плёнкой</li><li>Ремонт и отделка</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лезвие трапециевидное</li><li>Бренд: MASTERTOOL</li><li>Размер: 19×60 мм</li><li>Количество: 10 шт.</li></ul><p><b>Безопасность и хранение:</b> храните в сухом месте в упаковке, обращайтесь осторожно — лезвия острые.</p><p><b>Совет:</b> меняйте лезвие сразу, как только оно начинает рвать материал: тупое лезвие требует большего усилия и чаще соскальзывает.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Лезо MASTERTOOL трапеція 19×60 мм, 10 шт</b></p><p>Трапецієподібні леза MASTERTOOL розміром 19×60 мм, 10 штук в упаковці. Леза призначені для будівельних (монтажних) ножів з трапецієподібним лезом і придатні для різання картону, лінолеуму, гіпсокартону, плівки та шпалер. Запасні леза зручно мати під рукою.</p><p>Трапецієподібні леза 19×60 мм підходять для більшості будівельних і монтажних ножів під лезо-трапецію. Ними ріжуть гіпсокартон, лінолеум, ковролін, покрівельні матеріали, картон і плівку. У наборі 10 шт., тому затуплене лезо легко одразу замінити.</p><p><b>Переваги</b></p><ul><li>Розмір 19×60 мм</li><li>10 лез в упаковці</li><li>Форма «трапеція»</li><li>Для будівельних ножів</li><li>Для різання картону, лінолеуму, плівки</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Різання картону та лінолеуму</li><li>Обрізка гіпсокартону</li><li>Робота зі шпалерами й плівкою</li><li>Ремонт і оздоблення</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: лезо трапеційне</li><li>Бренд: MASTERTOOL</li><li>Розмір: 19×60 мм</li><li>Кількість: 10 шт.</li></ul><p><b>Безпека та зберігання:</b> зберігайте в сухому місці в упаковці, поводьтеся обережно — леза гострі.</p><p><b>Порада:</b> міняйте лезо одразу, щойно воно починає рвати матеріал: тупе лезо потребує більшого зусилля й частіше зісковзує.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[17-0405]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="2a93bd58be747b2c4bea4936cb14af92">лезо</param>
+<param paramcode="8696" name="Тип леза" valuecode="f3a9371e2e5da615a651467af83f4d8b">трапеція</param>
+<param paramcode="8697" name="Тип ножа" valuecode="5d7accabcedf7f4dbfffc73a0a2d9fc9">трапеція</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Размер 19×60 мм; 10 лезвий в упаковке; Форма «трапеция»; Для строительных ножей; Для резки картона, линолеума, плёнки]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Розмір 19×60 мм; 10 лез в упаковці; Форма «трапеція»; Для будівельних ножів; Для різання картону, лінолеуму, плівки]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лезвие трапециевидное; Размер: 19×60 мм; Количество: 10 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лезо трапеційне; Розмір: 19×60 мм; Кількість: 10 шт]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Лезвия MASTERTOOL трапеция 19х60 мм 10 шт для строительных ножей — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Лезо MASTERTOOL трапеція 19х60 мм 10 шт для будівельних ножів — 1 шт.]]></param>
+<param paramcode="7938" name="Кількість"><![CDATA[10]]></param>
+<weight>42</weight>
+<width>25</width>
+<height>8</height>
+<length>70</length>
+</offer>
+<offer id="4815" available="true">
+<price>22.97</price>
+<price_old>24.88</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7910431302_lezo-mastertool-18.jpg</picture>
+<picture>https://images.prom.ua/6384853670_lezo-mastertool-18.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Лезвия для ножа отламывающиеся MASTERTOOL 18 мм 7 сегментов 10 шт</name>
+<name lang="ua">Леза для ножа відламні MASTERTOOL 18 мм 7 сегментів 10 шт</name>
+<description lang="ru"><![CDATA[<p><b>Лезвия для ножа MASTERTOOL 18 мм, 7 сегментов, 10 шт.</b></p><p>Запасные отламывающиеся лезвия для строительного ножа шириной 18 мм. Когда кончик затупился, его отламывают по насечке, и нож снова режет как новый.</p><p>В каждом лезвии 7 сегментов, а в наборе 10 лезвий, этого хватает надолго.</p><p><b>Преимущества</b></p><ul><li>Острый край после каждого отлома</li><li>7 сегментов в лезвии</li><li>10 лезвий в наборе</li><li>Стандартная ширина 18 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Резка гипсокартона и картона</li><li>Обои, линолеум, плёнка</li><li>Упаковка и склад</li><li>Ремонт и мастерская</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лезвие отламывающееся</li><li>Бренд: MASTERTOOL</li><li>Ширина: 18 мм</li><li>Сегментов: 7</li><li>Количество в наборе: 10 шт.</li><li>Артикул: 17-0548</li></ul><p><b>Безопасность:</b> отламывайте сегмент плоскогубцами или фиксатором в корпусе ножа, направляя край от себя. Использованные сегменты выбрасывайте в закрытую ёмкость.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Леза для ножа MASTERTOOL 18 мм, 7 сегментів, 10 шт.</b></p><p>Запасні відламні леза для будівельного ножа завширшки 18 мм. Коли кінчик затупився, його відламують по насічці, і ніж знову ріже як новий.</p><p>У кожному лезі 7 сегментів, а в наборі 10 лез, цього вистачає надовго.</p><p><b>Переваги</b></p><ul><li>Гострий край після кожного відлому</li><li>7 сегментів у лезі</li><li>10 лез у наборі</li><li>Стандартна ширина 18 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Різання гіпсокартону та картону</li><li>Шпалери, лінолеум, плівка</li><li>Пакування та склад</li><li>Ремонт і майстерня</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: лезо відламне</li><li>Бренд: MASTERTOOL</li><li>Ширина: 18 мм</li><li>Сегментів: 7</li><li>Кількість у наборі: 10 шт.</li><li>Артикул: 17-0548</li></ul><p><b>Безпека:</b> відламуйте сегмент пласкогубцями або фіксатором у корпусі ножа, спрямовуючи край від себе. Використані сегменти викидайте в закриту ємність.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[17-0548]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="2a93bd58be747b2c4bea4936cb14af92">лезо</param>
+<param paramcode="8696" name="Тип леза" valuecode="641b0a7b57c13e00e3b984a7e7fd8da9">сегментне</param>
+<param paramcode="8697" name="Тип ножа" valuecode="8c65b6aa6157814da47f0bb54dd41403">сегментний</param>
+<param paramcode="8698" name="Ширина" valuecode="e12b4807d0199e3b1b1b35b2a7756a15">18</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Ширина 18 мм; 7 сегментов; Упаковка 10 шт; Отламываемые сегменты; Для канцелярских и строительных ножей]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Ширина 18 мм; 7 сегментів; Упаковка 10 шт; Відламуються сегменти; Для канцелярських і будівельних ножів]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лезвие отломное; Ширина: 18 мм; Сегментов: 7; Количество в упаковке: 10 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лезо відламне; Ширина: 18 мм; Сегментів: 7; Кількість в упаковці: 10 шт]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Лезвия для ножа отламывающиеся MASTERTOOL 18 мм 7 сегментов 10 шт — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Леза для ножа відламні MASTERTOOL 18 мм 7 сегментів 10 шт — 1 шт.]]></param>
+<param paramcode="7938" name="Кількість"><![CDATA[10]]></param>
+<weight>53</weight>
+<width>20</width>
+<height>8</height>
+<length>115</length>
+</offer>
+<offer id="5875" available="true">
+<price>61.59</price>
+<price_old>67.49</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7935619634_komplekt-lezvij-hook.jpg</picture>
+<picture>https://images.prom.ua/7045710119_komplekt-lezvij-hook.jpg</picture>
+<vendor code="24a7eb45467349bdab46cc74175b10bc">Intertool</vendor>
+<name lang="ru">Лезвия-крючки HOOK 10 шт INTERTOOL HT-0517 в пластиковом футляре</name>
+<name lang="ua">Леза-гачки HOOK 10 шт INTERTOOL HT-0517 у пластиковому футлярі</name>
+<description lang="ru"><![CDATA[<p><b>Лезвия-крючки HOOK, 10 шт., INTERTOOL HT-0517</b></p><p>Лезвие в форме крючка режет материал движением на себя и не царапает пол под ним. Поэтому его берут для линолеума, ковролина и рубероида.</p><p>Набор из 10 лезвий хранится в пластиковом футляре: запас всегда под рукой и никто не порежется.</p><p><b>Преимущества</b></p><ul><li>Не повреждает основание</li><li>Ровный рез мягких покрытий</li><li>10 лезвий в наборе</li><li>Безопасный футляр</li></ul><p><b>Где пригодится</b></p><ul><li>Линолеум и ковролин</li><li>Рубероид и кровельные материалы</li><li>Плёнка, картон, упаковка</li><li>Отделочные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лезвия-крючки HOOK</li><li>Количество: 10 шт.</li><li>Модель: HT-0517</li><li>Бренд: INTERTOOL</li><li>Упаковка: пластиковый футляр</li></ul><p><b>Безопасность:</b> меняйте лезвие в плотных перчатках. Проверьте, подходит ли нож под лезвия-трапеции. Использованные лезвия выбрасывайте завёрнутыми.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Леза-гачки HOOK, 10 шт., INTERTOOL HT-0517</b></p><p>Лезо у формі гачка ріже матеріал рухом на себе й не дряпає підлогу під ним. Тому його беруть для лінолеуму, ковроліну та руберойду.</p><p>Набір із 10 лез зберігається в пластиковому футлярі: запас завжди під рукою й ніхто не поріжеться.</p><p><b>Переваги</b></p><ul><li>Не пошкоджує основу</li><li>Рівний різ м'яких покриттів</li><li>10 лез у наборі</li><li>Безпечний футляр</li></ul><p><b>Де знадобиться</b></p><ul><li>Лінолеум і ковролін</li><li>Руберойд і покрівельні матеріали</li><li>Плівка, картон, упаковка</li><li>Оздоблювальні роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: леза-гачки HOOK</li><li>Кількість: 10 шт.</li><li>Модель: HT-0517</li><li>Бренд: INTERTOOL</li><li>Упаковка: пластиковий футляр</li></ul><p><b>Безпека:</b> міняйте лезо в щільних рукавичках. Перевірте, чи підходить ніж під леза-трапеції. Використані леза викидайте загорнутими.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[HT-0517]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="2a93bd58be747b2c4bea4936cb14af92">лезо</param>
+<param paramcode="8696" name="Тип леза" valuecode="f3a9371e2e5da615a651467af83f4d8b">трапеція</param>
+<param paramcode="8697" name="Тип ножа" valuecode="5d7accabcedf7f4dbfffc73a0a2d9fc9">трапеція</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[10 лезвий в комплекте; Лезвие HOOK с крючком; Пластиковая коробка; Для отделочных работ]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[10 лез в комплекті; Лезо HOOK з гачком; Пластиковий короб; Для оздоблювальних робіт]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лезвия HOOK; Количество: 10 шт; Модель: HT-0517]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: леза HOOK; Кількість: 10 шт; Модель: HT-0517]]></param>
+<param paramcode="8345" name="Упаковка" valuecode="0a28c28bddcf780185ca788af1f17ebe">коробка пластикова</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Лезвия-крючки HOOK 10 шт INTERTOOL HT-0517 в пластиковом футляре — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Леза-гачки HOOK 10 шт INTERTOOL HT-0517 у пластиковому футлярі — 1 шт.]]></param>
+<param paramcode="7938" name="Кількість"><![CDATA[10]]></param>
+<weight>70</weight>
+<width>50</width>
+<height>15</height>
+<length>100</length>
+</offer>
+<offer id="6800" available="true">
+<price>19.66</price>
+<price_old>21.51</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7978408981_lezviya-dlya-nozhej.jpg</picture>
+<picture>https://images.prom.ua/7645563413_lezviya-dlya-nozhej.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Лезвия для ножа 18 мм HANMAX Expert сменные</name>
+<name lang="ua">Леза для ножа 18 мм HANMAX Expert змінні</name>
+<description lang="ru"><![CDATA[<p><b>Лезвия для ножа 18 мм HANMAX Expert</b></p><p>Сменные лезвия шириной 18 мм подходят к большинству строительных и канцелярских ножей этого размера. Новое лезвие возвращает ножу острый и ровный рез.</p><p>Острым лезвием легче работать: обои не рвутся, гипсокартон не крошится, рука не устаёт.</p><p><b>Преимущества</b></p><ul><li>Популярная ширина 18 мм</li><li>Быстрая замена без инструмента</li><li>Чистый рез без рваных краёв</li><li>Дешевле, чем новый нож</li></ul><p><b>Где пригодится</b></p><ul><li>Резка обоев и плёнки</li><li>Подрезка гипсокартона и пенопласта</li><li>Картон, линолеум, ковролин</li><li>Ремонт, упаковка, мастерская</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лезвия для ножей</li><li>Ширина: 18 мм</li><li>Бренд: HANMAX</li><li>Серия: Expert</li><li>Количество в упаковке уточните у менеджера</li></ul><p><b>Безопасность:</b> меняйте лезвие в перчатках, старые лезвия складывайте в плотную коробку.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Леза для ножа 18 мм HANMAX Expert</b></p><p>Змінні леза шириною 18 мм підходять до більшості будівельних і канцелярських ножів цього розміру. Нове лезо повертає ножу гострий і рівний різ.</p><p>Гострим лезом легше працювати: шпалери не рвуться, гіпсокартон не кришиться, рука не втомлюється.</p><p><b>Переваги</b></p><ul><li>Популярна ширина 18 мм</li><li>Швидка заміна без інструменту</li><li>Чистий різ без рваних країв</li><li>Дешевше, ніж новий ніж</li></ul><p><b>Де знадобиться</b></p><ul><li>Різання шпалер і плівки</li><li>Підрізання гіпсокартону та пінопласту</li><li>Картон, лінолеум, ковролін</li><li>Ремонт, пакування, майстерня</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: леза для ножів</li><li>Ширина: 18 мм</li><li>Бренд: HANMAX</li><li>Серія: Expert</li><li>Кількість в упаковці уточніть у менеджера</li></ul><p><b>Безпека:</b> міняйте лезо в рукавичках, старі леза складайте в щільну коробку.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="2a93bd58be747b2c4bea4936cb14af92">лезо</param>
+<param paramcode="8696" name="Тип леза" valuecode="641b0a7b57c13e00e3b984a7e7fd8da9">сегментне</param>
+<param paramcode="8697" name="Тип ножа" valuecode="8c65b6aa6157814da47f0bb54dd41403">сегментний</param>
+<param paramcode="8698" name="Ширина" valuecode="e12b4807d0199e3b1b1b35b2a7756a15">18</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Ширина 18 мм; Для ножей; Для резки]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Ширина 18 мм; Для ножів; Для різання]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лезвия для ножей; Ширина: 18 мм]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: леза для ножів; Ширина: 18 мм]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Лезвия для ножа 18 мм HANMAX Expert сменные — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Леза для ножа 18 мм HANMAX Expert змінні — 1 шт.]]></param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<weight>60</weight>
+<width>30</width>
+<height>12</height>
+<length>120</length>
+</offer>
+<offer id="5898" available="true">
+<price>184.25</price>
+<price_old>194.84</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7935609602_lezviya-smennye-s.jpg</picture>
+<picture>https://images.prom.ua/7045726609_lezviya-smennye-s.jpg</picture>
+<vendor code="zqbxevueogncuq0b">Stanley</vendor>
+<name lang="ru">Лезвия для ножа 18 мм STANLEY 10 шт сменные отламные сегментные</name>
+<name lang="ua">Леза для ножа 18 мм STANLEY 10 шт змінні відламні сегментні</name>
+<description lang="ru"><![CDATA[<p><b>Лезвия сменные 18 мм STANLEY, 10 шт.</b></p><p>Отламные лезвия для обычного строительного ножа шириной 18 мм. Затупился кончик, отломили сегмент, и нож снова острый.</p><p>Лезвие 18 мм жёстче узкого, поэтому подходит для гипсокартона, пенопласта и линолеума. В упаковке 10 лезвий,</p><p><b>Преимущества</b></p><ul><li>Стандартная ширина 18 мм</li><li>Новая кромка за секунду</li><li>10 лезвий в упаковке</li><li>Бренд STANLEY</li></ul><p><b>Где пригодится</b></p><ul><li>Обои и линолеум</li><li>Гипсокартон и пенопласт</li><li>Картон и упаковка</li><li>Ремонт и монтаж</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лезвия отламные</li><li>Ширина: 18 мм</li><li>Количество: 10 шт.</li><li>Бренд: STANLEY</li></ul><p><b>Безопасность:</b> отламывайте сегмент плоскогубцами, в очках и от себя. Старые куски складывайте в закрытую баночку.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Леза змінні 18 мм STANLEY, 10 шт.</b></p><p>Відламні леза для звичайного будівельного ножа завширшки 18 мм. Затупився кінчик, відламали сегмент, і ніж знову гострий.</p><p>Лезо 18 мм жорсткіше за вузьке, тому підходить для гіпсокартону, пінопласту та лінолеуму. В упаковці 10 лез,</p><p><b>Переваги</b></p><ul><li>Стандартна ширина 18 мм</li><li>Нова крайка за секунду</li><li>10 лез в упаковці</li><li>Бренд STANLEY</li></ul><p><b>Де знадобиться</b></p><ul><li>Шпалери та лінолеум</li><li>Гіпсокартон і пінопласт</li><li>Картон та упаковка</li><li>Ремонт і монтаж</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: леза відламні</li><li>Ширина: 18 мм</li><li>Кількість: 10 шт.</li><li>Бренд: STANLEY</li></ul><p><b>Безпека:</b> відламуйте сегмент плоскогубцями, в окулярах і від себе. Старі шматки складайте в закриту баночку.</p>]]></description>
+<country_of_origin code="usa">США</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[0-11-301]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="2a93bd58be747b2c4bea4936cb14af92">лезо</param>
+<param paramcode="8696" name="Тип леза" valuecode="641b0a7b57c13e00e3b984a7e7fd8da9">сегментне</param>
+<param paramcode="8697" name="Тип ножа" valuecode="8c65b6aa6157814da47f0bb54dd41403">сегментний</param>
+<param paramcode="8698" name="Ширина" valuecode="e12b4807d0199e3b1b1b35b2a7756a15">18</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="usa">США</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Ширина 18 мм; Упаковка 10 шт; Отламывающиеся сегменты; Для ножей 18 мм]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Ширина 18 мм; Упаковка 10 шт; Відламні сегменти; Для ножів 18 мм]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лезвия отламывающиеся; Ширина: 18 мм; Количество: 10 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: леза відламні; Ширина: 18 мм; Кількість: 10 шт]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Лезвия для ножа 18 мм STANLEY 10 шт сменные отламные сегментные — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Леза для ножа 18 мм STANLEY 10 шт змінні відламні сегментні — 1 шт.]]></param>
+<param paramcode="7938" name="Кількість"><![CDATA[10]]></param>
+<weight>60</weight>
+<width>30</width>
+<height>12</height>
+<length>120</length>
+</offer>
+<offer id="5505" available="false">
+<price>94.77</price>
+<price_old>103.9</price_old>
+<availability>out_of_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7910501222_nozh-stroitelnyj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902914948_nozh-stroitelnyj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Нож строительный MASTERTOOL Эрго с трапециевидным лезвием металлический корпус</name>
+<name lang="ua">Ніж будівельний MASTERTOOL Ерго з трапецієподібним лезом металевий корпус</name>
+<description lang="ru"><![CDATA[<p><b>Нож строительный MASTERTOOL ЭРГО с лезвием-трапецией, металлический корпус</b></p><p>Нож для плотных материалов: линолеума, ковролина, рубероида, гипсокартона. Трапециевидное лезвие толще отламного, поэтому не гнётся и режет ровно.</p><p>Металлический корпус эргономичной формы крепко держит лезвие и не трескается от падения. Когда лезвие затупится, его переворачивают или меняют на новое.</p><p><b>Преимущества</b></p><ul><li>Жёсткое лезвие-трапеция</li><li>Лезвие можно заменить</li><li>Прочный металлический корпус</li><li>Удобная форма рукоятки</li></ul><p><b>Где пригодится</b></p><ul><li>Линолеум и ковролин</li><li>Гипсокартон, пенопласт</li><li>Рубероид и плёнка</li><li>Картонные коробки</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: нож строительный</li><li>Лезвие: трапеция</li><li>Корпус: металл</li><li>Модель: ЭРГО</li><li>Бренд: MASTERTOOL, артикул 17-0141</li></ul><p><b>Безопасность:</b> режьте от себя и по линейке, держите пальцы дальше от линии реза. После работы прячьте лезвие в корпус, храните нож подальше от детей.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ніж будівельний MASTERTOOL ЕРГО із лезом-трапецією, металевий корпус</b></p><p>Ніж для щільних матеріалів: лінолеуму, ковроліну, руберойду, гіпсокартону. Трапецієподібне лезо товще за відламне, тому не гнеться й ріже рівно.</p><p>Металевий корпус ергономічної форми міцно тримає лезо й не тріскається від падіння. Коли лезо затупиться, його перевертають або міняють на нове.</p><p><b>Переваги</b></p><ul><li>Жорстке лезо-трапеція</li><li>Лезо можна замінити</li><li>Міцний металевий корпус</li><li>Зручна форма рукоятки</li></ul><p><b>Де знадобиться</b></p><ul><li>Лінолеум і ковролін</li><li>Гіпсокартон, пінопласт</li><li>Руберойд і плівка</li><li>Картонні коробки</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ніж будівельний</li><li>Лезо: трапеція</li><li>Корпус: метал</li><li>Модель: ЕРГО</li><li>Бренд: MASTERTOOL, артикул 17-0141</li></ul><p><b>Безпека:</b> ріжте від себе й по лінійці, тримайте пальці далі від лінії різу. Після роботи ховайте лезо в корпус, зберігайте ніж подалі від дітей.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[17-0141]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="24869e2da9fa8f137acfda61d9e28da0">ніж для оздоблювальних робіт</param>
+<param paramcode="8696" name="Тип леза" valuecode="f3a9371e2e5da615a651467af83f4d8b">трапеція</param>
+<param paramcode="8697" name="Тип ножа" valuecode="5d7accabcedf7f4dbfffc73a0a2d9fc9">трапеція</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Металлический корпус; Трапециевидное лезвие; Эргономичная форма; Для картона и линолеума]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Металевий корпус; Трапецієподібне лезо; Ергономічна форма; Для картону й лінолеуму]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: нож строительный; Модель: ЭРГО; Лезвие: трапеция; Корпус: металл]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ніж будівельний; Модель: ЕРГО; Лезо: трапеція; Корпус: метал]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Нож строительный MASTERTOOL Эрго с трапециевидным лезвием металлический корпус — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ніж будівельний MASTERTOOL Ерго з трапецієподібним лезом металевий корпус — 1 шт.]]></param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<weight>180</weight>
+<width>40</width>
+<height>30</height>
+<length>170</length>
+</offer>
+<offer id="5669" available="true">
+<price>97.53</price>
+<price_old>102.68</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7912949152_nozh-stroitelnyj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902918222_nozh-stroitelnyj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Нож строительный 18 мм MASTERTOOL с отламывающимся лезвием металлическая направляющая</name>
+<name lang="ua">Ніж будівельний 18 мм MASTERTOOL з відламним лезом металева напрямна</name>
+<description lang="ru"><![CDATA[<p><b>Нож строительный MASTERTOOL 18 мм, металлическая направляющая</b></p><p>Нож с сегментным лезвием: затупился кончик, отломали секцию и снова режете острой кромкой.</p><p>Лезвие 18 мм ходит в металлической направляющей и не шатается при нажиме. Корпус из ABS-пластика с покрытием TPR не скользит в руке.</p><p><b>Преимущества</b></p><ul><li>Всегда острая кромка</li><li>Металлическая направляющая держит лезвие ровно</li><li>Нескользящее покрытие TPR</li><li>Стандартные лезвия 18 мм, легко купить запасные</li></ul><p><b>Где пригодится</b></p><ul><li>Обои и плёнка</li><li>Линолеум и ковролин</li><li>Гипсокартон и утеплитель</li><li>Картон, упаковка, посылки</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: нож с отламывающимся лезвием</li><li>Ширина лезвия: 18 мм</li><li>Корпус: ABS-пластик с покрытием TPR</li><li>Направляющая: металлическая</li><li>Бренд: MASTERTOOL</li><li>Артикул: 17-0120</li></ul><p><b>Безопасность:</b> выдвигайте не больше 2–3 секций и режьте от себя. Отломанные кусочки складывайте в закрытую коробку, после работы прячьте лезвие в корпус.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ніж будівельний MASTERTOOL 18 мм, металева напрямна</b></p><p>Ніж із сегментним лезом: затупився кінчик, відламали секцію й знову ріжете гострою крайкою.</p><p>Лезо 18 мм ходить у металевій напрямній і не хитається під натиском. Корпус з ABS-пластику з покриттям TPR не ковзає в руці.</p><p><b>Переваги</b></p><ul><li>Завжди гостра крайка</li><li>Металева напрямна тримає лезо рівно</li><li>Неслизьке покриття TPR</li><li>Стандартні леза 18 мм, легко купити запасні</li></ul><p><b>Де знадобиться</b></p><ul><li>Шпалери та плівка</li><li>Лінолеум і ковролін</li><li>Гіпсокартон та утеплювач</li><li>Картон, упаковка, посилки</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ніж із відламним лезом</li><li>Ширина леза: 18 мм</li><li>Корпус: ABS-пластик з покриттям TPR</li><li>Напрямна: металева</li><li>Бренд: MASTERTOOL</li><li>Артикул: 17-0120</li></ul><p><b>Безпека:</b> висувайте не більше 2–3 секцій і ріжте від себе. Відламані шматочки складайте в закриту коробку, після роботи ховайте лезо в корпус.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[17-0120]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="24869e2da9fa8f137acfda61d9e28da0">ніж для оздоблювальних робіт</param>
+<param paramcode="8696" name="Тип леза" valuecode="641b0a7b57c13e00e3b984a7e7fd8da9">сегментне</param>
+<param paramcode="8697" name="Тип ножа" valuecode="8c65b6aa6157814da47f0bb54dd41403">сегментний</param>
+<param paramcode="8698" name="Ширина" valuecode="e12b4807d0199e3b1b1b35b2a7756a15">18</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Лезвие 18 мм отламывающееся; Корпус ABS + TPR; Металлическая направляющая; Удобная рукоять; Для ежедневной работы]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Лезо 18 мм відламне; Корпус ABS + TPR; Металева направляюча; Зручна ручка; Для щоденної роботи]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: нож строительный; Ширина лезвия: 18 мм; Корпус: ABS, покрытие TPR; Направляющая: металл]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ніж будівельний; Ширина леза: 18 мм; Корпус: ABS, покриття TPR; Направляюча: метал]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Нож строительный 18 мм MASTERTOOL с отламывающимся лезвием металлическая направляющая — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ніж будівельний 18 мм MASTERTOOL з відламним лезом металева напрямна — 1 шт.]]></param>
+<param paramcode="8695" name="Конструкція корпусу" valuecode="1fee2aeef0ff953928f51e291d1f297c">з висувним лезом</param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<weight>110</weight>
+<width>60</width>
+<height>30</height>
+<length>200</length>
+</offer>
+<offer id="5606" available="true">
+<price>48.13</price>
+<price_old>52.86</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7912674244_nozh-stroitelnyj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902916974_nozh-stroitelnyj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Нож строительный 18 мм MASTERTOOL с отламным лезвием винтовой замок металлическая направляющая</name>
+<name lang="ua">Ніж будівельний 18 мм MASTERTOOL з відламним лезом гвинтовий замок металева напрямна</name>
+<description lang="ru"><![CDATA[<p><b>Нож строительный с отламным лезвием 18 мм, MASTERTOOL</b></p><p>Когда кончик затупился, сегмент лезвия отламывают и снова режут острым краем. Ширина 18 мм достаточно жёсткая для гипсокартона, обоев, картона и плёнки.</p><p>Металлическая направляющая не даёт лезвию шататься, а винтовой фиксатор держит его на нужной длине. Корпус из лёгкого ABS-пластика удобно лежит в руке.</p><p><b>Преимущества</b></p><ul><li>Подходят сменные лезвия 18 мм</li><li>Металлическая направляющая</li><li>Винтовой фиксатор</li><li>Лёгкий корпус из ABS-пластика</li></ul><p><b>Где пригодится</b></p><ul><li>Резка гипсокартона и утеплителя</li><li>Обои, линолеум, плёнка</li><li>Распаковка коробок на складе</li><li>Дом, офис и мастерская</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: нож с отламным лезвием</li><li>Ширина лезвия: 18 мм</li><li>Корпус: ABS-пластик</li><li>Направляющая: металлическая</li><li>Фиксатор: винтовой</li><li>Бренд: MASTERTOOL, артикул 17-0328</li></ul><p><b>Безопасность:</b> выдвигайте лезвие только на нужную длину, ведите нож от себя. Сегмент отламывайте плоскогубцами и убирайте обломки в закрытую ёмкость.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ніж будівельний з відламним лезом 18 мм, MASTERTOOL</b></p><p>Коли кінчик затупився, сегмент леза відламують і знову ріжуть гострим краєм. Ширина 18 мм достатньо жорстка для гіпсокартону, шпалер, картону та плівки.</p><p>Металева напрямна не дає лезу хитатися, а гвинтовий фіксатор тримає його на потрібній довжині. Корпус із легкого ABS-пластику зручно лежить у руці.</p><p><b>Переваги</b></p><ul><li>Підходять змінні леза 18 мм</li><li>Металева напрямна</li><li>Гвинтовий фіксатор</li><li>Легкий корпус з ABS-пластику</li></ul><p><b>Де знадобиться</b></p><ul><li>Різання гіпсокартону та утеплювача</li><li>Шпалери, лінолеум, плівка</li><li>Розпакування коробок на складі</li><li>Дім, офіс і майстерня</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ніж з відламним лезом</li><li>Ширина леза: 18 мм</li><li>Корпус: ABS-пластик</li><li>Напрямна: металева</li><li>Фіксатор: гвинтовий</li><li>Бренд: MASTERTOOL, артикул 17-0328</li></ul><p><b>Безпека:</b> висувайте лезо лише на потрібну довжину, ведіть ніж від себе. Сегмент відламуйте плоскогубцями й прибирайте уламки в закриту ємність.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[17-0328]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="24869e2da9fa8f137acfda61d9e28da0">ніж для оздоблювальних робіт</param>
+<param paramcode="8696" name="Тип леза" valuecode="641b0a7b57c13e00e3b984a7e7fd8da9">сегментне</param>
+<param paramcode="8697" name="Тип ножа" valuecode="8c65b6aa6157814da47f0bb54dd41403">сегментний</param>
+<param paramcode="8698" name="Ширина" valuecode="e12b4807d0199e3b1b1b35b2a7756a15">18</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Лезвие 18 мм отламывающееся; Корпус ABS пластик; Металлическая направляющая; Винтовой замок; Для ежедневной работы]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Лезо 18 мм відламне; Корпус ABS пластик; Металева направляюча; Гвинтовий замок; Для щоденної роботи]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: нож строительный; Ширина лезвия: 18 мм; Корпус: ABS пластик; Направляющая: металл; Замок: винтовой]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ніж будівельний; Ширина леза: 18 мм; Корпус: ABS пластик; Направляюча: метал; Замок: гвинтовий]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Нож строительный 18 мм MASTERTOOL с отламным лезвием винтовой замок металлическая направляющая — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ніж будівельний 18 мм MASTERTOOL з відламним лезом гвинтовий замок металева напрямна — 1 шт.]]></param>
+<param paramcode="8695" name="Конструкція корпусу" valuecode="1fee2aeef0ff953928f51e291d1f297c">з висувним лезом</param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<weight>110</weight>
+<width>60</width>
+<height>30</height>
+<length>200</length>
+</offer>
+<offer id="5558" available="false">
+<price>54.36</price>
+<price_old>59.64</price_old>
+<availability>out_of_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7912833660_nozh-stroitelnyj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902916217_nozh-stroitelnyj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Нож строительный 18 мм MASTERTOOL с отламным лезвием 3 лезвия металлическая направляющая</name>
+<name lang="ua">Ніж будівельний 18 мм MASTERTOOL з відламним лезом 3 леза металева напрямна</name>
+<description lang="ru"><![CDATA[<p><b>Нож строительный с отламным лезвием 18 мм, 3 лезвия</b></p><p>Когда кончик затупился, сегмент лезвия отламывают и снова режут острым краем. Ширина 18 мм достаточно жёсткая для гипсокартона, обоев, картона и плёнки.</p><p>Металлическая направляющая не даёт лезвию шататься, а винтовой фиксатор держит его на нужной длине. Корпус из лёгкого ABS-пластика удобно лежит в руке. В комплекте 3 лезвия.</p><p><b>Преимущества</b></p><ul><li>Три лезвия в комплекте</li><li>Металлическая направляющая</li><li>Винтовой фиксатор</li><li>Лёгкий корпус из ABS-пластика</li></ul><p><b>Где пригодится</b></p><ul><li>Резка гипсокартона и утеплителя</li><li>Обои, линолеум, плёнка</li><li>Распаковка коробок на складе</li><li>Дом, офис и мастерская</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: нож с отламным лезвием</li><li>Ширина лезвия: 18 мм</li><li>Корпус: ABS-пластик</li><li>Направляющая: металлическая</li><li>Фиксатор: винтовой</li><li>Лезвия в комплекте: 3 шт., бренд MASTERTOOL, артикул 17-0102</li></ul><p><b>Безопасность:</b> выдвигайте лезвие только на нужную длину, ведите нож от себя. Сегмент отламывайте плоскогубцами и убирайте обломки в закрытую ёмкость.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ніж будівельний з відламним лезом 18 мм, 3 леза</b></p><p>Коли кінчик затупився, сегмент леза відламують і знову ріжуть гострим краєм. Ширина 18 мм достатньо жорстка для гіпсокартону, шпалер, картону та плівки.</p><p>Металева напрямна не дає лезу хитатися, а гвинтовий фіксатор тримає його на потрібній довжині. Корпус із легкого ABS-пластику зручно лежить у руці. У комплекті 3 леза.</p><p><b>Переваги</b></p><ul><li>Три леза в комплекті</li><li>Металева напрямна</li><li>Гвинтовий фіксатор</li><li>Легкий корпус з ABS-пластику</li></ul><p><b>Де знадобиться</b></p><ul><li>Різання гіпсокартону та утеплювача</li><li>Шпалери, лінолеум, плівка</li><li>Розпакування коробок на складі</li><li>Дім, офіс і майстерня</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ніж з відламним лезом</li><li>Ширина леза: 18 мм</li><li>Корпус: ABS-пластик</li><li>Напрямна: металева</li><li>Фіксатор: гвинтовий</li><li>Леза в комплекті: 3 шт., бренд MASTERTOOL, артикул 17-0102</li></ul><p><b>Безпека:</b> висувайте лезо лише на потрібну довжину, ведіть ніж від себе. Сегмент відламуйте плоскогубцями й прибирайте уламки в закриту ємність.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[17-0102]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="24869e2da9fa8f137acfda61d9e28da0">ніж для оздоблювальних робіт</param>
+<param paramcode="8696" name="Тип леза" valuecode="641b0a7b57c13e00e3b984a7e7fd8da9">сегментне</param>
+<param paramcode="8697" name="Тип ножа" valuecode="8c65b6aa6157814da47f0bb54dd41403">сегментний</param>
+<param paramcode="8698" name="Ширина" valuecode="e12b4807d0199e3b1b1b35b2a7756a15">18</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Лезвие 18 мм отламывающееся; Корпус ABS пластик; Металлическая направляющая; Винтовой замок; 3 лезвия в комплекте]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Лезо 18 мм відламне; Корпус ABS пластик; Металева направляюча; Гвинтовий замок; 3 леза в комплекті]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: нож строительный; Ширина лезвия: 18 мм; Корпус: ABS пластик; Направляющая: металл; Замок: винтовой; Комплект: 3 лезвия]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ніж будівельний; Ширина леза: 18 мм; Корпус: ABS пластик; Направляюча: метал; Замок: гвинтовий; Комплект: 3 леза]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[3 лезвия]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[3 леза]]></param>
+<param paramcode="8695" name="Конструкція корпусу" valuecode="1fee2aeef0ff953928f51e291d1f297c">з висувним лезом</param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<weight>110</weight>
+<width>60</width>
+<height>30</height>
+<length>200</length>
+</offer>
+<offer id="5605" available="true">
+<price>68.38</price>
+<price_old>74.89</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7912680633_nozh-stroitelnyj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902916973_nozh-stroitelnyj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Нож строительный 18 мм MASTERTOOL с отламным лезвием 3 лезвия металлическая направляющая</name>
+<name lang="ua">Ніж будівельний 18 мм MASTERTOOL з відламним лезом 3 леза металева напрямна</name>
+<description lang="ru"><![CDATA[<p><b>Нож строительный с отламным лезвием 18 мм, 3 лезвия</b></p><p>Когда кончик затупился, сегмент лезвия отламывают и снова режут острым краем. Ширина 18 мм достаточно жёсткая для гипсокартона, обоев, картона и плёнки.</p><p>Металлическая направляющая не даёт лезвию шататься, а винтовой фиксатор держит его на нужной длине. Корпус из ABS-пластика с мягким TPR-покрытием не скользит в руке. В комплекте 3 лезвия.</p><p><b>Преимущества</b></p><ul><li>Три лезвия в комплекте</li><li>Металлическая направляющая</li><li>Винтовой фиксатор</li><li>Нескользящее покрытие TPR</li></ul><p><b>Где пригодится</b></p><ul><li>Резка гипсокартона и утеплителя</li><li>Обои, линолеум, плёнка</li><li>Распаковка коробок на складе</li><li>Дом, офис и мастерская</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: нож с отламным лезвием</li><li>Ширина лезвия: 18 мм</li><li>Корпус: ABS-пластик с TPR-покрытием</li><li>Направляющая: металлическая</li><li>Фиксатор: винтовой</li><li>Лезвия в комплекте: 3 шт., бренд MASTERTOOL, артикул 17-0118</li></ul><p><b>Безопасность:</b> выдвигайте лезвие только на нужную длину, ведите нож от себя. Сегмент отламывайте плоскогубцами и убирайте обломки в закрытую ёмкость.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ніж будівельний з відламним лезом 18 мм, 3 леза</b></p><p>Коли кінчик затупився, сегмент леза відламують і знову ріжуть гострим краєм. Ширина 18 мм достатньо жорстка для гіпсокартону, шпалер, картону та плівки.</p><p>Металева напрямна не дає лезу хитатися, а гвинтовий фіксатор тримає його на потрібній довжині. Корпус з ABS-пластику з м'яким TPR-покриттям не ковзає в руці. У комплекті 3 леза.</p><p><b>Переваги</b></p><ul><li>Три леза в комплекті</li><li>Металева напрямна</li><li>Гвинтовий фіксатор</li><li>Неслизьке покриття TPR</li></ul><p><b>Де знадобиться</b></p><ul><li>Різання гіпсокартону та утеплювача</li><li>Шпалери, лінолеум, плівка</li><li>Розпакування коробок на складі</li><li>Дім, офіс і майстерня</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ніж з відламним лезом</li><li>Ширина леза: 18 мм</li><li>Корпус: ABS-пластик із TPR-покриттям</li><li>Напрямна: металева</li><li>Фіксатор: гвинтовий</li><li>Леза в комплекті: 3 шт., бренд MASTERTOOL, артикул 17-0118</li></ul><p><b>Безпека:</b> висувайте лезо лише на потрібну довжину, ведіть ніж від себе. Сегмент відламуйте плоскогубцями й прибирайте уламки в закриту ємність.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[17-0118]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="24869e2da9fa8f137acfda61d9e28da0">ніж для оздоблювальних робіт</param>
+<param paramcode="8696" name="Тип леза" valuecode="641b0a7b57c13e00e3b984a7e7fd8da9">сегментне</param>
+<param paramcode="8697" name="Тип ножа" valuecode="8c65b6aa6157814da47f0bb54dd41403">сегментний</param>
+<param paramcode="8698" name="Ширина" valuecode="e12b4807d0199e3b1b1b35b2a7756a15">18</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Лезвие 18 мм отламывающееся; Корпус ABS + TPR; Удобная рукоять; 3 лезвия в комплекте; Для ежедневной работы]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Лезо 18 мм відламне; Корпус ABS + TPR; Зручна ручка; 3 леза в комплекті; Для щоденної роботи]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: нож строительный; Ширина лезвия: 18 мм; Корпус: ABS, TPR; Комплект: 3 лезвия]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ніж будівельний; Ширина леза: 18 мм; Корпус: ABS, TPR; Комплект: 3 леза]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[3 лезвия]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[3 леза]]></param>
+<param paramcode="8695" name="Конструкція корпусу" valuecode="1fee2aeef0ff953928f51e291d1f297c">з висувним лезом</param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<weight>150</weight>
+<width>80</width>
+<height>30</height>
+<length>220</length>
+</offer>
+<offer id="5469" available="true">
+<price>14.5</price>
+<price_old>15.66</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7910606740_nozh-stroitelnyj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902913353_nozh-stroitelnyj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Нож строительный 18 мм MASTERTOOL 17-0518 с отламным лезвием кнопочный фиксатор</name>
+<name lang="ua">Ніж будівельний 18 мм MASTERTOOL 17-0518 з відламним лезом кнопковий фіксатор</name>
+<description lang="ru"><![CDATA[<p><b>Нож строительный 18 мм MASTERTOOL 17-0518</b></p><p>Нож с сегментным лезвием: затупился кончик, отломили секцию и снова режете острой кромкой.</p><p>Лезвие 18 мм достаточно жёсткое для картона, обоев и гипсокартона. Кнопочный фиксатор держит нужный вылет.</p><p><b>Преимущества</b></p><ul><li>Всегда острая кромка</li><li>Ходовая ширина лезвия</li><li>Кнопочный фиксатор, удобно одной рукой</li><li>Подходят стандартные лезвия 18 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Обои и плёнка</li><li>Картон, упаковка, посылки</li><li>Гипсокартон и утеплитель</li><li>Дом, склад и мастерская</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: нож с отламным лезвием</li><li>Ширина лезвия: 18 мм</li><li>Лезвие: сегментное, сменное</li><li>Фиксатор: кнопочный</li><li>Бренд: MASTERTOOL</li><li>Артикул: 17-0518</li></ul><p><b>Безопасность:</b> выдвигайте не больше 2–3 секций и режьте от себя. Отломанные кусочки складывайте в закрытую коробку, после работы прячьте лезвие в корпус.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ніж будівельний 18 мм MASTERTOOL 17-0518</b></p><p>Ніж із сегментним лезом: затупився кінчик, відламали секцію й знову ріжете гострою крайкою.</p><p>Лезо 18 мм достатньо жорстке для картону, шпалер і гіпсокартону. Кнопковий фіксатор тримає потрібний виліт.</p><p><b>Переваги</b></p><ul><li>Завжди гостра крайка</li><li>Ходова ширина леза</li><li>Кнопковий фіксатор, зручно однією рукою</li><li>Підходять стандартні леза 18 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Шпалери та плівка</li><li>Картон, упаковка, посилки</li><li>Гіпсокартон та утеплювач</li><li>Дім, склад і майстерня</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ніж із відламним лезом</li><li>Ширина леза: 18 мм</li><li>Лезо: сегментне, змінне</li><li>Фіксатор: кнопковий</li><li>Бренд: MASTERTOOL</li><li>Артикул: 17-0518</li></ul><p><b>Безпека:</b> висувайте не більше 2–3 секцій і ріжте від себе. Відламані шматочки складайте в закриту коробку, після роботи ховайте лезо в корпус.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[17-0518]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="24869e2da9fa8f137acfda61d9e28da0">ніж для оздоблювальних робіт</param>
+<param paramcode="8696" name="Тип леза" valuecode="641b0a7b57c13e00e3b984a7e7fd8da9">сегментне</param>
+<param paramcode="8697" name="Тип ножа" valuecode="8c65b6aa6157814da47f0bb54dd41403">сегментний</param>
+<param paramcode="8698" name="Ширина" valuecode="e12b4807d0199e3b1b1b35b2a7756a15">18</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Лезвие 18 мм отламывающееся; Кнопочный фиксатор; Удобная рукоять; Быстрая замена лезвия; Для ежедневной работы]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Лезо 18 мм відламне; Кнопковий фіксатор; Зручна ручка; Швидка заміна леза; Для щоденної роботи]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: нож строительный; Ширина лезвия: 18 мм; Фиксатор: кнопочный]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ніж будівельний; Ширина леза: 18 мм; Фіксатор: кнопковий]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Нож строительный 18 мм MASTERTOOL 17-0518 с отламным лезвием кнопочный фиксатор — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ніж будівельний 18 мм MASTERTOOL 17-0518 з відламним лезом кнопковий фіксатор — 1 шт.]]></param>
+<param paramcode="8695" name="Конструкція корпусу" valuecode="1fee2aeef0ff953928f51e291d1f297c">з висувним лезом</param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<weight>80</weight>
+<width>50</width>
+<height>25</height>
+<length>190</length>
+</offer>
+<offer id="5459" available="false">
+<price>31.13</price>
+<price_old>32.89</price_old>
+<availability>out_of_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7910633960_nozh-stroitelnyj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902913136_nozh-stroitelnyj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Нож строительный 18 мм MASTERTOOL 17-0528 с отламным лезвием металлическая направляющая</name>
+<name lang="ua">Ніж будівельний 18 мм MASTERTOOL 17-0528 з відламним лезом металева напрямна</name>
+<description lang="ru"><![CDATA[<p><b>Нож строительный 18 мм MASTERTOOL 17-0528</b></p><p>Нож с сегментным лезвием: затупился кончик, отломили секцию и снова режете острой кромкой.</p><p>Лезвие 18 мм ходит в металлической направляющей и не шатается при нажиме. Кнопочный фиксатор держит нужный вылет.</p><p><b>Преимущества</b></p><ul><li>Всегда острая кромка</li><li>Металлическая направляющая</li><li>Кнопочный фиксатор, удобно одной рукой</li><li>Подходят стандартные лезвия 18 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Обои и плёнка</li><li>Картон, упаковка, посылки</li><li>Гипсокартон и утеплитель</li><li>Дом, склад и мастерская</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: нож с отламным лезвием</li><li>Ширина лезвия: 18 мм</li><li>Направляющая: металлическая</li><li>Фиксатор: кнопочный</li><li>Бренд: MASTERTOOL</li><li>Артикул: 17-0528</li></ul><p><b>Безопасность:</b> выдвигайте не больше 2–3 секций и режьте от себя. Отломанные кусочки складывайте в закрытую коробку, после работы прячьте лезвие в корпус.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ніж будівельний 18 мм MASTERTOOL 17-0528</b></p><p>Ніж із сегментним лезом: затупився кінчик, відламали секцію й знову ріжете гострою крайкою.</p><p>Лезо 18 мм ходить у металевій напрямній і не хитається під натиском. Кнопковий фіксатор тримає потрібний виліт.</p><p><b>Переваги</b></p><ul><li>Завжди гостра крайка</li><li>Металева напрямна</li><li>Кнопковий фіксатор, зручно однією рукою</li><li>Підходять стандартні леза 18 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Шпалери та плівка</li><li>Картон, упаковка, посилки</li><li>Гіпсокартон та утеплювач</li><li>Дім, склад і майстерня</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ніж із відламним лезом</li><li>Ширина леза: 18 мм</li><li>Напрямна: металева</li><li>Фіксатор: кнопковий</li><li>Бренд: MASTERTOOL</li><li>Артикул: 17-0528</li></ul><p><b>Безпека:</b> висувайте не більше 2–3 секцій і ріжте від себе. Відламані шматочки складайте в закриту коробку, після роботи ховайте лезо в корпус.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[17-0528]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="24869e2da9fa8f137acfda61d9e28da0">ніж для оздоблювальних робіт</param>
+<param paramcode="8696" name="Тип леза" valuecode="641b0a7b57c13e00e3b984a7e7fd8da9">сегментне</param>
+<param paramcode="8697" name="Тип ножа" valuecode="8c65b6aa6157814da47f0bb54dd41403">сегментний</param>
+<param paramcode="8698" name="Ширина" valuecode="e12b4807d0199e3b1b1b35b2a7756a15">18</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Лезвие 18 мм отламывающееся; Металлическая направляющая; Кнопочный фиксатор; Надёжное удержание лезвия; Для ежедневной работы]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Лезо 18 мм відламне; Металева направляюча; Кнопковий фіксатор; Надійне утримання леза; Для щоденної роботи]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: нож строительный; Ширина лезвия: 18 мм; Направляющая: металл; Фиксатор: кнопочный]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ніж будівельний; Ширина леза: 18 мм; Направляюча: метал; Фіксатор: кнопковий]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Нож строительный 18 мм MASTERTOOL 17-0528 с отламным лезвием металлическая направляющая — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ніж будівельний 18 мм MASTERTOOL 17-0528 з відламним лезом металева напрямна — 1 шт.]]></param>
+<param paramcode="8695" name="Конструкція корпусу" valuecode="1fee2aeef0ff953928f51e291d1f297c">з висувним лезом</param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<weight>100</weight>
+<width>60</width>
+<height>30</height>
+<length>200</length>
+</offer>
+<offer id="5555" available="true">
+<price>79.9</price>
+<price_old>86.68</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7912842541_nozh-stroitelnyj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902915983_nozh-stroitelnyj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Нож строительный 18 мм MASTERTOOL с отламным лезвием винтовой замок металлический корпус</name>
+<name lang="ua">Ніж будівельний 18 мм MASTERTOOL з відламним лезом гвинтовий замок металевий корпус</name>
+<description lang="ru"><![CDATA[<p><b>Нож строительный с отламным лезвием 18 мм, MASTERTOOL</b></p><p>Когда кончик затупился, сегмент лезвия отламывают и снова режут острым краем. Ширина 18 мм достаточно жёсткая для гипсокартона, обоев, картона и плёнки.</p><p>Металлический корпус не даёт лезвию шататься, а винтовой фиксатор держит его на нужной длине. Металл не трескается от удара и падения.</p><p><b>Преимущества</b></p><ul><li>Подходят сменные лезвия 18 мм</li><li>Лезвие не шатается</li><li>Винтовой фиксатор</li><li>Прочный металлический корпус</li></ul><p><b>Где пригодится</b></p><ul><li>Резка гипсокартона и утеплителя</li><li>Обои, линолеум, плёнка</li><li>Распаковка коробок на складе</li><li>Дом, офис и мастерская</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: нож с отламным лезвием</li><li>Ширина лезвия: 18 мм</li><li>Корпус: металл</li><li>Лезвие: сегментное, сменное</li><li>Фиксатор: винтовой</li><li>Бренд: MASTERTOOL, артикул 17-0198</li></ul><p><b>Безопасность:</b> выдвигайте лезвие только на нужную длину, ведите нож от себя. Сегмент отламывайте плоскогубцами и убирайте обломки в закрытую ёмкость.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ніж будівельний з відламним лезом 18 мм, MASTERTOOL</b></p><p>Коли кінчик затупився, сегмент леза відламують і знову ріжуть гострим краєм. Ширина 18 мм достатньо жорстка для гіпсокартону, шпалер, картону та плівки.</p><p>Металевий корпус не дає лезу хитатися, а гвинтовий фіксатор тримає його на потрібній довжині. Метал не тріскається від удару й падіння.</p><p><b>Переваги</b></p><ul><li>Підходять змінні леза 18 мм</li><li>Лезо не хитається</li><li>Гвинтовий фіксатор</li><li>Міцний металевий корпус</li></ul><p><b>Де знадобиться</b></p><ul><li>Різання гіпсокартону та утеплювача</li><li>Шпалери, лінолеум, плівка</li><li>Розпакування коробок на складі</li><li>Дім, офіс і майстерня</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ніж з відламним лезом</li><li>Ширина леза: 18 мм</li><li>Корпус: метал</li><li>Лезо: сегментне, змінне</li><li>Фіксатор: гвинтовий</li><li>Бренд: MASTERTOOL, артикул 17-0198</li></ul><p><b>Безпека:</b> висувайте лезо лише на потрібну довжину, ведіть ніж від себе. Сегмент відламуйте плоскогубцями й прибирайте уламки в закриту ємність.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[17-0198]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="24869e2da9fa8f137acfda61d9e28da0">ніж для оздоблювальних робіт</param>
+<param paramcode="8696" name="Тип леза" valuecode="641b0a7b57c13e00e3b984a7e7fd8da9">сегментне</param>
+<param paramcode="8697" name="Тип ножа" valuecode="8c65b6aa6157814da47f0bb54dd41403">сегментний</param>
+<param paramcode="8698" name="Ширина" valuecode="e12b4807d0199e3b1b1b35b2a7756a15">18</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Лезвие 18 мм отламывающееся; Металлический корпус; Винтовой замок; Прочная конструкция; Для ежедневной работы]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Лезо 18 мм відламне; Металевий корпус; Гвинтовий замок; Міцна конструкція; Для щоденної роботи]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: нож строительный; Ширина лезвия: 18 мм; Корпус: металл; Замок: винтовой]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ніж будівельний; Ширина леза: 18 мм; Корпус: метал; Замок: гвинтовий]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Нож строительный 18 мм MASTERTOOL с отламным лезвием винтовой замок металлический корпус — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ніж будівельний 18 мм MASTERTOOL з відламним лезом гвинтовий замок металевий корпус — 1 шт.]]></param>
+<param paramcode="8695" name="Конструкція корпусу" valuecode="1fee2aeef0ff953928f51e291d1f297c">з висувним лезом</param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<weight>140</weight>
+<width>60</width>
+<height>30</height>
+<length>200</length>
+</offer>
+<offer id="5460" available="true">
+<price>75.95</price>
+<price_old>80.6</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7910629030_nozh-stroitelnyj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902913137_nozh-stroitelnyj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Нож строительный 18 мм MASTERTOOL 17-0128 с отламным лезвием металлический корпус</name>
+<name lang="ua">Ніж будівельний 18 мм MASTERTOOL 17-0128 з відламним лезом металевий корпус</name>
+<description lang="ru"><![CDATA[<p><b>Нож строительный 18 мм MASTERTOOL 17-0128</b></p><p>Нож с сегментным лезвием: затупился кончик, отломили секцию и снова режете острой кромкой.</p><p>Лезвие 18 мм ходит в металлической направляющей и не шатается при нажиме. Кнопочный фиксатор держит нужный вылет, а металлический корпус прочнее пластикового.</p><p><b>Преимущества</b></p><ul><li>Всегда острая кромка</li><li>Металлическая направляющая</li><li>Кнопочный фиксатор, удобно одной рукой</li><li>Подходят стандартные лезвия 18 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Обои и плёнка</li><li>Картон, упаковка, посылки</li><li>Гипсокартон и утеплитель</li><li>Дом, склад и мастерская</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: нож с отламным лезвием</li><li>Ширина лезвия: 18 мм</li><li>Направляющая: металлическая</li><li>Фиксатор: кнопочный</li><li>Корпус: металлический</li><li>Бренд: MASTERTOOL</li><li>Артикул: 17-0128</li></ul><p><b>Безопасность:</b> выдвигайте не больше 2–3 секций и режьте от себя. Отломанные кусочки складывайте в закрытую коробку, после работы прячьте лезвие в корпус.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ніж будівельний 18 мм MASTERTOOL 17-0128</b></p><p>Ніж із сегментним лезом: затупився кінчик, відламали секцію й знову ріжете гострою крайкою.</p><p>Лезо 18 мм ходить у металевій напрямній і не хитається під натиском. Кнопковий фіксатор тримає потрібний виліт, а металевий корпус міцніший за пластиковий.</p><p><b>Переваги</b></p><ul><li>Завжди гостра крайка</li><li>Металева напрямна</li><li>Кнопковий фіксатор, зручно однією рукою</li><li>Підходять стандартні леза 18 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Шпалери та плівка</li><li>Картон, упаковка, посилки</li><li>Гіпсокартон та утеплювач</li><li>Дім, склад і майстерня</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ніж із відламним лезом</li><li>Ширина леза: 18 мм</li><li>Напрямна: металева</li><li>Фіксатор: кнопковий</li><li>Корпус: металевий</li><li>Бренд: MASTERTOOL</li><li>Артикул: 17-0128</li></ul><p><b>Безпека:</b> висувайте не більше 2–3 секцій і ріжте від себе. Відламані шматочки складайте в закриту коробку, після роботи ховайте лезо в корпус.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[17-0128]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="24869e2da9fa8f137acfda61d9e28da0">ніж для оздоблювальних робіт</param>
+<param paramcode="8696" name="Тип леза" valuecode="641b0a7b57c13e00e3b984a7e7fd8da9">сегментне</param>
+<param paramcode="8697" name="Тип ножа" valuecode="8c65b6aa6157814da47f0bb54dd41403">сегментний</param>
+<param paramcode="8698" name="Ширина" valuecode="e12b4807d0199e3b1b1b35b2a7756a15">18</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Лезвие 18 мм отламывающееся; Металлический корпус; Кнопочный фиксатор; Прочная конструкция; Для ежедневной работы]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Лезо 18 мм відламне; Металевий корпус; Кнопковий фіксатор; Міцна конструкція; Для щоденної роботи]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: нож строительный; Ширина лезвия: 18 мм; Корпус: металл; Фиксатор: кнопочный]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ніж будівельний; Ширина леза: 18 мм; Корпус: метал; Фіксатор: кнопковий]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Нож строительный 18 мм MASTERTOOL 17-0128 с отламным лезвием металлический корпус — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ніж будівельний 18 мм MASTERTOOL 17-0128 з відламним лезом металевий корпус — 1 шт.]]></param>
+<param paramcode="8695" name="Конструкція корпусу" valuecode="1fee2aeef0ff953928f51e291d1f297c">з висувним лезом</param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<weight>140</weight>
+<width>60</width>
+<height>30</height>
+<length>200</length>
+</offer>
+<offer id="5509" available="false">
+<price>111.18</price>
+<price_old>117.99</price_old>
+<availability>out_of_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7910500362_nozh-stroitelnyj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902914952_nozh-stroitelnyj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Нож строительный MASTERTOOL 17-0325 25 мм отламывающееся лезвие винтовой фиксатор</name>
+<name lang="ua">Ніж будівельний MASTERTOOL 17-0325 25 мм відламне лезо гвинтовий фіксатор</name>
+<description lang="ru"><![CDATA[<p><b>Нож строительный 25 мм MASTERTOOL 17-0325</b></p><p>Нож с сегментным лезвием: затупился кончик, отломили секцию и снова режете острой кромкой.</p><p>Лезвие 25 мм ходит в металлической направляющей и не шатается при нажиме. Винтовой замок жёстко держит вылет. Корпус из ABS-пластика, есть магнит.</p><p><b>Преимущества</b></p><ul><li>Всегда острая кромка</li><li>Металлическая направляющая</li><li>Винтовой замок и магнит</li><li>Подходят стандартные лезвия 25 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Линолеум и ковролин</li><li>Картон, упаковка, посылки</li><li>Гипсокартон и утеплитель</li><li>Дом, склад и мастерская</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: нож с отламным лезвием</li><li>Ширина лезвия: 25 мм</li><li>Направляющая: металлическая</li><li>Фиксатор: винтовой</li><li>Корпус: ABS-пластик, с магнитом</li><li>Бренд: MASTERTOOL</li><li>Артикул: 17-0325</li></ul><p><b>Безопасность:</b> выдвигайте не больше 2–3 секций и режьте от себя. Отломанные кусочки складывайте в закрытую коробку, после работы прячьте лезвие в корпус.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ніж будівельний 25 мм MASTERTOOL 17-0325</b></p><p>Ніж із сегментним лезом: затупився кінчик, відламали секцію й знову ріжете гострою крайкою.</p><p>Лезо 25 мм ходить у металевій напрямній і не хитається під натиском. Гвинтовий замок жорстко тримає виліт. Корпус з ABS-пластику, є магніт.</p><p><b>Переваги</b></p><ul><li>Завжди гостра крайка</li><li>Металева напрямна</li><li>Гвинтовий замок і магніт</li><li>Підходять стандартні леза 25 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Лінолеум і ковролін</li><li>Картон, упаковка, посилки</li><li>Гіпсокартон та утеплювач</li><li>Дім, склад і майстерня</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ніж із відламним лезом</li><li>Ширина леза: 25 мм</li><li>Напрямна: металева</li><li>Фіксатор: гвинтовий</li><li>Корпус: ABS-пластик, з магнітом</li><li>Бренд: MASTERTOOL</li><li>Артикул: 17-0325</li></ul><p><b>Безпека:</b> висувайте не більше 2–3 секцій і ріжте від себе. Відламані шматочки складайте в закриту коробку, після роботи ховайте лезо в корпус.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[17-0325]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="24869e2da9fa8f137acfda61d9e28da0">ніж для оздоблювальних робіт</param>
+<param paramcode="8696" name="Тип леза" valuecode="641b0a7b57c13e00e3b984a7e7fd8da9">сегментне</param>
+<param paramcode="8697" name="Тип ножа" valuecode="8c65b6aa6157814da47f0bb54dd41403">сегментний</param>
+<param paramcode="8698" name="Ширина" valuecode="52e7d21a760df35b6e0f27d868482945">25</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Лезвие 25 мм отламывающееся; Корпус ABS пластик; Металлическая направляющая; Винтовой замок; Магнит в корпусе]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Лезо 25 мм відламне; Корпус ABS пластик; Металева направляюча; Гвинтовий замок; Магніт у корпусі]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: нож строительный; Ширина лезвия: 25 мм; Корпус: ABS пластик; Направляющая: металл; Замок: винтовой; Магнит: есть]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ніж будівельний; Ширина леза: 25 мм; Корпус: ABS пластик; Направляюча: метал; Замок: гвинтовий; Магніт: є]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Нож строительный MASTERTOOL 17-0325 25 мм отламывающееся лезвие винтовой фиксатор — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ніж будівельний MASTERTOOL 17-0325 25 мм відламне лезо гвинтовий фіксатор — 1 шт.]]></param>
+<param paramcode="8695" name="Конструкція корпусу" valuecode="1fee2aeef0ff953928f51e291d1f297c">з висувним лезом</param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<weight>170</weight>
+<width>60</width>
+<height>35</height>
+<length>220</length>
+</offer>
+<offer id="5438" available="true">
+<price>24.18</price>
+<price_old>25.53</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7910703805_nozh-stroitelnyj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902910151_nozh-stroitelnyj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Нож строительный 9 мм MASTERTOOL 17-0320 с отламным лезвием пластиковый корпус с клипсой</name>
+<name lang="ua">Ніж будівельний 9 мм MASTERTOOL 17-0320 з відламним лезом пластиковий корпус із кліпсою</name>
+<description lang="ru"><![CDATA[<p><b>Нож строительный 9 мм MASTERTOOL 17-0320</b></p><p>Нож с сегментным лезвием: затупился кончик, отломили секцию и снова режете острой кромкой.</p><p>Узкое лезвие 9 мм удобно для точных резов, а клипса держит нож на кармане. Кнопочный фиксатор держит нужный вылет.</p><p><b>Преимущества</b></p><ul><li>Всегда острая кромка</li><li>Клипса для кармана</li><li>Кнопочный фиксатор, удобно одной рукой</li><li>Подходят стандартные лезвия 9 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Обои и плёнка</li><li>Картон, упаковка, посылки</li><li>Бумага и тонкий пластик</li><li>Дом, склад и мастерская</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: нож с отламным лезвием</li><li>Ширина лезвия: 9 мм</li><li>Корпус: пластик, с клипсой</li><li>Фиксатор: кнопочный</li><li>Бренд: MASTERTOOL</li><li>Артикул: 17-0320</li></ul><p><b>Безопасность:</b> выдвигайте не больше 2–3 секций и режьте от себя. Отломанные кусочки складывайте в закрытую коробку, после работы прячьте лезвие в корпус.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ніж будівельний 9 мм MASTERTOOL 17-0320</b></p><p>Ніж із сегментним лезом: затупився кінчик, відламали секцію й знову ріжете гострою крайкою.</p><p>Вузьке лезо 9 мм зручне для точних різів, а кліпса тримає ніж на кишені. Кнопковий фіксатор тримає потрібний виліт.</p><p><b>Переваги</b></p><ul><li>Завжди гостра крайка</li><li>Кліпса для кишені</li><li>Кнопковий фіксатор, зручно однією рукою</li><li>Підходять стандартні леза 9 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Шпалери та плівка</li><li>Картон, упаковка, посилки</li><li>Папір і тонкий пластик</li><li>Дім, склад і майстерня</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ніж із відламним лезом</li><li>Ширина леза: 9 мм</li><li>Корпус: пластик, із кліпсою</li><li>Фіксатор: кнопковий</li><li>Бренд: MASTERTOOL</li><li>Артикул: 17-0320</li></ul><p><b>Безпека:</b> висувайте не більше 2–3 секцій і ріжте від себе. Відламані шматочки складайте в закриту коробку, після роботи ховайте лезо в корпус.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[17-0320]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="24869e2da9fa8f137acfda61d9e28da0">ніж для оздоблювальних робіт</param>
+<param paramcode="8696" name="Тип леза" valuecode="641b0a7b57c13e00e3b984a7e7fd8da9">сегментне</param>
+<param paramcode="8697" name="Тип ножа" valuecode="8c65b6aa6157814da47f0bb54dd41403">сегментний</param>
+<param paramcode="8698" name="Ширина" valuecode="2caa2fc208e345cee170a2b3b15b5ca2">9</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Лезвие 9 мм отламывающееся; Кнопочный фиксатор; Зажим для кармана; Пластиковый корпус]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Лезо 9 мм відламне; Кнопковий фіксатор; Кліпса для кишені; Пластиковий корпус]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: нож строительный; Ширина лезвия: 9 мм; Тип лезвия: отламывающееся; Корпус: пластик; Фиксатор: кнопочный]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ніж будівельний; Ширина леза: 9 мм; Тип леза: відламне; Корпус: пластик; Фіксатор: кнопковий]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Нож строительный 9 мм MASTERTOOL 17-0320 с отламным лезвием пластиковый корпус с клипсой — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ніж будівельний 9 мм MASTERTOOL 17-0320 з відламним лезом пластиковий корпус із кліпсою — 1 шт.]]></param>
+<param paramcode="8695" name="Конструкція корпусу" valuecode="1fee2aeef0ff953928f51e291d1f297c">з висувним лезом</param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<weight>35</weight>
+<width>35</width>
+<height>15</height>
+<length>160</length>
+</offer>
+<offer id="5556" available="true">
+<price>33.96</price>
+<price_old>36.13</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7912837672_nozh-stroitelnyj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902916215_nozh-stroitelnyj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Нож строительный с трапециевидным лезвием MASTERTOOL 17-0301 безопасный пластиковый корпус</name>
+<name lang="ua">Ніж будівельний із трапецієподібним лезом MASTERTOOL 17-0301 безпечний пластиковий корпус</name>
+<description lang="ru"><![CDATA[<p><b>Нож строительный «трапеция» с безопасным лезвием, MASTERTOOL</b></p><p>Нож с жёстким трапециевидным лезвием не гнётся, как сегментный, и режет плотные материалы: линолеум, ковролин, рубероид, картон.</p><p>Конструкция с безопасным лезвием снижает риск случайного пореза. Лёгкий пластиковый корпус удобно носить в кармане или поясе.</p><p><b>Преимущества</b></p><ul><li>Безопасное лезвие</li><li>Жёсткая трапеция не гнётся</li><li>Лёгкий пластиковый корпус</li><li>Подходят сменные лезвия-трапеции</li></ul><p><b>Где пригодится</b></p><ul><li>Линолеум и ковролин</li><li>Рубероид и гипсокартон</li><li>Распаковка коробок на складе</li><li>Дом, гараж, стройка</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: нож строительный</li><li>Лезвие: трапеция, безопасное</li><li>Ширина лезвия: 19 мм</li><li>Корпус: пластик</li><li>Бренд: MASTERTOOL</li><li>Артикул: 17-0301</li></ul><p><b>Безопасность:</b> режьте от себя и держите вторую руку в стороне от линии реза. Затупленное лезвие меняйте сразу, оно чаще срывается.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ніж будівельний «трапеція» з безпечним лезом, MASTERTOOL</b></p><p>Ніж із жорстким трапецієподібним лезом не гнеться, як сегментний, і ріже щільні матеріали: лінолеум, ковролін, руберойд, картон.</p><p>Конструкція з безпечним лезом знижує ризик випадкового порізу. Легкий пластиковий корпус зручно носити в кишені чи поясі.</p><p><b>Переваги</b></p><ul><li>Безпечне лезо</li><li>Жорстка трапеція не гнеться</li><li>Легкий пластиковий корпус</li><li>Підходять змінні леза-трапеції</li></ul><p><b>Де знадобиться</b></p><ul><li>Лінолеум і ковролін</li><li>Руберойд і гіпсокартон</li><li>Розпакування коробок на складі</li><li>Дім, гараж, будова</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ніж будівельний</li><li>Лезо: трапеція, безпечне</li><li>Ширина леза: 19 мм</li><li>Корпус: пластик</li><li>Бренд: MASTERTOOL</li><li>Артикул: 17-0301</li></ul><p><b>Безпека:</b> ріжте від себе й тримайте другу руку осторонь лінії різу. Затуплене лезо міняйте одразу, воно частіше зривається.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[17-0301]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="24869e2da9fa8f137acfda61d9e28da0">ніж для оздоблювальних робіт</param>
+<param paramcode="8696" name="Тип леза" valuecode="f3a9371e2e5da615a651467af83f4d8b">трапеція</param>
+<param paramcode="8697" name="Тип ножа" valuecode="5d7accabcedf7f4dbfffc73a0a2d9fc9">трапеція</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Трапециевидное лезвие; Пластиковый корпус; Безопасное лезвие; Для картона и линолеума]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Трапецієподібне лезо; Пластиковий корпус; Безпечне лезо; Для картону й лінолеуму]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: нож строительный; Лезвие: трапеция; Корпус: пластик; Безопасное лезвие: есть]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ніж будівельний; Лезо: трапеція; Корпус: пластик; Безпечне лезо: є]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Нож строительный с трапециевидным лезвием MASTERTOOL 17-0301 безопасный пластиковый корпус — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ніж будівельний із трапецієподібним лезом MASTERTOOL 17-0301 безпечний пластиковий корпус — 1 шт.]]></param>
+<param paramcode="8695" name="Конструкція корпусу" valuecode="1fee2aeef0ff953928f51e291d1f297c">з висувним лезом</param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<weight>90</weight>
+<width>50</width>
+<height>30</height>
+<length>170</length>
+</offer>
+<offer id="6932" available="true">
+<price>18.57</price>
+<price_old>20</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7863546386_nozh-stroitelnyj-trapetsiya.jpg</picture>
+<picture>https://images.prom.ua/7863207840_nozh-stroitelnyj-trapetsiya.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Нож строительный с трапециевидным лезвием пластиковый корпус</name>
+<name lang="ua">Ніж будівельний з трапецієподібним лезом пластиковий корпус</name>
+<description lang="ru"><![CDATA[<p><b>Нож строительный с лезвием-трапецией, пластиковый корпус</b></p><p>Нож для плотных материалов: линолеума, ковролина, рубероида, гипсокартона. Трапециевидное лезвие толще отламного, поэтому не гнётся и режет ровно.</p><p>Пластиковый корпус лёгкий, нож удобно носить в кармане или на поясе. Когда лезвие затупится, его переворачивают или меняют на новое.</p><p><b>Преимущества</b></p><ul><li>Жёсткое лезвие-трапеция</li><li>Лезвие можно заменить</li><li>Лёгкий пластиковый корпус</li><li>Недорогой инструмент на каждый день</li></ul><p><b>Где пригодится</b></p><ul><li>Линолеум и ковролин</li><li>Гипсокартон, пенопласт</li><li>Рубероид и плёнка</li><li>Картонные коробки</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: нож строительный</li><li>Лезвие: трапеция</li><li>Корпус: пластик</li></ul><p><b>Безопасность:</b> режьте от себя и по линейке, держите пальцы дальше от линии реза. После работы прячьте лезвие в корпус, храните нож подальше от детей.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ніж будівельний із лезом-трапецією, пластиковий корпус</b></p><p>Ніж для щільних матеріалів: лінолеуму, ковроліну, руберойду, гіпсокартону. Трапецієподібне лезо товще за відламне, тому не гнеться й ріже рівно.</p><p>Пластиковий корпус легкий, ніж зручно носити в кишені чи на поясі. Коли лезо затупиться, його перевертають або міняють на нове.</p><p><b>Переваги</b></p><ul><li>Жорстке лезо-трапеція</li><li>Лезо можна замінити</li><li>Легкий пластиковий корпус</li><li>Недорогий інструмент на щодень</li></ul><p><b>Де знадобиться</b></p><ul><li>Лінолеум і ковролін</li><li>Гіпсокартон, пінопласт</li><li>Руберойд і плівка</li><li>Картонні коробки</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ніж будівельний</li><li>Лезо: трапеція</li><li>Корпус: пластик</li></ul><p><b>Безпека:</b> ріжте від себе й по лінійці, тримайте пальці далі від лінії різу. Після роботи ховайте лезо в корпус, зберігайте ніж подалі від дітей.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="24869e2da9fa8f137acfda61d9e28da0">ніж для оздоблювальних робіт</param>
+<param paramcode="8696" name="Тип леза" valuecode="f3a9371e2e5da615a651467af83f4d8b">трапеція</param>
+<param paramcode="8697" name="Тип ножа" valuecode="5d7accabcedf7f4dbfffc73a0a2d9fc9">трапеція</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Пластиковый корпус; Тип трапеция; Строительный]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Пластиковий корпус; Тип трапеція; Будівельний]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: нож строительный; Лезвие: трапеция; Корпус: пластик]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ніж будівельний; Леза: трапеція; Корпус: пластик]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Нож строительный с трапециевидным лезвием пластиковый корпус — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ніж будівельний з трапецієподібним лезом пластиковий корпус — 1 шт.]]></param>
+<param paramcode="8695" name="Конструкція корпусу" valuecode="1fee2aeef0ff953928f51e291d1f297c">з висувним лезом</param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<weight>90</weight>
+<width>50</width>
+<height>30</height>
+<length>170</length>
+</offer>
+<offer id="6381" available="true">
+<price>245.79</price>
+<price_old>268.51</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7967442563_nozh-stroitelnyj-420.jpg</picture>
+<picture>https://images.prom.ua/7047509529_nozh-stroitelnyj-420.jpg</picture>
+<vendor code="24a7eb45467349bdab46cc74175b10bc">Intertool</vendor>
+<name lang="ru">Нож строительный 420 мм двусторонний INTERTOOL HT-0580</name>
+<name lang="ua">Ніж будівельний 420 мм двосторонній INTERTOOL HT-0580</name>
+<description lang="ru"><![CDATA[<p><b>Нож строительный двусторонний 420 мм, INTERTOOL HT-0580</b></p><p>Длинный нож с двумя рабочими кромками. Удобен для толстых мягких материалов, которые обычный канцелярский или малярный нож не прорезает за раз.</p><p>Двустороннее лезвие можно использовать с обеих сторон, не нужно часто менять инструмент.</p><p><b>Преимущества</b></p><ul><li>Две рабочие кромки</li><li>Длина 420 мм</li><li>Режет толстый материал</li><li>Удобен для работы с утеплителем</li></ul><p><b>Где пригодится</b></p><ul><li>Минеральная вата</li><li>Пенопласт и другие мягкие плиты</li><li>Картон и упаковка</li><li>Утепление стен и крыши</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: нож строительный</li><li>Лезвие: двустороннее</li><li>Общая длина: 420 мм</li><li>Бренд: INTERTOOL</li><li>Модель: HT-0580</li></ul><p><b>Безопасность:</b> обе кромки острые, не беритесь за лезвие рукой. Режьте от себя, в плотных перчатках, а с минватой работайте в маске и очках. Храните нож в чехле, подальше от детей.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ніж будівельний двосторонній 420 мм, INTERTOOL HT-0580</b></p><p>Довгий ніж із двома робочими крайками. Зручний для товстих м'яких матеріалів, які звичайний канцелярський чи малярний ніж не прорізає за раз.</p><p>Двостороннє лезо можна використовувати з обох боків, не треба часто міняти інструмент.</p><p><b>Переваги</b></p><ul><li>Дві робочі крайки</li><li>Довжина 420 мм</li><li>Ріже товстий матеріал</li><li>Зручний для роботи з утеплювачем</li></ul><p><b>Де знадобиться</b></p><ul><li>Мінеральна вата</li><li>Пінопласт та інші м'які плити</li><li>Картон і пакування</li><li>Утеплення стін і даху</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ніж будівельний</li><li>Лезо: двостороннє</li><li>Загальна довжина: 420 мм</li><li>Бренд: INTERTOOL</li><li>Модель: HT-0580</li></ul><p><b>Безпека:</b> обидві крайки гострі, не беріться за лезо рукою. Ріжте від себе, у щільних рукавичках, а з мінватою працюйте в масці та окулярах. Зберігайте ніж у чохлі, подалі від дітей.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[HT-0580]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="39cf820be8c8900c757d0b5ba15346ce">ніж для теплоізоляції</param>
+<param paramcode="8696" name="Тип леза" valuecode="4e6764a4816eec2ea0bb4bc4a5c7256d">двостороннє</param>
+<param paramcode="8697" name="Тип ножа" valuecode="c73872450651ab127019339baa6f4aab">для утеплювача</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 420 мм; Двустороннее полотно; Модель HT-0580; Для строительных работ]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 420 мм; Двостороннє полотно; Модель HT-0580; Для будівельних робіт]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: нож строительный; Длина: 420 мм; Тип лезвия: двусторонний; Модель: HT-0580]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ніж будівельний; Довжина: 420 мм; Тип леза: двосторонній; Модель: HT-0580]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Нож строительный 420 мм двусторонний INTERTOOL HT-0580 — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ніж будівельний 420 мм двосторонній INTERTOOL HT-0580 — 1 шт.]]></param>
+<param paramcode="8695" name="Конструкція корпусу" valuecode="256572d631b8750bb5def803d5892072">з фіксованим лезом</param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<weight>200</weight>
+<width>40</width>
+<height>15</height>
+<length>430</length>
+</offer>
+<offer id="6537" available="true">
+<price>64.41</price>
+<price_old>69.07</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7972069521_nizh-budivelnij-z.jpg</picture>
+<picture>https://images.prom.ua/7581194493_nizh-budivelnij-z.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Нож строительный 18 мм с отламным лезвием 3 лезвия металлическая направляющая</name>
+<name lang="ua">Ніж будівельний 18 мм з відламним лезом 3 леза металева напрямна</name>
+<description lang="ru"><![CDATA[<p><b>Нож строительный с отламным лезвием 18 мм, 3 лезвия</b></p><p>Когда кончик затупился, сегмент лезвия отламывают и снова режут острым краем. Ширина 18 мм достаточно жёсткая для гипсокартона, обоев, картона и плёнки.</p><p>Металлическая направляющая не даёт лезвию шататься, а кнопочный фиксатор держит его на нужной длине. Корпус из ABS-пластика с мягким TPR-покрытием не скользит в руке. В комплекте 3 лезвия.</p><p><b>Преимущества</b></p><ul><li>Три лезвия в комплекте</li><li>Металлическая направляющая</li><li>Кнопочный фиксатор</li><li>Нескользящее покрытие TPR</li></ul><p><b>Где пригодится</b></p><ul><li>Резка гипсокартона и утеплителя</li><li>Обои, линолеум, плёнка</li><li>Распаковка коробок на складе</li><li>Дом, офис и мастерская</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: нож с отламным лезвием</li><li>Ширина лезвия: 18 мм</li><li>Корпус: ABS-пластик с TPR-покрытием</li><li>Направляющая: металлическая</li><li>Фиксатор: кнопочный</li><li>Лезвия в комплекте: 3 шт.</li></ul><p><b>Безопасность:</b> выдвигайте лезвие только на нужную длину, ведите нож от себя. Сегмент отламывайте плоскогубцами и убирайте обломки в закрытую ёмкость.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ніж будівельний з відламним лезом 18 мм, 3 леза</b></p><p>Коли кінчик затупився, сегмент леза відламують і знову ріжуть гострим краєм. Ширина 18 мм достатньо жорстка для гіпсокартону, шпалер, картону та плівки.</p><p>Металева напрямна не дає лезу хитатися, а кнопковий фіксатор тримає його на потрібній довжині. Корпус з ABS-пластику з м'яким TPR-покриттям не ковзає в руці. У комплекті 3 леза.</p><p><b>Переваги</b></p><ul><li>Три леза в комплекті</li><li>Металева напрямна</li><li>Кнопковий фіксатор</li><li>Неслизьке покриття TPR</li></ul><p><b>Де знадобиться</b></p><ul><li>Різання гіпсокартону та утеплювача</li><li>Шпалери, лінолеум, плівка</li><li>Розпакування коробок на складі</li><li>Дім, офіс і майстерня</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ніж з відламним лезом</li><li>Ширина леза: 18 мм</li><li>Корпус: ABS-пластик із TPR-покриттям</li><li>Напрямна: металева</li><li>Фіксатор: кнопковий</li><li>Леза в комплекті: 3 шт.</li></ul><p><b>Безпека:</b> висувайте лезо лише на потрібну довжину, ведіть ніж від себе. Сегмент відламуйте плоскогубцями й прибирайте уламки в закриту ємність.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="24869e2da9fa8f137acfda61d9e28da0">ніж для оздоблювальних робіт</param>
+<param paramcode="8696" name="Тип леза" valuecode="641b0a7b57c13e00e3b984a7e7fd8da9">сегментне</param>
+<param paramcode="8697" name="Тип ножа" valuecode="8c65b6aa6157814da47f0bb54dd41403">сегментний</param>
+<param paramcode="8698" name="Ширина" valuecode="e12b4807d0199e3b1b1b35b2a7756a15">18</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Лезвие 18 мм; Корпус ABS с TPR-покрытием; Металлическая направляющая; Кнопочный фиксатор; В комплекте 3 лезвия]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Лезо 18 мм; Корпус ABS із TPR-покриттям; Металева напрямна; Кнопковий фіксатор; У комплекті 3 леза]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: нож с отламывающимся лезвием; Ширина лезвия: 18 мм; Корпус: ABS-пластик, TPR; Фиксатор: кнопочный; Лезвия в комплекте: 3 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ніж з відламним лезом; Ширина леза: 18 мм; Корпус: ABS-пластик, TPR; Фіксатор: кнопковий; Леза в комплекті: 3 шт]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[3 лезвия.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[3 леза.]]></param>
+<param paramcode="8695" name="Конструкція корпусу" valuecode="1fee2aeef0ff953928f51e291d1f297c">з висувним лезом</param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<weight>60</weight>
+<width>40</width>
+<height>20</height>
+<length>170</length>
+</offer>
+<offer id="6647" available="true">
+<price>201.65</price>
+<price_old>221.36</price_old>
+<availability>in_stock</availability>
+<category code="3813">Ножі будівельні</category>
+<attribute_set code="3813">Ножі будівельні</attribute_set>
+<picture>https://images.prom.ua/7977214723_nizh-dlya-mineralnoyi.jpg</picture>
+<picture>https://images.prom.ua/7581788662_nizh-dlya-mineralnoyi.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Нож для минеральной ваты MASTERTOOL 14-2715</name>
+<name lang="ua">Ніж для мінеральної вати MASTERTOOL 14-2715</name>
+<description lang="ru"><![CDATA[<p><b>Нож для минеральной ваты MASTERTOOL 14-2715</b></p><p>Специальный нож для плит и рулонов утеплителя. Длинное лезвие проходит толстый слой ваты за раз, а край остаётся ровным и не рвётся.</p><p>Ровно отрезанный утеплитель плотно входит между стойками и балками, без щелей, через которые уходит тепло.</p><p><b>Преимущества</b></p><ul><li>Режет толстый утеплитель</li><li>Ровный край без разрывов</li><li>Меньше отходов и пыли</li></ul><p><b>Где пригодится</b></p><ul><li>Утепление стен, крыши и мансарды</li><li>Каркасные перегородки</li><li>Утепление труб и баков</li><li>Подрезка мягких изоляционных плит</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: нож для минеральной ваты</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-2715</li></ul><p><b>Безопасность:</b> работайте в перчатках, маске и очках: волокна ваты раздражают кожу и глаза. Режьте от себя на ровной доске.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ніж для мінеральної вати MASTERTOOL 14-2715</b></p><p>Спеціальний ніж для плит і рулонів утеплювача. Довге лезо проходить товстий шар вати за раз, а край лишається рівним і не рветься.</p><p>Рівно відрізаний утеплювач щільно входить між стійками та балками, без щілин, через які втікає тепло.</p><p><b>Переваги</b></p><ul><li>Ріже товстий утеплювач</li><li>Рівний край без розривів</li><li>Менше відходів і пилу</li></ul><p><b>Де знадобиться</b></p><ul><li>Утеплення стін, даху й мансарди</li><li>Каркасні перегородки</li><li>Утеплення труб і баків</li><li>Підрізання м'яких ізоляційних плит</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ніж для мінеральної вати</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-2715</li></ul><p><b>Безпека:</b> працюйте в рукавичках, масці та окулярах: волокна вати подразнюють шкіру й очі. Ріжте від себе на рівній дошці.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-2715]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8694" name="Вид ножа" valuecode="39cf820be8c8900c757d0b5ba15346ce">ніж для теплоізоляції</param>
+<param paramcode="8696" name="Тип леза" valuecode="6267ffe038acaf7c44e1082a65f62e5b">зубчасте</param>
+<param paramcode="8697" name="Тип ножа" valuecode="c73872450651ab127019339baa6f4aab">для утеплювача</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Для минеральной ваты; Ровный рез; Зубчатое полотно; Для утеплителя; Удобная ручка]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Для мінеральної вати; Рівний різ; Зубчасте полотно; Для утеплювача; Зручна ручка]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: нож для минеральной ваты]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ніж для мінеральної вати]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Нож для минеральной ваты MASTERTOOL 14-2715 — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ніж для мінеральної вати MASTERTOOL 14-2715 — 1 шт.]]></param>
+<param paramcode="8695" name="Конструкція корпусу" valuecode="256572d631b8750bb5def803d5892072">з фіксованим лезом</param>
+<param paramcode="7938" name="Кількість"><![CDATA[1]]></param>
+<weight>80</weight>
+<width>45</width>
+<height>25</height>
+<length>180</length>
+</offer>
+</offers>
+</yml_catalog>
