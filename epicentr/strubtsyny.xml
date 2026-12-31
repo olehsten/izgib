@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 05:21">
+<offers>
+<offer id="6682" available="false">
+<price>344.4</price>
+<price_old>376.1</price_old>
+<availability>out_of_stock</availability>
+<category code="2622">Струбцини</category>
+<attribute_set code="2622">Струбцини</attribute_set>
+<picture>https://images.prom.ua/7977178028_strubtsina-avtomat-plastmasova.jpg</picture>
+<picture>https://images.prom.ua/7616965816_strubtsina-avtomat-plastmasova.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Струбцина автоматическая 400 мм пластиковая быстрозажимная YT-38406</name>
+<name lang="ua">Струбцина автоматична 400 мм пластикова швидкозатискна YT-38406</name>
+<description lang="ru"><![CDATA[<p><b>Струбцина автоматическая 400 мм, YT-38406</b></p><p>Струбцина держит детали, пока сохнет клей или вы сверлите и пилите. Зажать её можно одной рукой: несколько нажатий на рычаг, и губки сходятся.</p><p>Другая рука свободна, чтобы придержать заготовку. Пластиковые губки мягче металла и меньше мнут дерево.</p><p><b>Преимущества</b></p><ul><li>Зажим одной рукой</li><li>Быстрая установка и снятие</li><li>Бережёт поверхность дерева</li><li>Размер 400 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Склейка досок и мебельных деталей</li><li>Фиксация заготовки на столе</li><li>Сборка мебели и коробов</li><li>Временное крепление при монтаже</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: струбцина автоматическая</li><li>Материал: пластмасса</li><li>Длина: 400 мм</li><li>Артикул: YT-38406</li></ul><p><b>Совет:</b> не перетягивайте, лучше поставить несколько струбцин через равные промежутки. Подложите дощечку, чтобы не осталось следов.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Струбцина автоматична 400 мм, YT-38406</b></p><p>Струбцина тримає деталі, поки сохне клей або ви свердлите й пиляєте. Затиснути її можна однією рукою: кілька натискань на важіль, і губки сходяться.</p><p>Друга рука вільна, щоб притримати заготовку. Пластикові губки м'якші за метал і менше мнуть дерево.</p><p><b>Переваги</b></p><ul><li>Затискання однією рукою</li><li>Швидке встановлення та зняття</li><li>Береже поверхню дерева</li><li>Розмір 400 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Склеювання дощок і меблевих деталей</li><li>Фіксація заготовки на столі</li><li>Складання меблів і коробів</li><li>Тимчасове кріплення під час монтажу</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: струбцина автоматична</li><li>Матеріал: пластмаса</li><li>Довжина: 400 мм</li><li>Артикул: YT-38406</li></ul><p><b>Порада:</b> не перетягуйте, краще поставити кілька струбцин через рівні проміжки. Підкладіть дощечку, щоб не лишилося слідів.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[YT-38406]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8445" name="Механізм затискання" valuecode="75341f4860b9c57f348d4d9c783f0c50">швидкозатискний</param>
+<param paramcode="8443" name="Вид лещат" valuecode="3a938c23ce5f81dd39959c8661404a81">ручні</param>
+<param paramcode="8441" name="Вид" valuecode="f3eb60d49f6dc7238a7c53166a53079f">струбцина</param>
+<param paramcode="8450" name="Ширина захвату"><![CDATA[400]]></param>
+<param paramcode="5500" name="Кількість"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[400]]></param>
+<param paramcode="8442" name="Вид струбцини" valuecode="b04d48c8dd07b0f1600b805c449b4fe6">F-подібна</param>
+<param paramcode="8294" name="Матеріал" valuecode="51d841183c4c52b1e597fbd7f091644d">пластик</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: струбцина; Разновидность: автомат; Материал: пластмасса; Длина: 400 мм]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: струбцина; Різновид: автомат; Матеріал: пластмаса; Довжина: 400 мм]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="8446" name="Спосіб кріплення лещат" valuecode="77c15c3e8f8d3472eb808ca21abd2599">струбциною</param>
+<param paramcode="8444" name="Матеріал губок" valuecode="1a9f17c15693871f1f9c59e7a3703b51">пластик</param>
+<weight>450</weight>
+<width>130</width>
+<height>45</height>
+<length>560</length>
+</offer>
+</offers>
+</yml_catalog>
