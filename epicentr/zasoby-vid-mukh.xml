@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 09:21">
+<offers>
+<offer id="6456" available="true">
+<price>11.26</price>
+<price_old>12.3</price_old>
+<availability>in_stock</availability>
+<category code="7336">Засоби від мух</category>
+<attribute_set code="7336">Засоби від мух</attribute_set>
+<picture>https://images.prom.ua/7971768959_lipka-strichka-vid.jpg</picture>
+<picture>https://images.prom.ua/7580753213_lipka-strichka-vid.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Липкая лента от мух Ecostripe ловушка-липучка</name>
+<name lang="ua">Липка стрічка від мух Ecostripe пастка-липучка</name>
+<description lang="ru"><![CDATA[<p><b>Липкая лента от мух Ecostripe (Чехия)</b></p><p>Липкая лента Ecostripe — простой способ избавиться от мух в помещении. Её разматывают и подвешивают: мухи садятся на клейкую поверхность и остаются на ней.</p><p>Не нужны розетка, батарейки и распыление аэрозоля, поэтому ленту удобно повесить там, где готовят еду или держат животных.</p><p><b>Преимущества</b></p><ul><li>Работает без электричества</li><li>Не нужно распылять аэрозоль</li><li>Повесить можно за минуту</li><li>Занимает мало места</li></ul><p><b>Где пригодится</b></p><ul><li>Кухня, веранда и кладовая</li><li>Дача и летняя кухня</li><li>Гараж, склад и мастерская</li><li>Хлев, курятник и подсобные помещения</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: липкая лента от мух</li><li>Бренд: Ecostripe</li><li>Страна: Чехия</li></ul><p><b>Совет:</b> вешайте ленту ближе к окну или лампе, подальше от сквозняка и так, чтобы не задеть её волосами. Когда лента заполнится, замените её.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Липка стрічка від мух Ecostripe (Чехія)</b></p><p>Липка стрічка Ecostripe — простий спосіб позбутися мух у приміщенні. Її розмотують і підвішують: мухи сідають на клейку поверхню й залишаються на ній.</p><p>Не потрібні розетка, батарейки чи розпилення аерозолю, тому стрічку зручно повісити там, де готують їжу або тримають тварин.</p><p><b>Переваги</b></p><ul><li>Працює без електрики</li><li>Не потрібно розпилювати аерозоль</li><li>Повісити можна за хвилину</li><li>Займає мало місця</li></ul><p><b>Де знадобиться</b></p><ul><li>Кухня, веранда та комора</li><li>Дача й літня кухня</li><li>Гараж, склад і майстерня</li><li>Хлів, курник і підсобні приміщення</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: липка стрічка від мух</li><li>Бренд: Ecostripe</li><li>Країна: Чехія</li></ul><p><b>Порада:</b> вішайте стрічку ближче до вікна чи лампи, подалі від протягу й так, щоб не зачепити її волоссям. Коли стрічка заповниться, замініть її.</p>]]></description>
+<country_of_origin code="cze">Чехія</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[1]]></param>
+<param paramcode="50" name="Тип" valuecode="q6epwztgrjlwmlll">стрічка</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Липкая лента от мух Ecostripe ловушка-липучка — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Липка стрічка від мух Ecostripe пастка-липучка — 1 шт.]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: липкая лента от мух]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: липка стрічка від мух]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="9496" name="Форма випуску" valuecode="41f5e4fffed53eb58a9e0fa942c328de">стрічка</param>
+<weight>11</weight>
+<width>30</width>
+<height>30</height>
+<length>110</length>
+</offer>
+</offers>
+</yml_catalog>
