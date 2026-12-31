@@ -1,0 +1,832 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 08:06">
+<offers>
+<offer id="6516" available="true">
+<price>53.08</price>
+<price_old>55.94</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7972153982_zavis-d12h70-mm.jpg</picture>
+<picture>https://images.prom.ua/7616945143_zavis-d12h70-mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля приварная для ворот D12х70 мм с проточкой 2 шт</name>
+<name lang="ua">Завіса приварна для воріт D12х70 мм із проточкою 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Петля для ворот D12×70 мм с проточкой, 2 шт</b></p><p>На таких петлях навешивают калитки, лёгкие ворота и металлические двери. Петля состоит из двух частей, поэтому створку можно снять, просто приподняв её.</p><p>Проточка помогает ровно выставить половинки перед сваркой. В комплекте 2 петли, на одну створку.</p><p><b>Преимущества</b></p><ul><li>Комплект на одну створку</li><li>Створка легко снимается</li><li>Проточка упрощает установку</li><li>Компактный размер 12×70 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Калитки и лёгкие ворота</li><li>Металлические двери и люки</li><li>Гараж, сарай, погреб</li><li>Ящики и шкафы из металла</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля для ворот и дверей</li><li>Диаметр: 12 мм</li><li>Длина: 70 мм</li><li>Исполнение: с проточкой</li><li>Количество: 2 шт.</li></ul><p><b>Совет:</b> выставьте обе петли на одной оси и сначала прихватите сваркой, проверьте ход створки, а потом варите полностью. Смажьте палец петли.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса для воріт D12×70 мм із проточкою, 2 шт</b></p><p>На таких завісах навішують хвіртки, легкі ворота та металеві двері. Завіса складається з двох частин, тому стулку можна зняти, просто піднявши її.</p><p>Проточка допомагає рівно виставити половинки перед зварюванням. У комплекті 2 завіси, на одну стулку.</p><p><b>Переваги</b></p><ul><li>Комплект на одну стулку</li><li>Стулка легко знімається</li><li>Проточка спрощує встановлення</li><li>Компактний розмір 12×70 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртки та легкі ворота</li><li>Металеві двері й люки</li><li>Гараж, сарай, погріб</li><li>Ящики та шафи з металу</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса для воріт і дверей</li><li>Діаметр: 12 мм</li><li>Довжина: 70 мм</li><li>Виконання: з проточкою</li><li>Кількість: 2 шт.</li></ul><p><b>Порада:</b> виставте обидві завіси на одній осі й спершу прихопіть зварюванням, перевірте хід стулки, а потім варіть повністю. Змастіть палець завіси.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[70]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="28563cf1daae3a51cef1b28a4606623a">срібло</param>
+<param paramcode="1120" name="Призначення" valuecode="b259ad2f7b803251f75226183e77bb6f,31c1c601e9bb25203cbabfa6b73a9e21">для двостулкових воріт і хвірток, для вхідних дверей</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="ebc81fc79555b1c1193e4c5d325a0ef2">зварний</param>
+<param paramcode="51" name="Вид" valuecode="qwaomtn8p4bhfqvb">точена</param>
+<param paramcode="78" name="Колір виробника" valuecode="681">сріблястий/сталь</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[2 петли, на одну створку. Цена указана за комплект.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[2 завіси, на одну стулку. Ціна вказана за комплект.]]></param>
+<param paramcode="8532" name="Діаметр"><![CDATA[12]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Диаметр 12 мм; Длина 70 мм; С проточкой; Комплект 2 шт; Для ворот и дверей]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Діаметр 12 мм; Довжина 70 мм; З проточкою; Комплект 2 шт; Для воріт і дверей]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[2]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="2471" name="Довжина"><![CDATA[70]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля; Диаметр: 12 мм; Длина: 70 мм; Количество: 2 шт; Исполнение: с проточкой]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса; Діаметр: 12 мм; Довжина: 70 мм; Кількість: 2 шт; Виконання: з проточкою]]></param>
+<weight>95</weight>
+<width>25</width>
+<height>14</height>
+<length>75</length>
+</offer>
+<offer id="6371" available="true">
+<price>55.81</price>
+<price_old>60.39</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7967449967_zaves-d14-mm.jpg</picture>
+<picture>https://images.prom.ua/7047509038_zaves-d14-mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля приварная D14 мм без шарика 2 шт завеса</name>
+<name lang="ua">Завіса приварна D14 мм без кульки 2 шт петля</name>
+<description lang="ru"><![CDATA[<p><b>Петля приварная D14 мм без шарика, 2 шт.</b></p><p>Цилиндрические петли для небольших ворот, калиток и металлических дверей. Состоят из двух частей: одну приваривают к раме, вторую к створке.</p><p>Створку можно снять с петель, если поднять ее вверх.</p><p><b>Преимущества</b></p><ul><li>Простая и прочная конструкция</li><li>Створка снимается</li><li>Диаметр 14 мм</li><li>Две петли в комплекте</li></ul><p><b>Где пригодится</b></p><ul><li>Калитки</li><li>Легкие ворота</li><li>Металлические дверцы и люки</li><li>Шкафы и ящики из металла</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля (завеса)</li><li>Диаметр: 14 мм</li><li>Исполнение: без шарика</li><li>Количество: 2 шт.</li></ul><p><b>Совет:</b> перед сваркой выставьте обе петли на одной оси и прихватите точками, проверьте ход створки, и только потом варите полностью. Смазывайте петли раз в сезон.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса приварна D14 мм без кульки, 2 шт.</b></p><p>Циліндричні завіси для невеликих воріт, хвірток і металевих дверей. Складаються з двох частин: одну приварюють до рами, другу до стулки.</p><p>Стулку можна зняти із завіс, якщо підняти її вгору.</p><p><b>Переваги</b></p><ul><li>Проста й міцна конструкція</li><li>Стулка знімається</li><li>Діаметр 14 мм</li><li>Дві завіси в комплекті</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртки</li><li>Легкі ворота</li><li>Металеві дверцята та люки</li><li>Шафи та ящики з металу</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса (петля)</li><li>Діаметр: 14 мм</li><li>Виконання: без кульки</li><li>Кількість: 2 шт.</li></ul><p><b>Порада:</b> перед зварюванням виставте обидві завіси на одній осі та прихопіть точками, перевірте хід стулки, і лише потім варіть повністю. Змащуйте завіси раз на сезон.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[70]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="7e0f893652c89548d352e4fe5e532744">чорний</param>
+<param paramcode="1120" name="Призначення" valuecode="b259ad2f7b803251f75226183e77bb6f,31c1c601e9bb25203cbabfa6b73a9e21">для двостулкових воріт і хвірток, для вхідних дверей</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="ebc81fc79555b1c1193e4c5d325a0ef2">зварний</param>
+<param paramcode="51" name="Вид" valuecode="qwaomtn8p4bhfqvb">точена</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Петля приварная D14 мм без шарика 2 шт завеса — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Завіса приварна D14 мм без кульки 2 шт петля — 1 шт.]]></param>
+<param paramcode="8532" name="Діаметр"><![CDATA[14]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Диаметр 14 мм; Комплект 2 шт; Без шарика; Для ворот и дверей; Простое навешивание]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Діаметр 14 мм; Комплект 2 шт; Без кульки; Для воріт і дверей; Просте навішування]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[2]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля; Диаметр: 14 мм; Количество: 2 шт; Исполнение: без шарика]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса; Діаметр: 14 мм; Кількість: 2 шт; Виконання: без кульки]]></param>
+<weight>120</weight>
+<width>28</width>
+<height>16</height>
+<length>75</length>
+</offer>
+<offer id="6521" available="true">
+<price>52.76</price>
+<price_old>55.7</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7972134362_zavis-d14h70-mm.jpg</picture>
+<picture>https://images.prom.ua/7581177558_zavis-d14h70-mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля приварная для ворот D14х70 мм с проточкой 2 шт</name>
+<name lang="ua">Завіса приварна для воріт D14х70 мм із проточкою 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Петля для ворот D14×70 мм с проточкой, 2 шт</b></p><p>На таких петлях навешивают калитки, лёгкие ворота и металлические двери. Петля состоит из двух частей, поэтому створку можно снять, просто приподняв её.</p><p>Проточка помогает ровно выставить половинки перед сваркой. В комплекте 2 петли, на одну створку.</p><p><b>Преимущества</b></p><ul><li>Комплект на одну створку</li><li>Створка легко снимается</li><li>Проточка упрощает установку</li><li>Компактный размер 14×70 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Калитки и лёгкие ворота</li><li>Металлические двери и люки</li><li>Гараж, сарай, погреб</li><li>Ящики и шкафы из металла</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля для ворот и дверей</li><li>Диаметр: 14 мм</li><li>Длина: 70 мм</li><li>Исполнение: с проточкой</li><li>Количество: 2 шт.</li></ul><p><b>Совет:</b> выставьте обе петли на одной оси и сначала прихватите сваркой, проверьте ход створки, а потом варите полностью. Смажьте палец петли.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса для воріт D14×70 мм із проточкою, 2 шт</b></p><p>На таких завісах навішують хвіртки, легкі ворота та металеві двері. Завіса складається з двох частин, тому стулку можна зняти, просто піднявши її.</p><p>Проточка допомагає рівно виставити половинки перед зварюванням. У комплекті 2 завіси, на одну стулку.</p><p><b>Переваги</b></p><ul><li>Комплект на одну стулку</li><li>Стулка легко знімається</li><li>Проточка спрощує встановлення</li><li>Компактний розмір 14×70 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртки та легкі ворота</li><li>Металеві двері й люки</li><li>Гараж, сарай, погріб</li><li>Ящики та шафи з металу</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса для воріт і дверей</li><li>Діаметр: 14 мм</li><li>Довжина: 70 мм</li><li>Виконання: з проточкою</li><li>Кількість: 2 шт.</li></ul><p><b>Порада:</b> виставте обидві завіси на одній осі й спершу прихопіть зварюванням, перевірте хід стулки, а потім варіть повністю. Змастіть палець завіси.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[70]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="28563cf1daae3a51cef1b28a4606623a">срібло</param>
+<param paramcode="1120" name="Призначення" valuecode="b259ad2f7b803251f75226183e77bb6f,31c1c601e9bb25203cbabfa6b73a9e21">для двостулкових воріт і хвірток, для вхідних дверей</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="ebc81fc79555b1c1193e4c5d325a0ef2">зварний</param>
+<param paramcode="51" name="Вид" valuecode="qwaomtn8p4bhfqvb">точена</param>
+<param paramcode="78" name="Колір виробника" valuecode="681">сріблястий/сталь</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[2 петли, на одну створку. Цена указана за комплект.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[2 завіси, на одну стулку. Ціна вказана за комплект.]]></param>
+<param paramcode="8532" name="Діаметр"><![CDATA[14]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Диаметр 14 мм; Длина 70 мм; С проточкой; Комплект 2 шт; Для ворот и дверей]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Діаметр 14 мм; Довжина 70 мм; З проточкою; Комплект 2 шт; Для воріт і дверей]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[2]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="2471" name="Довжина"><![CDATA[70]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля; Диаметр: 14 мм; Длина: 70 мм; Количество: 2 шт; Исполнение: с проточкой]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса; Діаметр: 14 мм; Довжина: 70 мм; Кількість: 2 шт; Виконання: з проточкою]]></param>
+<weight>125</weight>
+<width>28</width>
+<height>16</height>
+<length>75</length>
+</offer>
+<offer id="6545" available="true">
+<price>77.92</price>
+<price_old>85.06</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7972028710_zavis-d16h80-mm.jpg</picture>
+<picture>https://images.prom.ua/7581177558_zavis-d16h80-mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля приварная для ворот D16х80 мм с проточкой 2 шт</name>
+<name lang="ua">Завіса приварна для воріт D16х80 мм із проточкою 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Петля для ворот D16×80 мм с проточкой, 2 шт</b></p><p>На таких петлях навешивают калитки, ворота и металлические двери. Петля состоит из двух частей, поэтому створку можно снять, просто приподняв её.</p><p>Проточка помогает ровно выставить половинки перед сваркой. В комплекте 2 петли, на одну створку.</p><p><b>Преимущества</b></p><ul><li>Комплект на одну створку</li><li>Створка легко снимается</li><li>Проточка упрощает установку</li><li>Усиленный размер 16×80 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Калитки и ворота</li><li>Металлические двери и люки</li><li>Гараж, сарай, погреб</li><li>Ящики и шкафы из металла</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля для ворот и дверей</li><li>Диаметр: 16 мм</li><li>Длина: 80 мм</li><li>Исполнение: с проточкой</li><li>Количество: 2 шт.</li></ul><p><b>Совет:</b> выставьте обе петли на одной оси и сначала прихватите сваркой, проверьте ход створки, а потом варите полностью. Смажьте палец петли.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса для воріт D16×80 мм із проточкою, 2 шт</b></p><p>На таких завісах навішують хвіртки, ворота та металеві двері. Завіса складається з двох частин, тому стулку можна зняти, просто піднявши її.</p><p>Проточка допомагає рівно виставити половинки перед зварюванням. У комплекті 2 завіси, на одну стулку.</p><p><b>Переваги</b></p><ul><li>Комплект на одну стулку</li><li>Стулка легко знімається</li><li>Проточка спрощує встановлення</li><li>Посилений розмір 16×80 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртки та ворота</li><li>Металеві двері й люки</li><li>Гараж, сарай, погріб</li><li>Ящики та шафи з металу</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса для воріт і дверей</li><li>Діаметр: 16 мм</li><li>Довжина: 80 мм</li><li>Виконання: з проточкою</li><li>Кількість: 2 шт.</li></ul><p><b>Порада:</b> виставте обидві завіси на одній осі й спершу прихопіть зварюванням, перевірте хід стулки, а потім варіть повністю. Змастіть палець завіси.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[80]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="28563cf1daae3a51cef1b28a4606623a">срібло</param>
+<param paramcode="1120" name="Призначення" valuecode="b259ad2f7b803251f75226183e77bb6f,31c1c601e9bb25203cbabfa6b73a9e21">для двостулкових воріт і хвірток, для вхідних дверей</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="ebc81fc79555b1c1193e4c5d325a0ef2">зварний</param>
+<param paramcode="51" name="Вид" valuecode="qwaomtn8p4bhfqvb">точена</param>
+<param paramcode="78" name="Колір виробника" valuecode="681">сріблястий/сталь</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[2 петли, на одну створку. Цена указана за комплект.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[2 завіси, на одну стулку. Ціна вказана за комплект.]]></param>
+<param paramcode="8532" name="Діаметр"><![CDATA[16]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Диаметр 16 мм; Длина 80 мм; С проточкой; Комплект 2 шт; Для ворот и дверей]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Діаметр 16 мм; Довжина 80 мм; З проточкою; Комплект 2 шт; Для воріт і дверей]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[2]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="2471" name="Довжина"><![CDATA[80]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля; Диаметр: 16 мм; Длина: 80 мм; Количество: 2 шт; Исполнение: с проточкой]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса; Діаметр: 16 мм; Довжина: 80 мм; Кількість: 2 шт; Виконання: з проточкою]]></param>
+<weight>190</weight>
+<width>32</width>
+<height>18</height>
+<length>85</length>
+</offer>
+<offer id="6565" available="true">
+<price>88.51</price>
+<price_old>95.24</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7971859165_zavis-d18h80-mm.jpg</picture>
+<picture>https://images.prom.ua/7616945143_zavis-d18h80-mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля приварная для ворот D18х80 мм с проточкой 2 шт</name>
+<name lang="ua">Завіса приварна для воріт D18х80 мм із проточкою 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Петля для ворот D18×80 мм с проточкой, 2 шт</b></p><p>На таких петлях навешивают калитки, ворота и металлические двери. Петля состоит из двух частей, поэтому створку можно снять, просто приподняв её.</p><p>Проточка помогает ровно выставить половинки перед сваркой. В комплекте 2 петли, на одну створку.</p><p><b>Преимущества</b></p><ul><li>Комплект на одну створку</li><li>Створка легко снимается</li><li>Проточка упрощает установку</li><li>Усиленный размер 18×80 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Калитки и ворота</li><li>Металлические двери и люки</li><li>Гараж, сарай, погреб</li><li>Ящики и шкафы из металла</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля для ворот и дверей</li><li>Диаметр: 18 мм</li><li>Длина: 80 мм</li><li>Исполнение: с проточкой</li><li>Количество: 2 шт.</li></ul><p><b>Совет:</b> выставьте обе петли на одной оси и сначала прихватите сваркой, проверьте ход створки, а потом варите полностью. Смажьте палец петли.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса для воріт D18×80 мм із проточкою, 2 шт</b></p><p>На таких завісах навішують хвіртки, ворота та металеві двері. Завіса складається з двох частин, тому стулку можна зняти, просто піднявши її.</p><p>Проточка допомагає рівно виставити половинки перед зварюванням. У комплекті 2 завіси, на одну стулку.</p><p><b>Переваги</b></p><ul><li>Комплект на одну стулку</li><li>Стулка легко знімається</li><li>Проточка спрощує встановлення</li><li>Посилений розмір 18×80 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртки та ворота</li><li>Металеві двері й люки</li><li>Гараж, сарай, погріб</li><li>Ящики та шафи з металу</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса для воріт і дверей</li><li>Діаметр: 18 мм</li><li>Довжина: 80 мм</li><li>Виконання: з проточкою</li><li>Кількість: 2 шт.</li></ul><p><b>Порада:</b> виставте обидві завіси на одній осі й спершу прихопіть зварюванням, перевірте хід стулки, а потім варіть повністю. Змастіть палець завіси.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[80]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="28563cf1daae3a51cef1b28a4606623a">срібло</param>
+<param paramcode="1120" name="Призначення" valuecode="b259ad2f7b803251f75226183e77bb6f,31c1c601e9bb25203cbabfa6b73a9e21">для двостулкових воріт і хвірток, для вхідних дверей</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="ebc81fc79555b1c1193e4c5d325a0ef2">зварний</param>
+<param paramcode="51" name="Вид" valuecode="qwaomtn8p4bhfqvb">точена</param>
+<param paramcode="78" name="Колір виробника" valuecode="681">сріблястий/сталь</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[2 петли, на одну створку. Цена указана за комплект.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[2 завіси, на одну стулку. Ціна вказана за комплект.]]></param>
+<param paramcode="8532" name="Діаметр"><![CDATA[18]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Диаметр 18 мм; Длина 80 мм; С проточкой; Комплект 2 шт; Для ворот и дверей]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Діаметр 18 мм; Довжина 80 мм; З проточкою; Комплект 2 шт; Для воріт і дверей]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[2]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="2471" name="Довжина"><![CDATA[80]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля; Диаметр: 18 мм; Длина: 80 мм; Количество: 2 шт; Исполнение: с проточкой]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса; Діаметр: 18 мм; Довжина: 80 мм; Кількість: 2 шт; Виконання: з проточкою]]></param>
+<weight>240</weight>
+<width>36</width>
+<height>20</height>
+<length>85</length>
+</offer>
+<offer id="6586" available="true">
+<price>123.56</price>
+<price_old>130.16</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7977119864_zavis-d20h100-mm.jpg</picture>
+<picture>https://images.prom.ua/7616945143_zavis-d20h100-mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля приварная для ворот D20х100 мм с проточкой 2 шт</name>
+<name lang="ua">Завіса приварна для воріт D20х100 мм із проточкою 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Петля для ворот D20×100 мм с проточкой, 2 шт</b></p><p>На таких петлях навешивают калитки, ворота и металлические двери. Петля состоит из двух частей, поэтому створку можно снять, просто приподняв её.</p><p>Проточка помогает ровно выставить половинки перед сваркой. В комплекте 2 петли, на одну створку.</p><p><b>Преимущества</b></p><ul><li>Комплект на одну створку</li><li>Створка легко снимается</li><li>Проточка упрощает установку</li><li>Усиленный размер 20×100 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Калитки и ворота</li><li>Металлические двери и люки</li><li>Гараж, сарай, погреб</li><li>Ящики и шкафы из металла</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля для ворот и дверей</li><li>Диаметр: 20 мм</li><li>Длина: 100 мм</li><li>Исполнение: с проточкой</li><li>Количество: 2 шт.</li></ul><p><b>Совет:</b> выставьте обе петли на одной оси и сначала прихватите сваркой, проверьте ход створки, а потом варите полностью. Смажьте палец петли.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса для воріт D20×100 мм із проточкою, 2 шт</b></p><p>На таких завісах навішують хвіртки, ворота та металеві двері. Завіса складається з двох частин, тому стулку можна зняти, просто піднявши її.</p><p>Проточка допомагає рівно виставити половинки перед зварюванням. У комплекті 2 завіси, на одну стулку.</p><p><b>Переваги</b></p><ul><li>Комплект на одну стулку</li><li>Стулка легко знімається</li><li>Проточка спрощує встановлення</li><li>Посилений розмір 20×100 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртки та ворота</li><li>Металеві двері й люки</li><li>Гараж, сарай, погріб</li><li>Ящики та шафи з металу</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса для воріт і дверей</li><li>Діаметр: 20 мм</li><li>Довжина: 100 мм</li><li>Виконання: з проточкою</li><li>Кількість: 2 шт.</li></ul><p><b>Порада:</b> виставте обидві завіси на одній осі й спершу прихопіть зварюванням, перевірте хід стулки, а потім варіть повністю. Змастіть палець завіси.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[100]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="28563cf1daae3a51cef1b28a4606623a">срібло</param>
+<param paramcode="1120" name="Призначення" valuecode="b259ad2f7b803251f75226183e77bb6f,31c1c601e9bb25203cbabfa6b73a9e21">для двостулкових воріт і хвірток, для вхідних дверей</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="ebc81fc79555b1c1193e4c5d325a0ef2">зварний</param>
+<param paramcode="51" name="Вид" valuecode="qwaomtn8p4bhfqvb">точена</param>
+<param paramcode="78" name="Колір виробника" valuecode="681">сріблястий/сталь</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[2 петли, на одну створку. Цена указана за комплект.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[2 завіси, на одну стулку. Ціна вказана за комплект.]]></param>
+<param paramcode="8532" name="Діаметр"><![CDATA[20]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Диаметр 20 мм; Длина 100 мм; С проточкой; Комплект 2 шт; Для ворот и дверей]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Діаметр 20 мм; Довжина 100 мм; З проточкою; Комплект 2 шт; Для воріт і дверей]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[2]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="2471" name="Довжина"><![CDATA[100]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля; Диаметр: 20 мм; Длина: 100 мм; Количество: 2 шт; Исполнение: с проточкой]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса; Діаметр: 20 мм; Довжина: 100 мм; Кількість: 2 шт; Виконання: з проточкою]]></param>
+<weight>370</weight>
+<width>40</width>
+<height>22</height>
+<length>105</length>
+</offer>
+<offer id="6614" available="true">
+<price>156.43</price>
+<price_old>169.35</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7977096317_zavis-d22h110-mm.jpg</picture>
+<picture>https://images.prom.ua/7581177558_zavis-d22h110-mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля приварная для ворот D22х110 мм с проточкой 2 шт</name>
+<name lang="ua">Завіса приварна для воріт D22х110 мм із проточкою 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Петля для ворот D22×110 мм с проточкой, 2 шт</b></p><p>На таких петлях навешивают калитки, ворота и металлические двери. Петля состоит из двух частей, поэтому створку можно снять, просто приподняв её.</p><p>Проточка помогает ровно выставить половинки перед сваркой. В комплекте 2 петли, на одну створку.</p><p><b>Преимущества</b></p><ul><li>Комплект на одну створку</li><li>Створка легко снимается</li><li>Проточка упрощает установку</li><li>Усиленный размер 22×110 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Калитки и ворота</li><li>Металлические двери и люки</li><li>Гараж, сарай, погреб</li><li>Ящики и шкафы из металла</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля для ворот и дверей</li><li>Диаметр: 22 мм</li><li>Длина: 110 мм</li><li>Исполнение: с проточкой</li><li>Количество: 2 шт.</li></ul><p><b>Совет:</b> выставьте обе петли на одной оси и сначала прихватите сваркой, проверьте ход створки, а потом варите полностью. Смажьте палец петли.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса для воріт D22×110 мм із проточкою, 2 шт</b></p><p>На таких завісах навішують хвіртки, ворота та металеві двері. Завіса складається з двох частин, тому стулку можна зняти, просто піднявши її.</p><p>Проточка допомагає рівно виставити половинки перед зварюванням. У комплекті 2 завіси, на одну стулку.</p><p><b>Переваги</b></p><ul><li>Комплект на одну стулку</li><li>Стулка легко знімається</li><li>Проточка спрощує встановлення</li><li>Посилений розмір 22×110 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртки та ворота</li><li>Металеві двері й люки</li><li>Гараж, сарай, погріб</li><li>Ящики та шафи з металу</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса для воріт і дверей</li><li>Діаметр: 22 мм</li><li>Довжина: 110 мм</li><li>Виконання: з проточкою</li><li>Кількість: 2 шт.</li></ul><p><b>Порада:</b> виставте обидві завіси на одній осі й спершу прихопіть зварюванням, перевірте хід стулки, а потім варіть повністю. Змастіть палець завіси.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[110]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="28563cf1daae3a51cef1b28a4606623a">срібло</param>
+<param paramcode="1120" name="Призначення" valuecode="b259ad2f7b803251f75226183e77bb6f,31c1c601e9bb25203cbabfa6b73a9e21">для двостулкових воріт і хвірток, для вхідних дверей</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="ebc81fc79555b1c1193e4c5d325a0ef2">зварний</param>
+<param paramcode="51" name="Вид" valuecode="qwaomtn8p4bhfqvb">точена</param>
+<param paramcode="78" name="Колір виробника" valuecode="681">сріблястий/сталь</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[2 петли, на одну створку. Цена указана за комплект.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[2 завіси, на одну стулку. Ціна вказана за комплект.]]></param>
+<param paramcode="8532" name="Діаметр"><![CDATA[22]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Диаметр 22 мм; Длина 110 мм; С проточкой; Комплект 2 шт; Для ворот и дверей]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Діаметр 22 мм; Довжина 110 мм; З проточкою; Комплект 2 шт; Для воріт і дверей]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[2]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="2471" name="Довжина"><![CDATA[110]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля; Диаметр: 22 мм; Длина: 110 мм; Количество: 2 шт; Исполнение: с проточкой]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса; Діаметр: 22 мм; Довжина: 110 мм; Кількість: 2 шт; Виконання: з проточкою]]></param>
+<weight>500</weight>
+<width>44</width>
+<height>24</height>
+<length>115</length>
+</offer>
+<offer id="6640" available="true">
+<price>195.08</price>
+<price_old>214.23</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7977239603_zavis-d24h120-mm.jpg</picture>
+<picture>https://images.prom.ua/7616945143_zavis-d24h120-mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля приварная для ворот D24х120 мм с проточкой 2 шт</name>
+<name lang="ua">Завіса приварна для воріт D24х120 мм із проточкою 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Петля для ворот D24×120 мм с проточкой, 2 шт</b></p><p>На таких петлях навешивают калитки, ворота и металлические двери. Петля состоит из двух частей, поэтому створку можно снять, просто приподняв её.</p><p>Проточка помогает ровно выставить половинки перед сваркой. В комплекте 2 петли, на одну створку.</p><p><b>Преимущества</b></p><ul><li>Комплект на одну створку</li><li>Створка легко снимается</li><li>Проточка упрощает установку</li><li>Усиленный размер 24×120 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Калитки и ворота</li><li>Металлические двери и люки</li><li>Гараж, сарай, погреб</li><li>Ящики и шкафы из металла</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля для ворот и дверей</li><li>Диаметр: 24 мм</li><li>Длина: 120 мм</li><li>Исполнение: с проточкой</li><li>Количество: 2 шт.</li></ul><p><b>Совет:</b> выставьте обе петли на одной оси и сначала прихватите сваркой, проверьте ход створки, а потом варите полностью. Смажьте палец петли.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса для воріт D24×120 мм із проточкою, 2 шт</b></p><p>На таких завісах навішують хвіртки, ворота та металеві двері. Завіса складається з двох частин, тому стулку можна зняти, просто піднявши її.</p><p>Проточка допомагає рівно виставити половинки перед зварюванням. У комплекті 2 завіси, на одну стулку.</p><p><b>Переваги</b></p><ul><li>Комплект на одну стулку</li><li>Стулка легко знімається</li><li>Проточка спрощує встановлення</li><li>Посилений розмір 24×120 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртки та ворота</li><li>Металеві двері й люки</li><li>Гараж, сарай, погріб</li><li>Ящики та шафи з металу</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса для воріт і дверей</li><li>Діаметр: 24 мм</li><li>Довжина: 120 мм</li><li>Виконання: з проточкою</li><li>Кількість: 2 шт.</li></ul><p><b>Порада:</b> виставте обидві завіси на одній осі й спершу прихопіть зварюванням, перевірте хід стулки, а потім варіть повністю. Змастіть палець завіси.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[120]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="28563cf1daae3a51cef1b28a4606623a">срібло</param>
+<param paramcode="1120" name="Призначення" valuecode="b259ad2f7b803251f75226183e77bb6f,31c1c601e9bb25203cbabfa6b73a9e21">для двостулкових воріт і хвірток, для вхідних дверей</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="ebc81fc79555b1c1193e4c5d325a0ef2">зварний</param>
+<param paramcode="51" name="Вид" valuecode="qwaomtn8p4bhfqvb">точена</param>
+<param paramcode="78" name="Колір виробника" valuecode="681">сріблястий/сталь</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[2 петли, на одну створку. Цена указана за комплект.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[2 завіси, на одну стулку. Ціна вказана за комплект.]]></param>
+<param paramcode="8532" name="Діаметр"><![CDATA[24]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Диаметр 24 мм; Длина 120 мм; С проточкой; Комплект 2 шт; Для ворот и дверей]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Діаметр 24 мм; Довжина 120 мм; З проточкою; Комплект 2 шт; Для воріт і дверей]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[2]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="2471" name="Довжина"><![CDATA[120]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля; Диаметр: 24 мм; Длина: 120 мм; Количество: 2 шт; Исполнение: с проточкой]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса; Діаметр: 24 мм; Довжина: 120 мм; Кількість: 2 шт; Виконання: з проточкою]]></param>
+<weight>640</weight>
+<width>48</width>
+<height>26</height>
+<length>125</length>
+</offer>
+<offer id="6653" available="true">
+<price>237.54</price>
+<price_old>254.18</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7977199656_zavis-d26h125-mm.jpg</picture>
+<picture>https://images.prom.ua/7616945143_zavis-d26h125-mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля приварная для ворот D26х125 мм с проточкой 2 шт</name>
+<name lang="ua">Завіса приварна для воріт D26х125 мм із проточкою 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Петля для ворот D26×125 мм с проточкой, 2 шт</b></p><p>На таких петлях навешивают калитки, ворота и металлические двери. Петля состоит из двух частей, поэтому створку можно снять, просто приподняв её.</p><p>Проточка помогает ровно выставить половинки перед сваркой. В комплекте 2 петли, на одну створку.</p><p><b>Преимущества</b></p><ul><li>Комплект на одну створку</li><li>Створка легко снимается</li><li>Проточка упрощает установку</li><li>Усиленный размер 26×125 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Калитки и ворота</li><li>Металлические двери и люки</li><li>Гараж, сарай, погреб</li><li>Ящики и шкафы из металла</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля для ворот и дверей</li><li>Диаметр: 26 мм</li><li>Длина: 125 мм</li><li>Исполнение: с проточкой</li><li>Количество: 2 шт.</li></ul><p><b>Совет:</b> выставьте обе петли на одной оси и сначала прихватите сваркой, проверьте ход створки, а потом варите полностью. Смажьте палец петли.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса для воріт D26×125 мм із проточкою, 2 шт</b></p><p>На таких завісах навішують хвіртки, ворота та металеві двері. Завіса складається з двох частин, тому стулку можна зняти, просто піднявши її.</p><p>Проточка допомагає рівно виставити половинки перед зварюванням. У комплекті 2 завіси, на одну стулку.</p><p><b>Переваги</b></p><ul><li>Комплект на одну стулку</li><li>Стулка легко знімається</li><li>Проточка спрощує встановлення</li><li>Посилений розмір 26×125 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртки та ворота</li><li>Металеві двері й люки</li><li>Гараж, сарай, погріб</li><li>Ящики та шафи з металу</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса для воріт і дверей</li><li>Діаметр: 26 мм</li><li>Довжина: 125 мм</li><li>Виконання: з проточкою</li><li>Кількість: 2 шт.</li></ul><p><b>Порада:</b> виставте обидві завіси на одній осі й спершу прихопіть зварюванням, перевірте хід стулки, а потім варіть повністю. Змастіть палець завіси.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[125]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="28563cf1daae3a51cef1b28a4606623a">срібло</param>
+<param paramcode="1120" name="Призначення" valuecode="b259ad2f7b803251f75226183e77bb6f,31c1c601e9bb25203cbabfa6b73a9e21">для двостулкових воріт і хвірток, для вхідних дверей</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="ebc81fc79555b1c1193e4c5d325a0ef2">зварний</param>
+<param paramcode="51" name="Вид" valuecode="qwaomtn8p4bhfqvb">точена</param>
+<param paramcode="78" name="Колір виробника" valuecode="681">сріблястий/сталь</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[2 петли, на одну створку. Цена указана за комплект.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[2 завіси, на одну стулку. Ціна вказана за комплект.]]></param>
+<param paramcode="8532" name="Діаметр"><![CDATA[26]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Диаметр 26 мм; Длина 125 мм; С проточкой; Комплект 2 шт; Для ворот и дверей]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Діаметр 26 мм; Довжина 125 мм; З проточкою; Комплект 2 шт; Для воріт і дверей]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[2]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="2471" name="Довжина"><![CDATA[125]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля; Диаметр: 26 мм; Длина: 125 мм; Количество: 2 шт; Исполнение: с проточкой]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса; Діаметр: 26 мм; Довжина: 125 мм; Кількість: 2 шт; Виконання: з проточкою]]></param>
+<weight>790</weight>
+<width>52</width>
+<height>28</height>
+<length>130</length>
+</offer>
+<offer id="6662" available="true">
+<price>271.91</price>
+<price_old>289.6</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7977189915_zavis-d28h130-mm.jpg</picture>
+<picture>https://images.prom.ua/7616945143_zavis-d28h130-mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля приварная для ворот D28х130 мм с проточкой 2 шт</name>
+<name lang="ua">Завіса приварна для воріт D28х130 мм із проточкою 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Петля для ворот D28×130 мм с проточкой, 2 шт</b></p><p>На таких петлях навешивают калитки, ворота и металлические двери. Петля состоит из двух частей, поэтому створку можно снять, просто приподняв её.</p><p>Проточка помогает ровно выставить половинки перед сваркой. В комплекте 2 петли, на одну створку.</p><p><b>Преимущества</b></p><ul><li>Комплект на одну створку</li><li>Створка легко снимается</li><li>Проточка упрощает установку</li><li>Усиленный размер 28×130 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Калитки и ворота</li><li>Металлические двери и люки</li><li>Гараж, сарай, погреб</li><li>Ящики и шкафы из металла</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля для ворот и дверей</li><li>Диаметр: 28 мм</li><li>Длина: 130 мм</li><li>Исполнение: с проточкой</li><li>Количество: 2 шт.</li></ul><p><b>Совет:</b> выставьте обе петли на одной оси и сначала прихватите сваркой, проверьте ход створки, а потом варите полностью. Смажьте палец петли.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса для воріт D28×130 мм із проточкою, 2 шт</b></p><p>На таких завісах навішують хвіртки, ворота та металеві двері. Завіса складається з двох частин, тому стулку можна зняти, просто піднявши її.</p><p>Проточка допомагає рівно виставити половинки перед зварюванням. У комплекті 2 завіси, на одну стулку.</p><p><b>Переваги</b></p><ul><li>Комплект на одну стулку</li><li>Стулка легко знімається</li><li>Проточка спрощує встановлення</li><li>Посилений розмір 28×130 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртки та ворота</li><li>Металеві двері й люки</li><li>Гараж, сарай, погріб</li><li>Ящики та шафи з металу</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса для воріт і дверей</li><li>Діаметр: 28 мм</li><li>Довжина: 130 мм</li><li>Виконання: з проточкою</li><li>Кількість: 2 шт.</li></ul><p><b>Порада:</b> виставте обидві завіси на одній осі й спершу прихопіть зварюванням, перевірте хід стулки, а потім варіть повністю. Змастіть палець завіси.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[130]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="28563cf1daae3a51cef1b28a4606623a">срібло</param>
+<param paramcode="1120" name="Призначення" valuecode="b259ad2f7b803251f75226183e77bb6f,31c1c601e9bb25203cbabfa6b73a9e21">для двостулкових воріт і хвірток, для вхідних дверей</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="ebc81fc79555b1c1193e4c5d325a0ef2">зварний</param>
+<param paramcode="51" name="Вид" valuecode="qwaomtn8p4bhfqvb">точена</param>
+<param paramcode="78" name="Колір виробника" valuecode="681">сріблястий/сталь</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[2 петли, на одну створку. Цена указана за комплект.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[2 завіси, на одну стулку. Ціна вказана за комплект.]]></param>
+<param paramcode="8532" name="Діаметр"><![CDATA[28]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Диаметр 28 мм; Длина 130 мм; С проточкой; Комплект 2 шт; Для ворот и дверей]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Діаметр 28 мм; Довжина 130 мм; З проточкою; Комплект 2 шт; Для воріт і дверей]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[2]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="2471" name="Довжина"><![CDATA[130]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля; Диаметр: 28 мм; Длина: 130 мм; Количество: 2 шт; Исполнение: с проточкой]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса; Діаметр: 28 мм; Довжина: 130 мм; Кількість: 2 шт; Виконання: з проточкою]]></param>
+<weight>960</weight>
+<width>56</width>
+<height>30</height>
+<length>135</length>
+</offer>
+<offer id="6675" available="true">
+<price>335.17</price>
+<price_old>363.37</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7977183497_zavis-d30h135-mm.jpg</picture>
+<picture>https://images.prom.ua/7616945143_zavis-d30h135-mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля приварная для ворот D30х135 мм с проточкой 2 шт</name>
+<name lang="ua">Завіса приварна для воріт D30х135 мм із проточкою 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Петля для ворот D30×135 мм с проточкой, 2 шт</b></p><p>На таких петлях навешивают калитки, ворота и металлические двери. Петля состоит из двух частей, поэтому створку можно снять, просто приподняв её.</p><p>Проточка помогает ровно выставить половинки перед сваркой. В комплекте 2 петли, на одну створку.</p><p><b>Преимущества</b></p><ul><li>Комплект на одну створку</li><li>Створка легко снимается</li><li>Проточка упрощает установку</li><li>Усиленный размер 30×135 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Калитки и ворота</li><li>Металлические двери и люки</li><li>Гараж, сарай, погреб</li><li>Ящики и шкафы из металла</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля для ворот и дверей</li><li>Диаметр: 30 мм</li><li>Длина: 135 мм</li><li>Исполнение: с проточкой</li><li>Количество: 2 шт.</li></ul><p><b>Совет:</b> выставьте обе петли на одной оси и сначала прихватите сваркой, проверьте ход створки, а потом варите полностью. Смажьте палец петли.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса для воріт D30×135 мм із проточкою, 2 шт</b></p><p>На таких завісах навішують хвіртки, ворота та металеві двері. Завіса складається з двох частин, тому стулку можна зняти, просто піднявши її.</p><p>Проточка допомагає рівно виставити половинки перед зварюванням. У комплекті 2 завіси, на одну стулку.</p><p><b>Переваги</b></p><ul><li>Комплект на одну стулку</li><li>Стулка легко знімається</li><li>Проточка спрощує встановлення</li><li>Посилений розмір 30×135 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртки та ворота</li><li>Металеві двері й люки</li><li>Гараж, сарай, погріб</li><li>Ящики та шафи з металу</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса для воріт і дверей</li><li>Діаметр: 30 мм</li><li>Довжина: 135 мм</li><li>Виконання: з проточкою</li><li>Кількість: 2 шт.</li></ul><p><b>Порада:</b> виставте обидві завіси на одній осі й спершу прихопіть зварюванням, перевірте хід стулки, а потім варіть повністю. Змастіть палець завіси.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[135]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="28563cf1daae3a51cef1b28a4606623a">срібло</param>
+<param paramcode="1120" name="Призначення" valuecode="b259ad2f7b803251f75226183e77bb6f,31c1c601e9bb25203cbabfa6b73a9e21">для двостулкових воріт і хвірток, для вхідних дверей</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="ebc81fc79555b1c1193e4c5d325a0ef2">зварний</param>
+<param paramcode="51" name="Вид" valuecode="qwaomtn8p4bhfqvb">точена</param>
+<param paramcode="78" name="Колір виробника" valuecode="681">сріблястий/сталь</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[2 петли, на одну створку. Цена указана за комплект.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[2 завіси, на одну стулку. Ціна вказана за комплект.]]></param>
+<param paramcode="8532" name="Діаметр"><![CDATA[30]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Диаметр 30 мм; Длина 135 мм; С проточкой; Комплект 2 шт; Для ворот и дверей]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Діаметр 30 мм; Довжина 135 мм; З проточкою; Комплект 2 шт; Для воріт і дверей]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[2]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="2471" name="Довжина"><![CDATA[135]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля; Диаметр: 30 мм; Длина: 135 мм; Количество: 2 шт; Исполнение: с проточкой]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса; Діаметр: 30 мм; Довжина: 135 мм; Кількість: 2 шт; Виконання: з проточкою]]></param>
+<weight>1150</weight>
+<width>60</width>
+<height>32</height>
+<length>140</length>
+</offer>
+<offer id="6687" available="true">
+<price>345.78</price>
+<price_old>364.73</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7977172938_zavis-d32h140-mm.jpg</picture>
+<picture>https://images.prom.ua/7616945143_zavis-d32h140-mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля приварная для ворот D32х140 мм с проточкой 2 шт</name>
+<name lang="ua">Завіса приварна для воріт D32х140 мм із проточкою 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Петля для ворот D32×140 мм с проточкой, 2 шт</b></p><p>На таких петлях навешивают калитки, ворота и металлические двери. Петля состоит из двух частей, поэтому створку можно снять, просто приподняв её.</p><p>Проточка помогает ровно выставить половинки перед сваркой. В комплекте 2 петли, на одну створку.</p><p><b>Преимущества</b></p><ul><li>Комплект на одну створку</li><li>Створка легко снимается</li><li>Проточка упрощает установку</li><li>Усиленный размер 32×140 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Калитки и ворота</li><li>Металлические двери и люки</li><li>Гараж, сарай, погреб</li><li>Ящики и шкафы из металла</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля для ворот и дверей</li><li>Диаметр: 32 мм</li><li>Длина: 140 мм</li><li>Исполнение: с проточкой</li><li>Количество: 2 шт.</li></ul><p><b>Совет:</b> выставьте обе петли на одной оси и сначала прихватите сваркой, проверьте ход створки, а потом варите полностью. Смажьте палец петли.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса для воріт D32×140 мм із проточкою, 2 шт</b></p><p>На таких завісах навішують хвіртки, ворота та металеві двері. Завіса складається з двох частин, тому стулку можна зняти, просто піднявши її.</p><p>Проточка допомагає рівно виставити половинки перед зварюванням. У комплекті 2 завіси, на одну стулку.</p><p><b>Переваги</b></p><ul><li>Комплект на одну стулку</li><li>Стулка легко знімається</li><li>Проточка спрощує встановлення</li><li>Посилений розмір 32×140 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртки та ворота</li><li>Металеві двері й люки</li><li>Гараж, сарай, погріб</li><li>Ящики та шафи з металу</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса для воріт і дверей</li><li>Діаметр: 32 мм</li><li>Довжина: 140 мм</li><li>Виконання: з проточкою</li><li>Кількість: 2 шт.</li></ul><p><b>Порада:</b> виставте обидві завіси на одній осі й спершу прихопіть зварюванням, перевірте хід стулки, а потім варіть повністю. Змастіть палець завіси.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[140]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="28563cf1daae3a51cef1b28a4606623a">срібло</param>
+<param paramcode="1120" name="Призначення" valuecode="b259ad2f7b803251f75226183e77bb6f,31c1c601e9bb25203cbabfa6b73a9e21">для двостулкових воріт і хвірток, для вхідних дверей</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="ebc81fc79555b1c1193e4c5d325a0ef2">зварний</param>
+<param paramcode="51" name="Вид" valuecode="qwaomtn8p4bhfqvb">точена</param>
+<param paramcode="78" name="Колір виробника" valuecode="681">сріблястий/сталь</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[2 петли, на одну створку. Цена указана за комплект.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[2 завіси, на одну стулку. Ціна вказана за комплект.]]></param>
+<param paramcode="8532" name="Діаметр"><![CDATA[32]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Диаметр 32 мм; Длина 140 мм; С проточкой; Комплект 2 шт; Для ворот и дверей]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Діаметр 32 мм; Довжина 140 мм; З проточкою; Комплект 2 шт; Для воріт і дверей]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[2]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="2471" name="Довжина"><![CDATA[140]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля; Диаметр: 32 мм; Длина: 140 мм; Количество: 2 шт; Исполнение: с проточкой]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса; Діаметр: 32 мм; Довжина: 140 мм; Кількість: 2 шт; Виконання: з проточкою]]></param>
+<weight>1350</weight>
+<width>64</width>
+<height>34</height>
+<length>145</length>
+</offer>
+<offer id="6719" available="true">
+<price>541.3</price>
+<price_old>569.48</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7977706885_zavis-d34h150-mm.jpg</picture>
+<picture>https://images.prom.ua/7616945143_zavis-d34h150-mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля приварная для ворот D34х150 мм с проточкой 2 шт</name>
+<name lang="ua">Завіса приварна для воріт D34х150 мм із проточкою 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Петля для ворот D34×150 мм с проточкой, 2 шт</b></p><p>На таких петлях навешивают калитки, ворота и металлические двери. Петля состоит из двух частей, поэтому створку можно снять, просто приподняв её.</p><p>Проточка помогает ровно выставить половинки перед сваркой. В комплекте 2 петли, на одну створку.</p><p><b>Преимущества</b></p><ul><li>Комплект на одну створку</li><li>Створка легко снимается</li><li>Проточка упрощает установку</li><li>Усиленный размер 34×150 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Калитки и ворота</li><li>Металлические двери и люки</li><li>Гараж, сарай, погреб</li><li>Ящики и шкафы из металла</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля для ворот и дверей</li><li>Диаметр: 34 мм</li><li>Длина: 150 мм</li><li>Исполнение: с проточкой</li><li>Количество: 2 шт.</li></ul><p><b>Совет:</b> выставьте обе петли на одной оси и сначала прихватите сваркой, проверьте ход створки, а потом варите полностью. Смажьте палец петли.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса для воріт D34×150 мм із проточкою, 2 шт</b></p><p>На таких завісах навішують хвіртки, ворота та металеві двері. Завіса складається з двох частин, тому стулку можна зняти, просто піднявши її.</p><p>Проточка допомагає рівно виставити половинки перед зварюванням. У комплекті 2 завіси, на одну стулку.</p><p><b>Переваги</b></p><ul><li>Комплект на одну стулку</li><li>Стулка легко знімається</li><li>Проточка спрощує встановлення</li><li>Посилений розмір 34×150 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртки та ворота</li><li>Металеві двері й люки</li><li>Гараж, сарай, погріб</li><li>Ящики та шафи з металу</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса для воріт і дверей</li><li>Діаметр: 34 мм</li><li>Довжина: 150 мм</li><li>Виконання: з проточкою</li><li>Кількість: 2 шт.</li></ul><p><b>Порада:</b> виставте обидві завіси на одній осі й спершу прихопіть зварюванням, перевірте хід стулки, а потім варіть повністю. Змастіть палець завіси.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[150]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="28563cf1daae3a51cef1b28a4606623a">срібло</param>
+<param paramcode="1120" name="Призначення" valuecode="b259ad2f7b803251f75226183e77bb6f,31c1c601e9bb25203cbabfa6b73a9e21">для двостулкових воріт і хвірток, для вхідних дверей</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="ebc81fc79555b1c1193e4c5d325a0ef2">зварний</param>
+<param paramcode="51" name="Вид" valuecode="qwaomtn8p4bhfqvb">точена</param>
+<param paramcode="78" name="Колір виробника" valuecode="681">сріблястий/сталь</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[2 петли, на одну створку. Цена указана за комплект.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[2 завіси, на одну стулку. Ціна вказана за комплект.]]></param>
+<param paramcode="8532" name="Діаметр"><![CDATA[34]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Диаметр 34 мм; Длина 150 мм; С проточкой; Комплект 2 шт; Для ворот и дверей]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Діаметр 34 мм; Довжина 150 мм; З проточкою; Комплект 2 шт; Для воріт і дверей]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[2]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="2471" name="Довжина"><![CDATA[150]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля; Диаметр: 34 мм; Длина: 150 мм; Количество: 2 шт; Исполнение: с проточкой]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса; Діаметр: 34 мм; Довжина: 150 мм; Кількість: 2 шт; Виконання: з проточкою]]></param>
+<weight>1650</weight>
+<width>68</width>
+<height>36</height>
+<length>155</length>
+</offer>
+<offer id="6734" available="true">
+<price>746.58</price>
+<price_old>791.95</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7977660253_zavis-d38h170-mm.jpg</picture>
+<picture>https://images.prom.ua/7616945143_zavis-d38h170-mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля приварная для ворот D38х170 мм с проточкой 2 шт</name>
+<name lang="ua">Завіса приварна для воріт D38х170 мм із проточкою 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Петля для ворот D38×170 мм с проточкой, 2 шт</b></p><p>На таких петлях навешивают калитки, ворота и металлические двери. Петля состоит из двух частей, поэтому створку можно снять, просто приподняв её.</p><p>Проточка помогает ровно выставить половинки перед сваркой. В комплекте 2 петли, на одну створку.</p><p><b>Преимущества</b></p><ul><li>Комплект на одну створку</li><li>Створка легко снимается</li><li>Проточка упрощает установку</li><li>Усиленный размер 38×170 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Калитки и ворота</li><li>Металлические двери и люки</li><li>Гараж, сарай, погреб</li><li>Ящики и шкафы из металла</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля для ворот и дверей</li><li>Диаметр: 38 мм</li><li>Длина: 170 мм</li><li>Исполнение: с проточкой</li><li>Количество: 2 шт.</li></ul><p><b>Совет:</b> выставьте обе петли на одной оси и сначала прихватите сваркой, проверьте ход створки, а потом варите полностью. Смажьте палец петли.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса для воріт D38×170 мм із проточкою, 2 шт</b></p><p>На таких завісах навішують хвіртки, ворота та металеві двері. Завіса складається з двох частин, тому стулку можна зняти, просто піднявши її.</p><p>Проточка допомагає рівно виставити половинки перед зварюванням. У комплекті 2 завіси, на одну стулку.</p><p><b>Переваги</b></p><ul><li>Комплект на одну стулку</li><li>Стулка легко знімається</li><li>Проточка спрощує встановлення</li><li>Посилений розмір 38×170 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртки та ворота</li><li>Металеві двері й люки</li><li>Гараж, сарай, погріб</li><li>Ящики та шафи з металу</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса для воріт і дверей</li><li>Діаметр: 38 мм</li><li>Довжина: 170 мм</li><li>Виконання: з проточкою</li><li>Кількість: 2 шт.</li></ul><p><b>Порада:</b> виставте обидві завіси на одній осі й спершу прихопіть зварюванням, перевірте хід стулки, а потім варіть повністю. Змастіть палець завіси.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[170]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="28563cf1daae3a51cef1b28a4606623a">срібло</param>
+<param paramcode="1120" name="Призначення" valuecode="b259ad2f7b803251f75226183e77bb6f,31c1c601e9bb25203cbabfa6b73a9e21">для двостулкових воріт і хвірток, для вхідних дверей</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="ebc81fc79555b1c1193e4c5d325a0ef2">зварний</param>
+<param paramcode="51" name="Вид" valuecode="qwaomtn8p4bhfqvb">точена</param>
+<param paramcode="78" name="Колір виробника" valuecode="681">сріблястий/сталь</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[2 петли, на одну створку. Цена указана за комплект.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[2 завіси, на одну стулку. Ціна вказана за комплект.]]></param>
+<param paramcode="8532" name="Діаметр"><![CDATA[38]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Диаметр 38 мм; Длина 170 мм; С проточкой; Комплект 2 шт; Для ворот и дверей]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Діаметр 38 мм; Довжина 170 мм; З проточкою; Комплект 2 шт; Для воріт і дверей]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[2]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="2471" name="Довжина"><![CDATA[170]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля; Диаметр: 38 мм; Длина: 170 мм; Количество: 2 шт; Исполнение: с проточкой]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса; Діаметр: 38 мм; Довжина: 170 мм; Кількість: 2 шт; Виконання: з проточкою]]></param>
+<weight>2350</weight>
+<width>76</width>
+<height>40</height>
+<length>175</length>
+</offer>
+<offer id="6736" available="true">
+<price>788.46</price>
+<price_old>844.96</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7977650555_zavis-d40h180-mm.jpg</picture>
+<picture>https://images.prom.ua/7616945143_zavis-d40h180-mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля приварная для ворот D40х180 мм с проточкой 2 шт</name>
+<name lang="ua">Завіса приварна для воріт D40х180 мм із проточкою 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Петля для ворот D40×180 мм с проточкой, 2 шт</b></p><p>На таких петлях навешивают калитки, ворота и металлические двери. Петля состоит из двух частей, поэтому створку можно снять, просто приподняв её.</p><p>Проточка помогает ровно выставить половинки перед сваркой. В комплекте 2 петли, на одну створку.</p><p><b>Преимущества</b></p><ul><li>Комплект на одну створку</li><li>Створка легко снимается</li><li>Проточка упрощает установку</li><li>Усиленный размер 40×180 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Калитки и ворота</li><li>Металлические двери и люки</li><li>Гараж, сарай, погреб</li><li>Ящики и шкафы из металла</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля для ворот и дверей</li><li>Диаметр: 40 мм</li><li>Длина: 180 мм</li><li>Исполнение: с проточкой</li><li>Количество: 2 шт.</li></ul><p><b>Совет:</b> выставьте обе петли на одной оси и сначала прихватите сваркой, проверьте ход створки, а потом варите полностью. Смажьте палец петли.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса для воріт D40×180 мм із проточкою, 2 шт</b></p><p>На таких завісах навішують хвіртки, ворота та металеві двері. Завіса складається з двох частин, тому стулку можна зняти, просто піднявши її.</p><p>Проточка допомагає рівно виставити половинки перед зварюванням. У комплекті 2 завіси, на одну стулку.</p><p><b>Переваги</b></p><ul><li>Комплект на одну стулку</li><li>Стулка легко знімається</li><li>Проточка спрощує встановлення</li><li>Посилений розмір 40×180 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртки та ворота</li><li>Металеві двері й люки</li><li>Гараж, сарай, погріб</li><li>Ящики та шафи з металу</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса для воріт і дверей</li><li>Діаметр: 40 мм</li><li>Довжина: 180 мм</li><li>Виконання: з проточкою</li><li>Кількість: 2 шт.</li></ul><p><b>Порада:</b> виставте обидві завіси на одній осі й спершу прихопіть зварюванням, перевірте хід стулки, а потім варіть повністю. Змастіть палець завіси.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[180]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="28563cf1daae3a51cef1b28a4606623a">срібло</param>
+<param paramcode="1120" name="Призначення" valuecode="b259ad2f7b803251f75226183e77bb6f,31c1c601e9bb25203cbabfa6b73a9e21">для двостулкових воріт і хвірток, для вхідних дверей</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="ebc81fc79555b1c1193e4c5d325a0ef2">зварний</param>
+<param paramcode="51" name="Вид" valuecode="qwaomtn8p4bhfqvb">точена</param>
+<param paramcode="78" name="Колір виробника" valuecode="681">сріблястий/сталь</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[2 петли, на одну створку. Цена указана за комплект.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[2 завіси, на одну стулку. Ціна вказана за комплект.]]></param>
+<param paramcode="8532" name="Діаметр"><![CDATA[40]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Диаметр 40 мм; Длина 180 мм; С проточкой; Комплект 2 шт; Для ворот и дверей]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Діаметр 40 мм; Довжина 180 мм; З проточкою; Комплект 2 шт; Для воріт і дверей]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[2]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="2471" name="Довжина"><![CDATA[180]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля; Диаметр: 40 мм; Длина: 180 мм; Количество: 2 шт; Исполнение: с проточкой]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса; Діаметр: 40 мм; Довжина: 180 мм; Кількість: 2 шт; Виконання: з проточкою]]></param>
+<weight>2750</weight>
+<width>80</width>
+<height>42</height>
+<length>185</length>
+</offer>
+<offer id="6096" available="true">
+<price>52.97</price>
+<price_old>57.12</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7959543582_zavesa-strela-140.jpg</picture>
+<picture>https://images.prom.ua/7046585768_zavesa-strela-140.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля-стрела воротная №140 черная накладная</name>
+<name lang="ua">Завіса-стріла воротна №140 чорна накладна</name>
+<description lang="ru"><![CDATA[<p><b>Петля-стрела воротная №140, черная</b></p><p>Накладная петля с длинным сужающимся крылом предназначена для навешивания деревянных ворот, калиток, ставней, дверей сарая и погреба.</p><p>Короткая пластина крепится к столбу или коробке, а длинное крыло к полотну. Такая форма распределяет вес вдоль полотна и стягивает доски, поэтому дверь меньше провисает.</p><p><b>Преимущества</b></p><ul><li>Длинное крыло держит вес полотна</li><li>Готовые отверстия под крепеж</li><li>Простой накладной монтаж</li><li>Черный цвет, аккуратный вид на дереве</li></ul><p><b>Где пригодится</b></p><ul><li>Деревянные ворота и калитки</li><li>Сарай, погреб, беседка</li><li>Ставни и люки</li><li>Хозяйственные постройки</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля-стрела накладная</li><li>Номер: 140</li><li>Цвет: черный</li><li>Материал: металл</li></ul><p><b>Совет:</b> на одно полотно ставьте не менее двух петель, на высокое или тяжелое три. Смазывайте ось, а под крепеж заранее просверлите отверстия, чтобы доска не треснула. Крепеж подбирается отдельно.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса-стріла воротна №140, чорна</b></p><p>Накладна завіса з довгим звуженим крилом призначена для навішування дерев'яних воріт, хвірток, віконниць, дверей сараю та погреба.</p><p>Коротка пластина кріпиться до стовпа або коробки, а довге крило до полотна. Така форма розподіляє вагу вздовж полотна та стягує дошки, тому двері менше провисають.</p><p><b>Переваги</b></p><ul><li>Довге крило тримає вагу полотна</li><li>Готові отвори під кріплення</li><li>Простий накладний монтаж</li><li>Чорний колір, акуратний вигляд на дереві</li></ul><p><b>Де знадобиться</b></p><ul><li>Дерев'яні ворота та хвіртки</li><li>Сарай, погріб, альтанка</li><li>Віконниці та люки</li><li>Господарські будівлі</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса-стріла накладна</li><li>Номер: 140</li><li>Колір: чорний</li><li>Матеріал: метал</li></ul><p><b>Порада:</b> на одне полотно ставте щонайменше дві завіси, на високе або важке три. Змащуйте вісь, а під кріплення заздалегідь просвердліть отвори, щоб дошка не тріснула. Кріплення підбирається окремо.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[140]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="7e0f893652c89548d352e4fe5e532744">чорний</param>
+<param paramcode="1120" name="Призначення" valuecode="b259ad2f7b803251f75226183e77bb6f">для двостулкових воріт і хвірток</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="3d76bf75f270bbe361d609d5f325acc7">накладні</param>
+<param paramcode="51" name="Вид" valuecode="vatp1oihepmhl420">стріла</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Петля-стрела воротная №140 черная накладная — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Завіса-стріла воротна №140 чорна накладна — 1 шт.]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Номер 140; Стрельчатая форма; Для дверей и ворот; Прочное навешивание; Хозяйственное применение]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Номер 140; Стрілчаста форма; Для дверей і воріт; Міцне навішування; Господарське застосування]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля стрельчатая; Номер: 140]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса стрілчаста; Номер: 140]]></param>
+<weight>90</weight>
+<width>60</width>
+<height>20</height>
+<length>145</length>
+</offer>
+<offer id="5994" available="true">
+<price>64.29</price>
+<price_old>68.52</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7935890167_zavesa-strela-200.jpg</picture>
+<picture>https://images.prom.ua/7046545381_zavesa-strela-200.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля-стрела воротная №200 черная накладная</name>
+<name lang="ua">Завіса-стріла воротна №200 чорна накладна</name>
+<description lang="ru"><![CDATA[<p><b>Петля-стрела воротная №200, черная</b></p><p>Накладная петля с длинным сужающимся крылом предназначена для навешивания деревянных ворот, калиток, ставней, дверей сарая и погреба.</p><p>Короткая пластина крепится к столбу или коробке, а длинное крыло к полотну. Такая форма распределяет вес вдоль полотна и стягивает доски, поэтому дверь меньше провисает.</p><p><b>Преимущества</b></p><ul><li>Длинное крыло держит вес полотна</li><li>Готовые отверстия под крепеж</li><li>Простой накладной монтаж</li><li>Черный цвет, аккуратный вид на дереве</li></ul><p><b>Где пригодится</b></p><ul><li>Деревянные ворота и калитки</li><li>Сарай, погреб, беседка</li><li>Ставни и люки</li><li>Хозяйственные постройки</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля-стрела накладная</li><li>Номер: 200</li><li>Цвет: черный</li><li>Материал: металл</li></ul><p><b>Совет:</b> на одно полотно ставьте не менее двух петель, на высокое или тяжелое три. Смазывайте ось, а под крепеж заранее просверлите отверстия, чтобы доска не треснула. Крепеж подбирается отдельно.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса-стріла воротна №200, чорна</b></p><p>Накладна завіса з довгим звуженим крилом призначена для навішування дерев'яних воріт, хвірток, віконниць, дверей сараю та погреба.</p><p>Коротка пластина кріпиться до стовпа або коробки, а довге крило до полотна. Така форма розподіляє вагу вздовж полотна та стягує дошки, тому двері менше провисають.</p><p><b>Переваги</b></p><ul><li>Довге крило тримає вагу полотна</li><li>Готові отвори під кріплення</li><li>Простий накладний монтаж</li><li>Чорний колір, акуратний вигляд на дереві</li></ul><p><b>Де знадобиться</b></p><ul><li>Дерев'яні ворота та хвіртки</li><li>Сарай, погріб, альтанка</li><li>Віконниці та люки</li><li>Господарські будівлі</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса-стріла накладна</li><li>Номер: 200</li><li>Колір: чорний</li><li>Матеріал: метал</li></ul><p><b>Порада:</b> на одне полотно ставте щонайменше дві завіси, на високе або важке три. Змащуйте вісь, а під кріплення заздалегідь просвердліть отвори, щоб дошка не тріснула. Кріплення підбирається окремо.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[200]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="7e0f893652c89548d352e4fe5e532744">чорний</param>
+<param paramcode="1120" name="Призначення" valuecode="b259ad2f7b803251f75226183e77bb6f">для двостулкових воріт і хвірток</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="3d76bf75f270bbe361d609d5f325acc7">накладні</param>
+<param paramcode="51" name="Вид" valuecode="vatp1oihepmhl420">стріла</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Петля-стрела воротная №200 черная накладная — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Завіса-стріла воротна №200 чорна накладна — 1 шт.]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Номер 200; Стрельчатая форма; Для дверей и ворот; Прочное навешивание; Хозяйственное применение]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Номер 200; Стрілчаста форма; Для дверей і воріт; Міцне навішування; Господарське застосування]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля стрельчатая; Номер: 200]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса стрілчаста; Номер: 200]]></param>
+<weight>150</weight>
+<width>60</width>
+<height>20</height>
+<length>205</length>
+</offer>
+<offer id="6097" available="true">
+<price>89.74</price>
+<price_old>95.91</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7959533834_zavesa-strela-400.jpg</picture>
+<picture>https://images.prom.ua/7046586654_zavesa-strela-400.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля-стрела воротная №400 черная накладная</name>
+<name lang="ua">Завіса-стріла воротна №400 чорна накладна</name>
+<description lang="ru"><![CDATA[<p><b>Петля-стрела воротная №400, черная</b></p><p>Накладная петля с длинным сужающимся крылом предназначена для навешивания деревянных ворот, калиток, ставней, дверей сарая и погреба.</p><p>Короткая пластина крепится к столбу или коробке, а длинное крыло к полотну. Такая форма распределяет вес вдоль полотна и стягивает доски, поэтому дверь меньше провисает.</p><p><b>Преимущества</b></p><ul><li>Длинное крыло держит вес полотна</li><li>Готовые отверстия под крепеж</li><li>Простой накладной монтаж</li><li>Черный цвет, аккуратный вид на дереве</li></ul><p><b>Где пригодится</b></p><ul><li>Деревянные ворота и калитки</li><li>Сарай, погреб, беседка</li><li>Ставни и люки</li><li>Хозяйственные постройки</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля-стрела накладная</li><li>Номер: 400</li><li>Цвет: черный</li><li>Материал: металл</li></ul><p><b>Совет:</b> на одно полотно ставьте не менее двух петель, на высокое или тяжелое три. Смазывайте ось, а под крепеж заранее просверлите отверстия, чтобы доска не треснула. Крепеж подбирается отдельно.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса-стріла воротна №400, чорна</b></p><p>Накладна завіса з довгим звуженим крилом призначена для навішування дерев'яних воріт, хвірток, віконниць, дверей сараю та погреба.</p><p>Коротка пластина кріпиться до стовпа або коробки, а довге крило до полотна. Така форма розподіляє вагу вздовж полотна та стягує дошки, тому двері менше провисають.</p><p><b>Переваги</b></p><ul><li>Довге крило тримає вагу полотна</li><li>Готові отвори під кріплення</li><li>Простий накладний монтаж</li><li>Чорний колір, акуратний вигляд на дереві</li></ul><p><b>Де знадобиться</b></p><ul><li>Дерев'яні ворота та хвіртки</li><li>Сарай, погріб, альтанка</li><li>Віконниці та люки</li><li>Господарські будівлі</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса-стріла накладна</li><li>Номер: 400</li><li>Колір: чорний</li><li>Матеріал: метал</li></ul><p><b>Порада:</b> на одне полотно ставте щонайменше дві завіси, на високе або важке три. Змащуйте вісь, а під кріплення заздалегідь просвердліть отвори, щоб дошка не тріснула. Кріплення підбирається окремо.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[400]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="7e0f893652c89548d352e4fe5e532744">чорний</param>
+<param paramcode="1120" name="Призначення" valuecode="b259ad2f7b803251f75226183e77bb6f">для двостулкових воріт і хвірток</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="3d76bf75f270bbe361d609d5f325acc7">накладні</param>
+<param paramcode="51" name="Вид" valuecode="vatp1oihepmhl420">стріла</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Петля-стрела воротная №400 черная накладная — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Завіса-стріла воротна №400 чорна накладна — 1 шт.]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Номер 400; Стрельчатая форма; Для дверей и ворот; Прочное навешивание; Хозяйственное применение]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Номер 400; Стрілчаста форма; Для дверей і воріт; Міцне навішування; Господарське застосування]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля стрельчатая; Номер: 400]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса стрілчаста; Номер: 400]]></param>
+<weight>450</weight>
+<width>70</width>
+<height>25</height>
+<length>410</length>
+</offer>
+<offer id="6534" available="true">
+<price>77.4</price>
+<price_old>82.89</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7972087987_zavisa-strila-300.jpg</picture>
+<picture>https://images.prom.ua/7581190357_zavisa-strila-300.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Петля-стрела воротная №300 накладная</name>
+<name lang="ua">Завіса-стріла воротна №300 накладна</name>
+<description lang="ru"><![CDATA[<p><b>Петля-стрела воротная №300</b></p><p>Накладная петля с длинным сужающимся крылом предназначена для навешивания деревянных ворот, калиток, ставней, дверей сарая и погреба.</p><p>Короткая пластина крепится к столбу или коробке, а длинное крыло к полотну. Такая форма распределяет вес вдоль полотна и стягивает доски, поэтому дверь меньше провисает.</p><p><b>Преимущества</b></p><ul><li>Длинное крыло держит вес полотна</li><li>Готовые отверстия под крепеж</li><li>Простой накладной монтаж</li><li>Аккуратный вид на дереве</li></ul><p><b>Где пригодится</b></p><ul><li>Деревянные ворота и калитки</li><li>Сарай, погреб, беседка</li><li>Ставни и люки</li><li>Хозяйственные постройки</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля-стрела накладная</li><li>Номер: 300</li><li>Материал: металл</li></ul><p><b>Совет:</b> на одно полотно ставьте не менее двух петель, на высокое или тяжелое три. Смазывайте ось, а под крепеж заранее просверлите отверстия, чтобы доска не треснула. Крепеж подбирается отдельно.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Завіса-стріла воротна №300</b></p><p>Накладна завіса з довгим звуженим крилом призначена для навішування дерев'яних воріт, хвірток, віконниць, дверей сараю та погреба.</p><p>Коротка пластина кріпиться до стовпа або коробки, а довге крило до полотна. Така форма розподіляє вагу вздовж полотна та стягує дошки, тому двері менше провисають.</p><p><b>Переваги</b></p><ul><li>Довге крило тримає вагу полотна</li><li>Готові отвори під кріплення</li><li>Простий накладний монтаж</li><li>Акуратний вигляд на дереві</li></ul><p><b>Де знадобиться</b></p><ul><li>Дерев'яні ворота та хвіртки</li><li>Сарай, погріб, альтанка</li><li>Віконниці та люки</li><li>Господарські будівлі</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: завіса-стріла накладна</li><li>Номер: 300</li><li>Матеріал: метал</li></ul><p><b>Порада:</b> на одне полотно ставте щонайменше дві завіси, на високе або важке три. Змащуйте вісь, а під кріплення заздалегідь просвердліть отвори, щоб дошка не тріснула. Кріплення підбирається окремо.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[300]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="7e0f893652c89548d352e4fe5e532744">чорний</param>
+<param paramcode="1120" name="Призначення" valuecode="e140fd163a5b6ca7c606a64ba91737b2">для кріплення</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="3d76bf75f270bbe361d609d5f325acc7">накладні</param>
+<param paramcode="51" name="Вид" valuecode="vatp1oihepmhl420">стріла</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Петля-стрела воротная №300 накладная — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Завіса-стріла воротна №300 накладна — 1 шт.]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Номер 300; Тип «стрела»; Для ворот и калиток; Длинная планка; Прочное крепление]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Номер 300; Тип «стріла»; Для воріт і хвірток; Довга планка; Міцне кріплення]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="8a2cb0fd6cdf7b2c55990b6eeb3a2365">сталь</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля-стрела; Номер: 300]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: завіса-стріла; Номер: 300]]></param>
+<weight>300</weight>
+<width>65</width>
+<height>25</height>
+<length>310</length>
+</offer>
+<offer id="6538" available="true">
+<price>65.1</price>
+<price_old>69.68</price_old>
+<availability>in_stock</availability>
+<category code="4334">Петлі дверні</category>
+<attribute_set code="4334">Петлі дверні</attribute_set>
+<picture>https://images.prom.ua/7972055364_petlya-elastichna-dlya.jpg</picture>
+<picture>https://images.prom.ua/7940220676_petlya-elastichna-dlya.jpg</picture>
+<vendor code="bda90c1b24644829af5c17b33b76128e">WoffMann</vendor>
+<name lang="ru">Петля эластичная для тента с шариком WoffMann 4 мм х 20 см 4 шт</name>
+<name lang="ua">Петля еластична для тенту з кулькою WoffMann 4 мм х 20 см 4 шт</name>
+<description lang="ru"><![CDATA[<p><b>Петля эластичная для тента с пластиковым шариком 4 мм × 20 см, 4 шт, WoffMann</b></p><p>Петлю продевают через люверс тента, обводят вокруг трубы или рейки и накидывают на шарик. Крепление готово за секунды, без узлов и инструмента.</p><p>Резинка пружинит на ветру, поэтому люверсы меньше рвутся, чем при жёсткой верёвке. В упаковке 4 петли,</p><p><b>Преимущества</b></p><ul><li>Крепится и снимается одной рукой</li><li>Гасит рывки ветра</li><li>Не нужно завязывать узлы</li><li>Можно использовать много раз</li></ul><p><b>Где пригодится</b></p><ul><li>Тент над двором, беседкой, бассейном</li><li>Рекламный баннер на каркасе</li><li>Укрытие дров, прицепа и техники</li><li>Палатка и кемпинг</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: петля эластичная с шариком</li><li>Диаметр: 4 мм</li><li>Длина: 20 см</li><li>Количество в упаковке: 4 шт.</li><li>Бренд: WoffMann</li></ul><p><b>Совет:</b> ставьте петлю в каждый люверс, тогда нагрузка делится равномерно. Не растягивайте резинку до предела и меняйте потрескавшиеся петли.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Петля еластична для тенту з пластиковою кулькою 4 мм × 20 см, 4 шт, WoffMann</b></p><p>Петлю протягують крізь люверс тенту, обводять навколо труби чи рейки й накидають на кульку. Кріплення готове за секунди, без вузлів та інструмента.</p><p>Гумка пружинить на вітрі, тому люверси рвуться менше, ніж із жорсткою мотузкою. В упаковці 4 петлі,</p><p><b>Переваги</b></p><ul><li>Кріпиться й знімається однією рукою</li><li>Гасить ривки вітру</li><li>Не потрібно зав'язувати вузли</li><li>Можна використовувати багато разів</li></ul><p><b>Де знадобиться</b></p><ul><li>Тент над двором, альтанкою, басейном</li><li>Рекламний банер на каркасі</li><li>Укриття дров, причепа й техніки</li><li>Намет і кемпінг</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: петля еластична з кулькою</li><li>Діаметр: 4 мм</li><li>Довжина: 20 см</li><li>Кількість в упаковці: 4 шт.</li><li>Бренд: WoffMann</li></ul><p><b>Порада:</b> ставте петлю в кожен люверс, тоді навантаження ділиться рівномірно. Не розтягуйте гумку до межі й міняйте потріскані петлі.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10776" name="Тип" valuecode="cluokqmi">петля</param>
+<param paramcode="4814" name="Висота"><![CDATA[200]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="1cecxo7y">пластик</param>
+<param paramcode="10602" name="Сторона відкриття" valuecode="d14482c1e02eadb4b6dc8399e41b8531">універсальна</param>
+<param paramcode="3361" name="Колір виробу" valuecode="7e0f893652c89548d352e4fe5e532744">чорний</param>
+<param paramcode="1120" name="Призначення" valuecode="e140fd163a5b6ca7c606a64ba91737b2">для кріплення</param>
+<param paramcode="10672" name="Спосіб встановлення" valuecode="3d76bf75f270bbe361d609d5f325acc7">накладні</param>
+<param paramcode="51" name="Вид" valuecode="cgzy6vtdy7izcxih">накладна</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Петля эластичная для тента с шариком WoffMann 4 мм х 20 см 4 шт — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Петля еластична для тенту з кулькою WoffMann 4 мм х 20 см 4 шт — 1 шт.]]></param>
+<param paramcode="8532" name="Діаметр"><![CDATA[4]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Диаметр 4 мм; Длина 20 см; Пластиковый шарик; 4 шт. в упаковке]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Діаметр 4 мм; Довжина 20 см; Пластикова кулька; 4 шт. в упаковці]]></param>
+<param paramcode="4334" name="Матеріал" valuecode="abb3feea53a56a5aa0301a2cf64fb0ce">пластик</param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[4]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="2471" name="Довжина"><![CDATA[200]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля эластичная для тентов; Диаметр: 4 мм; Длина: 20 см; Количество: 4 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: петля еластична для тентів; Діаметр: 4 мм; Довжина: 20 см; Кількість: 4 шт]]></param>
+<weight>90</weight>
+<width>120</width>
+<height>30</height>
+<length>200</length>
+</offer>
+</offers>
+</yml_catalog>
