@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 02:58">
+<offers>
+<offer id="4855" available="true">
+<price>493.79</price>
+<price_old>523.14</price_old>
+<availability>in_stock</availability>
+<category code="2677">Зварювальні маски</category>
+<attribute_set code="2677">Зварювальні маски</attribute_set>
+<picture>https://images.prom.ua/7910418041_maska-svarschika-profi.jpg</picture>
+<picture>https://images.prom.ua/6420324401_maska-svarschika-profi.jpg</picture>
+<picture>https://images.prom.ua/6420323482_maska-svarschika-profi.jpg</picture>
+<picture>https://images.prom.ua/6420322730_maska-svarschika-profi.jpg</picture>
+<vendor code="e906602a2dff4e139ee28ec21d8b0cbf">Profi</vendor>
+<name lang="ru">Маска сварщика Профи стекло 90х110 мм</name>
+<name lang="ua">Маска зварника Профі скло 90х110 мм</name>
+<description lang="ru"><![CDATA[<p><b>Маска сварщика «Профи», стекло 90×110 мм</b></p><p>Маска защищает глаза и лицо от яркого света дуги, искр и брызг металла при электросварке.</p><p>Окно рассчитано на стандартное стекло 90×110 мм, его легко заменить. В комплекте крепление на голову и накладка, поэтому руки остаются свободными.</p><p><b>Преимущества</b></p><ul><li>Стандартный размер стекла 90×110 мм</li><li>Крепление на голову, руки свободны</li><li>Накладка в комплекте</li><li>Защищает от искр и брызг</li></ul><p><b>Где пригодится</b></p><ul><li>Ручная дуговая сварка</li><li>Ремонт в гараже и хозяйстве</li><li>Сварка заборов, ворот, каркасов</li><li>Учебные мастерские</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: маска сварщика</li><li>Серия: «Профи»</li><li>Размер стекла: 90×110 мм</li><li>Комплектация: крепление, накладка</li><li>Артикул: 77-1119</li></ul><p><b>Безопасность:</b> перед работой проверьте, что светофильтр подходит к силе тока вашего аппарата, и замените треснувшее стекло. Не смотрите на дугу без маски.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Маска зварника «Профі», скло 90×110 мм</b></p><p>Маска захищає очі та обличчя від яскравого світла дуги, іскор і бризок металу під час електрозварювання.</p><p>Вікно розраховане на стандартне скло 90×110 мм, його легко замінити. У комплекті кріплення на голову й накладка, тому руки лишаються вільними.</p><p><b>Переваги</b></p><ul><li>Стандартний розмір скла 90×110 мм</li><li>Кріплення на голову, руки вільні</li><li>Накладка в комплекті</li><li>Захищає від іскор і бризок</li></ul><p><b>Де знадобиться</b></p><ul><li>Ручне дугове зварювання</li><li>Ремонт у гаражі та господарстві</li><li>Зварювання парканів, воріт, каркасів</li><li>Навчальні майстерні</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: маска зварника</li><li>Серія: «Профі»</li><li>Розмір скла: 90×110 мм</li><li>Комплектація: кріплення, накладка</li><li>Артикул: 77-1119</li></ul><p><b>Безпека:</b> перед роботою перевірте, що світлофільтр підходить до сили струму вашого апарата, і замініть тріснуте скло. Не дивіться на дугу без маски.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9021" name="Вид маски" valuecode="8298a4be4ba3ae7a86385753b3d8940b">традиційна маска</param>
+<param paramcode="9049" name="Тип зварювання" valuecode="7305eb5c04aa6739e8f8107ea3bdafaa,1ae931fb8239646bd6a728fd79ef0569">MМА, MIG/MAG</param>
+<param paramcode="9047" name="Тип" valuecode="9f4efe10c3970a241e97761158bdcaea">пасивна</param>
+<param paramcode="9043" name="Розмір світлофільтра" valuecode="f6491a25351bafd6ea291c82250987aa">110х90</param>
+<param paramcode="9026" name="Захисне скло" valuecode="7e3c5f776f14b09668518111ee7201d5">скло</param>
+<param paramcode="9036" name="Номер світлофільтра" valuecode="bf82ad95c45d171890c4a2f98e225fbf">С-5</param>
+<param paramcode="9025" name="Захист від випромінювання" valuecode="a7a9b412196bc37c00f7326ec999dcb9,e394f1a3bda932cdf82b3997eeb5b4d9">інфрачервоного, ультрафіолетового</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Стекло 90×110 мм; Крепление в комплекте; Накладка в комплекте; Защита лица и глаз; Для электродуговой сварки; Серия «Профи»]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Скло 90×110 мм; Кріплення в комплекті; Накладка в комплекті; Захист обличчя й очей; Для електродугового зварювання; Серія «Профі»]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="8294" name="Матеріал" valuecode="51d841183c4c52b1e597fbd7f091644d">пластик</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[крепление, накладка]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[кріплення, накладка]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="9044" name="Розташування регулювання" valuecode="2492e9ce29c0d14fb1fd0e402c4f27cd">відсутня</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<weight>385</weight>
+<width>240</width>
+<height>200</height>
+<length>340</length>
+</offer>
+</offers>
+</yml_catalog>
