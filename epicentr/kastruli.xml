@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 09:10">
+<offers>
+<offer id="6663" available="true">
+<price>248.42</price>
+<price_old>273.14</price_old>
+<availability>in_stock</availability>
+<category code="1708">Каструлі</category>
+<attribute_set code="1708">Каструлі</attribute_set>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Кастрюля алюминиевая 2,5 л с крышкой</name>
+<name lang="ua">Каструля алюмінієва 2,5 л з кришкою</name>
+<description lang="ru"><![CDATA[<p><b>Кастрюля алюминиевая 2,5 л с крышкой</b></p><p>Лёгкая кастрюля на каждый день. Алюминий быстро и равномерно прогревается, поэтому вода закипает быстрее, а расход газа меньше.</p><p>Объёма 2,5 л хватает на суп или кашу для 2–4 человек. Крышка в комплекте.</p><p><b>Преимущества</b></p><ul><li>Быстро нагревается</li><li>Лёгкая, не бьётся</li><li>Крышка в комплекте</li><li>Удобный объём 2,5 л</li></ul><p><b>Где пригодится</b></p><ul><li>Супы, каши, макароны, картошка</li><li>Домашняя кухня и дача</li><li>Поход и рыбалка</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: кастрюля</li><li>Материал: алюминий</li><li>Объём: 2,5 л</li><li>Крышка: есть</li></ul><p><b>Совет:</b> не храните в алюминиевой посуде готовую еду, особенно кислую и солёную. Мойте мягкой губкой, без абразива и посудомоечной машины.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Каструля алюмінієва 2,5 л з кришкою</b></p><p>Легка каструля на щодень. Алюміній швидко й рівномірно прогрівається, тому вода закипає швидше, а витрата газу менша.</p><p>Об'єму 2,5 л вистачає на суп чи кашу для 2–4 людей. Кришка в комплекті.</p><p><b>Переваги</b></p><ul><li>Швидко нагрівається</li><li>Легка, не б'ється</li><li>Кришка в комплекті</li><li>Зручний об'єм 2,5 л</li></ul><p><b>Де знадобиться</b></p><ul><li>Супи, каші, макарони, картопля</li><li>Домашня кухня та дача</li><li>Похід і риболовля</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: каструля</li><li>Матеріал: алюміній</li><li>Об'єм: 2,5 л</li><li>Кришка: є</li></ul><p><b>Порада:</b> не зберігайте в алюмінієвому посуді готову їжу, особливо кислу й солону. Мийте м'якою губкою, без абразиву та посудомийної машини.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="4936" name="Матеріал ручки" valuecode="6c696f9b5a627639c068d21f547f1533">алюміній</param>
+<param paramcode="6089" name="Наявність кришки" valuecode="7ba8280ad412d47d11f97d13053ebf66">з кришкою</param>
+<param paramcode="5299" name="Тип покриття" valuecode="67f033e917e289af05d98793dc001f48">без покриття</param>
+<param paramcode="5195" name="Тип" valuecode="301d1808d43171a8f075081e613030fa">каструля</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cda97fb08eda186db32c35530a77c169">срібло</param>
+<param paramcode="104" name="Об'єм"><![CDATA[2.5]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="wdlnhtlh">срібний</param>
+<param paramcode="4989" name="Сфера застосування" valuecode="73a804a542914c8c9aa62cfeefa44fd6,96ed84e57487e1fad411505af7487b27">для газових плит, для електричних плит</param>
+<param paramcode="4905" name="Матеріал" valuecode="ddfwquhj">алюміній</param>
+<param paramcode="13477" name="Декор" valuecode="8b9b6acd21f5d7d5fca4c8b13ff754b4">без малюнка</param>
+<param paramcode="2195" name="Діаметр"><![CDATA[16.8]]></param>
+<param paramcode="13718" name="Об'єм каструль" valuecode="72f14a64fd1fc0b6ff0376878202b28f">2,1-3</param>
+<param paramcode="4915" name="Матеріал кришки" valuecode="e10d292c728d483933d2a6c5e75a3e5f">алюміній</param>
+<param paramcode="187" name="Покриття" valuecode="be6ba56e6689696f6a630fcf1ba53f1f">без покриття</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: кастрюля; Материал: алюминий; Объём: 2,5 л; Крышка: есть]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: каструля; Матеріал: алюміній; Об'єм: 2,5 л; Кришка: є]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Кастрюля алюминиевая 2,5 л с крышкой — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Каструля алюмінієва 2,5 л з кришкою — 1 шт.]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<weight>550</weight>
+<width>210</width>
+<height>150</height>
+<length>280</length>
+</offer>
+</offers>
+</yml_catalog>
