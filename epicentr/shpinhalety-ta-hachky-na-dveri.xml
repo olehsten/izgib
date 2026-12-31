@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 08:10">
+<offers>
+<offer id="6492" available="false">
+<price>45.27</price>
+<price_old>49.22</price_old>
+<availability>out_of_stock</availability>
+<category code="4338">Шпінгалети та гачки на двері</category>
+<attribute_set code="4338">Шпінгалети та гачки на двері</attribute_set>
+<picture>https://images.prom.ua/7967730180_gachok-dvernij-65h150.jpg</picture>
+<picture>https://images.prom.ua/7581104428_gachok-dvernij-65h150.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Крючок дверной 6,5х150 мм цинк ветровой</name>
+<name lang="ua">Гачок дверний 6,5х150 мм цинк вітровий</name>
+<description lang="ru"><![CDATA[<p><b>Крючок дверной 6,5×150 мм, цинк</b></p><p>Простой способ закрыть дверь или удержать её открытой: крючок накидывают на петлю, и сквозняк не хлопает створкой.</p><p>Пруток толщиной 6,5 мм не гнётся от рывков ветра, длины 150 мм хватает для калитки и двери сарая. Цинк защищает от ржавчины на улице.</p><p><b>Преимущества</b></p><ul><li>Прочный пруток 6,5 мм</li><li>Цинковое покрытие от ржавчины</li><li>Закрывается одной рукой, без ключа</li><li>Быстрый монтаж в дерево</li></ul><p><b>Где пригодится</b></p><ul><li>Калитки и ворота</li><li>Сарай, погреб, курятник</li><li>Ставни и дачные двери</li><li>Фиксация двери в открытом положении</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: крючок дверной</li><li>Диаметр прутка: 6,5 мм</li><li>Длина: 150 мм</li><li>Покрытие: цинк</li></ul><p><b>Совет:</b> просверлите отверстие чуть тоньше резьбы, тогда крючок войдёт ровно и доска не треснет.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Гачок дверний 6,5×150 мм, цинк</b></p><p>Простий спосіб зачинити двері або втримати їх відчиненими: гачок накидають на петлю, і протяг не грюкає стулкою.</p><p>Пруток товщиною 6,5 мм не гнеться від поривів вітру, довжини 150 мм вистачає для хвіртки та дверей сараю. Цинк захищає від іржі надворі.</p><p><b>Переваги</b></p><ul><li>Міцний пруток 6,5 мм</li><li>Цинкове покриття від іржі</li><li>Зачиняється однією рукою, без ключа</li><li>Швидкий монтаж у дерево</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртки та ворота</li><li>Сарай, погріб, курник</li><li>Віконниці та дачні двері</li><li>Фіксація дверей у відчиненому положенні</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: гачок дверний</li><li>Діаметр прутка: 6,5 мм</li><li>Довжина: 150 мм</li><li>Покриття: цинк</li></ul><p><b>Порада:</b> просвердліть отвір трохи тонший за різьбу, тоді гачок увійде рівно й дошка не трісне.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="o57qfo25">метал</param>
+<param paramcode="78" name="Колір виробника" valuecode="o3egwfl5gnfxl7ys">цинк</param>
+<param paramcode="2471" name="Довжина"><![CDATA[150]]></param>
+<param paramcode="4427" name="Покриття" valuecode="c9a46eaa6857019bea51ac3d68f5d174">цинк</param>
+<param paramcode="10776" name="Тип" valuecode="zxc6tos6jvtjfrem">гачок на двері</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Крючок дверной 6,5х150 мм цинк ветровой — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Гачок дверний 6,5х150 мм цинк вітровий — 1 шт.]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="5820" name="Ширина"><![CDATA[6.5]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: крючок дверной; Размер: 6,5×150 мм; Покрытие: цинк]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: гачок дверний; Розмір: 6,5×150 мм; Покриття: цинк]]></param>
+<param paramcode="2854" name="Призначення" valuecode="5775fa5268436678f3b4a715f1ae4803">для дверей</param>
+<weight>50</weight>
+<width>25</width>
+<height>10</height>
+<length>165</length>
+</offer>
+<offer id="6480" available="true">
+<price>20.68</price>
+<price_old>22.65</price_old>
+<availability>in_stock</availability>
+<category code="4338">Шпінгалети та гачки на двері</category>
+<attribute_set code="4338">Шпінгалети та гачки на двері</attribute_set>
+<picture>https://images.prom.ua/7967825864_shpingalet-vikonnij-80h15h10mm.jpg</picture>
+<picture>https://images.prom.ua/7616925638_shpingalet-vikonnij-80h15h10mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Шпингалет оконный 80х15х10 мм задвижка</name>
+<name lang="ua">Шпінгалет віконний 80х15х10 мм засув</name>
+<description lang="ru"><![CDATA[<p><b>Шпингалет оконный 80×15×10 мм</b></p><p>Небольшой шпингалет фиксирует створку деревянного окна, форточку или лёгкую дверцу. Стержень входит в отверстие рамы и не даёт створке открыться от сквозняка.</p><p>Размер 80×15×10 мм незаметен на раме и подходит там, где большая задвижка не помещается. Ставится на шурупы.</p><p><b>Преимущества</b></p><ul><li>Компактный, подходит для узкой рамы</li><li>Простой механизм без ключа</li><li>Монтаж обычной отвёрткой</li><li>Недорогая замена сломанной фурнитуры</li></ul><p><b>Где пригодится</b></p><ul><li>Деревянные окна и форточки</li><li>Дверцы шкафов и тумб</li><li>Дача, сарай и хозблок</li><li>Небольшие люки и ставни</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: шпингалет оконный</li><li>Размер: 80×15×10 мм</li></ul><p><b>Совет:</b> сначала приложите шпингалет, отметьте и просверлите тонкие отверстия под шурупы, тогда дерево не треснет.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Шпінгалет віконний 80×15×10 мм</b></p><p>Невеликий шпінгалет фіксує стулку дерев'яного вікна, кватирку або легкі дверцята. Стрижень входить в отвір рами й не дає стулці відчинитися від протягу.</p><p>Розмір 80×15×10 мм непомітний на рамі та підходить там, де великий засув не поміщається. Ставиться на шурупи.</p><p><b>Переваги</b></p><ul><li>Компактний, підходить для вузької рами</li><li>Простий механізм без ключа</li><li>Монтаж звичайною викруткою</li><li>Недорога заміна зламаної фурнітури</li></ul><p><b>Де знадобиться</b></p><ul><li>Дерев'яні вікна та кватирки</li><li>Дверцята шаф і тумб</li><li>Дача, сарай і господарчий блок</li><li>Невеликі люки та віконниці</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: шпінгалет віконний</li><li>Розмір: 80×15×10 мм</li></ul><p><b>Порада:</b> спершу прикладіть шпінгалет, позначте й просвердліть тонкі отвори під шурупи, тоді дерево не трісне.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="78" name="Колір виробника" valuecode="bxk3r91inh7nsayn">жовтий цинк</param>
+<param paramcode="2471" name="Довжина"><![CDATA[80]]></param>
+<param paramcode="4427" name="Покриття" valuecode="f4b9ecc176ebd066a24bbb3dc5fea91e">жовтий цинк</param>
+<param paramcode="10776" name="Тип" valuecode="k2l4kwlm">шпінгалет</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Шпингалет оконный 80х15х10 мм задвижка — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Шпінгалет віконний 80х15х10 мм засув — 1 шт.]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: шпингалет оконный; Размер: 80×15×10 мм]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: шпінгалет віконний; Розмір: 80×15×10 мм]]></param>
+<weight>40</weight>
+<width>35</width>
+<height>12</height>
+<length>85</length>
+</offer>
+</offers>
+</yml_catalog>
