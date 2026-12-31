@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 04:47">
+<offers>
+<offer id="5829" available="true">
+<price>277.71</price>
+<price_old>301.12</price_old>
+<availability>in_stock</availability>
+<category code="2640">Ключі трубні та розвідні</category>
+<attribute_set code="2640">Ключі трубні та розвідні</attribute_set>
+<picture>https://images.prom.ua/7935428417_klyuch-razvodnoj-300mm.jpg</picture>
+<picture>https://images.prom.ua/7045537745_klyuch-razvodnoj-300mm.jpg</picture>
+<vendor code="pvcotmqc9fqnhw3k">Topex</vendor>
+<name lang="ru">Ключ разводной 300 мм TOPEX 35D124</name>
+<name lang="ua">Ключ розвідний 300 мм TOPEX 35D124</name>
+<description lang="ru"><![CDATA[<p><b>Ключ разводной 300 мм, TOPEX 35D124</b></p><p>Один ключ заменяет несколько рожковых: губки настраиваются колёсиком под нужную гайку или болт. Удобно, когда размер неизвестен или грани нестандартные.</p><p>Длина 300 мм даёт хороший рычаг для тугих соединений в сантехнике и технике.</p><p><b>Преимущества</b></p><ul><li>Плавная регулировка губок</li><li>Длинный рычаг 300 мм</li><li>Заменяет набор рожковых ключей</li><li>Бренд TOPEX</li></ul><p><b>Где пригодится</b></p><ul><li>Сантехника и отопление</li><li>Ремонт авто и техники</li><li>Сборка конструкций</li><li>Дом, гараж, дача</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ключ разводной</li><li>Длина: 300 мм</li><li>Артикул: 35D124</li><li>Бренд: TOPEX</li></ul><p><b>Совет:</b> плотно сведите губки по граням и тяните так, чтобы усилие шло на неподвижную губку. Не бейте по ключу молотком и не надевайте трубу для удлинения.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ключ розвідний 300 мм, TOPEX 35D124</b></p><p>Один ключ замінює кілька ріжкових: губки налаштовуються коліщатком під потрібну гайку чи болт. Зручно, коли розмір невідомий або грані нестандартні.</p><p>Довжина 300 мм дає хороший важіль для тугих з'єднань у сантехніці й техніці.</p><p><b>Переваги</b></p><ul><li>Плавне регулювання губок</li><li>Довгий важіль 300 мм</li><li>Замінює набір ріжкових ключів</li><li>Бренд TOPEX</li></ul><p><b>Де знадобиться</b></p><ul><li>Сантехніка й опалення</li><li>Ремонт авто та техніки</li><li>Складання конструкцій</li><li>Дім, гараж, дача</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ключ розвідний</li><li>Довжина: 300 мм</li><li>Артикул: 35D124</li><li>Бренд: TOPEX</li></ul><p><b>Порада:</b> щільно зведіть губки по гранях і тягніть так, щоб зусилля йшло на нерухому губку. Не бийте по ключу молотком і не надягайте трубу для подовження.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[35D124]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[300]]></param>
+<param paramcode="11978" name="Вид" valuecode="9d8d136a2fa5dce024aac3a196111ed9">розвідний</param>
+<param paramcode="8388" name="Розвід губок ключа"><![CDATA[34]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="pol">Польща</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ключ разводной; Длина: 300 мм; Модель: 35D124]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ключ розвідний; Довжина: 300 мм; Модель: 35D124]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>650</weight>
+<width>75</width>
+<height>20</height>
+<length>300</length>
+</offer>
+<offer id="5654" available="true">
+<price>151.09</price>
+<price_old>162.22</price_old>
+<availability>in_stock</availability>
+<category code="2640">Ключі трубні та розвідні</category>
+<attribute_set code="2640">Ключі трубні та розвідні</attribute_set>
+<picture>https://images.prom.ua/7913000601_klyuch-razvodnoj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902917971_klyuch-razvodnoj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Ключ разводной 150 мм MASTERTOOL 76-0221 раскрытие 0-20 мм CrV</name>
+<name lang="ua">Ключ розвідний 150 мм MASTERTOOL 76-0221 розкриття 0-20 мм CrV</name>
+<description lang="ru"><![CDATA[<p><b>Ключ разводной MASTERTOOL 150 мм, 0–20 мм, CrV</b></p><p>Один разводной ключ заменяет несколько рожковых. Губки сдвигаются червяком под нужную гайку, раскрытие от 0 до 20 мм.</p><p>Корпус из хромованадиевой стали CrV, фосфатированное покрытие защищает от ржавчины и не даёт бликов. Длина 150 мм.</p><p><b>Преимущества</b></p><ul><li>Подходит к гайкам разных размеров</li><li>Прочная сталь CrV</li><li>Фосфатированное покрытие от ржавчины</li><li>Губки сходятся до нуля</li></ul><p><b>Где пригодится</b></p><ul><li>Сантехника: краны, шланги, сифоны</li><li>Ремонт авто и велосипеда</li><li>Сборка мебели и техники</li><li>Набор слесаря</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ключ разводной</li><li>Длина: 150 мм</li><li>Раскрытие: 0–20 мм</li><li>Материал: сталь CrV</li><li>Покрытие: фосфатированное</li><li>Бренд: MASTERTOOL</li><li>Артикул: 76-0221</li></ul><p><b>Совет:</b> затягивайте губки вплотную к граням и тяните в сторону подвижной губки, тогда ключ не сорвётся и не смажет гайку.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ключ розвідний MASTERTOOL 150 мм, 0–20 мм, CrV</b></p><p>Один розвідний ключ замінює кілька ріжкових. Губки зсуваються черв'яком під потрібну гайку, розкриття від 0 до 20 мм.</p><p>Корпус із хромованадієвої сталі CrV, фосфатоване покриття захищає від іржі та не дає відблисків. Довжина 150 мм.</p><p><b>Переваги</b></p><ul><li>Підходить до гайок різних розмірів</li><li>Міцна сталь CrV</li><li>Фосфатоване покриття від іржі</li><li>Губки сходяться до нуля</li></ul><p><b>Де знадобиться</b></p><ul><li>Сантехніка: крани, шланги, сифони</li><li>Ремонт авто та велосипеда</li><li>Складання меблів і техніки</li><li>Набір слюсаря</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ключ розвідний</li><li>Довжина: 150 мм</li><li>Розкриття: 0–20 мм</li><li>Матеріал: сталь CrV</li><li>Покриття: фосфатоване</li><li>Бренд: MASTERTOOL</li><li>Артикул: 76-0221</li></ul><p><b>Порада:</b> затягуйте губки впритул до граней і тягніть у бік рухомої губки, тоді ключ не зірветься й не зіб'є гайку.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[76-0221]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[150]]></param>
+<param paramcode="11978" name="Вид" valuecode="9d8d136a2fa5dce024aac3a196111ed9">розвідний</param>
+<param paramcode="8388" name="Розвід губок ключа"><![CDATA[20]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ключ разводной; Длина: 150 мм; Раскрытие: 0–20 мм; Материал: CrV; Покрытие: фосфатирование]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ключ розвідний; Довжина: 150 мм; Розкриття: 0–20 мм; Матеріал: CrV; Покриття: фосфатування]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>150</weight>
+<width>45</width>
+<height>15</height>
+<length>155</length>
+</offer>
+<offer id="5655" available="true">
+<price>183.37</price>
+<price_old>199.03</price_old>
+<availability>in_stock</availability>
+<category code="2640">Ключі трубні та розвідні</category>
+<attribute_set code="2640">Ключі трубні та розвідні</attribute_set>
+<picture>https://images.prom.ua/7912998081_klyuch-razvodnoj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902918116_klyuch-razvodnoj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Ключ разводной 200 мм MASTERTOOL 76-0222 раскрытие 0-25 мм CrV</name>
+<name lang="ua">Ключ розвідний 200 мм MASTERTOOL 76-0222 розкриття 0-25 мм CrV</name>
+<description lang="ru"><![CDATA[<p><b>Ключ разводной MASTERTOOL 200 мм, 0–25 мм, CrV</b></p><p>Один разводной ключ заменяет несколько рожковых. Губки сдвигаются червяком под нужную гайку, раскрытие от 0 до 25 мм.</p><p>Корпус из хромованадиевой стали CrV, фосфатированное покрытие защищает от ржавчины и не даёт бликов. Длина 200 мм.</p><p><b>Преимущества</b></p><ul><li>Подходит к гайкам разных размеров</li><li>Прочная сталь CrV</li><li>Фосфатированное покрытие от ржавчины</li><li>Губки сходятся до нуля</li></ul><p><b>Где пригодится</b></p><ul><li>Сантехника: краны, шланги, сифоны</li><li>Ремонт авто и велосипеда</li><li>Сборка мебели и техники</li><li>Набор слесаря</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ключ разводной</li><li>Длина: 200 мм</li><li>Раскрытие: 0–25 мм</li><li>Материал: сталь CrV</li><li>Покрытие: фосфатированное</li><li>Бренд: MASTERTOOL</li><li>Артикул: 76-0222</li></ul><p><b>Совет:</b> затягивайте губки вплотную к граням и тяните в сторону подвижной губки, тогда ключ не сорвётся и не смажет гайку.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ключ розвідний MASTERTOOL 200 мм, 0–25 мм, CrV</b></p><p>Один розвідний ключ замінює кілька ріжкових. Губки зсуваються черв'яком під потрібну гайку, розкриття від 0 до 25 мм.</p><p>Корпус із хромованадієвої сталі CrV, фосфатоване покриття захищає від іржі та не дає відблисків. Довжина 200 мм.</p><p><b>Переваги</b></p><ul><li>Підходить до гайок різних розмірів</li><li>Міцна сталь CrV</li><li>Фосфатоване покриття від іржі</li><li>Губки сходяться до нуля</li></ul><p><b>Де знадобиться</b></p><ul><li>Сантехніка: крани, шланги, сифони</li><li>Ремонт авто та велосипеда</li><li>Складання меблів і техніки</li><li>Набір слюсаря</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ключ розвідний</li><li>Довжина: 200 мм</li><li>Розкриття: 0–25 мм</li><li>Матеріал: сталь CrV</li><li>Покриття: фосфатоване</li><li>Бренд: MASTERTOOL</li><li>Артикул: 76-0222</li></ul><p><b>Порада:</b> затягуйте губки впритул до граней і тягніть у бік рухомої губки, тоді ключ не зірветься й не зіб'є гайку.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[76-0222]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[200]]></param>
+<param paramcode="11978" name="Вид" valuecode="9d8d136a2fa5dce024aac3a196111ed9">розвідний</param>
+<param paramcode="8388" name="Розвід губок ключа"><![CDATA[25]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ключ разводной; Длина: 200 мм; Раскрытие: 0–25 мм; Материал: CrV; Покрытие: фосфатирование]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ключ розвідний; Довжина: 200 мм; Розкриття: 0–25 мм; Матеріал: CrV; Покриття: фосфатування]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>270</weight>
+<width>55</width>
+<height>17</height>
+<length>205</length>
+</offer>
+<offer id="4748" available="false">
+<price>293.71</price>
+<price_old>322</price_old>
+<availability>out_of_stock</availability>
+<category code="2640">Ключі трубні та розвідні</category>
+<attribute_set code="2640">Ключі трубні та розвідні</attribute_set>
+<picture>https://images.prom.ua/8015344518_klyuch-rozvidnij-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6384853677_klyuch-rozvidnij-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Ключ разводной 250 мм MASTERTOOL 76-0123 раскрытие 0-30 мм C45/Ni ручка TPR</name>
+<name lang="ua">Ключ розвідний 250 мм MASTERTOOL 76-0123 розкриття 0-30 мм C45/Ni ручка TPR</name>
+<description lang="ru"><![CDATA[<p><b>Ключ разводной MASTERTOOL 250 мм, 0–30 мм, C45</b></p><p>Один разводной ключ заменяет несколько рожковых. Губки сдвигаются червяком под нужную гайку, раскрытие от 0 до 30 мм.</p><p>Корпус из углеродистой стали C45 с никелевым покрытием, которое защищает от ржавчины. Ручка со вставкой TPR не скользит в руке. Длина 250 мм.</p><p><b>Преимущества</b></p><ul><li>Подходит к гайкам разных размеров</li><li>Прочная сталь C45</li><li>Никелевое покрытие и ручка TPR</li><li>Губки сходятся до нуля</li></ul><p><b>Где пригодится</b></p><ul><li>Сантехника: краны, шланги, сифоны</li><li>Ремонт авто и велосипеда</li><li>Сборка мебели и техники</li><li>Набор слесаря</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ключ разводной</li><li>Длина: 250 мм</li><li>Раскрытие: 0–30 мм</li><li>Материал: сталь C45</li><li>Покрытие: никель</li><li>Ручка: с покрытием TPR</li><li>Бренд: MASTERTOOL</li><li>Артикул: 76-0123</li></ul><p><b>Совет:</b> затягивайте губки вплотную к граням и тяните в сторону подвижной губки, тогда ключ не сорвётся и не смажет гайку.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ключ розвідний MASTERTOOL 250 мм, 0–30 мм, C45</b></p><p>Один розвідний ключ замінює кілька ріжкових. Губки зсуваються черв'яком під потрібну гайку, розкриття від 0 до 30 мм.</p><p>Корпус із вуглецевої сталі C45 з нікелевим покриттям, яке захищає від іржі. Ручка зі вставкою TPR не ковзає в руці. Довжина 250 мм.</p><p><b>Переваги</b></p><ul><li>Підходить до гайок різних розмірів</li><li>Міцна сталь C45</li><li>Нікелеве покриття й ручка TPR</li><li>Губки сходяться до нуля</li></ul><p><b>Де знадобиться</b></p><ul><li>Сантехніка: крани, шланги, сифони</li><li>Ремонт авто та велосипеда</li><li>Складання меблів і техніки</li><li>Набір слюсаря</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ключ розвідний</li><li>Довжина: 250 мм</li><li>Розкриття: 0–30 мм</li><li>Матеріал: сталь C45</li><li>Покриття: нікель</li><li>Ручка: з покриттям TPR</li><li>Бренд: MASTERTOOL</li><li>Артикул: 76-0123</li></ul><p><b>Порада:</b> затягуйте губки впритул до граней і тягніть у бік рухомої губки, тоді ключ не зірветься й не зіб'є гайку.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[76-0123]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[250]]></param>
+<param paramcode="11978" name="Вид" valuecode="9d8d136a2fa5dce024aac3a196111ed9">розвідний</param>
+<param paramcode="8388" name="Розвід губок ключа"><![CDATA[30]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ключ разводной; Длина: 250 мм; Раскрытие губок: 0–30 мм; Материал: сталь C45, никель; Рукоятка: TPR накладка]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ключ розвідний; Довжина: 250 мм; Розкриття губок: 0–30 мм; Матеріал: сталь C45, нікель; Рукоятка: TPR накладка]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>501</weight>
+<width>65</width>
+<height>20</height>
+<length>250</length>
+</offer>
+<offer id="5656" available="true">
+<price>230.46</price>
+<price_old>247.24</price_old>
+<availability>in_stock</availability>
+<category code="2640">Ключі трубні та розвідні</category>
+<attribute_set code="2640">Ключі трубні та розвідні</attribute_set>
+<picture>https://images.prom.ua/7912995968_klyuch-razvodnoj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902918117_klyuch-razvodnoj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Ключ разводной 250 мм MASTERTOOL 76-0223 раскрытие 0-30 мм CrV</name>
+<name lang="ua">Ключ розвідний 250 мм MASTERTOOL 76-0223 розкриття 0-30 мм CrV</name>
+<description lang="ru"><![CDATA[<p><b>Ключ разводной MASTERTOOL 250 мм, 0–30 мм, CrV</b></p><p>Один разводной ключ заменяет несколько рожковых. Губки сдвигаются червяком под нужную гайку, раскрытие от 0 до 30 мм.</p><p>Корпус из хромованадиевой стали CrV, фосфатированное покрытие защищает от ржавчины и не даёт бликов. Длина 250 мм.</p><p><b>Преимущества</b></p><ul><li>Подходит к гайкам разных размеров</li><li>Прочная сталь CrV</li><li>Фосфатированное покрытие от ржавчины</li><li>Губки сходятся до нуля</li></ul><p><b>Где пригодится</b></p><ul><li>Сантехника: краны, шланги, сифоны</li><li>Ремонт авто и велосипеда</li><li>Сборка мебели и техники</li><li>Набор слесаря</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ключ разводной</li><li>Длина: 250 мм</li><li>Раскрытие: 0–30 мм</li><li>Материал: сталь CrV</li><li>Покрытие: фосфатированное</li><li>Бренд: MASTERTOOL</li><li>Артикул: 76-0223</li></ul><p><b>Совет:</b> затягивайте губки вплотную к граням и тяните в сторону подвижной губки, тогда ключ не сорвётся и не смажет гайку.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ключ розвідний MASTERTOOL 250 мм, 0–30 мм, CrV</b></p><p>Один розвідний ключ замінює кілька ріжкових. Губки зсуваються черв'яком під потрібну гайку, розкриття від 0 до 30 мм.</p><p>Корпус із хромованадієвої сталі CrV, фосфатоване покриття захищає від іржі та не дає відблисків. Довжина 250 мм.</p><p><b>Переваги</b></p><ul><li>Підходить до гайок різних розмірів</li><li>Міцна сталь CrV</li><li>Фосфатоване покриття від іржі</li><li>Губки сходяться до нуля</li></ul><p><b>Де знадобиться</b></p><ul><li>Сантехніка: крани, шланги, сифони</li><li>Ремонт авто та велосипеда</li><li>Складання меблів і техніки</li><li>Набір слюсаря</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ключ розвідний</li><li>Довжина: 250 мм</li><li>Розкриття: 0–30 мм</li><li>Матеріал: сталь CrV</li><li>Покриття: фосфатоване</li><li>Бренд: MASTERTOOL</li><li>Артикул: 76-0223</li></ul><p><b>Порада:</b> затягуйте губки впритул до граней і тягніть у бік рухомої губки, тоді ключ не зірветься й не зіб'є гайку.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[76-0223]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[250]]></param>
+<param paramcode="11978" name="Вид" valuecode="9d8d136a2fa5dce024aac3a196111ed9">розвідний</param>
+<param paramcode="8388" name="Розвід губок ключа"><![CDATA[30]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ключ разводной; Длина: 250 мм; Раскрытие: 0–30 мм; Материал: CrV; Покрытие: фосфатирование]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ключ розвідний; Довжина: 250 мм; Розкриття: 0–30 мм; Матеріал: CrV; Покриття: фосфатування]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>460</weight>
+<width>65</width>
+<height>20</height>
+<length>255</length>
+</offer>
+<offer id="5657" available="true">
+<price>320.46</price>
+<price_old>349.96</price_old>
+<availability>in_stock</availability>
+<category code="2640">Ключі трубні та розвідні</category>
+<attribute_set code="2640">Ключі трубні та розвідні</attribute_set>
+<picture>https://images.prom.ua/7912994003_klyuch-razvodnoj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902918118_klyuch-razvodnoj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Ключ разводной 300 мм MASTERTOOL 76-0224 раскрытие 0-35 мм CrV</name>
+<name lang="ua">Ключ розвідний 300 мм MASTERTOOL 76-0224 розкриття 0-35 мм CrV</name>
+<description lang="ru"><![CDATA[<p><b>Ключ разводной MASTERTOOL 300 мм, 0–35 мм, CrV</b></p><p>Один разводной ключ заменяет несколько рожковых. Губки сдвигаются червяком под нужную гайку, раскрытие от 0 до 35 мм.</p><p>Корпус из хромованадиевой стали CrV, фосфатированное покрытие защищает от ржавчины и не даёт бликов. Длина 300 мм.</p><p><b>Преимущества</b></p><ul><li>Подходит к гайкам разных размеров</li><li>Прочная сталь CrV</li><li>Фосфатированное покрытие от ржавчины</li><li>Губки сходятся до нуля</li></ul><p><b>Где пригодится</b></p><ul><li>Сантехника: краны, шланги, сифоны</li><li>Ремонт авто и велосипеда</li><li>Сборка мебели и техники</li><li>Набор слесаря</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ключ разводной</li><li>Длина: 300 мм</li><li>Раскрытие: 0–35 мм</li><li>Материал: сталь CrV</li><li>Покрытие: фосфатированное</li><li>Бренд: MASTERTOOL</li><li>Артикул: 76-0224</li></ul><p><b>Совет:</b> затягивайте губки вплотную к граням и тяните в сторону подвижной губки, тогда ключ не сорвётся и не смажет гайку.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ключ розвідний MASTERTOOL 300 мм, 0–35 мм, CrV</b></p><p>Один розвідний ключ замінює кілька ріжкових. Губки зсуваються черв'яком під потрібну гайку, розкриття від 0 до 35 мм.</p><p>Корпус із хромованадієвої сталі CrV, фосфатоване покриття захищає від іржі та не дає відблисків. Довжина 300 мм.</p><p><b>Переваги</b></p><ul><li>Підходить до гайок різних розмірів</li><li>Міцна сталь CrV</li><li>Фосфатоване покриття від іржі</li><li>Губки сходяться до нуля</li></ul><p><b>Де знадобиться</b></p><ul><li>Сантехніка: крани, шланги, сифони</li><li>Ремонт авто та велосипеда</li><li>Складання меблів і техніки</li><li>Набір слюсаря</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ключ розвідний</li><li>Довжина: 300 мм</li><li>Розкриття: 0–35 мм</li><li>Матеріал: сталь CrV</li><li>Покриття: фосфатоване</li><li>Бренд: MASTERTOOL</li><li>Артикул: 76-0224</li></ul><p><b>Порада:</b> затягуйте губки впритул до граней і тягніть у бік рухомої губки, тоді ключ не зірветься й не зіб'є гайку.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[76-0224]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[300]]></param>
+<param paramcode="11978" name="Вид" valuecode="9d8d136a2fa5dce024aac3a196111ed9">розвідний</param>
+<param paramcode="8388" name="Розвід губок ключа"><![CDATA[35]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ключ разводной; Длина: 300 мм; Раскрытие: 0–35 мм; Материал: CrV; Покрытие: фосфатирование]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ключ розвідний; Довжина: 300 мм; Розкриття: 0–35 мм; Матеріал: CrV; Покриття: фосфатування]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>720</weight>
+<width>80</width>
+<height>22</height>
+<length>305</length>
+</offer>
+<offer id="3236" available="true">
+<price>1271.02</price>
+<price_old>1340.65</price_old>
+<availability>in_stock</availability>
+<category code="2640">Ключі трубні та розвідні</category>
+<attribute_set code="2640">Ключі трубні та розвідні</attribute_set>
+<picture>https://images.prom.ua/7794875371_klyuch-razvodnoj-matrix.jpg</picture>
+<picture>https://images.prom.ua/207384569_klyuch-razvodnoj-matrix.jpg</picture>
+<vendor code="yelzkq0owkjxszyf">MTX</vendor>
+<name lang="ru">Ключ разводной Matrix 450 мм</name>
+<name lang="ua">Ключ розвідний Matrix 450 мм</name>
+<description lang="ru"><![CDATA[<p><b>Ключ разводной Matrix 450 мм</b></p><p>Разводной ключ Matrix длиной 450 мм. Подвижная губка позволяет подстроить ключ под разные размеры гаек, болтов и труб, а длинная ручка даёт большой момент. Один инструмент заменяет несколько рожковых ключей.</p><p><b>Преимущества</b></p><ul><li>Длина 450 мм — длинное плечо, большой момент</li><li>Подвижная губка — под разные размеры креплений</li><li>Один ключ вместо нескольких</li><li>Бренд Matrix</li><li>Пригоден для сантехники, авто и строительства</li><li>Удобен в мастерской и на даче</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж и демонтаж сантехники</li><li>Закручивание больших гаек и болтов</li><li>Ремонт авто и техники</li><li>Строительные и слесарные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ключ разводной</li><li>Бренд: Matrix</li><li>Длина: 450 мм</li></ul><p><b>Уход:</b> очищайте после использования от грязи и влаги, храните в сухом месте, чтобы избежать коррозии.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ключ розвідний Matrix 450 мм</b></p><p>Розвідний ключ Matrix довжиною 450 мм. Рухома губка дозволяє підлаштувати ключ під різні розміри гайок, болтів і труб, а довга ручка дає великий момент. Один інструмент замінює кілька ріжкових ключів.</p><p><b>Переваги</b></p><ul><li>Довжина 450 мм — довге плече, великий момент</li><li>Рухома губка — під різні розміри кріплень</li><li>Один ключ замість кількох</li><li>Бренд Matrix</li><li>Придатний для сантехніки, авто й будівництва</li><li>Зручний у майстерні й на дачі</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж і демонтаж сантехніки</li><li>Закручування великих гайок і болтів</li><li>Ремонт авто й техніки</li><li>Будівельні та слюсарні роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ключ розвідний</li><li>Бренд: Matrix</li><li>Довжина: 450 мм</li></ul><p><b>Догляд:</b> очищайте після використання від бруду й вологи, зберігайте в сухому місці, щоб уникнути корозії.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[155119]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[450]]></param>
+<param paramcode="11978" name="Вид" valuecode="9d8d136a2fa5dce024aac3a196111ed9">розвідний</param>
+<param paramcode="8388" name="Розвід губок ключа"><![CDATA[50]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ключ разводной; Длина: 450 мм]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ключ розвідний; Довжина: 450 мм]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>1900</weight>
+<width>110</width>
+<height>30</height>
+<length>455</length>
+</offer>
+<offer id="2608" available="true">
+<price>2557.42</price>
+<price_old>2790.16</price_old>
+<availability>in_stock</availability>
+<category code="2640">Ключі трубні та розвідні</category>
+<attribute_set code="2640">Ключі трубні та розвідні</attribute_set>
+<picture>https://images.prom.ua/7794862797_klyuch-trubnyj-rychazhnyj.jpg</picture>
+<picture>https://images.prom.ua/6917605433_klyuch-trubnyj-rychazhnyj.jpg</picture>
+<vendor code="0dd628dc0e5c45589ec603db25e1f1a8">BERG</vendor>
+<name lang="ru">Ключ трубный рычажный 90 градусов 2 дюйм 560 мм Cr-V</name>
+<name lang="ua">Ключ трубний важільний 90 градусів 2 дюйм 560 мм Cr-V</name>
+<description lang="ru"><![CDATA[<p><b>Ключ трубный рычажный 90° 2" 560 мм</b></p><p>Трубный рычажный ключ 90° на 2 дюйма длиной 560 мм из стали Cr-V (хром-ванадий). Угол захвата 90° позволяет работать с трубами и фитингами в тесных местах, а длинное плечо даёт большой момент затяжки и откручивания.</p><p><b>Преимущества</b></p><ul><li>Сталь Cr-V — прочный инструмент</li><li>Угол 90° удобен в тесных местах</li><li>Длина 560 мм — длинное плечо, большой момент</li><li>Захват труб до 2 дюймов</li><li>Пригоден для сантехнических работ</li><li>Надёжный для мастерской и ремонта</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж и демонтаж сантехнических труб</li><li>Закручивание и откручивание фитингов</li><li>Ремонт водопровода и отопления</li><li>Работа с круглыми деталями</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ключ трубный рычажный</li><li>Угол: 90°</li><li>Размер: 2"</li><li>Длина: 560 мм</li><li>Материал: Cr-V</li></ul><p><b>Уход:</b> очищайте после работы от грязи, храните в сухом месте, чтобы избежать коррозии.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ключ трубний важільний 90° 2" 560 мм</b></p><p>Трубний важільний ключ 90° на 2 дюйми довжиною 560 мм зі сталі Cr-V (хром-ванадій). Кут захоплення 90° дозволяє працювати з трубами та фітингами в тісних місцях, а довге плече дає великий момент затягування й відкручування.</p><p><b>Переваги</b></p><ul><li>Сталь Cr-V — міцний інструмент</li><li>Кут 90° зручний у тісних місцях</li><li>Довжина 560 мм — довге плече, великий момент</li><li>Захоплення труб до 2 дюймів</li><li>Придатний для сантехнічних робіт</li><li>Надійний для майстерні й ремонту</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж і демонтаж сантехнічних труб</li><li>Закручування та відкручування фітингів</li><li>Ремонт водопроводу й опалення</li><li>Робота з круглими деталями</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ключ трубний важільний</li><li>Кут: 90°</li><li>Розмір: 2"</li><li>Довжина: 560 мм</li><li>Матеріал: Cr-V</li></ul><p><b>Догляд:</b> очищайте після роботи від бруду, зберігайте в сухому місці, щоб уникнути корозії.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[749-302]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[560]]></param>
+<param paramcode="11978" name="Вид" valuecode="eca6266b8b9c7ab5e991a525358e1809">трубний</param>
+<param paramcode="8388" name="Розвід губок ключа"><![CDATA[60]]></param>
+<param paramcode="8390" name="Кут губок до рукоятки" valuecode="1ffe54d0e2ceec8fd2d86ce597eebf05">90</param>
+<param paramcode="8386" name="Тип" valuecode="23d3c2daeed40ddf41ffb702d15eb27e">важільний</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="chn">Китай</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ключ трубный рычажный; Угол: 90°; Размер: 2"; Длина: 560 мм; Материал: Cr-V]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ключ трубний важільний; Кут: 90°; Розмір: 2"; Довжина: 560 мм; Матеріал: Cr-V]]></param>
+<param paramcode="11405" name="Максимальний діаметр затискання" valuecode="64d5b5db66b9d00de7388df0d4fc888f">2</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>2900</weight>
+<width>100</width>
+<height>45</height>
+<length>560</length>
+</offer>
+<offer id="5601" available="true">
+<price>181.44</price>
+<price_old>197.64</price_old>
+<availability>in_stock</availability>
+<category code="2640">Ключі трубні та розвідні</category>
+<attribute_set code="2640">Ключі трубні та розвідні</attribute_set>
+<picture>https://images.prom.ua/7912691998_schiptsy-trubnye-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902916816_schiptsy-trubnye-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Клещи трубные переставные 175 мм MASTERTOOL 25-4175 сталь CrV</name>
+<name lang="ua">Кліщі трубні переставні 175 мм MASTERTOOL 25-4175 сталь CrV</name>
+<description lang="ru"><![CDATA[<p><b>Клещи трубные MASTERTOOL 175 мм, CrV</b></p><p>Трубные клещи крепко держат круглые детали: трубы, муфты, накидные гайки сифонов. Захват переставляется под нужный диаметр.</p><p>Компактная длина 175 мм удобна в тесных местах. Хромованадиевая сталь CrV выдерживает нагрузку, фосфатированное покрытие защищает от ржавчины.</p><p><b>Преимущества</b></p><ul><li>Надёжно держат круглую деталь</li><li>Регулируются под разный диаметр</li><li>Прочная сталь CrV</li><li>Покрытие от ржавчины</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж и ремонт труб</li><li>Накидные гайки, муфты, сифоны</li><li>Прикипевшие соединения</li><li>Гараж и мастерская</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: клещи трубные</li><li>Длина: 175 мм</li><li>Материал: сталь CrV</li><li>Покрытие: фосфатированное</li><li>Бренд: MASTERTOOL</li><li>Артикул: 25-4175</li></ul><p><b>Совет:</b> на хромированные детали подложите ткань или кожу, зубья оставляют следы. Не надевайте на ручки трубу как рычаг.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Кліщі трубні MASTERTOOL 175 мм, CrV</b></p><p>Трубні кліщі міцно тримають круглі деталі: труби, муфти, накидні гайки сифонів. Захват переставляється під потрібний діаметр.</p><p>Компактна довжина 175 мм зручна в тісних місцях. Хромованадієва сталь CrV витримує навантаження, фосфатоване покриття захищає від іржі.</p><p><b>Переваги</b></p><ul><li>Надійно тримають круглу деталь</li><li>Регулюються під різний діаметр</li><li>Міцна сталь CrV</li><li>Покриття від іржі</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж і ремонт труб</li><li>Накидні гайки, муфти, сифони</li><li>Прикипілі з'єднання</li><li>Гараж і майстерня</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: кліщі трубні</li><li>Довжина: 175 мм</li><li>Матеріал: сталь CrV</li><li>Покриття: фосфатоване</li><li>Бренд: MASTERTOOL</li><li>Артикул: 25-4175</li></ul><p><b>Порада:</b> на хромовані деталі підкладіть тканину або шкіру, зуби лишають сліди. Не надягайте на ручки трубу як важіль.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[25-4175]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[175]]></param>
+<param paramcode="11978" name="Вид" valuecode="eca6266b8b9c7ab5e991a525358e1809">трубний</param>
+<param paramcode="8388" name="Розвід губок ключа"><![CDATA[28]]></param>
+<param paramcode="8297" name="Матеріал рукоятки" valuecode="27d79d2e8d3866d7023d2febda6073be">хромованадієва сталь</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: щипцы трубные; Длина: 175 мм; Материал: CrV; Покрытие: фосфатирование]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: кліщі трубні; Довжина: 175 мм; Матеріал: CrV; Покриття: фосфатування]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>230</weight>
+<width>60</width>
+<height>20</height>
+<length>180</length>
+</offer>
+<offer id="5658" available="true">
+<price>248.01</price>
+<price_old>265.52</price_old>
+<availability>in_stock</availability>
+<category code="2640">Ключі трубні та розвідні</category>
+<attribute_set code="2640">Ключі трубні та розвідні</attribute_set>
+<picture>https://images.prom.ua/7912991624_schiptsy-trubnye-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902918119_schiptsy-trubnye-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Клещи трубные переставные 250 мм MASTERTOOL 25-4250 сталь CrV</name>
+<name lang="ua">Кліщі трубні переставні 250 мм MASTERTOOL 25-4250 сталь CrV</name>
+<description lang="ru"><![CDATA[<p><b>Клещи трубные MASTERTOOL 250 мм, CrV</b></p><p>Трубные клещи крепко держат круглые детали: трубы, муфты, накидные гайки сифонов. Захват переставляется под нужный диаметр.</p><p>Длина 250 мм даёт хороший рычаг. Хромованадиевая сталь CrV выдерживает нагрузку, фосфатированное покрытие защищает от ржавчины.</p><p><b>Преимущества</b></p><ul><li>Надёжно держат круглую деталь</li><li>Регулируются под разный диаметр</li><li>Прочная сталь CrV</li><li>Покрытие от ржавчины</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж и ремонт труб</li><li>Накидные гайки, муфты, сифоны</li><li>Прикипевшие соединения</li><li>Гараж и мастерская</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: клещи трубные</li><li>Длина: 250 мм</li><li>Материал: сталь CrV</li><li>Покрытие: фосфатированное</li><li>Бренд: MASTERTOOL</li><li>Артикул: 25-4250</li></ul><p><b>Совет:</b> на хромированные детали подложите ткань или кожу, зубья оставляют следы. Не надевайте на ручки трубу как рычаг.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Кліщі трубні MASTERTOOL 250 мм, CrV</b></p><p>Трубні кліщі міцно тримають круглі деталі: труби, муфти, накидні гайки сифонів. Захват переставляється під потрібний діаметр.</p><p>Довжина 250 мм дає хороший важіль. Хромованадієва сталь CrV витримує навантаження, фосфатоване покриття захищає від іржі.</p><p><b>Переваги</b></p><ul><li>Надійно тримають круглу деталь</li><li>Регулюються під різний діаметр</li><li>Міцна сталь CrV</li><li>Покриття від іржі</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж і ремонт труб</li><li>Накидні гайки, муфти, сифони</li><li>Прикипілі з'єднання</li><li>Гараж і майстерня</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: кліщі трубні</li><li>Довжина: 250 мм</li><li>Матеріал: сталь CrV</li><li>Покриття: фосфатоване</li><li>Бренд: MASTERTOOL</li><li>Артикул: 25-4250</li></ul><p><b>Порада:</b> на хромовані деталі підкладіть тканину або шкіру, зуби лишають сліди. Не надягайте на ручки трубу як важіль.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[25-4250]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[250]]></param>
+<param paramcode="11978" name="Вид" valuecode="eca6266b8b9c7ab5e991a525358e1809">трубний</param>
+<param paramcode="8388" name="Розвід губок ключа"><![CDATA[35]]></param>
+<param paramcode="8297" name="Матеріал рукоятки" valuecode="27d79d2e8d3866d7023d2febda6073be">хромованадієва сталь</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: щипцы трубные; Длина: 250 мм; Материал: CrV; Покрытие: фосфатирование]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: кліщі трубні; Довжина: 250 мм; Матеріал: CrV; Покриття: фосфатування]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>420</weight>
+<width>70</width>
+<height>25</height>
+<length>255</length>
+</offer>
+<offer id="5659" available="true">
+<price>352.93</price>
+<price_old>378.55</price_old>
+<availability>in_stock</availability>
+<category code="2640">Ключі трубні та розвідні</category>
+<attribute_set code="2640">Ключі трубні та розвідні</attribute_set>
+<picture>https://images.prom.ua/7912989648_schiptsy-trubnye-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902918120_schiptsy-trubnye-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Клещи трубные переставные 300 мм MASTERTOOL 25-4300 сталь CrV</name>
+<name lang="ua">Кліщі трубні переставні 300 мм MASTERTOOL 25-4300 сталь CrV</name>
+<description lang="ru"><![CDATA[<p><b>Клещи трубные MASTERTOOL 300 мм, CrV</b></p><p>Трубные клещи крепко держат круглые детали: трубы, муфты, накидные гайки сифонов. Захват переставляется под нужный диаметр.</p><p>Длина 300 мм даёт хороший рычаг. Хромованадиевая сталь CrV выдерживает нагрузку, фосфатированное покрытие защищает от ржавчины.</p><p><b>Преимущества</b></p><ul><li>Надёжно держат круглую деталь</li><li>Регулируются под разный диаметр</li><li>Прочная сталь CrV</li><li>Покрытие от ржавчины</li></ul><p><b>Где пригодится</b></p><ul><li>Монтаж и ремонт труб</li><li>Накидные гайки, муфты, сифоны</li><li>Прикипевшие соединения</li><li>Гараж и мастерская</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: клещи трубные</li><li>Длина: 300 мм</li><li>Материал: сталь CrV</li><li>Покрытие: фосфатированное</li><li>Бренд: MASTERTOOL</li><li>Артикул: 25-4300</li></ul><p><b>Совет:</b> на хромированные детали подложите ткань или кожу, зубья оставляют следы. Не надевайте на ручки трубу как рычаг.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Кліщі трубні MASTERTOOL 300 мм, CrV</b></p><p>Трубні кліщі міцно тримають круглі деталі: труби, муфти, накидні гайки сифонів. Захват переставляється під потрібний діаметр.</p><p>Довжина 300 мм дає хороший важіль. Хромованадієва сталь CrV витримує навантаження, фосфатоване покриття захищає від іржі.</p><p><b>Переваги</b></p><ul><li>Надійно тримають круглу деталь</li><li>Регулюються під різний діаметр</li><li>Міцна сталь CrV</li><li>Покриття від іржі</li></ul><p><b>Де знадобиться</b></p><ul><li>Монтаж і ремонт труб</li><li>Накидні гайки, муфти, сифони</li><li>Прикипілі з'єднання</li><li>Гараж і майстерня</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: кліщі трубні</li><li>Довжина: 300 мм</li><li>Матеріал: сталь CrV</li><li>Покриття: фосфатоване</li><li>Бренд: MASTERTOOL</li><li>Артикул: 25-4300</li></ul><p><b>Порада:</b> на хромовані деталі підкладіть тканину або шкіру, зуби лишають сліди. Не надягайте на ручки трубу як важіль.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[25-4300]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[300]]></param>
+<param paramcode="11978" name="Вид" valuecode="eca6266b8b9c7ab5e991a525358e1809">трубний</param>
+<param paramcode="8388" name="Розвід губок ключа"><![CDATA[45]]></param>
+<param paramcode="8297" name="Матеріал рукоятки" valuecode="27d79d2e8d3866d7023d2febda6073be">хромованадієва сталь</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: щипцы трубные; Длина: 300 мм; Материал: CrV; Покрытие: фосфатирование]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: кліщі трубні; Довжина: 300 мм; Матеріал: CrV; Покриття: фосфатування]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>620</weight>
+<width>75</width>
+<height>25</height>
+<length>305</length>
+</offer>
+<offer id="4324" available="true">
+<price>238.81</price>
+<price_old>253.03</price_old>
+<availability>in_stock</availability>
+<category code="2640">Ключі трубні та розвідні</category>
+<attribute_set code="2640">Ключі трубні та розвідні</attribute_set>
+<picture>https://images.prom.ua/7874688705_schiptsi-trubni-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6384849533_schiptsi-trubni-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Щипцы трубные MASTERTOOL American type 200 мм C45/HRC 44-48</name>
+<name lang="ua">Щипці трубні MASTERTOOL American type 200 мм C45/HRC 44-48</name>
+<description lang="ru"><![CDATA[<p><b>Щипцы трубные MASTERTOOL American type 200 мм, C45/HRC 44-48</b></p><p>Трубные щипцы MASTERTOOL American type длиной 200 мм из стали C45 (твёрдость HRC 44-48). Щипцы позволяют удерживать и поворачивать трубы, круглые детали, гайки и фитинги. Подходят для сантехнических, монтажных и слесарных работ.</p><p>Трубные щипцы American type с регулируемым раскрытием губок захватывают трубы, фитинги, гайки и круглые детали. Подходят для сантехнических работ и ремонта. Сталь C45 закалена до HRC 44–48.</p><p><b>Преимущества</b></p><ul><li>Длина 200 мм</li><li>Сталь C45, HRC 44-48</li><li>Для труб и круглых деталей</li><li>Прочные губки</li><li>Для сантехнических работ</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Сантехнические работы</li><li>Монтаж и разборка труб</li><li>Слесарные работы</li><li>Ремонт и обслуживание техники</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: щипцы трубные American type</li><li>Бренд: MASTERTOOL</li><li>Длина: 200 мм</li><li>Сталь: C45</li><li>Твёрдость: HRC 44-48</li></ul><p><b>Уход:</b> после работы протрите от грязи, храните в сухом месте.</p><p><b>Совет:</b> подбирайте раскрытие губок по диаметру детали — так щипцы держат крепче и не мнут поверхность.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Щипці трубні MASTERTOOL American type 200 мм, C45/HRC 44-48</b></p><p>Трубні щипці MASTERTOOL American type довжиною 200 мм зі сталі C45 (твердість HRC 44-48). Щипці з регульованим захопленням дозволяють утримувати та повертати труби, круглі деталі, гайки й фітинги. Підходять для сантехнічних, монтажних і слюсарних робіт.</p><p>Трубні щипці American type з регульованим розкриттям губок захоплюють труби, фітинги, гайки й круглі деталі. Підходять для сантехнічних робіт і ремонту. Сталь C45 загартована до HRC 44–48.</p><p><b>Переваги</b></p><ul><li>Довжина 200 мм</li><li>Сталь C45, HRC 44-48</li><li>Для труб і круглих деталей</li><li>Міцні губки</li><li>Для сантехнічних робіт</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Сантехнічні роботи</li><li>Монтаж і розбирання труб</li><li>Слюсарні роботи</li><li>Ремонт і обслуговування техніки</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: щипці трубні American type</li><li>Бренд: MASTERTOOL</li><li>Довжина: 200 мм</li><li>Сталь: C45</li><li>Твердість: HRC 44-48</li></ul><p><b>Догляд:</b> після роботи протріть від бруду, зберігайте в сухому місці.</p><p><b>Порада:</b> добирайте розкриття губок за діаметром деталі — так щипці тримають міцніше й не м'януть поверхню.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[22-4200]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[200]]></param>
+<param paramcode="11978" name="Вид" valuecode="eca6266b8b9c7ab5e991a525358e1809">трубний</param>
+<param paramcode="8388" name="Розвід губок ключа"><![CDATA[30]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: щипцы трубные American type; Длина: 200 мм; Сталь: C45; Твёрдость: HRC 44-48]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: щипці трубні American type; Довжина: 200 мм; Сталь: C45; Твердість: HRC 44-48]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>330</weight>
+<width>60</width>
+<height>25</height>
+<length>210</length>
+</offer>
+</offers>
+</yml_catalog>
