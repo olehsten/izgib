@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 06:36">
+<offers>
+<offer id="5881" available="true">
+<price>465.31</price>
+<price_old>509.85</price_old>
+<availability>in_stock</availability>
+<category code="8758">Шпильки різьбові</category>
+<attribute_set code="8758">Шпильки різьбові</attribute_set>
+<picture>https://images.prom.ua/7935619093_shpilka-24-mm.jpg</picture>
+<picture>https://images.prom.ua/7051932317_shpilka-24-mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Шпилька резьбовая М24 24 мм</name>
+<name lang="ua">Шпилька різьбова М24 24 мм</name>
+<description lang="ru"><![CDATA[<p><b>Шпилька резьбовая 24 мм (М24)</b></p><p>Толстая шпилька для соединений, где обычного болта не хватает по длине или прочности: балки, фундаменты, станки, металлоконструкции.</p><p>Резьба идёт по стержню, поэтому гайку можно поставить в любом месте, а лишнюю длину отрезать. Длину и класс прочности уточните у менеджера.</p><p><b>Преимущества</b></p><ul><li>Большой диаметр 24 мм</li><li>Длину легко подогнать</li><li>Стягивает толстые детали</li><li>Стандартные гайки и шайбы</li></ul><p><b>Где пригодится</b></p><ul><li>Балки и стропила</li><li>Крепление станков</li><li>Металлоконструкции</li><li>Фундаментные крепления</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: шпилька резьбовая</li><li>Диаметр: 24 мм</li></ul><p><b>Совет:</b> перед отрезкой накрутите гайку: когда вы её скрутите, она поправит резьбу. Под гайку ставьте широкую шайбу.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Шпилька різьбова 24 мм (М24)</b></p><p>Товста шпилька для з'єднань, де звичайного болта не вистачає за довжиною чи міцністю: балки, фундаменти, верстати, металоконструкції.</p><p>Різьба йде по стрижню, тому гайку можна поставити в будь-якому місці, а зайву довжину відрізати. Довжину та клас міцності уточніть у менеджера.</p><p><b>Переваги</b></p><ul><li>Великий діаметр 24 мм</li><li>Довжину легко підігнати</li><li>Стягує товсті деталі</li><li>Стандартні гайки та шайби</li></ul><p><b>Де знадобиться</b></p><ul><li>Балки та крокви</li><li>Кріплення верстатів</li><li>Металоконструкції</li><li>Фундаментні кріплення</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: шпилька різьбова</li><li>Діаметр: 24 мм</li></ul><p><b>Порада:</b> перед відрізанням накрутіть гайку: коли ви її скрутите, вона поправить різьбу. Під гайку ставте широку шайбу.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10442" name="Вид різьби" valuecode="5073437c162c2be9603d0746aebe070f">метрична</param>
+<param paramcode="2471" name="Довжина"><![CDATA[1000]]></param>
+<param paramcode="4905" name="Матеріал" valuecode="ot0xknvx">сталь</param>
+<param paramcode="8532" name="Діаметр"><![CDATA[24]]></param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[1]]></param>
+<param paramcode="4427" name="Покриття" valuecode="26c3d8e71ad538dfd5aa800903d341dd">білий цинк</param>
+<param paramcode="6241" name="Стандарт" valuecode="54441b099397bac5fa17ea9cd71ee644">DIN 975</param>
+<param paramcode="7165" name="Популярні запити" valuecode="68e2ce88fb17d70da3f94a987e953bc8,c1ebfdd93ffe7df05f6772208ac3220f">прут, стрижень метричний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="10777" name="Крок різьби" valuecode="ubzlitlrdm7r8wi0">3,0</param>
+<weight>2900</weight>
+<width>24</width>
+<height>24</height>
+<length>1000</length>
+</offer>
+</offers>
+</yml_catalog>
