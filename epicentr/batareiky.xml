@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 07:27">
+<offers>
+<offer id="4517" available="true">
+<price>112.04</price>
+<price_old>120.37</price_old>
+<availability>in_stock</availability>
+<category code="198">Батарейки</category>
+<attribute_set code="198">Батарейки</attribute_set>
+<picture>https://images.prom.ua/7881078800_akumulyator-enerlight-professional.jpg</picture>
+<picture>https://images.prom.ua/6389975026_akumulyator-enerlight-professional.jpg</picture>
+<vendor code="lk5mwrjpeuytkfjf">Enerlight</vendor>
+<name lang="ru">Аккумулятор ENERLIGHT PROFESSIONAL AAA 800 мА·ч блистер 2 шт</name>
+<name lang="ua">Акумулятор ENERLIGHT PROFESSIONAL AAA 800 мА·год блістер 2 шт</name>
+<description lang="ru"><![CDATA[<p><b>Аккумулятор ENERLIGHT PROFESSIONAL AAA 800 мА·ч, блистер 2 шт</b></p><p>Аккумуляторы ENERLIGHT PROFESSIONAL типоразмера AAA (мизинчиковые) ёмкостью 800 мА·ч в блистере по 2 штуки. Аккумуляторы можно многократно заряжать, что экономит на батарейках. Подходят для пультов, фонарей, игрушек, часов и другой техники, работающей от элементов AAA.</p><p><b>Преимущества</b></p><ul><li>Типоразмер AAA</li><li>Ёмкость 800 мА·ч</li><li>В блистере 2 шт.</li><li>Многократная зарядка</li><li>Экономия на батарейках</li><li>Серия PROFESSIONAL</li></ul><p><b>Где пригодится</b></p><ul><li>Пульты и мышки</li><li>Фонари и игрушки</li><li>Часы и бытовая техника</li><li>Фото- и радиотехника</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: аккумулятор AAA</li><li>Бренд: ENERLIGHT</li><li>Серия: PROFESSIONAL</li><li>Ёмкость: 800 мА·ч</li><li>Упаковка: блистер 2 шт.</li></ul><p><b>Безопасность и хранение:</b> заряжайте в совместимом зарядном устройстве, не разбирайте, храните в сухом месте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Акумулятор ENERLIGHT PROFESSIONAL AAA 800 мА·год, блістер 2 шт</b></p><p>Акумулятори ENERLIGHT PROFESSIONAL типорозміру AAA (мізинчикові) ємністю 800 мА·год у блістері по 2 штуки. Акумулятори можна багаторазово заряджати, що економить на батарейках. Підходять для пультів, ліхтарів, іграшок, годинників та іншої техніки, яка працює від елементів AAA.</p><p><b>Переваги</b></p><ul><li>Типорозмір AAA</li><li>Ємність 800 мА·год</li><li>У блістері 2 шт.</li><li>Багаторазове заряджання</li><li>Економія на батарейках</li><li>Серія PROFESSIONAL</li></ul><p><b>Де знадобиться</b></p><ul><li>Пульти та мишки</li><li>Ліхтарі та іграшки</li><li>Годинники й побутова техніка</li><li>Фото- та радіотехніка</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: акумулятор AAA</li><li>Бренд: ENERLIGHT</li><li>Серія: PROFESSIONAL</li><li>Ємність: 800 мА·год</li><li>Упаковка: блістер 2 шт.</li></ul><p><b>Безпека та зберігання:</b> заряджайте в сумісному зарядному пристрої, не розбирайте, зберігайте в сухому місці.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[30310102]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6472" name="Типорозмір елемента живлення" valuecode="f239e5735ff0d83e6ffac69dfec24222">AAA (мізинчикові)</param>
+<param paramcode="152" name="Тип пристрою" valuecode="uk1446284917x3r3">акумулятор</param>
+<param paramcode="1002" name="Тип батареї" valuecode="1f271079b75f59ba1897e884ce3f9138">Ni-MH</param>
+<param paramcode="6788" name="Кількість в комплекті"><![CDATA[2]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16913" name="Напруга" valuecode="db3501bda2a4c98e285f82c4f082cb88">1,2 В</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: аккумулятор AAA; Серия: PROFESSIONAL; Ёмкость: 800 мА·ч; Упаковка: блистер 2 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: акумулятор AAA; Серія: PROFESSIONAL; Ємність: 800 мА·год; Упаковка: блістер 2 шт]]></param>
+<param paramcode="5609" name="Напруга"><![CDATA[1.2]]></param>
+<param paramcode="17821" name="Тип позитивного контакту" valuecode="5e723cdc62053222e32a36c510c33eae">з клемним виступом (Button Top)</param>
+<param paramcode="5490" name="Ємність"><![CDATA[800]]></param>
+<weight>35</weight>
+<width>80</width>
+<height>15</height>
+<length>110</length>
+</offer>
+<offer id="5986" available="true">
+<price>41.1</price>
+<price_old>43.91</price_old>
+<availability>in_stock</availability>
+<category code="198">Батарейки</category>
+<attribute_set code="198">Батарейки</attribute_set>
+<picture>https://images.prom.ua/7935690638_batarejki-varta-cr.jpg</picture>
+<picture>https://images.prom.ua/7046543764_batarejki-varta-cr.jpg</picture>
+<vendor code="mpa02s1heny9p1sg">Varta</vendor>
+<name lang="ru">Батарейка VARTA CR2016 литиевая 3 В 1 шт в блистере</name>
+<name lang="ua">Батарейка VARTA CR2016 літієва 3 В 1 шт у блістері</name>
+<description lang="ru"><![CDATA[<p><b>Батарейка VARTA CR2016 литиевая 3 В</b></p><p>Дисковая литиевая батарейка типоразмера CR2016 питает небольшую электронику: автоключи, брелоки сигнализации, часы, пульты, калькуляторы, весы и игрушки.</p><p>Литиевые элементы медленно теряют заряд при хранении, поэтому батарейку удобно держать про запас. В обозначении CR2016 число 20 означает диаметр 20 мм, а 16 толщину 1,6 мм.</p><p><b>Преимущества</b></p><ul><li>Напряжение 3 В</li><li>Низкий саморазряд</li><li>Известный бренд VARTA</li><li>Индивидуальный блистер</li></ul><p><b>Где пригодится</b></p><ul><li>Автоключи и брелоки сигнализации</li><li>Наручные и настольные часы</li><li>Пульты и калькуляторы</li><li>Весы, фонарики, игрушки</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: батарейка литиевая дисковая</li><li>Типоразмер: CR2016</li><li>Напряжение: 3 В</li><li>Бренд: VARTA</li><li>Количество: 1 шт.</li></ul><p><b>Безопасность:</b> храните батарейки в недоступном для детей месте: проглатывание опасно для жизни. Соблюдайте полярность, не заряжайте и не разбирайте элемент. Перед покупкой сверьте маркировку на старой батарейке.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Батарейка VARTA CR2016 літієва 3 В</b></p><p>Дискова літієва батарейка типорозміру CR2016 живить невелику електроніку: автоключі, брелоки сигналізації, годинники, пульти, калькулятори, ваги та іграшки.</p><p>Літієві елементи повільно втрачають заряд під час зберігання, тому батарейку зручно тримати про запас. У позначенні CR2016 число 20 означає діаметр 20 мм, а 16 товщину 1,6 мм.</p><p><b>Переваги</b></p><ul><li>Напруга 3 В</li><li>Низький саморозряд</li><li>Відомий бренд VARTA</li><li>Індивідуальний блістер</li></ul><p><b>Де знадобиться</b></p><ul><li>Автоключі та брелоки сигналізації</li><li>Наручні й настільні годинники</li><li>Пульти та калькулятори</li><li>Ваги, ліхтарики, іграшки</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: батарейка літієва дискова</li><li>Типорозмір: CR2016</li><li>Напруга: 3 В</li><li>Бренд: VARTA</li><li>Кількість: 1 шт.</li></ul><p><b>Безпека:</b> зберігайте батарейки в недоступному для дітей місці: проковтування небезпечне для життя. Дотримуйтеся полярності, не заряджайте й не розбирайте елемент. Перед покупкою звірте маркування на старій батарейці.</p>]]></description>
+<country_of_origin code="deu">Німеччина</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[6016101401]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6472" name="Типорозмір елемента живлення" valuecode="2959d72b15bb13559264b2b86db4d4d0">CR2016</param>
+<param paramcode="152" name="Тип пристрою" valuecode="nz1446286928u8u8">батарейка</param>
+<param paramcode="1002" name="Тип батареї" valuecode="9eb8506efc5eb8e5311c5fff3141bbda">літієві</param>
+<param paramcode="6788" name="Кількість в комплекті"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16913" name="Напруга" valuecode="40e5256d11118e2ac799e83407baee79">3 В</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: батарейка литиевая; Типоразмер: CR2016; Напряжение: 3 В; Количество: 1 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: батарейка літієва; Типорозмір: CR2016; Напруга: 3 В; Кількість: 1 шт]]></param>
+<param paramcode="5609" name="Напруга"><![CDATA[3]]></param>
+<weight>5</weight>
+<width>60</width>
+<height>5</height>
+<length>90</length>
+</offer>
+<offer id="4558" available="true">
+<price>116.48</price>
+<price_old>123.53</price_old>
+<availability>in_stock</availability>
+<category code="198">Батарейки</category>
+<attribute_set code="198">Батарейки</attribute_set>
+<picture>https://images.prom.ua/7881067167_batarejki-enerlight-lithium.jpg</picture>
+<picture>https://images.prom.ua/6391935154_batarejki-enerlight-lithium.jpg</picture>
+<vendor code="lk5mwrjpeuytkfjf">Enerlight</vendor>
+<name lang="ru">Батарейка литиевая ENERLIGHT LITHIUM CR123A 3 В блистер 1 шт</name>
+<name lang="ua">Батарейка літієва ENERLIGHT LITHIUM CR123A 3 В блістер 1 шт</name>
+<description lang="ru"><![CDATA[<p><b>Батарейка литиевая ENERLIGHT LITHIUM CR123A, 3 В, блистер 1 шт</b></p><p>Литиевая батарейка ENERLIGHT LITHIUM CR123A напряжением 3 В, в блистере 1 штука. Литиевые элементы держат стабильное напряжение и подходят для устройств, которым нужно надёжное питание: фонари, фотокамеры, сигнализации, датчики и другие энергоёмкие устройства. Подбирайте батарейку по маркировке CR123A в соответствии с инструкцией вашего устройства.</p><p><b>Преимущества</b></p><ul><li>Тип CR123A</li><li>Напряжение 3 В</li><li>Литиевая — стабильное напряжение</li><li>Блистер 1 шт.</li><li>Для электроники и приборов</li><li>Бренд ENERLIGHT</li></ul><p><b>Где пригодится</b></p><ul><li>Фонари и фотокамеры</li><li>Сигнализации и датчики</li><li>Прицельные и измерительные приборы</li><li>Бытовые приборы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: батарейка литиевая</li><li>Бренд: ENERLIGHT</li><li>Модель: CR123A</li><li>Напряжение: 3 В</li><li>Упаковка: блистер 1 шт.</li></ul><p><b>Безопасность и хранение:</b> храните в сухом месте, не разбирайте, не нагревайте, утилизируйте в специальных пунктах приёма.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Батарейка літієва ENERLIGHT LITHIUM CR123A, 3 В, блістер 1 шт</b></p><p>Літієва батарейка ENERLIGHT LITHIUM CR123A напругою 3 В, у блістері 1 штука. Літієві елементи тримають стабільну напругу й підходять для пристроїв, яким потрібне надійне живлення: ліхтарі, фотокамери, сигналізації, датчики та інші енергоємні пристрої. Підбирайте батарейку за маркуванням CR123A відповідно до інструкції вашого пристрою.</p><p><b>Переваги</b></p><ul><li>Тип CR123A</li><li>Напруга 3 В</li><li>Літієва — стабільна напруга</li><li>Блістер 1 шт.</li><li>Для електроніки та приладів</li><li>Бренд ENERLIGHT</li></ul><p><b>Де знадобиться</b></p><ul><li>Ліхтарі та фотокамери</li><li>Сигналізації й датчики</li><li>Прицільні та вимірювальні прилади</li><li>Побутові прилади</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: батарейка літієва</li><li>Бренд: ENERLIGHT</li><li>Модель: CR123A</li><li>Напруга: 3 В</li><li>Упаковка: блістер 1 шт.</li></ul><p><b>Безпека та зберігання:</b> зберігайте в сухому місці, не розбирайте, не нагрівайте, утилізуйте в спеціальних пунктах прийому.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[71230101]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6472" name="Типорозмір елемента живлення" valuecode="6b3b60843d255f12fb3fcb0d5504427d">CR123A</param>
+<param paramcode="152" name="Тип пристрою" valuecode="nz1446286928u8u8">батарейка</param>
+<param paramcode="1002" name="Тип батареї" valuecode="9eb8506efc5eb8e5311c5fff3141bbda">літієві</param>
+<param paramcode="6788" name="Кількість в комплекті"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16913" name="Напруга" valuecode="40e5256d11118e2ac799e83407baee79">3 В</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: батарейка литиевая; Модель: CR123A; Напряжение: 3 В; Упаковка: блистер 1 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: батарейка літієва; Модель: CR123A; Напруга: 3 В; Упаковка: блістер 1 шт]]></param>
+<param paramcode="5609" name="Напруга"><![CDATA[3]]></param>
+<weight>22</weight>
+<width>70</width>
+<height>20</height>
+<length>100</length>
+</offer>
+<offer id="4545" available="true">
+<price>10.64</price>
+<price_old>11.44</price_old>
+<availability>in_stock</availability>
+<category code="198">Батарейки</category>
+<attribute_set code="198">Батарейки</attribute_set>
+<picture>https://images.prom.ua/7881051602_batarejki-enerlight-lithium.jpg</picture>
+<picture>https://images.prom.ua/6391935134_batarejki-enerlight-lithium.jpg</picture>
+<vendor code="lk5mwrjpeuytkfjf">Enerlight</vendor>
+<name lang="ru">Батарейка литиевая ENERLIGHT LITHIUM CR1616 3 В блистер 1 шт для мелкой электроники</name>
+<name lang="ua">Батарейка літієва ENERLIGHT LITHIUM CR1616 3 В блістер 1 шт для дрібної електроніки</name>
+<description lang="ru"><![CDATA[<p><b>Батарейка литиевая ENERLIGHT LITHIUM CR1616, 3 В, блистер 1 шт</b></p><p>Литиевая батарейка ENERLIGHT LITHIUM CR1616 напряжением 3 В, в блистере 1 штука. Литиевые элементы держат стабильное напряжение и подходят для устройств, которым нужно надёжное питание: пульты, брелоки, часы, калькуляторы и другие малогабаритные устройства. Подбирайте батарейку по маркировке CR1616 в соответствии с инструкцией вашего устройства.</p><p><b>Преимущества</b></p><ul><li>Тип CR1616</li><li>Напряжение 3 В</li><li>Литиевая — стабильное напряжение</li><li>Блистер 1 шт.</li><li>Для электроники и приборов</li><li>Бренд ENERLIGHT</li></ul><p><b>Где пригодится</b></p><ul><li>Мелкая электроника и брелоки</li><li>Часы и калькуляторы</li><li>Пульты и датчики</li><li>Бытовые приборы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: батарейка литиевая</li><li>Бренд: ENERLIGHT</li><li>Модель: CR1616</li><li>Напряжение: 3 В</li><li>Упаковка: блистер 1 шт.</li></ul><p><b>Безопасность и хранение:</b> храните в сухом месте, не разбирайте, не нагревайте, утилизируйте в специальных пунктах приёма.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Батарейка літієва ENERLIGHT LITHIUM CR1616, 3 В, блістер 1 шт</b></p><p>Літієва батарейка ENERLIGHT LITHIUM CR1616 напругою 3 В, у блістері 1 штука. Літієві елементи тримають стабільну напругу й підходять для пристроїв, яким потрібне надійне живлення: пульти, брелоки, годинники, калькулятори й інші малогабаритні пристрої. Підбирайте батарейку за маркуванням CR1616 відповідно до інструкції вашого пристрою.</p><p><b>Переваги</b></p><ul><li>Тип CR1616</li><li>Напруга 3 В</li><li>Літієва — стабільна напруга</li><li>Блістер 1 шт.</li><li>Для електроніки та приладів</li><li>Бренд ENERLIGHT</li></ul><p><b>Де знадобиться</b></p><ul><li>Дрібна електроніка та брелоки</li><li>Годинники й калькулятори</li><li>Пульти й датчики</li><li>Побутові прилади</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: батарейка літієва</li><li>Бренд: ENERLIGHT</li><li>Модель: CR1616</li><li>Напруга: 3 В</li><li>Упаковка: блістер 1 шт.</li></ul><p><b>Безпека та зберігання:</b> зберігайте в сухому місці, не розбирайте, не нагрівайте, утилізуйте в спеціальних пунктах прийому.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[76160101]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6472" name="Типорозмір елемента живлення" valuecode="0336a95151bf88e8c07c2615e13e86c7">CR1616</param>
+<param paramcode="152" name="Тип пристрою" valuecode="nz1446286928u8u8">батарейка</param>
+<param paramcode="1002" name="Тип батареї" valuecode="9eb8506efc5eb8e5311c5fff3141bbda">літієві</param>
+<param paramcode="6788" name="Кількість в комплекті"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16913" name="Напруга" valuecode="40e5256d11118e2ac799e83407baee79">3 В</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: батарейка литиевая; Модель: CR1616; Напряжение: 3 В; Упаковка: блистер 1 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: батарейка літієва; Модель: CR1616; Напруга: 3 В; Упаковка: блістер 1 шт]]></param>
+<param paramcode="5609" name="Напруга"><![CDATA[3]]></param>
+<weight>5</weight>
+<width>60</width>
+<height>5</height>
+<length>90</length>
+</offer>
+<offer id="4546" available="true">
+<price>9.72</price>
+<price_old>10.66</price_old>
+<availability>in_stock</availability>
+<category code="198">Батарейки</category>
+<attribute_set code="198">Батарейки</attribute_set>
+<picture>https://images.prom.ua/7881070006_batarejki-enerlight-lithium.jpg</picture>
+<picture>https://images.prom.ua/6391935135_batarejki-enerlight-lithium.jpg</picture>
+<vendor code="lk5mwrjpeuytkfjf">Enerlight</vendor>
+<name lang="ru">Батарейка литиевая ENERLIGHT LITHIUM CR1632 3 В блистер 1 шт для мелкой электроники</name>
+<name lang="ua">Батарейка літієва ENERLIGHT LITHIUM CR1632 3 В блістер 1 шт для дрібної електроніки</name>
+<description lang="ru"><![CDATA[<p><b>Батарейка литиевая ENERLIGHT LITHIUM CR1632, 3 В, блистер 1 шт</b></p><p>Литиевая батарейка ENERLIGHT LITHIUM CR1632 напряжением 3 В, в блистере 1 штука. Литиевые элементы держат стабильное напряжение и подходят для устройств, которым нужно надёжное питание: автомобильные брелоки, пульты, часы, датчики и другие малогабаритные устройства. Подбирайте батарейку по маркировке CR1632 в соответствии с инструкцией вашего устройства.</p><p><b>Преимущества</b></p><ul><li>Тип CR1632</li><li>Напряжение 3 В</li><li>Литиевая — стабильное напряжение</li><li>Блистер 1 шт.</li><li>Для электроники и приборов</li><li>Бренд ENERLIGHT</li></ul><p><b>Где пригодится</b></p><ul><li>Автомобильные брелоки и пульты</li><li>Часы и датчики</li><li>Мелкая электроника</li><li>Бытовые приборы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: батарейка литиевая</li><li>Бренд: ENERLIGHT</li><li>Модель: CR1632</li><li>Напряжение: 3 В</li><li>Упаковка: блистер 1 шт.</li></ul><p><b>Безопасность и хранение:</b> храните в сухом месте, не разбирайте, не нагревайте, утилизируйте в специальных пунктах приёма.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Батарейка літієва ENERLIGHT LITHIUM CR1632, 3 В, блістер 1 шт</b></p><p>Літієва батарейка ENERLIGHT LITHIUM CR1632 напругою 3 В, у блістері 1 штука. Літієві елементи тримають стабільну напругу й підходять для пристроїв, яким потрібне надійне живлення: автомобільні брелоки, пульти, годинники, датчики й інші малогабаритні пристрої. Підбирайте батарейку за маркуванням CR1632 відповідно до інструкції вашого пристрою.</p><p><b>Переваги</b></p><ul><li>Тип CR1632</li><li>Напруга 3 В</li><li>Літієва — стабільна напруга</li><li>Блістер 1 шт.</li><li>Для електроніки та приладів</li><li>Бренд ENERLIGHT</li></ul><p><b>Де знадобиться</b></p><ul><li>Автомобільні брелоки та пульти</li><li>Годинники й датчики</li><li>Дрібна електроніка</li><li>Побутові прилади</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: батарейка літієва</li><li>Бренд: ENERLIGHT</li><li>Модель: CR1632</li><li>Напруга: 3 В</li><li>Упаковка: блістер 1 шт.</li></ul><p><b>Безпека та зберігання:</b> зберігайте в сухому місці, не розбирайте, не нагрівайте, утилізуйте в спеціальних пунктах прийому.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[76320101]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6472" name="Типорозмір елемента живлення" valuecode="45059487d6f86f448993a1d16af1bbce">CR1632</param>
+<param paramcode="152" name="Тип пристрою" valuecode="nz1446286928u8u8">батарейка</param>
+<param paramcode="1002" name="Тип батареї" valuecode="9eb8506efc5eb8e5311c5fff3141bbda">літієві</param>
+<param paramcode="6788" name="Кількість в комплекті"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="16913" name="Напруга" valuecode="40e5256d11118e2ac799e83407baee79">3 В</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: батарейка литиевая; Модель: CR1632; Напряжение: 3 В; Упаковка: блистер 1 шт]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: батарейка літієва; Модель: CR1632; Напруга: 3 В; Упаковка: блістер 1 шт]]></param>
+<param paramcode="5609" name="Напруга"><![CDATA[3]]></param>
+<weight>6</weight>
+<width>60</width>
+<height>5</height>
+<length>90</length>
+</offer>
+</offers>
+</yml_catalog>
