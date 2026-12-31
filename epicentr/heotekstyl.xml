@@ -1,0 +1,833 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 08:16">
+<offers>
+<offer id="6442" available="true">
+<price>2834.62</price>
+<price_old>2994.77</price_old>
+<availability>in_stock</availability>
+<category code="9640">Геотекстиль</category>
+<attribute_set code="9640">Геотекстиль</attribute_set>
+<picture>https://images.prom.ua/7758976144_geotekstil-chyornyj-110.jpg</picture>
+<picture>https://images.prom.ua/7208607697_geotekstil-chyornyj-110.jpg</picture>
+<vendor code="42db0199f72148c09ef2be39296a9aec">Agrimpex</vendor>
+<name lang="ru">Геотекстиль чёрный 110 г/м² 3,2х25 м Agrimpex рулон 80 м²</name>
+<name lang="ua">Геотекстиль чорний 110 г/м² 3,2х25 м Agrimpex рулон 80 м²</name>
+<description lang="ru"><![CDATA[<p><b>Геотекстиль чёрный 110 г/м² 3,2×25 м Agrimpex, рулон 80 м²</b></p><p>Плотное нетканое полотно Agrimpex (Польша) укладывают под дорожки, щебень, песок и декоративную отсыпку. Оно пропускает воду, но не даёт слоям смешиваться и сдерживает рост сорняков.</p><p>Ширина 3,2 м позволяет закрыть большой участок с меньшим количеством стыков. В рулоне 25 м, это 80 м² покрытия.</p><p><b>Преимущества</b></p><ul><li>Пропускает воду и воздух, лужи не застаиваются</li><li>Щебень и песок не уходят в грунт</li><li>Сдерживает сорняки без химии</li><li>Плотность 110 г/м² прочнее обычного агроволокна</li><li>Легко режется ножницами или ножом</li></ul><p><b>Где пригодится</b></p><ul><li>Садовые дорожки и площадки под плитку или щебень</li><li>Дренажные канавы и отвод воды</li><li>Декоративная отсыпка корой, галькой и щепой</li><li>Клумбы, живые изгороди и ландшафтные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: геотекстиль нетканый</li><li>Материал: полипропилен</li><li>Плотность: 110 г/м²</li><li>Размер рулона: 3,2×25 м</li><li>Площадь: 80 м²</li><li>Цвет: чёрный</li><li>Производитель: Agrimpex, Польша</li></ul><p><b>Совет:</b> уберите корни и острые камни, укладывайте полотна внахлёст 10–20 см и закрепите края скобами или колышками.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Геотекстиль чорний 110 г/м² 3,2×25 м Agrimpex, рулон 80 м²</b></p><p>Щільне неткане полотно Agrimpex (Польща) укладають під доріжки, щебінь, пісок і декоративну відсипку. Воно пропускає воду, але не дає шарам змішуватися та стримує ріст бур'янів.</p><p>Ширина 3,2 м дає змогу закрити велику ділянку з меншою кількістю стиків. У рулоні 25 м, це 80 м² покриття.</p><p><b>Переваги</b></p><ul><li>Пропускає воду й повітря, калюжі не застоюються</li><li>Щебінь і пісок не йдуть у ґрунт</li><li>Стримує бур'яни без хімії</li><li>Щільність 110 г/м² міцніша за звичайне агроволокно</li><li>Легко ріжеться ножицями або ножем</li></ul><p><b>Де знадобиться</b></p><ul><li>Садові доріжки та майданчики під плитку чи щебінь</li><li>Дренажні канави та відведення води</li><li>Декоративна відсипка корою, галькою та тріскою</li><li>Клумби, живоплоти й ландшафтні роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: геотекстиль нетканий</li><li>Матеріал: поліпропілен</li><li>Щільність: 110 г/м²</li><li>Розмір рулону: 3,2×25 м</li><li>Площа: 80 м²</li><li>Колір: чорний</li><li>Виробник: Agrimpex, Польща</li></ul><p><b>Порада:</b> приберіть коріння й гостре каміння, укладайте полотна внахлест 10–20 см і закріпіть краї скобами або кілочками.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="14942" name="Парники" valuecode="yes">так</param>
+<param paramcode="14943" name="Під бруківку" valuecode="yes">так</param>
+<param paramcode="14950" name="Захист від плісняви" valuecode="no">ні</param>
+<param paramcode="14949" name="Захист від комах" valuecode="no">ні</param>
+<param paramcode="14961" name="Всесезонне" valuecode="yes">так</param>
+<param paramcode="14960" name="Зима" valuecode="yes">так</param>
+<param paramcode="14944" name="Для дренажу" valuecode="yes">так</param>
+<param paramcode="14945" name="Під щебінь" valuecode="yes">так</param>
+<param paramcode="14946" name="Захист від морозу" valuecode="yes">так</param>
+<param paramcode="14947" name="Захист від бур’янів" valuecode="yes">так</param>
+<param paramcode="14948" name="Захист від сонця" valuecode="yes">так</param>
+<param paramcode="14959" name="Осінь" valuecode="yes">так</param>
+<param paramcode="14963" name="Армування" valuecode="no">ні</param>
+<param paramcode="14964" name="З УФ-стабілізатором" valuecode="yes">так</param>
+<param paramcode="14966" name="Площа покриття" valuecode="34b5736b507d2d59466d139694d4783c">50–100 м²</param>
+<param paramcode="14958" name="Літо" valuecode="yes">так</param>
+<param paramcode="14957" name="Весна" valuecode="yes">так</param>
+<param paramcode="14938" name="Колір" valuecode="2daea35bbf6ff26adeffbb90e8842e0d">чорний</param>
+<param paramcode="14936" name="Вид" valuecode="b253ec1a8c1cc0326ddc20a64a17c74c">рулонне</param>
+<param paramcode="14956" name="Розсада" valuecode="no">ні</param>
+<param paramcode="14955" name="Кущі" valuecode="yes">так</param>
+<param paramcode="14953" name="Квіти" valuecode="yes">так</param>
+<param paramcode="14954" name="Дерева" valuecode="yes">так</param>
+<param paramcode="14952" name="Ягоди" valuecode="yes">так</param>
+<param paramcode="14951" name="Овочі" valuecode="yes">так</param>
+<param paramcode="14962" name="Перфорація" valuecode="no">ні</param>
+<param paramcode="14935" name="Тип геотекстилю" valuecode="d8f32a7c31d0e848ad1c230264f67afd">термоскріплений</param>
+<param paramcode="14939" name="Мульчування" valuecode="yes">так</param>
+<param paramcode="14940" name="Укриття рослин" valuecode="yes">так</param>
+<param paramcode="14941" name="Теплиці" valuecode="yes">так</param>
+<param paramcode="5547" name="Площа покриття"><![CDATA[80]]></param>
+<param paramcode="5468" name="Ширина"><![CDATA[3.2]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="5542" name="Довжина"><![CDATA[25]]></param>
+<param paramcode="14965" name="Матеріал" valuecode="78439869a1082e95f24844d1412c1871">поліпропілен (тканий)</param>
+<param paramcode="10159" name="Гарантія" valuecode="f5a93270f2ea68e7393f65fcc48bb461">6 місяців</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Геотекстиль чёрный 110 г/м² 3,2х25 м Agrimpex рулон 80 м² — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Геотекстиль чорний 110 г/м² 3,2х25 м Agrimpex рулон 80 м² — 1 шт.]]></param>
+<param paramcode="16181" name="Щільність геотекстилю" valuecode="a5966b4caa71f7b0462b689f8ddee9f8">110 г/м²</param>
+<weight>5000</weight>
+<width>150</width>
+<height>150</height>
+<length>1700</length>
+</offer>
+<offer id="561" available="true">
+<price>2717.09</price>
+<price_old>2897.07</price_old>
+<availability>in_stock</availability>
+<category code="9640">Геотекстиль</category>
+<attribute_set code="9640">Геотекстиль</attribute_set>
+<picture>https://images.prom.ua/7960241184_geotekstil-chyornyj-110.jpg</picture>
+<picture>https://images.prom.ua/7708830790_geotekstil-chyornyj-110.jpg</picture>
+<picture>https://images.prom.ua/7208607697_geotekstil-chyornyj-110.jpg</picture>
+<vendor code="8a475192a7964721a07c1302a12f8e11">GARDEN FLORA</vendor>
+<name lang="ru">Геотекстиль черный 110 г/м² 3,2х25 м GF Agro рулон 80 м²</name>
+<name lang="ua">Геотекстиль чорний 110 г/м² 3,2х25 м GF Agro рулон 80 м²</name>
+<description lang="ru"><![CDATA[<p><b>Геотекстиль черный 110 г/м², 3,2×25 м, GF Agro (Польша)</b></p><p>Плотное нетканое полотно разделяет землю и щебень, песок или плитку. Слои не смешиваются, дорожка меньше проседает, а вода свободно уходит вниз.</p><p>Черный материал не пропускает свет, поэтому сорняки под ним не растут. Его кладут под гравий и декоративную кору, в дренажные канавы, на грядки и ягодники. В рулоне 80 м²,</p><p><b>Преимущества</b></p><ul><li>Пропускает воду, держит землю</li><li>Сдерживает сорняки</li><li>Широкое полотно 3,2 м, меньше стыков</li><li>Плотность 110 г/м²</li></ul><p><b>Где пригодится</b></p><ul><li>Дорожки из плитки и гравия</li><li>Дренаж и отмостка</li><li>Клумбы, кора, щебень</li><li>Клубника и ягодники</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: геотекстиль нетканый</li><li>Плотность: 110 г/м²</li><li>Ширина: 3,2 м</li><li>Длина: 25 м</li><li>Площадь рулона: 80 м²</li><li>Цвет: черный</li><li>Бренд: GF Agro, Польша</li></ul><p><b>Совет:</b> уберите камни и корни, разровняйте землю и кладите полотна внахлест 15–20 см. Края закрепите скобами или колышками. Засыпьте материал в тот же день, чтобы его не поднял ветер.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Геотекстиль чорний 110 г/м², 3,2×25 м, GF Agro (Польща)</b></p><p>Щільне неткане полотно розділяє землю й щебінь, пісок або плитку. Шари не змішуються, доріжка менше просідає, а вода вільно йде вниз.</p><p>Чорний матеріал не пропускає світло, тому бур'яни під ним не ростуть. Його кладуть під гравій і декоративну кору, у дренажні канави, на грядки та ягідники. У рулоні 80 м²,</p><p><b>Переваги</b></p><ul><li>Пропускає воду, тримає землю</li><li>Стримує бур'яни</li><li>Широке полотно 3,2 м, менше стиків</li><li>Щільність 110 г/м²</li></ul><p><b>Де знадобиться</b></p><ul><li>Доріжки з плитки та гравію</li><li>Дренаж і вимощення</li><li>Клумби, кора, щебінь</li><li>Полуниця та ягідники</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: геотекстиль нетканий</li><li>Щільність: 110 г/м²</li><li>Ширина: 3,2 м</li><li>Довжина: 25 м</li><li>Площа рулону: 80 м²</li><li>Колір: чорний</li><li>Бренд: GF Agro, Польща</li></ul><p><b>Порада:</b> приберіть каміння й коріння, розрівняйте землю та кладіть полотна внапуск 15–20 см. Краї закріпіть скобами або кілочками. Засипте матеріал того самого дня, щоб його не підняв вітер.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="14942" name="Парники" valuecode="yes">так</param>
+<param paramcode="14943" name="Під бруківку" valuecode="yes">так</param>
+<param paramcode="14950" name="Захист від плісняви" valuecode="no">ні</param>
+<param paramcode="14949" name="Захист від комах" valuecode="no">ні</param>
+<param paramcode="14961" name="Всесезонне" valuecode="yes">так</param>
+<param paramcode="14960" name="Зима" valuecode="yes">так</param>
+<param paramcode="14944" name="Для дренажу" valuecode="yes">так</param>
+<param paramcode="14945" name="Під щебінь" valuecode="yes">так</param>
+<param paramcode="14946" name="Захист від морозу" valuecode="yes">так</param>
+<param paramcode="14947" name="Захист від бур’янів" valuecode="yes">так</param>
+<param paramcode="14948" name="Захист від сонця" valuecode="yes">так</param>
+<param paramcode="14959" name="Осінь" valuecode="yes">так</param>
+<param paramcode="14963" name="Армування" valuecode="no">ні</param>
+<param paramcode="14964" name="З УФ-стабілізатором" valuecode="yes">так</param>
+<param paramcode="14966" name="Площа покриття" valuecode="34b5736b507d2d59466d139694d4783c">50–100 м²</param>
+<param paramcode="14958" name="Літо" valuecode="yes">так</param>
+<param paramcode="14957" name="Весна" valuecode="yes">так</param>
+<param paramcode="14938" name="Колір" valuecode="2daea35bbf6ff26adeffbb90e8842e0d">чорний</param>
+<param paramcode="14936" name="Вид" valuecode="b253ec1a8c1cc0326ddc20a64a17c74c">рулонне</param>
+<param paramcode="14956" name="Розсада" valuecode="no">ні</param>
+<param paramcode="14955" name="Кущі" valuecode="yes">так</param>
+<param paramcode="14953" name="Квіти" valuecode="yes">так</param>
+<param paramcode="14954" name="Дерева" valuecode="yes">так</param>
+<param paramcode="14952" name="Ягоди" valuecode="yes">так</param>
+<param paramcode="14951" name="Овочі" valuecode="yes">так</param>
+<param paramcode="14962" name="Перфорація" valuecode="no">ні</param>
+<param paramcode="14935" name="Тип геотекстилю" valuecode="d8f32a7c31d0e848ad1c230264f67afd">термоскріплений</param>
+<param paramcode="14939" name="Мульчування" valuecode="yes">так</param>
+<param paramcode="14940" name="Укриття рослин" valuecode="yes">так</param>
+<param paramcode="14941" name="Теплиці" valuecode="yes">так</param>
+<param paramcode="5547" name="Площа покриття"><![CDATA[80]]></param>
+<param paramcode="5468" name="Ширина"><![CDATA[3.2]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="5542" name="Довжина"><![CDATA[25]]></param>
+<param paramcode="10159" name="Гарантія" valuecode="f5a93270f2ea68e7393f65fcc48bb461">6 місяців</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Геотекстиль черный 110 г/м² 3,2х25 м GF Agro рулон 80 м² — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Геотекстиль чорний 110 г/м² 3,2х25 м GF Agro рулон 80 м² — 1 шт.]]></param>
+<param paramcode="16181" name="Щільність геотекстилю" valuecode="a5966b4caa71f7b0462b689f8ddee9f8">110 г/м²</param>
+<weight>5000</weight>
+<width>150</width>
+<height>150</height>
+<length>3200</length>
+</offer>
+<offer id="550" available="false">
+<price>2024.7</price>
+<price_old>2141.32</price_old>
+<availability>out_of_stock</availability>
+<category code="9640">Геотекстиль</category>
+<attribute_set code="9640">Геотекстиль</attribute_set>
+<picture>https://images.prom.ua/7777206006_geotekstil-chyornyj-130.jpg</picture>
+<picture>https://images.prom.ua/7208562413_geotekstil-chyornyj-130.jpg</picture>
+<vendor code="42db0199f72148c09ef2be39296a9aec">Agrimpex</vendor>
+<name lang="ru">Геотекстиль Agrimpex 130 г/м² 1,6х25 м Черный</name>
+<name lang="ua">Геотекстиль Agrimpex 130 г/м² 1,6х25 м Чорний</name>
+<description lang="ru"><![CDATA[<p>Чёрный геотекстиль плотностью 130 г/м&sup2; в рулоне 1,6&times;25 м производства Agrimpex (Польша) &mdash; это 40 м&sup2; покрытия. Плотность 130 г/м&sup2; &mdash; прочный универсальный материал для ландшафтного дизайна, садоводства и строительства: эффективно блокирует сорняки, разделяет слои грунта, обеспечивает дренаж и фильтрацию. Выдерживает механические нагрузки, устойчив к УФ-излучению, служит 5+ сезонов. Ширина 1,6 м удобна для узких дорожек, клумб и рядов.</p>
+<p><b>Преимущества</b></p>
+<ul>
+<li>Плотность 130 г/м&sup2; &mdash; прочный материал для сада и строительства</li>
+<li>Блокирует сорняки, разделяет слои грунта и сыпучих материалов</li>
+<li>Обеспечивает дренаж и фильтрацию &mdash; отводит лишнюю воду</li>
+<li>Устойчивость к УФ и механическим нагрузкам &mdash; 5+ сезонов</li>
+<li>Рулон 1,6&times;25 м &mdash; 40 м&sup2; для узких участков и дорожек</li>
+<li>Agrimpex, Польша &mdash; проверенный производитель</li>
+</ul>
+<p><b>Где понадобится</b></p>
+<ul>
+<li>Садовые дорожки под тротуарную плитку, гравий или кору</li>
+<li>Мульчирование клумб, рокариев, деревьев и кустарников</li>
+<li>Дренажные системы и фундаментные работы</li>
+<li>Защита откосов и склонов от эрозии</li>
+<li>Разделение слоёв грунта и щебня</li>
+</ul>
+<p><b>Характеристики</b></p>
+<table>
+
+<tr>
+<td><b>Тип</b></td>
+<td>Геотекстиль мульчирующий</td>
+</tr>
+<tr>
+<td><b>Плотность</b></td>
+<td>130 г/м&sup2;</td>
+</tr>
+<tr>
+<td><b>Цвет</b></td>
+<td>Чёрный</td>
+</tr>
+<tr>
+<td><b>Ширина</b></td>
+<td>1,6 м</td>
+</tr>
+<tr>
+<td><b>Длина</b></td>
+<td>25 м</td>
+</tr>
+<tr>
+<td><b>Площадь</b></td>
+<td>40 м&sup2;</td>
+</tr>
+<tr>
+<td><b>Материал</b></td>
+<td>Полипропилен нетканый</td>
+</tr>
+<tr>
+<td><b>Производитель</b></td>
+<td>Agrimpex, Польша</td>
+</tr>
+
+</table>
+<p><b>Применение</b></p>
+<p>Расстелите полотно на подготовленную поверхность, зафиксируйте краями или колышками. При необходимости сделайте надрезы для растений или дренажных элементов.</p>
+<p><b>Хранение:</b> в свёрнутом виде, в сухом месте, без прямого солнца.</p>]]></description>
+<description lang="ua"><![CDATA[<p>Чорний геотекстиль щільністю 130 г/м&sup2; у рулоні 1,6&times;25 м виробництва Agrimpex (Польща) &mdash; це 40 м&sup2; покриття. Щільність 130 г/м&sup2; &mdash; міцний універсальний матеріал для ландшафтного дизайну, садівництва та будівництва: ефективно блокує бур&#39;яни, розділяє шари ґрунту, забезпечує дренаж і фільтрацію. Витримує механічні навантаження, стійкий до УФ-випромінювання, служить 5+ сезонів. Ширина 1,6 м зручна для вузьких доріжок, клумб і рядів.</p>
+<p><b>Переваги</b></p>
+<ul>
+<li>Щільність 130 г/м&sup2; &mdash; міцний матеріал для саду і будівництва</li>
+<li>Блокує бур&#39;яни, розділяє шари ґрунту і сипучих матеріалів</li>
+<li>Забезпечує дренаж і фільтрацію &mdash; відводить зайву воду</li>
+<li>Стійкість до УФ і механічних навантажень &mdash; 5+ сезонів</li>
+<li>Рулон 1,6&times;25 м &mdash; 40 м&sup2; для вузьких ділянок і доріжок</li>
+<li>Agrimpex, Польща &mdash; перевірений виробник</li>
+</ul>
+<p><b>Де знадобиться</b></p>
+<ul>
+<li>Садові доріжки під тротуарну плитку, гравій або кору</li>
+<li>Мульчування клумб, рокаріїв, дерев і чагарників</li>
+<li>Дренажні системи та фундаментні роботи</li>
+<li>Захист укосів і схилів від ерозії</li>
+<li>Розділення шарів ґрунту і щебеню</li>
+</ul>
+<p><b>Характеристики</b></p>
+<table>
+
+<tr>
+<td><b>Тип</b></td>
+<td>Геотекстиль мульчуючий</td>
+</tr>
+<tr>
+<td><b>Щільність</b></td>
+<td>130 г/м&sup2;</td>
+</tr>
+<tr>
+<td><b>Колір</b></td>
+<td>Чорний</td>
+</tr>
+<tr>
+<td><b>Ширина</b></td>
+<td>1,6 м</td>
+</tr>
+<tr>
+<td><b>Довжина</b></td>
+<td>25 м</td>
+</tr>
+<tr>
+<td><b>Площа</b></td>
+<td>40 м&sup2;</td>
+</tr>
+<tr>
+<td><b>Матеріал</b></td>
+<td>Поліпропілен нетканий</td>
+</tr>
+<tr>
+<td><b>Виробник</b></td>
+<td>Agrimpex, Польща</td>
+</tr>
+
+</table>
+<p><b>Застосування</b></p>
+<p>Розстеліть полотно на підготовлену поверхню, зафіксуйте краями або кілочками. При потребі зробіть надрізи для рослин або дренажних елементів.</p>
+<p><b>Зберігання:</b> у згорнутому вигляді, у сухому місці, без прямого сонця.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_roll">рул.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="14942" name="Парники" valuecode="yes">так</param>
+<param paramcode="14943" name="Під бруківку" valuecode="yes">так</param>
+<param paramcode="14950" name="Захист від плісняви" valuecode="no">ні</param>
+<param paramcode="14949" name="Захист від комах" valuecode="no">ні</param>
+<param paramcode="14961" name="Всесезонне" valuecode="yes">так</param>
+<param paramcode="14960" name="Зима" valuecode="yes">так</param>
+<param paramcode="14944" name="Для дренажу" valuecode="yes">так</param>
+<param paramcode="14945" name="Під щебінь" valuecode="yes">так</param>
+<param paramcode="14946" name="Захист від морозу" valuecode="yes">так</param>
+<param paramcode="14947" name="Захист від бур’янів" valuecode="yes">так</param>
+<param paramcode="14948" name="Захист від сонця" valuecode="yes">так</param>
+<param paramcode="14959" name="Осінь" valuecode="yes">так</param>
+<param paramcode="14963" name="Армування" valuecode="no">ні</param>
+<param paramcode="14964" name="З УФ-стабілізатором" valuecode="yes">так</param>
+<param paramcode="14966" name="Площа покриття" valuecode="e80d68fe5ab4de9e7ba2a43a3d6b8502">20–50 м²</param>
+<param paramcode="14958" name="Літо" valuecode="yes">так</param>
+<param paramcode="14957" name="Весна" valuecode="yes">так</param>
+<param paramcode="14938" name="Колір" valuecode="2daea35bbf6ff26adeffbb90e8842e0d">чорний</param>
+<param paramcode="14936" name="Вид" valuecode="b253ec1a8c1cc0326ddc20a64a17c74c">рулонне</param>
+<param paramcode="14956" name="Розсада" valuecode="no">ні</param>
+<param paramcode="14955" name="Кущі" valuecode="yes">так</param>
+<param paramcode="14953" name="Квіти" valuecode="yes">так</param>
+<param paramcode="14954" name="Дерева" valuecode="yes">так</param>
+<param paramcode="14952" name="Ягоди" valuecode="yes">так</param>
+<param paramcode="14951" name="Овочі" valuecode="yes">так</param>
+<param paramcode="14962" name="Перфорація" valuecode="no">ні</param>
+<param paramcode="14935" name="Тип геотекстилю" valuecode="d8f32a7c31d0e848ad1c230264f67afd">термоскріплений</param>
+<param paramcode="14939" name="Мульчування" valuecode="yes">так</param>
+<param paramcode="14940" name="Укриття рослин" valuecode="yes">так</param>
+<param paramcode="14941" name="Теплиці" valuecode="yes">так</param>
+<param paramcode="5547" name="Площа покриття"><![CDATA[40]]></param>
+<param paramcode="5468" name="Ширина"><![CDATA[1.6]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="5542" name="Довжина"><![CDATA[25]]></param>
+<param paramcode="14965" name="Матеріал" valuecode="78439869a1082e95f24844d1412c1871">поліпропілен (тканий)</param>
+<param paramcode="10159" name="Гарантія" valuecode="f5a93270f2ea68e7393f65fcc48bb461">6 місяців</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Геотекстиль Agrimpex 130 г/м² 1,6х25 м Черный — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Геотекстиль Agrimpex 130 г/м² 1,6х25 м Чорний — 1 шт.]]></param>
+<param paramcode="16181" name="Щільність геотекстилю" valuecode="0863576ec1e0237f66c0cd24cc1fb5fd">130 г/м²</param>
+<weight>5000</weight>
+<width>160</width>
+<height>1600</height>
+<length>160</length>
+</offer>
+<offer id="525" available="false">
+<price>1949.9</price>
+<price_old>2082.51</price_old>
+<availability>out_of_stock</availability>
+<category code="9640">Геотекстиль</category>
+<attribute_set code="9640">Геотекстиль</attribute_set>
+<picture>https://images.prom.ua/7699010369_geotekstil-chernyj-130.jpg</picture>
+<picture>https://images.prom.ua/7208607697_geotekstil-chernyj-130.jpg</picture>
+<vendor code="8a475192a7964721a07c1302a12f8e11">GARDEN FLORA</vendor>
+<name lang="ru">Геотекстиль GF Agro 130 г/м² 1,6х25 м Черный</name>
+<name lang="ua">Геотекстиль GF Agro 130 г/м² 1,6х25 м Чорний</name>
+<description lang="ru"><![CDATA[<p><b>🧱 Геотекстиль чёрный GF Agro, 130 г/м&sup2;, 1,6 &times; 25 м</b></p><p>Геотекстиль плотностью 130 г/м&sup2; в рулоне 1,6 &times; 25 м &mdash; это <b>40 м&sup2; покрытия</b>. В отличие от лёгкого мульчирующего агроволокна, сто тридцать граммов на квадрат &mdash; это уже конструкционный материал: его стелют <b>между слоями</b>, чтобы они не смешивались.</p><p>Под тротуарной плиткой и дорожкой полотно отделяет щебень и песок от грунта: подсыпка не втапливается в землю, дорожка не проседает и не &laquo;плывёт&raquo; после дождей. В дренаже геотекстиль оборачивает трубу или щебёночную засыпку и не пропускает в неё мелкие частицы грунта, поэтому система не заиливается годами. В ландшафте его кладут под декоративную отсыпку &mdash; кору, гальку, гравий: камень остаётся чистым, а сорняки сквозь полотно не прорастают.</p><p>💪 <b>Преимущества</b></p><ul><li><b>Плотность 130 г/м&sup2;</b> &mdash; конструкционный материал, а не мульча</li><li><b>Разделяет слои</b> &mdash; щебень и песок не втапливаются в грунт</li><li><b>Блокирует сорняки</b> &mdash; не прорастают сквозь отсыпку</li><li><b>Пропускает воду и воздух</b> &mdash; грунт дышит, вода не застаивается</li></ul><p>🏗️ <b>Где пригодится</b></p><ul><li>Под тротуарную плитку, брусчатку и садовые дорожки</li><li>Под щебёночную, гравийную и песчаную отсыпку</li><li>Обёртывание дренажных труб и щебёночных засыпок</li><li>Под декоративную отсыпку &mdash; кора, галька, гравий</li></ul><p>📋 <b>Основные характеристики</b></p><ul>
+<li>Тип: геотекстиль</li>
+<li>Плотность: 130 г/м&sup2;</li>
+<li>Цвет: чёрный</li>
+<li>Ширина: 1,6 м</li>
+<li>Длина в рулоне: 25 м</li>
+<li>Площадь рулона: 40 м&sup2;</li>
+<li>Материал: полипропилен</li>
+<li>Производитель: GF Agro, Польша</li>
+</ul>]]></description>
+<description lang="ua"><![CDATA[<p><b>🧱 Геотекстиль чорний GF Agro, 130 г/м&sup2;, 1,6 &times; 25 м</b></p><p>Геотекстиль щільністю 130 г/м&sup2; у рулоні 1,6 &times; 25 м &mdash; це <b>40 м&sup2; покриття</b>. На відміну від легкого мульчувального агроволокна, сто тридцять грамів на квадрат &mdash; це вже конструкційний матеріал: його стелять <b>між шарами</b>, щоб вони не змішувалися.</p><p>Під тротуарною плиткою й доріжкою полотно відділяє щебінь і пісок від ґрунту: підсипка не втоплюється в землю, доріжка не просідає й не &laquo;пливе&raquo; після дощів. У дренажі геотекстиль обгортає трубу або щебеневу засипку й не пропускає в неї дрібні частинки ґрунту, тому система не замулюється роками. У ландшафті його кладуть під декоративну відсипку &mdash; кору, гальку, гравій: камінь лишається чистим, а бур&#39;яни крізь полотно не проростають.</p><p>💪 <b>Переваги</b></p><ul><li><b>Щільність 130 г/м&sup2;</b> &mdash; конструкційний матеріал, а не мульча</li><li><b>Розділяє шари</b> &mdash; щебінь і пісок не втоплюються в ґрунт</li><li><b>Блокує бур&#39;яни</b> &mdash; не проростають крізь відсипку</li><li><b>Пропускає воду й повітря</b> &mdash; ґрунт дихає, вода не застоюється</li></ul><p>🏗️ <b>Де знадобиться</b></p><ul><li>Під тротуарну плитку, бруківку й садові доріжки</li><li>Під щебеневу, гравійну й піщану відсипку</li><li>Обгортання дренажних труб і щебеневих засипок</li><li>Під декоративну відсипку &mdash; кора, галька, гравій</li></ul><p>📋 <b>Основні характеристики</b></p><ul>
+<li>Тип: геотекстиль</li>
+<li>Щільність: 130 г/м&sup2;</li>
+<li>Колір: чорний</li>
+<li>Ширина: 1,6 м</li>
+<li>Довжина в рулоні: 25 м</li>
+<li>Площа рулону: 40 м&sup2;</li>
+<li>Матеріал: поліпропілен</li>
+<li>Виробник: GF Agro, Польща</li>
+</ul>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_roll">рул.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="14942" name="Парники" valuecode="yes">так</param>
+<param paramcode="14943" name="Під бруківку" valuecode="yes">так</param>
+<param paramcode="14950" name="Захист від плісняви" valuecode="no">ні</param>
+<param paramcode="14949" name="Захист від комах" valuecode="no">ні</param>
+<param paramcode="14961" name="Всесезонне" valuecode="yes">так</param>
+<param paramcode="14960" name="Зима" valuecode="yes">так</param>
+<param paramcode="14944" name="Для дренажу" valuecode="yes">так</param>
+<param paramcode="14945" name="Під щебінь" valuecode="yes">так</param>
+<param paramcode="14946" name="Захист від морозу" valuecode="yes">так</param>
+<param paramcode="14947" name="Захист від бур’янів" valuecode="yes">так</param>
+<param paramcode="14948" name="Захист від сонця" valuecode="yes">так</param>
+<param paramcode="14959" name="Осінь" valuecode="yes">так</param>
+<param paramcode="14963" name="Армування" valuecode="no">ні</param>
+<param paramcode="14964" name="З УФ-стабілізатором" valuecode="yes">так</param>
+<param paramcode="14966" name="Площа покриття" valuecode="e80d68fe5ab4de9e7ba2a43a3d6b8502">20–50 м²</param>
+<param paramcode="14958" name="Літо" valuecode="yes">так</param>
+<param paramcode="14957" name="Весна" valuecode="yes">так</param>
+<param paramcode="14938" name="Колір" valuecode="2daea35bbf6ff26adeffbb90e8842e0d">чорний</param>
+<param paramcode="14936" name="Вид" valuecode="b253ec1a8c1cc0326ddc20a64a17c74c">рулонне</param>
+<param paramcode="14956" name="Розсада" valuecode="no">ні</param>
+<param paramcode="14955" name="Кущі" valuecode="yes">так</param>
+<param paramcode="14953" name="Квіти" valuecode="yes">так</param>
+<param paramcode="14954" name="Дерева" valuecode="yes">так</param>
+<param paramcode="14952" name="Ягоди" valuecode="yes">так</param>
+<param paramcode="14951" name="Овочі" valuecode="yes">так</param>
+<param paramcode="14962" name="Перфорація" valuecode="no">ні</param>
+<param paramcode="14935" name="Тип геотекстилю" valuecode="d8f32a7c31d0e848ad1c230264f67afd">термоскріплений</param>
+<param paramcode="14939" name="Мульчування" valuecode="yes">так</param>
+<param paramcode="14940" name="Укриття рослин" valuecode="yes">так</param>
+<param paramcode="14941" name="Теплиці" valuecode="yes">так</param>
+<param paramcode="5468" name="Ширина"><![CDATA[1.6]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="5542" name="Довжина"><![CDATA[25]]></param>
+<param paramcode="14965" name="Матеріал" valuecode="78439869a1082e95f24844d1412c1871">поліпропілен (тканий)</param>
+<param paramcode="10159" name="Гарантія" valuecode="f5a93270f2ea68e7393f65fcc48bb461">6 місяців</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Геотекстиль GF Agro 130 г/м² 1,6х25 м Черный — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Геотекстиль GF Agro 130 г/м² 1,6х25 м Чорний — 1 шт.]]></param>
+<param paramcode="16181" name="Щільність геотекстилю" valuecode="0863576ec1e0237f66c0cd24cc1fb5fd">130 г/м²</param>
+<weight>5000</weight>
+<width>160</width>
+<height>1600</height>
+<length>160</length>
+</offer>
+<offer id="551" available="false">
+<price>4049.54</price>
+<price_old>4387.37</price_old>
+<availability>out_of_stock</availability>
+<category code="9640">Геотекстиль</category>
+<attribute_set code="9640">Геотекстиль</attribute_set>
+<picture>https://images.prom.ua/7777223260_geotekstil-chyornyj-130.jpg</picture>
+<picture>https://images.prom.ua/7208562415_geotekstil-chyornyj-130.jpg</picture>
+<vendor code="42db0199f72148c09ef2be39296a9aec">Agrimpex</vendor>
+<name lang="ru">Геотекстиль Agrimpex 130 г/м² 3,2х25 м Черный</name>
+<name lang="ua">Геотекстиль Agrimpex 130 г/м² 3,2х25 м Чорний</name>
+<description lang="ru"><![CDATA[<p>Чёрный геотекстиль плотностью 130 г/м&sup2; в рулоне 3,2&times;25 м производства Agrimpex (Польша) &mdash; это 80 м&sup2; покрытия. Плотность 130 г/м&sup2; &mdash; мощный универсальный материал для ландшафтного дизайна, садоводства и строительства: эффективно блокирует сорняки, разделяет слои грунта и сыпучих материалов, обеспечивает дренаж и фильтрацию, укрепляет основания. Выдерживает значительные механические нагрузки, устойчив к УФ, служит 5+ сезонов. Ширина 3,2 м &mdash; широкие участки и дорожки без стыков.</p>
+<p><b>Преимущества</b></p>
+<ul>
+<li>Плотность 130 г/м&sup2; &mdash; мощный материал для сада и строительства</li>
+<li>Блокирует сорняки, разделяет слои грунта и сыпучих материалов</li>
+<li>Обеспечивает дренаж, фильтрацию, укрепляет основания</li>
+<li>Устойчивость к УФ и механическим нагрузкам &mdash; 5+ сезонов</li>
+<li>Рулон 3,2&times;25 м &mdash; 80 м&sup2; для широких участков без стыков</li>
+<li>Agrimpex, Польша &mdash; проверенный производитель</li>
+</ul>
+<p><b>Где понадобится</b></p>
+<ul>
+<li>Садовые дорожки под тротуарную плитку, гравий или кору</li>
+<li>Мульчирование клумб, рокариев, деревьев и кустарников</li>
+<li>Дренажные системы и фундаментные работы</li>
+<li>Защита откосов и склонов от эрозии</li>
+<li>Разделение слоёв грунта и щебня</li>
+</ul>
+<p><b>Характеристики</b></p>
+<table>
+
+<tr>
+<td><b>Тип</b></td>
+<td>Геотекстиль мульчирующий</td>
+</tr>
+<tr>
+<td><b>Плотность</b></td>
+<td>130 г/м&sup2;</td>
+</tr>
+<tr>
+<td><b>Цвет</b></td>
+<td>Чёрный</td>
+</tr>
+<tr>
+<td><b>Ширина</b></td>
+<td>3,2 м</td>
+</tr>
+<tr>
+<td><b>Длина</b></td>
+<td>25 м</td>
+</tr>
+<tr>
+<td><b>Площадь</b></td>
+<td>80 м&sup2;</td>
+</tr>
+<tr>
+<td><b>Материал</b></td>
+<td>Полипропилен нетканый</td>
+</tr>
+<tr>
+<td><b>Производитель</b></td>
+<td>Agrimpex, Польша</td>
+</tr>
+
+</table>
+<p><b>Применение</b></p>
+<p>Расстелите полотно на подготовленную поверхность, зафиксируйте краями или колышками. При необходимости сделайте надрезы для растений или дренажных элементов.</p>
+<p><b>Хранение:</b> в свёрнутом виде, в сухом месте, без прямого солнца.</p>]]></description>
+<description lang="ua"><![CDATA[<p>Чорний геотекстиль щільністю 130 г/м&sup2; у рулоні 3,2&times;25 м виробництва Agrimpex (Польща) &mdash; це 80 м&sup2; покриття. Щільність 130 г/м&sup2; &mdash; потужний універсальний матеріал для ландшафтного дизайну, садівництва та будівництва: ефективно блокує бур&#39;яни, розділяє шари ґрунту і сипучих матеріалів, забезпечує дренаж і фільтрацію, зміцнює основи. Витримує значні механічні навантаження, стійкий до УФ, служить 5+ сезонів. Ширина 3,2 м &mdash; широкі ділянки та доріжки без стиків.</p>
+<p><b>Переваги</b></p>
+<ul>
+<li>Щільність 130 г/м&sup2; &mdash; потужний матеріал для саду і будівництва</li>
+<li>Блокує бур&#39;яни, розділяє шари ґрунту і сипучих матеріалів</li>
+<li>Забезпечує дренаж, фільтрацію, зміцнює основи</li>
+<li>Стійкість до УФ і механічних навантажень &mdash; 5+ сезонів</li>
+<li>Рулон 3,2&times;25 м &mdash; 80 м&sup2; для широких ділянок без стиків</li>
+<li>Agrimpex, Польща &mdash; перевірений виробник</li>
+</ul>
+<p><b>Де знадобиться</b></p>
+<ul>
+<li>Садові доріжки під тротуарну плитку, гравій або кору</li>
+<li>Мульчування клумб, рокаріїв, дерев і чагарників</li>
+<li>Дренажні системи та фундаментні роботи</li>
+<li>Захист укосів і схилів від ерозії</li>
+<li>Розділення шарів ґрунту і щебеню</li>
+</ul>
+<p><b>Характеристики</b></p>
+<table>
+
+<tr>
+<td><b>Тип</b></td>
+<td>Геотекстиль мульчуючий</td>
+</tr>
+<tr>
+<td><b>Щільність</b></td>
+<td>130 г/м&sup2;</td>
+</tr>
+<tr>
+<td><b>Колір</b></td>
+<td>Чорний</td>
+</tr>
+<tr>
+<td><b>Ширина</b></td>
+<td>3,2 м</td>
+</tr>
+<tr>
+<td><b>Довжина</b></td>
+<td>25 м</td>
+</tr>
+<tr>
+<td><b>Площа</b></td>
+<td>80 м&sup2;</td>
+</tr>
+<tr>
+<td><b>Матеріал</b></td>
+<td>Поліпропілен нетканий</td>
+</tr>
+<tr>
+<td><b>Виробник</b></td>
+<td>Agrimpex, Польща</td>
+</tr>
+
+</table>
+<p><b>Застосування</b></p>
+<p>Розстеліть полотно на підготовлену поверхню, зафіксуйте краями або кілочками. При потребі зробіть надрізи для рослин або дренажних елементів.</p>
+<p><b>Зберігання:</b> у згорнутому вигляді, у сухому місці, без прямого сонця.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_roll">рул.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="14942" name="Парники" valuecode="yes">так</param>
+<param paramcode="14943" name="Під бруківку" valuecode="yes">так</param>
+<param paramcode="14950" name="Захист від плісняви" valuecode="no">ні</param>
+<param paramcode="14949" name="Захист від комах" valuecode="no">ні</param>
+<param paramcode="14961" name="Всесезонне" valuecode="yes">так</param>
+<param paramcode="14960" name="Зима" valuecode="yes">так</param>
+<param paramcode="14944" name="Для дренажу" valuecode="yes">так</param>
+<param paramcode="14945" name="Під щебінь" valuecode="yes">так</param>
+<param paramcode="14946" name="Захист від морозу" valuecode="yes">так</param>
+<param paramcode="14947" name="Захист від бур’янів" valuecode="yes">так</param>
+<param paramcode="14948" name="Захист від сонця" valuecode="yes">так</param>
+<param paramcode="14959" name="Осінь" valuecode="yes">так</param>
+<param paramcode="14963" name="Армування" valuecode="no">ні</param>
+<param paramcode="14964" name="З УФ-стабілізатором" valuecode="yes">так</param>
+<param paramcode="14966" name="Площа покриття" valuecode="34b5736b507d2d59466d139694d4783c">50–100 м²</param>
+<param paramcode="14958" name="Літо" valuecode="yes">так</param>
+<param paramcode="14957" name="Весна" valuecode="yes">так</param>
+<param paramcode="14938" name="Колір" valuecode="2daea35bbf6ff26adeffbb90e8842e0d">чорний</param>
+<param paramcode="14936" name="Вид" valuecode="b253ec1a8c1cc0326ddc20a64a17c74c">рулонне</param>
+<param paramcode="14956" name="Розсада" valuecode="no">ні</param>
+<param paramcode="14955" name="Кущі" valuecode="yes">так</param>
+<param paramcode="14953" name="Квіти" valuecode="yes">так</param>
+<param paramcode="14954" name="Дерева" valuecode="yes">так</param>
+<param paramcode="14952" name="Ягоди" valuecode="yes">так</param>
+<param paramcode="14951" name="Овочі" valuecode="yes">так</param>
+<param paramcode="14962" name="Перфорація" valuecode="no">ні</param>
+<param paramcode="14935" name="Тип геотекстилю" valuecode="d8f32a7c31d0e848ad1c230264f67afd">термоскріплений</param>
+<param paramcode="14939" name="Мульчування" valuecode="yes">так</param>
+<param paramcode="14940" name="Укриття рослин" valuecode="yes">так</param>
+<param paramcode="14941" name="Теплиці" valuecode="yes">так</param>
+<param paramcode="5547" name="Площа покриття"><![CDATA[80]]></param>
+<param paramcode="5468" name="Ширина"><![CDATA[3.2]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="5542" name="Довжина"><![CDATA[25]]></param>
+<param paramcode="14965" name="Матеріал" valuecode="78439869a1082e95f24844d1412c1871">поліпропілен (тканий)</param>
+<param paramcode="10159" name="Гарантія" valuecode="f5a93270f2ea68e7393f65fcc48bb461">6 місяців</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Геотекстиль Agrimpex 130 г/м² 3,2х25 м Черный — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Геотекстиль Agrimpex 130 г/м² 3,2х25 м Чорний — 1 шт.]]></param>
+<param paramcode="16181" name="Щільність геотекстилю" valuecode="0863576ec1e0237f66c0cd24cc1fb5fd">130 г/м²</param>
+<weight>9700</weight>
+<width>170</width>
+<height>1600</height>
+<length>170</length>
+</offer>
+<offer id="526" available="false">
+<price>3898</price>
+<price_old>4248.91</price_old>
+<availability>out_of_stock</availability>
+<category code="9640">Геотекстиль</category>
+<attribute_set code="9640">Геотекстиль</attribute_set>
+<picture>https://images.prom.ua/7699065954_geotekstil-chernyj-130.jpg</picture>
+<picture>https://images.prom.ua/7208607697_geotekstil-chernyj-130.jpg</picture>
+<vendor code="8a475192a7964721a07c1302a12f8e11">GARDEN FLORA</vendor>
+<name lang="ru">Геотекстиль черный 130 г/м² 3,2х25 м GF Agro</name>
+<name lang="ua">Геотекстиль чорний 130 г/м² 3,2х25 м GF Agro</name>
+<description lang="ru"><![CDATA[<p><b>Геотекстиль GF Agro 130 г/м&sup2; черный 3,2&times;25 м</b></p><p>Черный геотекстиль GF Agro плотностью 130 г/м&sup2; &mdash; нетканый полипропиленовый материал для сада, участка и ландшафтных работ. Рулон 3,2&times;25 м закрывает 80 м&sup2; &mdash; этого хватает на дорожку, подъезд, зону отдыха или несколько грядок под мульчу. Материал пропускает воду и воздух, но не пропускает сорняки, поэтому почва под ним остается живой, а поверхность &mdash; чистой. Производство &mdash; Польша.</p><p>🌿 <b>Почему выбирают этот геотекстиль</b></p><p>✅ Останавливает сорняки &mdash; плотное черное полотно не пропускает свет к семенам в почве<br/>
+✅ Пропускает воду и воздух &mdash; без застоя влаги, корни соседних растений не задыхаются<br/>
+✅ Уменьшает испарение &mdash; почва дольше остается влажной в жару<br/>
+✅ Разделяет слои &mdash; щебень, песок и гравий не смешиваются с землей и не &laquo;тонут&raquo;<br/>
+✅ Широкий рулон 3,2 м &mdash; меньше стыков и быстрее укладка на большой площади</p><p>📐 <b>Характеристики</b></p><p>Плотность: 130 г/м&sup2;<br/>
+Ширина: 3,2 м<br/>
+Длина: 25 м<br/>
+Площадь рулона: 80 м&sup2;<br/>
+Материал: полипропилен<br/>
+Цвет: черный<br/>
+Производитель: GF Agro, Польша</p><p>🛠 <b>Где применяют</b></p><p>Под садовые дорожки из гравия, щебня или плитки &mdash; как разделительный слой<br/>
+Под мульчу из коры, щепы или декоративного камня в цветниках и на клумбах<br/>
+Под дренажные системы и отмостки &mdash; защита от заиливания<br/>
+Под пол беседок, детских площадок, в теплицах между рядами<br/>
+На склонах и насыпях &mdash; сдерживает эрозию почвы</p><p>📦 <b>Комплектация</b></p><p>Геотекстиль черный 130 г/м&sup2; в рулоне 3,2&times;25 м &mdash; 1 шт.</p><p>💡 <b>Как укладывать</b></p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Геотекстиль GF Agro 130 г/м&sup2; чорний 3,2&times;25 м</b></p><p>Чорний геотекстиль GF Agro щільністю 130 г/м&sup2; &mdash; нетканий поліпропіленовий матеріал для саду, ділянки та ландшафтних робіт. Рулон 3,2&times;25 м закриває 80 м&sup2; &mdash; цього вистачає на доріжку, під&#39;їзд, зону відпочинку або кілька грядок під мульчу. Матеріал пропускає воду й повітря, але не пропускає бур&#39;яни, тому ґрунт під ним залишається живим, а поверхня &mdash; чистою. Виробництво &mdash; Польща.</p><p>🌿 <b>Чому обирають цей геотекстиль</b></p><p>✅ Зупиняє бур&#39;яни &mdash; щільне чорне полотно не пропускає світло до насіння в ґрунті<br/>
+✅ Пропускає воду й повітря &mdash; без застою вологи, корені сусідніх рослин не задихаються<br/>
+✅ Зменшує випаровування &mdash; ґрунт довше залишається вологим у спеку<br/>
+✅ Розділяє шари &mdash; щебінь, пісок і гравій не змішуються з землею й не &laquo;тонуть&raquo;<br/>
+✅ Широкий рулон 3,2 м &mdash; менше стиків і швидше вкладання на великій площі</p><p>📐 <b>Характеристики</b></p><p>Щільність: 130 г/м&sup2;<br/>
+Ширина: 3,2 м<br/>
+Довжина: 25 м<br/>
+Площа рулону: 80 м&sup2;<br/>
+Матеріал: поліпропілен<br/>
+Колір: чорний<br/>
+Виробник: GF Agro, Польща</p><p>🛠 <b>Де застосовують</b></p><p>Під садові доріжки з гравієм, щебенем або плиткою &mdash; як розділовий шар<br/>
+Під мульчу з кори, тріски чи декоративного каменю в квітниках і на клумбах<br/>
+Під дренажні системи та відмостки &mdash; захист від замулювання<br/>
+Під підлогу альтанок, дитячих майданчиків, у теплицях між рядами<br/>
+На схилах і насипах &mdash; стримує ерозію ґрунту</p><p>📦 <b>Комплектація</b></p><p>Геотекстиль чорний 130 г/м&sup2; у рулоні 3,2&times;25 м &mdash; 1 шт.</p><p>💡 <b>Як укласти</b></p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_roll">рул.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="14942" name="Парники" valuecode="yes">так</param>
+<param paramcode="14943" name="Під бруківку" valuecode="yes">так</param>
+<param paramcode="14950" name="Захист від плісняви" valuecode="no">ні</param>
+<param paramcode="14949" name="Захист від комах" valuecode="no">ні</param>
+<param paramcode="14961" name="Всесезонне" valuecode="yes">так</param>
+<param paramcode="14960" name="Зима" valuecode="yes">так</param>
+<param paramcode="14944" name="Для дренажу" valuecode="yes">так</param>
+<param paramcode="14945" name="Під щебінь" valuecode="yes">так</param>
+<param paramcode="14946" name="Захист від морозу" valuecode="yes">так</param>
+<param paramcode="14947" name="Захист від бур’янів" valuecode="yes">так</param>
+<param paramcode="14948" name="Захист від сонця" valuecode="yes">так</param>
+<param paramcode="14959" name="Осінь" valuecode="yes">так</param>
+<param paramcode="14963" name="Армування" valuecode="no">ні</param>
+<param paramcode="14964" name="З УФ-стабілізатором" valuecode="yes">так</param>
+<param paramcode="14966" name="Площа покриття" valuecode="34b5736b507d2d59466d139694d4783c">50–100 м²</param>
+<param paramcode="14958" name="Літо" valuecode="yes">так</param>
+<param paramcode="14957" name="Весна" valuecode="yes">так</param>
+<param paramcode="14938" name="Колір" valuecode="2daea35bbf6ff26adeffbb90e8842e0d">чорний</param>
+<param paramcode="14936" name="Вид" valuecode="b253ec1a8c1cc0326ddc20a64a17c74c">рулонне</param>
+<param paramcode="14956" name="Розсада" valuecode="no">ні</param>
+<param paramcode="14955" name="Кущі" valuecode="yes">так</param>
+<param paramcode="14953" name="Квіти" valuecode="yes">так</param>
+<param paramcode="14954" name="Дерева" valuecode="yes">так</param>
+<param paramcode="14952" name="Ягоди" valuecode="yes">так</param>
+<param paramcode="14951" name="Овочі" valuecode="yes">так</param>
+<param paramcode="14962" name="Перфорація" valuecode="no">ні</param>
+<param paramcode="14935" name="Тип геотекстилю" valuecode="d8f32a7c31d0e848ad1c230264f67afd">термоскріплений</param>
+<param paramcode="14939" name="Мульчування" valuecode="yes">так</param>
+<param paramcode="14940" name="Укриття рослин" valuecode="yes">так</param>
+<param paramcode="14941" name="Теплиці" valuecode="yes">так</param>
+<param paramcode="5468" name="Ширина"><![CDATA[3.2]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="5542" name="Довжина"><![CDATA[25]]></param>
+<param paramcode="14965" name="Матеріал" valuecode="78439869a1082e95f24844d1412c1871">поліпропілен (тканий)</param>
+<param paramcode="10159" name="Гарантія" valuecode="f5a93270f2ea68e7393f65fcc48bb461">6 місяців</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Геотекстиль черный 130 г/м² в рулоне 3,2×25 м — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Геотекстиль чорний 130 г/м² у рулоні 3,2×25 м — 1 шт.]]></param>
+<param paramcode="16181" name="Щільність геотекстилю" valuecode="0863576ec1e0237f66c0cd24cc1fb5fd">130 г/м²</param>
+<weight>9700</weight>
+<width>170</width>
+<height>1600</height>
+<length>170</length>
+</offer>
+<offer id="527" available="false">
+<price>1922</price>
+<price_old>2108.09</price_old>
+<availability>out_of_stock</availability>
+<category code="9640">Геотекстиль</category>
+<attribute_set code="9640">Геотекстиль</attribute_set>
+<picture>https://images.prom.ua/7699037628_geotekstil-chernyj-150.jpg</picture>
+<picture>https://images.prom.ua/7208607697_geotekstil-chernyj-150.jpg</picture>
+<vendor code="8a475192a7964721a07c1302a12f8e11">GARDEN FLORA</vendor>
+<name lang="ru">Геотекстиль GF Agro 150 г/м² 1,6х25 м Черный</name>
+<name lang="ua">Геотекстиль GF Agro 150 г/м² 1,6х25 м Чорний</name>
+<description lang="ru"><![CDATA[<p><b>🧱 Геотекстиль чёрный GF Agro, 150 г/м&sup2;, 1,6 &times; 25 м</b></p><p>Геотекстиль плотностью 150 г/м&sup2; в рулоне 1,6 &times; 25 м &mdash; это <b>40 м&sup2; покрытия</b>. Полторы сотни граммов на квадрат &mdash; это уже повышенная конструкционная плотность: полотно кладут <b>между слоями</b> там, где нагрузка серьёзнее, чем в декоративной дорожке.</p><p>Под тротуарной плиткой, брусчаткой и щебёночной подсыпкой оно отделяет отсыпку от грунта: щебень не втапливается в землю, основание не проседает, дорожка не &laquo;плывёт&raquo; после дождей и не требует переукладки через два сезона. В дренаже полотно оборачивает трубу или щебёночную засыпку и не пускает внутрь мелкие частицы грунта &mdash; система не заиливается. Под декоративной отсыпкой &mdash; корой, галькой, гравием &mdash; держит камень чистым, а сорняки сквозь него не прорастают.</p><p>💪 <b>Преимущества</b></p><ul><li><b>Плотность 150 г/м&sup2;</b> &mdash; под повышенную нагрузку и более толстые отсыпки</li><li><b>Разделяет слои</b> &mdash; щебень и песок не втапливаются в грунт</li><li><b>Блокирует сорняки</b> &mdash; не прорастают сквозь отсыпку</li><li><b>Пропускает воду и воздух</b> &mdash; грунт дышит, вода не застаивается</li></ul><p>🏗️ <b>Где пригодится</b></p><ul><li>Под тротуарную плитку, брусчатку и садовые дорожки</li><li>Под щебёночную, гравийную и песчаную отсыпку</li><li>Обёртывание дренажных труб и щебёночных засыпок</li><li>Под декоративную отсыпку &mdash; кора, галька, гравий</li></ul><p>📋 <b>Основные характеристики</b></p><ul>
+<li>Тип: геотекстиль</li>
+<li>Плотность: 150 г/м&sup2;</li>
+<li>Цвет: чёрный</li>
+<li>Ширина: 1,6 м</li>
+<li>Длина в рулоне: 25 м</li>
+<li>Площадь рулона: 40 м&sup2;</li>
+<li>Материал: полипропилен</li>
+<li>Производитель: GF Agro, Польша</li>
+</ul>]]></description>
+<description lang="ua"><![CDATA[<p><b>🧱 Геотекстиль чорний GF Agro, 150 г/м&sup2;, 1,6 &times; 25 м</b></p><p>Геотекстиль щільністю 150 г/м&sup2; у рулоні 1,6 &times; 25 м &mdash; це <b>40 м&sup2; покриття</b>. Півтори сотні грамів на квадрат &mdash; це вже підвищена конструкційна щільність: полотно кладуть <b>між шарами</b> там, де навантаження серйозніше, ніж у декоративній доріжці.</p><p>Під тротуарною плиткою, бруківкою та щебеневою підсипкою воно відділяє відсипку від ґрунту: щебінь не втоплюється в землю, основа не просідає, доріжка не &laquo;пливе&raquo; після дощів і не потребує переукладання через два сезони. У дренажі полотно обгортає трубу або щебеневу засипку й не пускає всередину дрібні частинки ґрунту &mdash; система не замулюється. Під декоративною відсипкою &mdash; корою, галькою, гравієм &mdash; тримає камінь чистим, а бур&#39;яни крізь нього не проростають.</p><p>💪 <b>Переваги</b></p><ul><li><b>Щільність 150 г/м&sup2;</b> &mdash; під підвищене навантаження й товщі відсипки</li><li><b>Розділяє шари</b> &mdash; щебінь і пісок не втоплюються в ґрунт</li><li><b>Блокує бур&#39;яни</b> &mdash; не проростають крізь відсипку</li><li><b>Пропускає воду й повітря</b> &mdash; ґрунт дихає, вода не застоюється</li></ul><p>🏗️ <b>Де знадобиться</b></p><ul><li>Під тротуарну плитку, бруківку й садові доріжки</li><li>Під щебеневу, гравійну й піщану відсипку</li><li>Обгортання дренажних труб і щебеневих засипок</li><li>Під декоративну відсипку &mdash; кора, галька, гравій</li></ul><p>📋 <b>Основні характеристики</b></p><ul>
+<li>Тип: геотекстиль</li>
+<li>Щільність: 150 г/м&sup2;</li>
+<li>Колір: чорний</li>
+<li>Ширина: 1,6 м</li>
+<li>Довжина в рулоні: 25 м</li>
+<li>Площа рулону: 40 м&sup2;</li>
+<li>Матеріал: поліпропілен</li>
+<li>Виробник: GF Agro, Польща</li>
+</ul>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_roll">рул.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="14942" name="Парники" valuecode="yes">так</param>
+<param paramcode="14943" name="Під бруківку" valuecode="yes">так</param>
+<param paramcode="14950" name="Захист від плісняви" valuecode="no">ні</param>
+<param paramcode="14949" name="Захист від комах" valuecode="no">ні</param>
+<param paramcode="14961" name="Всесезонне" valuecode="yes">так</param>
+<param paramcode="14960" name="Зима" valuecode="yes">так</param>
+<param paramcode="14944" name="Для дренажу" valuecode="yes">так</param>
+<param paramcode="14945" name="Під щебінь" valuecode="yes">так</param>
+<param paramcode="14946" name="Захист від морозу" valuecode="yes">так</param>
+<param paramcode="14947" name="Захист від бур’янів" valuecode="yes">так</param>
+<param paramcode="14948" name="Захист від сонця" valuecode="yes">так</param>
+<param paramcode="14959" name="Осінь" valuecode="yes">так</param>
+<param paramcode="14963" name="Армування" valuecode="no">ні</param>
+<param paramcode="14964" name="З УФ-стабілізатором" valuecode="yes">так</param>
+<param paramcode="14966" name="Площа покриття" valuecode="e80d68fe5ab4de9e7ba2a43a3d6b8502">20–50 м²</param>
+<param paramcode="14958" name="Літо" valuecode="yes">так</param>
+<param paramcode="14957" name="Весна" valuecode="yes">так</param>
+<param paramcode="14938" name="Колір" valuecode="2daea35bbf6ff26adeffbb90e8842e0d">чорний</param>
+<param paramcode="14936" name="Вид" valuecode="b253ec1a8c1cc0326ddc20a64a17c74c">рулонне</param>
+<param paramcode="14956" name="Розсада" valuecode="no">ні</param>
+<param paramcode="14955" name="Кущі" valuecode="yes">так</param>
+<param paramcode="14953" name="Квіти" valuecode="yes">так</param>
+<param paramcode="14954" name="Дерева" valuecode="yes">так</param>
+<param paramcode="14952" name="Ягоди" valuecode="yes">так</param>
+<param paramcode="14951" name="Овочі" valuecode="yes">так</param>
+<param paramcode="14962" name="Перфорація" valuecode="no">ні</param>
+<param paramcode="14935" name="Тип геотекстилю" valuecode="d8f32a7c31d0e848ad1c230264f67afd">термоскріплений</param>
+<param paramcode="14939" name="Мульчування" valuecode="yes">так</param>
+<param paramcode="14940" name="Укриття рослин" valuecode="yes">так</param>
+<param paramcode="14941" name="Теплиці" valuecode="yes">так</param>
+<param paramcode="5468" name="Ширина"><![CDATA[1.6]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="5542" name="Довжина"><![CDATA[25]]></param>
+<param paramcode="14965" name="Матеріал" valuecode="78439869a1082e95f24844d1412c1871">поліпропілен (тканий)</param>
+<param paramcode="10159" name="Гарантія" valuecode="f5a93270f2ea68e7393f65fcc48bb461">6 місяців</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Геотекстиль GF Agro 150 г/м² 1,6х25 м Черный — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Геотекстиль GF Agro 150 г/м² 1,6х25 м Чорний — 1 шт.]]></param>
+<param paramcode="16181" name="Щільність геотекстилю" valuecode="3f39a77bd15e27b9061f2ab8497fda4e">150 г/м²</param>
+<weight>5800</weight>
+<width>130</width>
+<height>1600</height>
+<length>130</length>
+</offer>
+<offer id="553" available="false">
+<price>4028.13</price>
+<price_old>4271.53</price_old>
+<availability>out_of_stock</availability>
+<category code="9640">Геотекстиль</category>
+<attribute_set code="9640">Геотекстиль</attribute_set>
+<picture>https://images.prom.ua/7981299102_geotekstil-chyornyj-150.jpg</picture>
+<picture>https://images.prom.ua/7208576825_geotekstil-chyornyj-150.jpg</picture>
+<vendor code="42db0199f72148c09ef2be39296a9aec">Agrimpex</vendor>
+<name lang="ru">Геотекстиль Agrimpex 150 г/м² 3,2х25 м Черный</name>
+<name lang="ua">Геотекстиль Agrimpex 150 г/м² 3,2х25 м Чорний</name>
+<description lang="ru"><![CDATA[<p><b>Геотекстиль чёрный 150 г/м² 3,2×25 м Agrimpex мульчирующий для ландшафта и дренажа рулон 80 м²</b></p><p>Чёрный геотекстиль плотностью 150 г/м² в рулоне 3,2×25 м производства Agrimpex (Польша) — это 80 м² покрытия. Плотность 150 г/м² — наивысшая в линейке садового геотекстиля: материал чрезвычайно прочный, выдерживает значительные механические нагрузки, не рвётся и не продавливается. Полностью блокирует прорастание сорняков, при этом свободно пропускает воду и воздух. Ширина 3,2 м позволяет укрыть широкие участки без стыков.</p><p><b>Преимущества</b></p><ul><li>Плотность 150 г/м² — самый прочный садовый геотекстиль</li><li>Полностью блокирует сорняки без гербицидов</li><li>Пропускает воду и воздух — почва живёт</li><li>Ширина 3,2 м — широкие участки без стыков</li><li>Устойчивость к УФ — 5+ сезонов службы</li><li>Agrimpex, Польша — проверенный производитель</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: Геотекстиль мульчирующий</li><li>Плотность: 150 г/м²</li><li>Цвет: чёрный</li><li>Ширина: 3,2 м</li><li>Длина: 25 м</li><li>Площадь: 80 м²</li><li>Материал: полипропилен нетканый</li><li>Производитель: Agrimpex, Польша</li></ul><p><b>Хранение:</b> в свёрнутом виде, в сухом месте, без прямого солнца.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Геотекстиль чорний 150 г/м² 3,2×25 м Agrimpex мульчуючий для ландшафту і дренажу рулон 80 м²</b></p><p>Чорний геотекстиль щільністю 150 г/м² у рулоні 3,2×25 м виробництва Agrimpex (Польща) — це 80 м² покриття. Щільність 150 г/м² — найвища в лінійці садового геотекстилю: матеріал надзвичайно міцний, витримує значні механічні навантаження, не рветься і не продавлюється. Повністю блокує проростання бур'янів, при цьому вільно пропускає воду й повітря. Ширина 3,2 м дозволяє вкрити широкі ділянки без стиків.</p><p><b>Переваги</b></p><ul><li>Щільність 150 г/м² — найміцніший садовий геотекстиль</li><li>Повністю блокує бур'яни без гербіцидів</li><li>Пропускає воду й повітря — ґрунт живе</li><li>Ширина 3,2 м — широкі ділянки без стиків</li><li>Стійкість до УФ — 5+ сезонів служби</li><li>Agrimpex, Польща — перевірений виробник</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: Геотекстиль мульчуючий</li><li>Щільність: 150 г/м²</li><li>Колір: чорний</li><li>Ширина: 3,2 м</li><li>Довжина: 25 м</li><li>Площа: 80 м²</li><li>Матеріал: поліпропілен нетканий</li><li>Виробник: Agrimpex, Польща</li></ul><p><b>Зберігання:</b> у згорнутому вигляді, у сухому місці, без прямого сонця.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_roll">рул.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="14942" name="Парники" valuecode="yes">так</param>
+<param paramcode="14943" name="Під бруківку" valuecode="yes">так</param>
+<param paramcode="14950" name="Захист від плісняви" valuecode="no">ні</param>
+<param paramcode="14949" name="Захист від комах" valuecode="no">ні</param>
+<param paramcode="14961" name="Всесезонне" valuecode="yes">так</param>
+<param paramcode="14960" name="Зима" valuecode="yes">так</param>
+<param paramcode="14944" name="Для дренажу" valuecode="yes">так</param>
+<param paramcode="14945" name="Під щебінь" valuecode="yes">так</param>
+<param paramcode="14946" name="Захист від морозу" valuecode="yes">так</param>
+<param paramcode="14947" name="Захист від бур’янів" valuecode="yes">так</param>
+<param paramcode="14948" name="Захист від сонця" valuecode="yes">так</param>
+<param paramcode="14959" name="Осінь" valuecode="yes">так</param>
+<param paramcode="14963" name="Армування" valuecode="no">ні</param>
+<param paramcode="14964" name="З УФ-стабілізатором" valuecode="yes">так</param>
+<param paramcode="14966" name="Площа покриття" valuecode="34b5736b507d2d59466d139694d4783c">50–100 м²</param>
+<param paramcode="14958" name="Літо" valuecode="yes">так</param>
+<param paramcode="14957" name="Весна" valuecode="yes">так</param>
+<param paramcode="14938" name="Колір" valuecode="2daea35bbf6ff26adeffbb90e8842e0d">чорний</param>
+<param paramcode="14936" name="Вид" valuecode="b253ec1a8c1cc0326ddc20a64a17c74c">рулонне</param>
+<param paramcode="14956" name="Розсада" valuecode="no">ні</param>
+<param paramcode="14955" name="Кущі" valuecode="yes">так</param>
+<param paramcode="14953" name="Квіти" valuecode="yes">так</param>
+<param paramcode="14954" name="Дерева" valuecode="yes">так</param>
+<param paramcode="14952" name="Ягоди" valuecode="yes">так</param>
+<param paramcode="14951" name="Овочі" valuecode="yes">так</param>
+<param paramcode="14962" name="Перфорація" valuecode="no">ні</param>
+<param paramcode="14935" name="Тип геотекстилю" valuecode="d8f32a7c31d0e848ad1c230264f67afd">термоскріплений</param>
+<param paramcode="14939" name="Мульчування" valuecode="yes">так</param>
+<param paramcode="14940" name="Укриття рослин" valuecode="yes">так</param>
+<param paramcode="14941" name="Теплиці" valuecode="yes">так</param>
+<param paramcode="5547" name="Площа покриття"><![CDATA[80]]></param>
+<param paramcode="5468" name="Ширина"><![CDATA[3.2]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="5542" name="Довжина"><![CDATA[25]]></param>
+<param paramcode="14965" name="Матеріал" valuecode="78439869a1082e95f24844d1412c1871">поліпропілен (тканий)</param>
+<param paramcode="10159" name="Гарантія" valuecode="f5a93270f2ea68e7393f65fcc48bb461">6 місяців</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Геотекстиль Agrimpex 150 г/м² 3,2х25 м Черный — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Геотекстиль Agrimpex 150 г/м² 3,2х25 м Чорний — 1 шт.]]></param>
+<param paramcode="16181" name="Щільність геотекстилю" valuecode="3f39a77bd15e27b9061f2ab8497fda4e">150 г/м²</param>
+<weight>10650</weight>
+<width>240</width>
+<height>1600</height>
+<length>240</length>
+</offer>
+<offer id="528" available="false">
+<price>3861.12</price>
+<price_old>4204.48</price_old>
+<availability>out_of_stock</availability>
+<category code="9640">Геотекстиль</category>
+<attribute_set code="9640">Геотекстиль</attribute_set>
+<picture>https://images.prom.ua/7981445211_geotekstil-chyornyj-150.jpg</picture>
+<picture>https://images.prom.ua/7208607697_geotekstil-chyornyj-150.jpg</picture>
+<vendor code="8a475192a7964721a07c1302a12f8e11">GARDEN FLORA</vendor>
+<name lang="ru">Геотекстиль черный 150 г/м² 3,2х25 м GF Agro рулон 80 м²</name>
+<name lang="ua">Геотекстиль чорний 150 г/м² 3,2х25 м GF Agro рулон 80 м²</name>
+<description lang="ru"><![CDATA[<p><b>Геотекстиль черный 150 г/м², 3,2×25 м, GF Agro (Польша)</b></p><p>Плотное нетканое полотно разделяет землю и щебень, песок или плитку. Слои не смешиваются, дорожка меньше проседает, а вода свободно уходит вниз.</p><p>Черный материал не пропускает свет, поэтому сорняки под ним не растут. Его кладут под гравий и декоративную кору, в дренажные канавы, на грядки и ягодники. В рулоне 80 м²,</p><p><b>Преимущества</b></p><ul><li>Пропускает воду, держит землю</li><li>Сдерживает сорняки</li><li>Широкое полотно 3,2 м, меньше стыков</li><li>Плотность 150 г/м²</li></ul><p><b>Где пригодится</b></p><ul><li>Дорожки из плитки и гравия</li><li>Дренаж и отмостка</li><li>Клумбы, кора, щебень</li><li>Клубника и ягодники</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: геотекстиль нетканый</li><li>Плотность: 150 г/м²</li><li>Ширина: 3,2 м</li><li>Длина: 25 м</li><li>Площадь рулона: 80 м²</li><li>Цвет: черный</li><li>Бренд: GF Agro, Польша</li></ul><p><b>Совет:</b> уберите камни и корни, разровняйте землю и кладите полотна внахлест 15–20 см. Края закрепите скобами или колышками. Засыпьте материал в тот же день, чтобы его не поднял ветер.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Геотекстиль чорний 150 г/м², 3,2×25 м, GF Agro (Польща)</b></p><p>Щільне неткане полотно розділяє землю й щебінь, пісок або плитку. Шари не змішуються, доріжка менше просідає, а вода вільно йде вниз.</p><p>Чорний матеріал не пропускає світло, тому бур'яни під ним не ростуть. Його кладуть під гравій і декоративну кору, у дренажні канави, на грядки та ягідники. У рулоні 80 м²,</p><p><b>Переваги</b></p><ul><li>Пропускає воду, тримає землю</li><li>Стримує бур'яни</li><li>Широке полотно 3,2 м, менше стиків</li><li>Щільність 150 г/м²</li></ul><p><b>Де знадобиться</b></p><ul><li>Доріжки з плитки та гравію</li><li>Дренаж і вимощення</li><li>Клумби, кора, щебінь</li><li>Полуниця та ягідники</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: геотекстиль нетканий</li><li>Щільність: 150 г/м²</li><li>Ширина: 3,2 м</li><li>Довжина: 25 м</li><li>Площа рулону: 80 м²</li><li>Колір: чорний</li><li>Бренд: GF Agro, Польща</li></ul><p><b>Порада:</b> приберіть каміння й коріння, розрівняйте землю та кладіть полотна внапуск 15–20 см. Краї закріпіть скобами або кілочками. Засипте матеріал того самого дня, щоб його не підняв вітер.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_roll">рул.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="14942" name="Парники" valuecode="yes">так</param>
+<param paramcode="14943" name="Під бруківку" valuecode="yes">так</param>
+<param paramcode="14950" name="Захист від плісняви" valuecode="no">ні</param>
+<param paramcode="14949" name="Захист від комах" valuecode="no">ні</param>
+<param paramcode="14961" name="Всесезонне" valuecode="yes">так</param>
+<param paramcode="14960" name="Зима" valuecode="yes">так</param>
+<param paramcode="14944" name="Для дренажу" valuecode="yes">так</param>
+<param paramcode="14945" name="Під щебінь" valuecode="yes">так</param>
+<param paramcode="14946" name="Захист від морозу" valuecode="yes">так</param>
+<param paramcode="14947" name="Захист від бур’янів" valuecode="yes">так</param>
+<param paramcode="14948" name="Захист від сонця" valuecode="yes">так</param>
+<param paramcode="14959" name="Осінь" valuecode="yes">так</param>
+<param paramcode="14963" name="Армування" valuecode="no">ні</param>
+<param paramcode="14964" name="З УФ-стабілізатором" valuecode="yes">так</param>
+<param paramcode="14966" name="Площа покриття" valuecode="34b5736b507d2d59466d139694d4783c">50–100 м²</param>
+<param paramcode="14958" name="Літо" valuecode="yes">так</param>
+<param paramcode="14957" name="Весна" valuecode="yes">так</param>
+<param paramcode="14938" name="Колір" valuecode="2daea35bbf6ff26adeffbb90e8842e0d">чорний</param>
+<param paramcode="14936" name="Вид" valuecode="b253ec1a8c1cc0326ddc20a64a17c74c">рулонне</param>
+<param paramcode="14956" name="Розсада" valuecode="no">ні</param>
+<param paramcode="14955" name="Кущі" valuecode="yes">так</param>
+<param paramcode="14953" name="Квіти" valuecode="yes">так</param>
+<param paramcode="14954" name="Дерева" valuecode="yes">так</param>
+<param paramcode="14952" name="Ягоди" valuecode="yes">так</param>
+<param paramcode="14951" name="Овочі" valuecode="yes">так</param>
+<param paramcode="14962" name="Перфорація" valuecode="no">ні</param>
+<param paramcode="14935" name="Тип геотекстилю" valuecode="d8f32a7c31d0e848ad1c230264f67afd">термоскріплений</param>
+<param paramcode="14939" name="Мульчування" valuecode="yes">так</param>
+<param paramcode="14940" name="Укриття рослин" valuecode="yes">так</param>
+<param paramcode="14941" name="Теплиці" valuecode="yes">так</param>
+<param paramcode="5547" name="Площа покриття"><![CDATA[80]]></param>
+<param paramcode="5468" name="Ширина"><![CDATA[3.2]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="5542" name="Довжина"><![CDATA[25]]></param>
+<param paramcode="10159" name="Гарантія" valuecode="f5a93270f2ea68e7393f65fcc48bb461">6 місяців</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Геотекстиль черный 150 г/м² 3,2х25 м GF Agro рулон 80 м² — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Геотекстиль чорний 150 г/м² 3,2х25 м GF Agro рулон 80 м² — 1 шт.]]></param>
+<param paramcode="16181" name="Щільність геотекстилю" valuecode="3f39a77bd15e27b9061f2ab8497fda4e">150 г/м²</param>
+<weight>10650</weight>
+<width>240</width>
+<height>1600</height>
+<length>240</length>
+</offer>
+</offers>
+</yml_catalog>
