@@ -1,0 +1,815 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 05:00">
+<offers>
+<offer id="5193" available="true">
+<price>38.18</price>
+<price_old>41.27</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7982095917_almaznyj-nadfil-kvadratnyj.jpg</picture>
+<picture>https://images.prom.ua/6443687126_almaznyj-nadfil-kvadratnyj.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Надфиль алмазный квадратный</name>
+<name lang="ua">Надфіль алмазний квадратний</name>
+<description lang="ru"><![CDATA[<p><b>Надфиль алмазный квадратный, Польша</b></p><p>Небольшой напильник с алмазным напылением для точной работы. Берет материалы, с которыми не справляется обычный надфиль: закаленную сталь, твердый сплав, стекло, керамику.</p><p>Квадратный профиль удобен для квадратных отверстий, пазов и внутренних углов.</p><p><b>Преимущества</b></p><ul><li>Алмазное напыление</li><li>Обрабатывает твердые материалы</li><li>Точная ручная доводка</li><li>Производство Польша</li></ul><p><b>Где пригодится</b></p><ul><li>Подгонка пазов и отверстий</li><li>Заточка мелкого инструмента</li><li>Плитка, стекло, камень</li><li>Моделирование, ремонт, ювелирные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: надфиль алмазный</li><li>Профиль: квадратный</li><li>Ручка: металлическая</li><li>Страна: Польша</li></ul><p><b>Совет:</b> водите без сильного нажима, алмаз режет сам. Стекло и керамику смачивайте водой, а после работы очищайте надфиль щеткой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Надфіль алмазний квадратний, Польща</b></p><p>Невеликий напилок з алмазним напиленням для точної роботи. Бере матеріали, з якими не справляється звичайний надфіль: загартовану сталь, твердий сплав, скло, кераміку.</p><p>Квадратний профіль зручний для квадратних отворів, пазів і внутрішніх кутів.</p><p><b>Переваги</b></p><ul><li>Алмазне напилення</li><li>Обробляє тверді матеріали</li><li>Точне ручне доведення</li><li>Виробництво Польща</li></ul><p><b>Де знадобиться</b></p><ul><li>Підгонка пазів і отворів</li><li>Заточування дрібного інструменту</li><li>Плитка, скло, камінь</li><li>Моделювання, ремонт, ювелірні роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: надфіль алмазний</li><li>Профіль: квадратний</li><li>Ручка: металева</li><li>Країна: Польща</li></ul><p><b>Порада:</b> водіть без сильного натиску, алмаз ріже сам. Скло й кераміку змочуйте водою, а після роботи очищайте надфіль щіткою.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="8e942245970ec102a1b47c33db664c43">по кераміці</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="bdda81ac0c71867c276668949f1da6e0">алмазна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[140]]></param>
+<param paramcode="8656" name="Вид" valuecode="389f7b078fcfd5a0c2846774018502d4">надфіль</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="07e9ca48650455b3334ae7814d8a1b0e">квадратна</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Алмазное напыление; Профиль квадратный; Для твёрдых материалов; Точная обработка; Производство Польша]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Алмазне напилення; Профіль квадратний; Для твердих матеріалів; Точна обробка; Виробництво Польща]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Надфиль алмазный квадратный — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Надфіль алмазний квадратний — 1 шт.]]></param>
+<param paramcode="8658" name="Вид насічки рашпіля" valuecode="56fd60cda36fe37af0c3a9dacb4eb124">алмазна</param>
+<weight>14</weight>
+<width>10</width>
+<height>10</height>
+<length>160</length>
+</offer>
+<offer id="5194" available="true">
+<price>38.18</price>
+<price_old>41.02</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7982094009_almaznyj-nadfil-kruglyj.jpg</picture>
+<picture>https://images.prom.ua/6443687861_almaznyj-nadfil-kruglyj.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Надфиль алмазный круглый</name>
+<name lang="ua">Надфіль алмазний круглий</name>
+<description lang="ru"><![CDATA[<p><b>Надфиль алмазный круглый, Польша</b></p><p>Небольшой напильник с алмазным напылением для точной работы. Берет материалы, с которыми не справляется обычный надфиль: закаленную сталь, твердый сплав, стекло, керамику.</p><p>Круглый профиль удобен для отверстий и закруглений.</p><p><b>Преимущества</b></p><ul><li>Алмазное напыление</li><li>Обрабатывает твердые материалы</li><li>Точная ручная доводка</li><li>Производство Польша</li></ul><p><b>Где пригодится</b></p><ul><li>Подгонка пазов и отверстий</li><li>Заточка мелкого инструмента</li><li>Плитка, стекло, камень</li><li>Моделирование, ремонт, ювелирные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: надфиль алмазный</li><li>Профиль: круглый</li><li>Ручка: металлическая</li><li>Страна: Польша</li></ul><p><b>Совет:</b> водите без сильного нажима, алмаз режет сам. Стекло и керамику смачивайте водой, а после работы очищайте надфиль щеткой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Надфіль алмазний круглий, Польща</b></p><p>Невеликий напилок з алмазним напиленням для точної роботи. Бере матеріали, з якими не справляється звичайний надфіль: загартовану сталь, твердий сплав, скло, кераміку.</p><p>Круглий профіль зручний для отворів і заокруглень.</p><p><b>Переваги</b></p><ul><li>Алмазне напилення</li><li>Обробляє тверді матеріали</li><li>Точне ручне доведення</li><li>Виробництво Польща</li></ul><p><b>Де знадобиться</b></p><ul><li>Підгонка пазів і отворів</li><li>Заточування дрібного інструменту</li><li>Плитка, скло, камінь</li><li>Моделювання, ремонт, ювелірні роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: надфіль алмазний</li><li>Профіль: круглий</li><li>Ручка: металева</li><li>Країна: Польща</li></ul><p><b>Порада:</b> водіть без сильного натиску, алмаз ріже сам. Скло й кераміку змочуйте водою, а після роботи очищайте надфіль щіткою.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="8e942245970ec102a1b47c33db664c43">по кераміці</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="bdda81ac0c71867c276668949f1da6e0">алмазна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[140]]></param>
+<param paramcode="8656" name="Вид" valuecode="389f7b078fcfd5a0c2846774018502d4">надфіль</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="bb2bf3056174fb0411b8cb8206df8828">кругла</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Алмазное напыление; Профиль круглый; Для твёрдых материалов; Точная обработка; Производство Польша]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Алмазне напилення; Профіль круглий; Для твердих матеріалів; Точна обробка; Виробництво Польща]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Надфиль алмазный круглый — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Надфіль алмазний круглий — 1 шт.]]></param>
+<param paramcode="8658" name="Вид насічки рашпіля" valuecode="56fd60cda36fe37af0c3a9dacb4eb124">алмазна</param>
+<weight>11</weight>
+<width>10</width>
+<height>10</height>
+<length>160</length>
+</offer>
+<offer id="5195" available="true">
+<price>38.18</price>
+<price_old>40.33</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7982092690_almaznyj-nadfil-polukruglyj.jpg</picture>
+<picture>https://images.prom.ua/6443686652_almaznyj-nadfil-polukruglyj.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Надфиль алмазный полукруглый</name>
+<name lang="ua">Надфіль алмазний напівкруглий</name>
+<description lang="ru"><![CDATA[<p><b>Надфиль алмазный полукруглый, Польша</b></p><p>Небольшой напильник с алмазным напылением для точной работы. Берет материалы, с которыми не справляется обычный надфиль: закаленную сталь, твердый сплав, стекло, керамику.</p><p>Полукруглый профиль универсален: плоская сторона для ровных мест, выпуклая для закруглений.</p><p><b>Преимущества</b></p><ul><li>Алмазное напыление</li><li>Обрабатывает твердые материалы</li><li>Точная ручная доводка</li><li>Производство Польша</li></ul><p><b>Где пригодится</b></p><ul><li>Подгонка пазов и отверстий</li><li>Заточка мелкого инструмента</li><li>Плитка, стекло, камень</li><li>Моделирование, ремонт, ювелирные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: надфиль алмазный</li><li>Профиль: полукруглый</li><li>Ручка: металлическая</li><li>Страна: Польша</li></ul><p><b>Совет:</b> водите без сильного нажима, алмаз режет сам. Стекло и керамику смачивайте водой, а после работы очищайте надфиль щеткой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Надфіль алмазний напівкруглий, Польща</b></p><p>Невеликий напилок з алмазним напиленням для точної роботи. Бере матеріали, з якими не справляється звичайний надфіль: загартовану сталь, твердий сплав, скло, кераміку.</p><p>Напівкруглий профіль універсальний: пласка сторона для рівних місць, опукла для заокруглень.</p><p><b>Переваги</b></p><ul><li>Алмазне напилення</li><li>Обробляє тверді матеріали</li><li>Точне ручне доведення</li><li>Виробництво Польща</li></ul><p><b>Де знадобиться</b></p><ul><li>Підгонка пазів і отворів</li><li>Заточування дрібного інструменту</li><li>Плитка, скло, камінь</li><li>Моделювання, ремонт, ювелірні роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: надфіль алмазний</li><li>Профіль: напівкруглий</li><li>Ручка: металева</li><li>Країна: Польща</li></ul><p><b>Порада:</b> водіть без сильного натиску, алмаз ріже сам. Скло й кераміку змочуйте водою, а після роботи очищайте надфіль щіткою.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="8e942245970ec102a1b47c33db664c43">по кераміці</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="bdda81ac0c71867c276668949f1da6e0">алмазна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[140]]></param>
+<param paramcode="8656" name="Вид" valuecode="389f7b078fcfd5a0c2846774018502d4">надфіль</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="d197fd3b905ef378d3022807d418b2fd">напівкругла</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Алмазное напыление; Профиль полукруглый; Для твёрдых материалов; Точная обработка; Производство Польша]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Алмазне напилення; Профіль напівкруглий; Для твердих матеріалів; Точна обробка; Виробництво Польща]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Надфиль алмазный полукруглый — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Надфіль алмазний напівкруглий — 1 шт.]]></param>
+<param paramcode="8658" name="Вид насічки рашпіля" valuecode="56fd60cda36fe37af0c3a9dacb4eb124">алмазна</param>
+<weight>15</weight>
+<width>10</width>
+<height>10</height>
+<length>160</length>
+</offer>
+<offer id="5196" available="true">
+<price>38.18</price>
+<price_old>40.7</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7982091303_almaznyj-nadfil-ploskij.jpg</picture>
+<picture>https://images.prom.ua/6443687008_almaznyj-nadfil-ploskij.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Надфиль алмазный плоский</name>
+<name lang="ua">Надфіль алмазний плоский</name>
+<description lang="ru"><![CDATA[<p><b>Надфиль алмазный плоский, Польша</b></p><p>Небольшой напильник с алмазным напылением для точной работы. Берет материалы, с которыми не справляется обычный надфиль: закаленную сталь, твердый сплав, стекло, керамику.</p><p>Плоский профиль удобен для ровных поверхностей, кромок и широких пазов.</p><p><b>Преимущества</b></p><ul><li>Алмазное напыление</li><li>Обрабатывает твердые материалы</li><li>Точная ручная доводка</li><li>Производство Польша</li></ul><p><b>Где пригодится</b></p><ul><li>Подгонка пазов и отверстий</li><li>Заточка мелкого инструмента</li><li>Плитка, стекло, камень</li><li>Моделирование, ремонт, ювелирные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: надфиль алмазный</li><li>Профиль: плоский</li><li>Ручка: металлическая</li><li>Страна: Польша</li></ul><p><b>Совет:</b> водите без сильного нажима, алмаз режет сам. Стекло и керамику смачивайте водой, а после работы очищайте надфиль щеткой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Надфіль алмазний плоский, Польща</b></p><p>Невеликий напилок з алмазним напиленням для точної роботи. Бере матеріали, з якими не справляється звичайний надфіль: загартовану сталь, твердий сплав, скло, кераміку.</p><p>Плоский профіль зручний для рівних поверхонь, крайок і широких пазів.</p><p><b>Переваги</b></p><ul><li>Алмазне напилення</li><li>Обробляє тверді матеріали</li><li>Точне ручне доведення</li><li>Виробництво Польща</li></ul><p><b>Де знадобиться</b></p><ul><li>Підгонка пазів і отворів</li><li>Заточування дрібного інструменту</li><li>Плитка, скло, камінь</li><li>Моделювання, ремонт, ювелірні роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: надфіль алмазний</li><li>Профіль: плоский</li><li>Ручка: металева</li><li>Країна: Польща</li></ul><p><b>Порада:</b> водіть без сильного натиску, алмаз ріже сам. Скло й кераміку змочуйте водою, а після роботи очищайте надфіль щіткою.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="8e942245970ec102a1b47c33db664c43">по кераміці</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="bdda81ac0c71867c276668949f1da6e0">алмазна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[140]]></param>
+<param paramcode="8656" name="Вид" valuecode="389f7b078fcfd5a0c2846774018502d4">надфіль</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="9b803b12da26c01a38b88233eb3cc623">плоска</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Алмазное напыление; Профиль плоский; Для твёрдых материалов; Точная обработка; Производство Польша]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Алмазне напилення; Профіль плоский; Для твердих матеріалів; Точна обробка; Виробництво Польща]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Надфиль алмазный плоский — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Надфіль алмазний плоский — 1 шт.]]></param>
+<param paramcode="8658" name="Вид насічки рашпіля" valuecode="56fd60cda36fe37af0c3a9dacb4eb124">алмазна</param>
+<weight>14</weight>
+<width>10</width>
+<height>10</height>
+<length>160</length>
+</offer>
+<offer id="5197" available="true">
+<price>38.18</price>
+<price_old>40.7</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7982090296_almaznyj-nadfil-rombicheskij.jpg</picture>
+<picture>https://images.prom.ua/6443686841_almaznyj-nadfil-rombicheskij.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Надфиль алмазный ромбический</name>
+<name lang="ua">Надфіль алмазний ромбічний</name>
+<description lang="ru"><![CDATA[<p><b>Надфиль алмазный ромбический, Польша</b></p><p>Небольшой напильник с алмазным напылением для точной работы. Берет материалы, с которыми не справляется обычный надфиль: закаленную сталь, твердый сплав, стекло, керамику.</p><p>Ромбический профиль удобен для узких пазов и острых углов.</p><p><b>Преимущества</b></p><ul><li>Алмазное напыление</li><li>Обрабатывает твердые материалы</li><li>Точная ручная доводка</li><li>Производство Польша</li></ul><p><b>Где пригодится</b></p><ul><li>Подгонка пазов и отверстий</li><li>Заточка мелкого инструмента</li><li>Плитка, стекло, камень</li><li>Моделирование, ремонт, ювелирные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: надфиль алмазный</li><li>Профиль: ромбический</li><li>Ручка: металлическая</li><li>Страна: Польша</li></ul><p><b>Совет:</b> водите без сильного нажима, алмаз режет сам. Стекло и керамику смачивайте водой, а после работы очищайте надфиль щеткой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Надфіль алмазний ромбічний, Польща</b></p><p>Невеликий напилок з алмазним напиленням для точної роботи. Бере матеріали, з якими не справляється звичайний надфіль: загартовану сталь, твердий сплав, скло, кераміку.</p><p>Ромбічний профіль зручний для вузьких пазів і гострих кутів.</p><p><b>Переваги</b></p><ul><li>Алмазне напилення</li><li>Обробляє тверді матеріали</li><li>Точне ручне доведення</li><li>Виробництво Польща</li></ul><p><b>Де знадобиться</b></p><ul><li>Підгонка пазів і отворів</li><li>Заточування дрібного інструменту</li><li>Плитка, скло, камінь</li><li>Моделювання, ремонт, ювелірні роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: надфіль алмазний</li><li>Профіль: ромбічний</li><li>Ручка: металева</li><li>Країна: Польща</li></ul><p><b>Порада:</b> водіть без сильного натиску, алмаз ріже сам. Скло й кераміку змочуйте водою, а після роботи очищайте надфіль щіткою.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="8e942245970ec102a1b47c33db664c43">по кераміці</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="bdda81ac0c71867c276668949f1da6e0">алмазна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[140]]></param>
+<param paramcode="8656" name="Вид" valuecode="389f7b078fcfd5a0c2846774018502d4">надфіль</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="1d7bd23959d612c1b913a66469ad04b0">спеціальна</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Алмазное напыление; Профиль ромбический; Для твёрдых материалов; Точная обработка; Производство Польша]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Алмазне напилення; Профіль ромбічний; Для твердих матеріалів; Точна обробка; Виробництво Польща]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Надфиль алмазный ромбический — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Надфіль алмазний ромбічний — 1 шт.]]></param>
+<param paramcode="8658" name="Вид насічки рашпіля" valuecode="56fd60cda36fe37af0c3a9dacb4eb124">алмазна</param>
+<weight>12</weight>
+<width>10</width>
+<height>10</height>
+<length>160</length>
+</offer>
+<offer id="3689" available="true">
+<price>38.18</price>
+<price_old>40.9</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7818767673_nadfil-almaznyj-tryohgrannyj.jpg</picture>
+<picture>https://images.prom.ua/358561405_nadfil-almaznyj-tryohgrannyj.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Надфиль алмазный трёхгранный</name>
+<name lang="ua">Надфіль алмазний трикутний</name>
+<description lang="ru"><![CDATA[<p><b>Надфиль алмазный трёхгранный, Польша</b></p><p>Алмазный надфиль треугольного сечения, производство Польша. Алмазное напыление позволяет обрабатывать твёрдые материалы, а треугольная форма — работать в углах, пазах и острых внутренних зонах деталей.</p><p><b>Преимущества</b></p><ul><li>Алмазное напыление</li><li>Треугольное сечение</li><li>Для углов и пазов</li><li>Обработка твёрдых материалов</li><li>Производство Польша</li><li>Точная ручная обработка</li></ul><p><b>Где пригодится</b></p><ul><li>Обработка углов и пазов в деталях</li><li>Заточка и доводка инструмента</li><li>Слесарные и ювелирные работы</li><li>Ремонт и мастерская</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: надфиль алмазный</li><li>Сечение: треугольное</li><li>Страна производитель: Польша</li></ul><p><b>Уход:</b> очищайте от пыли щёткой, не допускайте ударов, храните в сухом месте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Надфіль алмазний трикутний, Польща</b></p><p>Алмазний надфіль трикутного перерізу, виробництво Польща. Алмазне напилення дозволяє обробляти тверді матеріали, а трикутна форма — працювати в кутах, пазах і гострих внутрішніх зонах деталей.</p><p><b>Переваги</b></p><ul><li>Алмазне напилення</li><li>Трикутний переріз</li><li>Для кутів і пазів</li><li>Обробка твердих матеріалів</li><li>Виробництво Польща</li><li>Точна ручна обробка</li></ul><p><b>Де знадобиться</b></p><ul><li>Обробка кутів і пазів у деталях</li><li>Заточування та доводка інструменту</li><li>Слюсарні та ювелірні роботи</li><li>Ремонт і майстерня</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: надфіль алмазний</li><li>Переріз: трикутний</li><li>Країна виробник: Польща</li></ul><p><b>Догляд:</b> очищайте від пилу щіткою, не допускайте ударів, зберігайте в сухому місці.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="0999b02110346fa2722fb876b3d35d09">по металу</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="bdda81ac0c71867c276668949f1da6e0">алмазна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[140]]></param>
+<param paramcode="8656" name="Вид" valuecode="389f7b078fcfd5a0c2846774018502d4">надфіль</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="a2130e2badec80fb6eec409eb13e0c94">трикутна</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Алмазное напыление; Треугольное сечение; Для углов и пазов; Обработка твёрдых материалов; Производство Польша; Точная ручная обработка]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Алмазне напилення; Трикутний переріз; Для кутів і пазів; Обробка твердих матеріалів; Виробництво Польща; Точна ручна обробка]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Надфиль алмазный трёхгранный — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Надфіль алмазний трикутний — 1 шт.]]></param>
+<param paramcode="8658" name="Вид насічки рашпіля" valuecode="56fd60cda36fe37af0c3a9dacb4eb124">алмазна</param>
+<weight>12</weight>
+<width>10</width>
+<height>10</height>
+<length>160</length>
+</offer>
+<offer id="5198" available="true">
+<price>22.91</price>
+<price_old>25.17</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7982089429_nadfil-kvadratnyj-15-815.jpg</picture>
+<picture>https://images.prom.ua/6443687126_nadfil-kvadratnyj-15-815.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Надфиль квадратный по металлу</name>
+<name lang="ua">Надфіль квадратний по металу</name>
+<description lang="ru"><![CDATA[<p><b>Надфиль квадратный</b></p><p>Тонкий напильник для мелкой и точной работы. Им подгоняют детали, снимают заусенцы и зачищают места, куда большой напильник не проходит.</p><p>Квадратный профиль удобен для квадратных отверстий, пазов и внутренних углов.</p><p><b>Преимущества</b></p><ul><li>Точная обработка мелких деталей</li><li>Доходит в узкие места</li><li>Работает по металлу, пластику, дереву</li><li>Доступная цена</li></ul><p><b>Где пригодится</b></p><ul><li>Подгонка пазов и отверстий</li><li>Доводка ключей и замков</li><li>Моделирование и хобби</li><li>Мелкий ремонт дома</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: надфиль</li><li>Профиль: квадратный</li><li>Назначение: металл, пластик, дерево</li></ul><p><b>Совет:</b> нажимайте только при движении вперед и не слишком сильно: тонкий надфиль может сломаться. Стружку убирайте щеткой, а для закаленной стали берите алмазный надфиль.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Надфіль квадратний</b></p><p>Тонкий напилок для дрібної й точної роботи. Ним підганяють деталі, знімають задирки й зачищають місця, куди великий напилок не проходить.</p><p>Квадратний профіль зручний для квадратних отворів, пазів і внутрішніх кутів.</p><p><b>Переваги</b></p><ul><li>Точна обробка дрібних деталей</li><li>Дістає у вузькі місця</li><li>Працює по металу, пластику, дереву</li><li>Доступна ціна</li></ul><p><b>Де знадобиться</b></p><ul><li>Підгонка пазів і отворів</li><li>Доведення ключів і замків</li><li>Моделювання та хобі</li><li>Дрібний ремонт удома</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: надфіль</li><li>Профіль: квадратний</li><li>Призначення: метал, пластик, дерево</li></ul><p><b>Порада:</b> натискайте лише під час руху вперед і не надто сильно: тонкий надфіль може зламатися. Стружку прибирайте щіткою, а для загартованої сталі беріть алмазний надфіль.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="0999b02110346fa2722fb876b3d35d09,a0138d66dcec8e9d9fe6559367150360">по металу, по дереву</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="e5ae201a23f1d97016254459b2c79c84">перехресна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[200]]></param>
+<param paramcode="8656" name="Вид" valuecode="389f7b078fcfd5a0c2846774018502d4">надфіль</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="07e9ca48650455b3334ae7814d8a1b0e">квадратна</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Профиль квадратный; Для мелких деталей; Для металла и пластика; Слесарный инструмент; Точная обработка]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Профіль квадратний; Для дрібних деталей; Для металу й пластику; Слюсарний інструмент; Точна обробка]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Надфиль квадратный по металлу — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Надфіль квадратний по металу — 1 шт.]]></param>
+<weight>15</weight>
+<width>10</width>
+<height>10</height>
+<length>160</length>
+</offer>
+<offer id="3688" available="true">
+<price>22.91</price>
+<price_old>24.96</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7818764281_nadfil-kruglyj-200.jpg</picture>
+<picture>https://images.prom.ua/358561404_nadfil-kruglyj-200.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Надфиль круглый 200 мм</name>
+<name lang="ua">Надфіль круглий 200 мм</name>
+<description lang="ru"><![CDATA[<p><b>Надфиль круглый 200 мм</b></p><p>Круглый надфиль длиной 200 мм. Предназначен для обработки круглых отверстий, пазов и закруглённых поверхностей, зачистки заусенцев и точной подгонки деталей при слесарных и ремонтных работах.</p><p><b>Преимущества</b></p><ul><li>Круглое сечение</li><li>Длина 200 мм</li><li>Обработка отверстий и закруглённых поверхностей</li><li>Зачистка заусенцев</li><li>Точная подгонка деталей</li><li>Слесарное применение</li></ul><p><b>Где пригодится</b></p><ul><li>Растачивание и зачистка отверстий</li><li>Снятие заусенцев после сверления</li><li>Подгонка деталей в слесарных работах</li><li>Мастерская и ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: надфиль</li><li>Сечение: круглое</li><li>Длина: 200 мм</li></ul><p><b>Уход:</b> очищайте от стружки щёткой, храните в сухом месте отдельно от других инструментов.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Надфіль круглий 200 мм</b></p><p>Круглий надфіль довжиною 200 мм. Призначений для обробки круглих отворів, пазів і заокруглених поверхонь, зачищення задирок та точної підгонки деталей при слюсарних і ремонтних роботах.</p><p><b>Переваги</b></p><ul><li>Круглий переріз</li><li>Довжина 200 мм</li><li>Обробка отворів і заокруглених поверхонь</li><li>Зачищення задирок</li><li>Точна підгонка деталей</li><li>Слюсарне застосування</li></ul><p><b>Де знадобиться</b></p><ul><li>Розточування та зачищення отворів</li><li>Зняття задирок після свердління</li><li>Підгонка деталей у слюсарних роботах</li><li>Майстерня і ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: надфіль</li><li>Переріз: круглий</li><li>Довжина: 200 мм</li></ul><p><b>Догляд:</b> очищайте від стружки щіткою, зберігайте в сухому місці окремо від інших інструментів.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="0999b02110346fa2722fb876b3d35d09">по металу</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="e5ae201a23f1d97016254459b2c79c84">перехресна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[200]]></param>
+<param paramcode="8656" name="Вид" valuecode="389f7b078fcfd5a0c2846774018502d4">надфіль</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="bb2bf3056174fb0411b8cb8206df8828">кругла</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Круглое сечение; Длина 200 мм; Обработка отверстий и закруглённых поверхностей; Зачистка заусенцев; Точная подгонка деталей; Слесарное применение]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Круглий переріз; Довжина 200 мм; Обробка отворів і заокруглених поверхонь; Зачищення задирок; Точна підгонка деталей; Слюсарне застосування]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Надфиль круглый 200 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Надфіль круглий 200 мм — 1 шт.]]></param>
+<weight>15</weight>
+<width>10</width>
+<height>10</height>
+<length>160</length>
+</offer>
+<offer id="5199" available="true">
+<price>22.91</price>
+<price_old>24.15</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7982088544_nadfil-polukruglyj-15-814.jpg</picture>
+<picture>https://images.prom.ua/6443687861_nadfil-polukruglyj-15-814.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Надфиль полукруглый по металлу</name>
+<name lang="ua">Надфіль напівкруглий по металу</name>
+<description lang="ru"><![CDATA[<p><b>Надфиль полукруглый</b></p><p>Тонкий напильник для мелкой и точной работы. Им подгоняют детали, снимают заусенцы и зачищают места, куда большой напильник не проходит.</p><p>Полукруглый профиль универсален: плоская сторона для ровных мест, выпуклая для закруглений.</p><p><b>Преимущества</b></p><ul><li>Точная обработка мелких деталей</li><li>Доходит в узкие места</li><li>Работает по металлу, пластику, дереву</li><li>Доступная цена</li></ul><p><b>Где пригодится</b></p><ul><li>Подгонка пазов и отверстий</li><li>Доводка ключей и замков</li><li>Моделирование и хобби</li><li>Мелкий ремонт дома</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: надфиль</li><li>Профиль: полукруглый</li><li>Назначение: металл, пластик, дерево</li></ul><p><b>Совет:</b> нажимайте только при движении вперед и не слишком сильно: тонкий надфиль может сломаться. Стружку убирайте щеткой, а для закаленной стали берите алмазный надфиль.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Надфіль напівкруглий</b></p><p>Тонкий напилок для дрібної й точної роботи. Ним підганяють деталі, знімають задирки й зачищають місця, куди великий напилок не проходить.</p><p>Напівкруглий профіль універсальний: пласка сторона для рівних місць, опукла для заокруглень.</p><p><b>Переваги</b></p><ul><li>Точна обробка дрібних деталей</li><li>Дістає у вузькі місця</li><li>Працює по металу, пластику, дереву</li><li>Доступна ціна</li></ul><p><b>Де знадобиться</b></p><ul><li>Підгонка пазів і отворів</li><li>Доведення ключів і замків</li><li>Моделювання та хобі</li><li>Дрібний ремонт удома</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: надфіль</li><li>Профіль: напівкруглий</li><li>Призначення: метал, пластик, дерево</li></ul><p><b>Порада:</b> натискайте лише під час руху вперед і не надто сильно: тонкий надфіль може зламатися. Стружку прибирайте щіткою, а для загартованої сталі беріть алмазний надфіль.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="0999b02110346fa2722fb876b3d35d09,a0138d66dcec8e9d9fe6559367150360">по металу, по дереву</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="e5ae201a23f1d97016254459b2c79c84">перехресна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[200]]></param>
+<param paramcode="8656" name="Вид" valuecode="389f7b078fcfd5a0c2846774018502d4">надфіль</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="d197fd3b905ef378d3022807d418b2fd">напівкругла</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Профиль полукруглый; Для мелких деталей; Для металла и пластика; Слесарный инструмент; Точная обработка]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Профіль напівкруглий; Для дрібних деталей; Для металу й пластику; Слюсарний інструмент; Точна обробка]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Надфиль полукруглый по металлу — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Надфіль напівкруглий по металу — 1 шт.]]></param>
+<weight>15</weight>
+<width>10</width>
+<height>10</height>
+<length>160</length>
+</offer>
+<offer id="5200" available="false">
+<price>24.12</price>
+<price_old>25.92</price_old>
+<availability>out_of_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7982087650_nadfil-ploskij-15-811.jpg</picture>
+<picture>https://images.prom.ua/6443687861_nadfil-ploskij-15-811.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Надфиль плоский по металлу</name>
+<name lang="ua">Надфіль плоский по металу</name>
+<description lang="ru"><![CDATA[<p><b>Надфиль плоский</b></p><p>Тонкий напильник для мелкой и точной работы. Им подгоняют детали, снимают заусенцы и зачищают места, куда большой напильник не проходит.</p><p>Плоский профиль удобен для ровных поверхностей, кромок и широких пазов.</p><p><b>Преимущества</b></p><ul><li>Точная обработка мелких деталей</li><li>Доходит в узкие места</li><li>Работает по металлу, пластику, дереву</li><li>Доступная цена</li></ul><p><b>Где пригодится</b></p><ul><li>Подгонка пазов и отверстий</li><li>Доводка ключей и замков</li><li>Моделирование и хобби</li><li>Мелкий ремонт дома</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: надфиль</li><li>Профиль: плоский</li><li>Назначение: металл, пластик, дерево</li></ul><p><b>Совет:</b> нажимайте только при движении вперед и не слишком сильно: тонкий надфиль может сломаться. Стружку убирайте щеткой, а для закаленной стали берите алмазный надфиль.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Надфіль плоский</b></p><p>Тонкий напилок для дрібної й точної роботи. Ним підганяють деталі, знімають задирки й зачищають місця, куди великий напилок не проходить.</p><p>Плоский профіль зручний для рівних поверхонь, крайок і широких пазів.</p><p><b>Переваги</b></p><ul><li>Точна обробка дрібних деталей</li><li>Дістає у вузькі місця</li><li>Працює по металу, пластику, дереву</li><li>Доступна ціна</li></ul><p><b>Де знадобиться</b></p><ul><li>Підгонка пазів і отворів</li><li>Доведення ключів і замків</li><li>Моделювання та хобі</li><li>Дрібний ремонт удома</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: надфіль</li><li>Профіль: плоский</li><li>Призначення: метал, пластик, дерево</li></ul><p><b>Порада:</b> натискайте лише під час руху вперед і не надто сильно: тонкий надфіль може зламатися. Стружку прибирайте щіткою, а для загартованої сталі беріть алмазний надфіль.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="0999b02110346fa2722fb876b3d35d09,a0138d66dcec8e9d9fe6559367150360">по металу, по дереву</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="e5ae201a23f1d97016254459b2c79c84">перехресна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[200]]></param>
+<param paramcode="8656" name="Вид" valuecode="389f7b078fcfd5a0c2846774018502d4">надфіль</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="9b803b12da26c01a38b88233eb3cc623">плоска</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Профиль плоский; Для мелких деталей; Для металла и пластика; Слесарный инструмент; Точная обработка]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Профіль плоский; Для дрібних деталей; Для металу й пластику; Слюсарний інструмент; Точна обробка]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Надфиль плоский по металлу — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Надфіль плоский по металу — 1 шт.]]></param>
+<weight>15</weight>
+<width>10</width>
+<height>10</height>
+<length>160</length>
+</offer>
+<offer id="3852" available="true">
+<price>22.91</price>
+<price_old>24.55</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7841017958_nadfil-treugolnyj-200.jpg</picture>
+<picture>https://images.prom.ua/358561405_nadfil-treugolnyj-200.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Надфиль трехгранный 200 мм</name>
+<name lang="ua">Надфіль трикутний 200 мм</name>
+<description lang="ru"><![CDATA[<p><b>Надфиль треугольный 200 мм</b></p><p>Треугольный надфиль длиной 200 мм. Надфиль треугольный используют для обработки углов, пазов и острых кромок, зачистки заусенцев и точной подгонки металлических деталей. Надфиль 200 мм — слесарный инструмент для ремонта, доводки и изготовления мелких изделий.</p><p>Треугольный надфиль подходит для обработки углов, пазов, шлицов и мелких отверстий, снятия заусенцев и подгонки деталей. Им работают слесари, ювелиры, моделисты и мастера по ремонту.</p><p><b>Преимущества</b></p><ul><li>Треугольное сечение — для углов и пазов</li><li>Длина 200 мм</li><li>Зачистка заусенцев и острых кромок</li><li>Точная подгонка деталей</li><li>Слесарный инструмент</li><li>Для мастерской и ремонта</li></ul><p><b>Где пригодится</b></p><ul><li>Обработка углов и пазов в металлических деталях</li><li>Снятие заусенцев после резки</li><li>Подгонка деталей</li><li>Слесарные и ремонтные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: надфиль</li><li>Сечение: треугольное</li><li>Длина: 200 мм</li><li>Материал ручки: металл</li></ul><p><b>Уход:</b> очищайте от стружки щёткой, храните в сухом месте отдельно от других инструментов.</p><p><b>Совет:</b> работайте надфилем только при движении вперёд, без сильного нажима, и периодически очищайте насечку щёткой от стружки.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Надфіль трикутний 200 мм</b></p><p>Трикутний надфіль довжиною 200 мм. Надфіль трикутний використовують для обробки кутів, пазів і гострих кромок, зачищення задирок та точної підгонки металевих деталей. Надфіль 200 мм — слюсарний інструмент для ремонту, доводки й виготовлення дрібних виробів.</p><p>Трикутний надфіль підходить для обробки кутів, пазів, шліців і дрібних отворів, зняття задирок і підгонки деталей. Ним працюють слюсарі, ювеліри, моделісти й майстри з ремонту.</p><p><b>Переваги</b></p><ul><li>Трикутний переріз — для кутів і пазів</li><li>Довжина 200 мм</li><li>Зачищення задирок і гострих кромок</li><li>Точна підгонка деталей</li><li>Слюсарний інструмент</li><li>Для майстерні та ремонту</li></ul><p><b>Де знадобиться</b></p><ul><li>Обробка кутів і пазів у металевих деталях</li><li>Зняття задирок після різання</li><li>Підгонка деталей</li><li>Слюсарні та ремонтні роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: надфіль</li><li>Переріз: трикутний</li><li>Довжина: 200 мм</li><li>Матеріал ручки: метал</li></ul><p><b>Догляд:</b> очищайте від стружки щіткою, зберігайте в сухому місці окремо від інших інструментів.</p><p><b>Порада:</b> працюйте надфілем лише рухом уперед, без сильного натиску, і періодично очищайте насічку щіткою від стружки.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="0999b02110346fa2722fb876b3d35d09">по металу</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="e5ae201a23f1d97016254459b2c79c84">перехресна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[200]]></param>
+<param paramcode="8656" name="Вид" valuecode="389f7b078fcfd5a0c2846774018502d4">надфіль</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="a2130e2badec80fb6eec409eb13e0c94">трикутна</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Треугольное сечение — для углов и пазов; Длина 200 мм; Зачистка заусенцев и острых кромок; Точная подгонка деталей; Слесарный инструмент; Для мастерской и ремонта]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Трикутний переріз — для кутів і пазів; Довжина 200 мм; Зачищення задирок і гострих кромок; Точна підгонка деталей; Слюсарний інструмент; Для майстерні та ремонту]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Надфиль трехгранный 200 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Надфіль трикутний 200 мм — 1 шт.]]></param>
+<weight>15</weight>
+<width>10</width>
+<height>10</height>
+<length>160</length>
+</offer>
+<offer id="6146" available="false">
+<price>43.46</price>
+<price_old>46.78</price_old>
+<availability>out_of_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7959809238_napilnik-48-mm.jpg</picture>
+<picture>https://images.prom.ua/7046642471_napilnik-48-mm.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Напильник для заточки цепи круглый 4,8 мм шаг 0,325 дюйм</name>
+<name lang="ua">Напилок для заточування ланцюга круглий 4,8 мм крок 0,325 дюйм</name>
+<description lang="ru"><![CDATA[<p><b>Напильник круглый 4,8 мм для заточки цепи пилы</b></p><p>Тонкий круглый напильник для ручной заточки режущих зубьев цепи. Диаметр 4,8 мм обычно используют для цепей с шагом 0,325", которые часто стоят на бытовых и полупрофессиональных бензопилах.</p><p>Несколько движений по каждому зубу возвращают цепи остроту прямо на участке, без станка и электричества. Острая цепь пилит легче, меньше дергает и бережет двигатель.</p><p><b>Преимущества</b></p><ul><li>Точный диаметр 4,8 мм</li><li>Заточка в поле без станка</li><li>Продлевает срок службы цепи</li><li>Помещается в сумку с инструментом</li></ul><p><b>Где пригодится</b></p><ul><li>Заточка цепи бензопилы</li><li>Заточка цепи электропилы</li><li>Обработка мелких круглых отверстий</li><li>Снятие заусенцев с металла</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: напильник круглый</li><li>Диаметр: 4,8 мм</li><li>Назначение: заточка пильных цепей</li></ul><p><b>Совет:</b> ведите напильник только от себя, под углом, который указан для вашей цепи, и делайте одинаковое число движений на каждый зуб. Нужный диаметр проверьте в инструкции к цепи. Ручка и направляющая подбираются отдельно.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Напилок круглий 4,8 мм для заточування ланцюга пили</b></p><p>Тонкий круглий напилок для ручного заточування різальних зубів ланцюга. Діаметр 4,8 мм зазвичай використовують для ланцюгів із кроком 0,325", які часто стоять на побутових і напівпрофесійних бензопилах.</p><p>Кілька рухів по кожному зубу повертають ланцюгу гостроту прямо на ділянці, без верстата й електрики. Гострий ланцюг пиляє легше, менше смикає та береже двигун.</p><p><b>Переваги</b></p><ul><li>Точний діаметр 4,8 мм</li><li>Заточування в полі без верстата</li><li>Подовжує термін служби ланцюга</li><li>Поміщається в сумку з інструментом</li></ul><p><b>Де знадобиться</b></p><ul><li>Заточування ланцюга бензопили</li><li>Заточування ланцюга електропили</li><li>Обробка дрібних круглих отворів</li><li>Зняття задирок із металу</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: напилок круглий</li><li>Діаметр: 4,8 мм</li><li>Призначення: заточування пильних ланцюгів</li></ul><p><b>Порада:</b> ведіть напилок лише від себе, під кутом, який вказано для вашого ланцюга, і робіть однакову кількість рухів на кожен зуб. Потрібний діаметр перевірте в інструкції до ланцюга. Ручка та напрямна підбираються окремо.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="0999b02110346fa2722fb876b3d35d09">по металу</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="e5ae201a23f1d97016254459b2c79c84">перехресна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[200]]></param>
+<param paramcode="8656" name="Вид" valuecode="0de1d38b028fbaa1da1ae761558b576d">напилок</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="bb2bf3056174fb0411b8cb8206df8828">кругла</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Размер 4,8 мм; Для обработки металла; Ручной инструмент; Для слесарных работ; Практичный инструмент]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Розмір 4,8 мм; Для обробки металу; Ручний інструмент; Для слюсарних робіт; Практичний інструмент]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Напильник для заточки цепи круглый 4,8 мм шаг 0,325 дюйм — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Напилок для заточування ланцюга круглий 4,8 мм крок 0,325 дюйм — 1 шт.]]></param>
+<weight>40</weight>
+<width>10</width>
+<height>5</height>
+<length>220</length>
+</offer>
+<offer id="6804" available="true">
+<price>46.96</price>
+<price_old>50.35</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7777297314_napilnik-kruglyj-40.jpg</picture>
+<picture>https://images.prom.ua/7739326654_napilnik-kruglyj-40.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Напильник для заточки цепи круглый EFFORT 4,0 мм</name>
+<name lang="ua">Напилок для заточування ланцюга круглий EFFORT 4,0 мм</name>
+<description lang="ru"><![CDATA[<p><b>Напильник круглый 4,0 мм EFFORT</b></p><p>Круглый напильник диаметром 4,0 мм EFFORT   специализированный инструмент для заточки режущих зубьев цепей бензопил и электропил с шагом 3/8 Low Profile (LP) и 0,325 дюйма. Круглый профиль точно повторяет форму закругления зуба цепи, обеспечивая правильный угол заточки и сохраняя оптимальную геометрию режущей кромки. Регулярная заточка этим напильником восстанавливает остроту цепи, повышает производительность пиления и продлевает срок службы цепи.</p><p><b>Преимущества</b></p><ul><li>Точный диаметр 4,0 мм   под конкретный шаг цепи</li><li>Правильная геометрия заточки зубьев</li><li>Восстанавливает остроту без снятия лишнего металла</li><li>Повышает производительность пиления</li><li>Продлевает срок службы цепи</li><li>Производитель EFFORT</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: Напильник круглый</li><li>Диаметр: 4,0 мм</li><li>Назначение: Заточка цепей бензопил, шаг 3/8 LP, 0,325"</li><li>Производитель: EFFORT</li></ul><p><b>Хранение:</b> в сухом месте, защищать от влаги для предотвращения коррозии.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Напилок круглий 4,0 мм EFFORT</b></p><p>Круглий напилок діаметром 4,0 мм EFFORT   спеціалізований інструмент для заточування ріжучих зубців ланцюгів бензопил і електропил з кроком 3/8 Low Profile (LP) та 0,325 дюйма. Круглий профіль точно повторює форму заокруглення зуба ланцюга, забезпечуючи правильний кут заточування і зберігаючи оптимальну геометрію різальної кромки. Регулярне заточування цим напилком відновлює гостроту ланцюга, підвищує продуктивність пиляння і продовжує термін служби ланцюга.</p><p><b>Переваги</b></p><ul><li>Точний діаметр 4,0 мм   під конкретний крок ланцюга</li><li>Правильна геометрія заточування зубців</li><li>Відновлює гостроту без зняття зайвого металу</li><li>Підвищує продуктивність пиляння</li><li>Продовжує термін служби ланцюга</li><li>Виробник EFFORT</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: Напилок круглий</li><li>Діаметр: 4,0 мм</li><li>Призначення: Заточення ланцюгів бензопил, крок 3/8 LP, 0,325"</li><li>Виробник: EFFORT</li></ul><p><b>Зберігання:</b> у сухому місці, захищати від вологи для запобігання корозії.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="0999b02110346fa2722fb876b3d35d09">по металу</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="e5ae201a23f1d97016254459b2c79c84">перехресна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[200]]></param>
+<param paramcode="8656" name="Вид" valuecode="0de1d38b028fbaa1da1ae761558b576d">напилок</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="bb2bf3056174fb0411b8cb8206df8828">кругла</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Точный диаметр 4,0 мм под конкретный шаг цепи; Правильная геометрия заточки зубьев; Восстанавливает остроту без снятия лишнего металла; Продлевает срок службы цепи]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Точний діаметр 4,0 мм під конкретний крок ланцюга; Правильна геометрія заточування зубців; Відновлює гостроту без зняття зайвого металу; Підвищує продуктивність пиляння; Продовжує термін служби ланцюга]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Напильник для заточки цепи круглый EFFORT 4,0 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Напилок для заточування ланцюга круглий EFFORT 4,0 мм — 1 шт.]]></param>
+<weight>40</weight>
+<width>10</width>
+<height>5</height>
+<length>220</length>
+</offer>
+<offer id="6805" available="true">
+<price>46.96</price>
+<price_old>51.49</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7978396828_napilnik-kruglyj-48.jpg</picture>
+<picture>https://images.prom.ua/7739326654_napilnik-kruglyj-48.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Напильник для заточки цепи круглый EFFORT 4,8 мм шаг 0,325 дюйм</name>
+<name lang="ua">Напилок для заточування ланцюга круглий EFFORT 4,8 мм крок 0,325 дюйм</name>
+<description lang="ru"><![CDATA[<p><b>Напильник круглый 4,8 мм EFFORT для заточки цепи пилы</b></p><p>Тонкий круглый напильник для ручной заточки режущих зубьев цепи. Диаметр 4,8 мм обычно используют для цепей с шагом 0,325", которые часто стоят на бытовых и полупрофессиональных бензопилах.</p><p>Несколько движений по каждому зубу возвращают цепи остроту прямо на участке, без станка и электричества. Острая цепь пилит легче, меньше дергает и бережет двигатель.</p><p><b>Преимущества</b></p><ul><li>Точный диаметр 4,8 мм</li><li>Заточка в поле без станка</li><li>Продлевает срок службы цепи</li><li>Помещается в сумку с инструментом</li></ul><p><b>Где пригодится</b></p><ul><li>Заточка цепи бензопилы</li><li>Заточка цепи электропилы</li><li>Обработка мелких круглых отверстий</li><li>Снятие заусенцев с металла</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: напильник круглый EFFORT</li><li>Диаметр: 4,8 мм</li><li>Назначение: заточка пильных цепей</li></ul><p><b>Совет:</b> ведите напильник только от себя, под углом, который указан для вашей цепи, и делайте одинаковое число движений на каждый зуб. Нужный диаметр проверьте в инструкции к цепи. Ручка и направляющая подбираются отдельно.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Напилок круглий 4,8 мм EFFORT для заточування ланцюга пили</b></p><p>Тонкий круглий напилок для ручного заточування різальних зубів ланцюга. Діаметр 4,8 мм зазвичай використовують для ланцюгів із кроком 0,325", які часто стоять на побутових і напівпрофесійних бензопилах.</p><p>Кілька рухів по кожному зубу повертають ланцюгу гостроту прямо на ділянці, без верстата й електрики. Гострий ланцюг пиляє легше, менше смикає та береже двигун.</p><p><b>Переваги</b></p><ul><li>Точний діаметр 4,8 мм</li><li>Заточування в полі без верстата</li><li>Подовжує термін служби ланцюга</li><li>Поміщається в сумку з інструментом</li></ul><p><b>Де знадобиться</b></p><ul><li>Заточування ланцюга бензопили</li><li>Заточування ланцюга електропили</li><li>Обробка дрібних круглих отворів</li><li>Зняття задирок із металу</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: напилок круглий EFFORT</li><li>Діаметр: 4,8 мм</li><li>Призначення: заточування пильних ланцюгів</li></ul><p><b>Порада:</b> ведіть напилок лише від себе, під кутом, який вказано для вашого ланцюга, і робіть однакову кількість рухів на кожен зуб. Потрібний діаметр перевірте в інструкції до ланцюга. Ручка та напрямна підбираються окремо.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="0999b02110346fa2722fb876b3d35d09">по металу</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="e5ae201a23f1d97016254459b2c79c84">перехресна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[200]]></param>
+<param paramcode="8656" name="Вид" valuecode="0de1d38b028fbaa1da1ae761558b576d">напилок</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="bb2bf3056174fb0411b8cb8206df8828">кругла</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Диаметр 4,8 мм; Круглый; Для цепей бензопилы]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Діаметр 4,8 мм; Круглий; Для ланцюгів бензопили]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Напильник для заточки цепи круглый EFFORT 4,8 мм шаг 0,325 дюйм — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Напилок для заточування ланцюга круглий EFFORT 4,8 мм крок 0,325 дюйм — 1 шт.]]></param>
+<weight>40</weight>
+<width>10</width>
+<height>5</height>
+<length>220</length>
+</offer>
+<offer id="5727" available="true">
+<price>51.2</price>
+<price_old>56.19</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7916373442_napilnik-ploskij-150.jpg</picture>
+<picture>https://images.prom.ua/7044989508_napilnik-ploskij-150.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Напильник плоский 150 мм по металлу</name>
+<name lang="ua">Напилок плоский 150 мм по металу</name>
+<description lang="ru"><![CDATA[<p><b>Напильник плоский 150 мм</b></p><p>Плоский напильник снимает заусенцы, выравнивает кромку и подгоняет металлическую деталь по размеру.</p><p>Длина 150 мм удобна для мелкой и точной работы, где большой напильник мешает.</p><p><b>Преимущества</b></p><ul><li>Компактная длина 150 мм</li><li>Ровная обработка плоскостей</li><li>Не нужен электроинструмент</li><li>Подходит для дома и мастерской</li></ul><p><b>Где пригодится</b></p><ul><li>Снятие заусенцев после резки</li><li>Заточка тяпок, лопат, топоров</li><li>Подгонка деталей и ключей</li><li>Слесарные работы и гараж</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: напильник плоский</li><li>Длина: 150 мм</li><li>Упаковка: 10 шт.</li></ul><p><b>Совет:</b> зажмите деталь в тисках и нажимайте только при движении вперёд. Стружку из насечки убирайте металлической щёткой, храните напильник отдельно от другого инструмента.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Напилок плоский 150 мм</b></p><p>Плоский напилок знімає задирки, вирівнює крайку та підганяє металеву деталь за розміром.</p><p>Довжина 150 мм зручна для дрібної й точної роботи, де великий напилок заважає.</p><p><b>Переваги</b></p><ul><li>Компактна довжина 150 мм</li><li>Рівна обробка площин</li><li>Не потрібен електроінструмент</li><li>Підходить для дому та майстерні</li></ul><p><b>Де знадобиться</b></p><ul><li>Зняття задирок після різання</li><li>Заточування сап, лопат, сокир</li><li>Підгонка деталей і ключів</li><li>Слюсарні роботи та гараж</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: напилок плоский</li><li>Довжина: 150 мм</li><li>Упаковка: 10 шт.</li></ul><p><b>Порада:</b> затисніть деталь у лещатах і натискайте лише під час руху вперед. Стружку з насічки прибирайте металевою щіткою, зберігайте напилок окремо від іншого інструменту.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="0999b02110346fa2722fb876b3d35d09">по металу</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="e5ae201a23f1d97016254459b2c79c84">перехресна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[150]]></param>
+<param paramcode="8656" name="Вид" valuecode="0de1d38b028fbaa1da1ae761558b576d">напилок</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="9b803b12da26c01a38b88233eb3cc623">плоска</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 150 мм; Плоский профиль; Для металла; Для слесарных работ; Снятие заусенцев]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 150 мм; Плаский профіль; Для металу; Для слюсарних робіт; Зняття задирок]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Напильник плоский 150 мм по металлу — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Напилок плоский 150 мм по металу — 1 шт.]]></param>
+<weight>130</weight>
+<width>25</width>
+<height>8</height>
+<length>250</length>
+</offer>
+<offer id="5427" available="true">
+<price>69.74</price>
+<price_old>75.61</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7981318757_napilnik-3-ploskij.jpg</picture>
+<picture>https://images.prom.ua/6771362711_napilnik-3-ploskij.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Напильник плоский 200 мм №3 по металлу</name>
+<name lang="ua">Напилок плоский 200 мм №3 по металу</name>
+<description lang="ru"><![CDATA[<p><b>Напильник плоский 200 мм №3 по металлу</b></p><p>Плоский напильник для ручной обработки деталей: им снимают лишний слой, выравнивают плоскость и край, убирают заусенцы после резки болгаркой или ножовкой.</p><p>Длина 200 мм универсальна для домашней мастерской: ее хватает и для широкой кромки, и для точной подгонки. Номер 3 означает мелкую насечку: напильник снимает тонкий слой и оставляет гладкую поверхность.</p><p><b>Преимущества</b></p><ul><li>Универсальная длина 200 мм</li><li>Мелкая насечка для чистой отделки</li><li>Работает без электричества</li><li>Ровно ведет широкую плоскость</li></ul><p><b>Где пригодится</b></p><ul><li>Снятие заусенцев и фасок</li><li>Заточка лопат, тяпок, топоров</li><li>Подгонка деталей и замков</li><li>Доводка кромок после грубого напильника</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: напильник плоский</li><li>Длина: 200 мм</li><li>Насечка: №3</li><li>Назначение: металл</li></ul><p><b>Совет:</b> нажимайте только при движении вперед. Очищайте насечку щеткой по металлу, а перед работой по мягкому металлу натрите ее мелом. Не используйте напильник без ручки и не бейте им: сталь твердая и хрупкая.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Напилок плоский 200 мм №3 по металу</b></p><p>Плоский напилок для ручної обробки деталей: ним знімають зайвий шар, вирівнюють площину й край, прибирають задирки після різання болгаркою або ножівкою.</p><p>Довжина 200 мм універсальна для домашньої майстерні: її вистачає і для широкої кромки, і для точного припасування. Номер 3 означає дрібну насічку: напилок знімає тонкий шар і лишає гладку поверхню.</p><p><b>Переваги</b></p><ul><li>Універсальна довжина 200 мм</li><li>Дрібна насічка для чистого оброблення</li><li>Працює без електрики</li><li>Рівно веде широку площину</li></ul><p><b>Де знадобиться</b></p><ul><li>Зняття задирок і фасок</li><li>Заточування лопат, сап, сокир</li><li>Припасування деталей і замків</li><li>Доведення кромок після грубого напилка</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: напилок плоский</li><li>Довжина: 200 мм</li><li>Насічка: №3</li><li>Призначення: метал</li></ul><p><b>Порада:</b> натискайте лише під час руху вперед. Очищайте насічку щіткою по металу, а перед роботою з м'яким металом натріть її крейдою. Не використовуйте напилок без ручки й не бийте ним: сталь тверда та крихка.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="0999b02110346fa2722fb876b3d35d09">по металу</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[3]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="e5ae201a23f1d97016254459b2c79c84">перехресна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[200]]></param>
+<param paramcode="8656" name="Вид" valuecode="0de1d38b028fbaa1da1ae761558b576d">напилок</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="9b803b12da26c01a38b88233eb3cc623">плоска</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Номер насечки №3; Длина 200 мм; Плоский профиль; Для металла; Для слесарных работ]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Номер насічки №3; Довжина 200 мм; Плаский профіль; Для металу; Для слюсарних робіт]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Напильник плоский 200 мм №3 по металлу — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Напилок плоский 200 мм №3 по металу — 1 шт.]]></param>
+<param paramcode="8658" name="Вид насічки рашпіля" valuecode="5592895509734ed5643034f3afac103f">дрібна</param>
+<weight>260</weight>
+<width>30</width>
+<height>10</height>
+<length>310</length>
+</offer>
+<offer id="5202" available="true">
+<price>33.18</price>
+<price_old>35.25</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7982085580_napilnik-kruglyj-150.jpg</picture>
+<picture>https://images.prom.ua/6443699443_napilnik-kruglyj-150.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Напильник круглый 150 мм по металлу</name>
+<name lang="ua">Напилок круглий 150 мм по металу</name>
+<description lang="ru"><![CDATA[<p><b>Напильник круглый 150 мм</b></p><p>Круглым напильником расширяют отверстия, выравнивают полукруглые пазы и снимают заусенцы внутри трубы. Плоский в такие места не проходит.</p><p>Длина рабочей части 150 мм.</p><p><b>Преимущества</b></p><ul><li>Обрабатывает отверстия и закругления</li><li>Не нужен электроинструмент</li><li>Удобная длина 150 мм</li><li>Подходит для дома и мастерской</li></ul><p><b>Где пригодится</b></p><ul><li>Расточка отверстий</li><li>Зачистка труб после резки</li><li>Полукруглые пазы и вырезы</li><li>Слесарный ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: напильник слесарный</li><li>Профиль: круглый</li><li>Длина: 150 мм</li></ul><p><b>Совет:</b> зажмите деталь в тисках, ведите напильник вперед и слегка поворачивайте его, тогда отверстие останется круглым. Насечку очищайте щеткой по металлу. Не работайте без ручки.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Напилок круглий 150 мм</b></p><p>Круглим напилком розширюють отвори, вирівнюють напівкруглі пази й знімають задирки всередині труби. Плоский у такі місця не проходить.</p><p>Довжина робочої частини 150 мм.</p><p><b>Переваги</b></p><ul><li>Обробляє отвори й заокруглення</li><li>Не потрібен електроінструмент</li><li>Зручна довжина 150 мм</li><li>Підходить для дому та майстерні</li></ul><p><b>Де знадобиться</b></p><ul><li>Розточування отворів</li><li>Зачищення труб після різання</li><li>Напівкруглі пази та вирізи</li><li>Слюсарний ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: напилок слюсарний</li><li>Профіль: круглий</li><li>Довжина: 150 мм</li></ul><p><b>Порада:</b> затисніть деталь у лещатах, ведіть напилок уперед і трохи повертайте його, тоді отвір залишиться круглим. Насічку очищайте щіткою по металу. Не працюйте без ручки.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="0999b02110346fa2722fb876b3d35d09">по металу</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="e5ae201a23f1d97016254459b2c79c84">перехресна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[150]]></param>
+<param paramcode="8656" name="Вид" valuecode="0de1d38b028fbaa1da1ae761558b576d">напилок</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="bb2bf3056174fb0411b8cb8206df8828">кругла</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Профиль круглый; Длина 150 мм; Для металла; Слесарный инструмент; Для заточки]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Профіль круглий; Довжина 150 мм; Для металу; Слюсарний інструмент; Для заточування]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Напильник круглый 150 мм по металлу — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Напилок круглий 150 мм по металу — 1 шт.]]></param>
+<weight>28</weight>
+<width>10</width>
+<height>10</height>
+<length>200</length>
+</offer>
+<offer id="5203" available="true">
+<price>38.09</price>
+<price_old>40.69</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7982084368_napilnik-kruglyj-200.jpg</picture>
+<picture>https://images.prom.ua/6443699443_napilnik-kruglyj-200.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Напильник круглый 200 мм по металлу</name>
+<name lang="ua">Напилок круглий 200 мм по металу</name>
+<description lang="ru"><![CDATA[<p><b>Напильник круглый 200 мм</b></p><p>Круглым напильником расширяют отверстия, выравнивают полукруглые пазы и снимают заусенцы внутри трубы. Плоский в такие места не проходит.</p><p>Длина рабочей части 200 мм.</p><p><b>Преимущества</b></p><ul><li>Обрабатывает отверстия и закругления</li><li>Не нужен электроинструмент</li><li>Удобная длина 200 мм</li><li>Подходит для дома и мастерской</li></ul><p><b>Где пригодится</b></p><ul><li>Расточка отверстий</li><li>Зачистка труб после резки</li><li>Полукруглые пазы и вырезы</li><li>Слесарный ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: напильник слесарный</li><li>Профиль: круглый</li><li>Длина: 200 мм</li></ul><p><b>Совет:</b> зажмите деталь в тисках, ведите напильник вперед и слегка поворачивайте его, тогда отверстие останется круглым. Насечку очищайте щеткой по металлу. Не работайте без ручки.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Напилок круглий 200 мм</b></p><p>Круглим напилком розширюють отвори, вирівнюють напівкруглі пази й знімають задирки всередині труби. Плоский у такі місця не проходить.</p><p>Довжина робочої частини 200 мм.</p><p><b>Переваги</b></p><ul><li>Обробляє отвори й заокруглення</li><li>Не потрібен електроінструмент</li><li>Зручна довжина 200 мм</li><li>Підходить для дому та майстерні</li></ul><p><b>Де знадобиться</b></p><ul><li>Розточування отворів</li><li>Зачищення труб після різання</li><li>Напівкруглі пази та вирізи</li><li>Слюсарний ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: напилок слюсарний</li><li>Профіль: круглий</li><li>Довжина: 200 мм</li></ul><p><b>Порада:</b> затисніть деталь у лещатах, ведіть напилок уперед і трохи повертайте його, тоді отвір залишиться круглим. Насічку очищайте щіткою по металу. Не працюйте без ручки.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="0999b02110346fa2722fb876b3d35d09">по металу</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="e5ae201a23f1d97016254459b2c79c84">перехресна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[200]]></param>
+<param paramcode="8656" name="Вид" valuecode="0de1d38b028fbaa1da1ae761558b576d">напилок</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="bb2bf3056174fb0411b8cb8206df8828">кругла</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Профиль круглый; Длина 200 мм; Для металла; Слесарный инструмент; Для заточки]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Профіль круглий; Довжина 200 мм; Для металу; Слюсарний інструмент; Для заточування]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Напильник круглый 200 мм по металлу — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Напилок круглий 200 мм по металу — 1 шт.]]></param>
+<weight>45</weight>
+<width>10</width>
+<height>10</height>
+<length>250</length>
+</offer>
+<offer id="5201" available="false">
+<price>43.7</price>
+<price_old>46.02</price_old>
+<availability>out_of_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7982086619_napilnik-kruglyj-40.jpg</picture>
+<picture>https://images.prom.ua/6443692419_napilnik-kruglyj-40.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Напильник для заточки цепи круглый 4,0 мм шаг 1/4 и 3/8 дюйм</name>
+<name lang="ua">Напилок для заточування ланцюга круглий 4,0 мм крок 1/4 і 3/8 дюйм</name>
+<description lang="ru"><![CDATA[<p><b>Напильник круглый 4,0 мм для заточки цепей 1/4" и 3/8"</b></p><p>Круглый напильник повторяет форму режущего зуба, поэтому возвращает цепи остроту прямо на шине. Пила снова идет в дерево сама, без сильного нажима.</p><p>Диаметр 4,0 мм рассчитан на цепи с шагом 1/4" и 3/8". Заточка вручную обходится дешевле новой цепи.</p><p><b>Преимущества</b></p><ul><li>Подходит по диаметру к цепям 1/4" и 3/8"</li><li>Заточка без станка</li><li>Помещается в сумку с пилой</li><li>Продлевает жизнь цепи</li></ul><p><b>Где пригодится</b></p><ul><li>Бензопилы и электропилы</li><li>Заготовка дров</li><li>Обрезка деревьев</li><li>Заточка в лесу и на даче</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: напильник круглый</li><li>Диаметр: 4,0 мм</li><li>Шаг цепи: 1/4", 3/8"</li><li>Назначение: заточка пильных цепей</li></ul><p><b>Совет:</b> диаметр напильника сверьте с маркировкой цепи. Ведите его только вперед, под одним углом, и делайте одинаковое число движений на каждый зуб. Наденьте перчатки, а пилу выключите.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Напилок круглий 4,0 мм для заточування ланцюгів 1/4" і 3/8"</b></p><p>Круглий напилок повторює форму різального зуба, тому повертає ланцюгу гостроту просто на шині. Пила знову йде в дерево сама, без сильного натиску.</p><p>Діаметр 4,0 мм розрахований на ланцюги з кроком 1/4" і 3/8". Заточування вручну обходиться дешевше за новий ланцюг.</p><p><b>Переваги</b></p><ul><li>Підходить за діаметром до ланцюгів 1/4" і 3/8"</li><li>Заточування без верстата</li><li>Вміщується в сумку з пилою</li><li>Подовжує життя ланцюга</li></ul><p><b>Де знадобиться</b></p><ul><li>Бензопили та електропили</li><li>Заготівля дров</li><li>Обрізання дерев</li><li>Заточування в лісі та на дачі</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: напилок круглий</li><li>Діаметр: 4,0 мм</li><li>Крок ланцюга: 1/4", 3/8"</li><li>Призначення: заточування пильних ланцюгів</li></ul><p><b>Порада:</b> діаметр напилка звірте з маркуванням ланцюга. Ведіть його лише вперед, під одним кутом, і робіть однакову кількість рухів на кожен зуб. Надягніть рукавиці, а пилу вимкніть.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="0999b02110346fa2722fb876b3d35d09">по металу</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="e5ae201a23f1d97016254459b2c79c84">перехресна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[200]]></param>
+<param paramcode="8656" name="Вид" valuecode="0de1d38b028fbaa1da1ae761558b576d">напилок</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="bb2bf3056174fb0411b8cb8206df8828">кругла</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Диаметр 4,0 мм; Для цепей 1/4" и 3/8"; Заточка зубьев пилы; Для бензо- и электропил; Острая кромка]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Діаметр 4,0 мм; Для ланцюгів 1/4" і 3/8"; Заточування зубів пили; Для бензо- й електропил; Гостра кромка]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Напильник для заточки цепи круглый 4,0 мм шаг 1/4 и 3/8 дюйм — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Напилок для заточування ланцюга круглий 4,0 мм крок 1/4 і 3/8 дюйм — 1 шт.]]></param>
+<weight>19</weight>
+<width>10</width>
+<height>10</height>
+<length>250</length>
+</offer>
+<offer id="5204" available="true">
+<price>54.27</price>
+<price_old>58.05</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7982082661_napilnik-rombovidnyj-150.jpg</picture>
+<picture>https://images.prom.ua/6443725341_napilnik-rombovidnyj-150.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Напильник ромбовидный 150 мм по металлу</name>
+<name lang="ua">Напилок ромбоподібний 150 мм по металу</name>
+<description lang="ru"><![CDATA[<p><b>Напильник ромбовидный 150 мм</b></p><p>Ромбовидный напильник заходит в узкие пазы и острые углы, где плоский и круглый не помогают. Им удобно точить мелкие зубья пил.</p><p>Острые ребра также пригодятся, чтобы поправить забитую резьбу или сделать риску для реза. Длина 150 мм.</p><p><b>Преимущества</b></p><ul><li>Доходит до внутренних углов</li><li>Подходит для заточки пил</li><li>Удобная длина 150 мм</li><li>Тонкие кромки для узких мест</li></ul><p><b>Где пригодится</b></p><ul><li>Заточка ножовок по дереву</li><li>Внутренние углы и пазы</li><li>Восстановление резьбы</li><li>Слесарный ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: напильник слесарный</li><li>Профиль: ромбовидный</li><li>Длина: 150 мм</li></ul><p><b>Совет:</b> закрепите полотно пилы в тисках и делайте одинаковое число движений на каждый зуб. Нажимайте только при движении вперед, насечку очищайте щеткой. Не работайте без ручки.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Напилок ромбоподібний 150 мм</b></p><p>Ромбоподібний напилок заходить у вузькі пази й гострі кути, де плоский і круглий не допомагають. Ним зручно точити дрібні зуби пилок.</p><p>Гострі ребра також стануть у пригоді, щоб поправити забиту різьбу або зробити риску для різу. Довжина 150 мм.</p><p><b>Переваги</b></p><ul><li>Дістає до внутрішніх кутів</li><li>Підходить для заточування пилок</li><li>Зручна довжина 150 мм</li><li>Тонкі крайки для вузьких місць</li></ul><p><b>Де знадобиться</b></p><ul><li>Заточування ножівок по дереву</li><li>Внутрішні кути та пази</li><li>Відновлення різьби</li><li>Слюсарний ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: напилок слюсарний</li><li>Профіль: ромбоподібний</li><li>Довжина: 150 мм</li></ul><p><b>Порада:</b> закріпіть полотно пилки в лещатах і робіть однакову кількість рухів на кожен зуб. Натискайте лише під час руху вперед, насічку очищайте щіткою. Не працюйте без ручки.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="0999b02110346fa2722fb876b3d35d09">по металу</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="e5ae201a23f1d97016254459b2c79c84">перехресна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[150]]></param>
+<param paramcode="8656" name="Вид" valuecode="0de1d38b028fbaa1da1ae761558b576d">напилок</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="1d7bd23959d612c1b913a66469ad04b0">спеціальна</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Профиль ромбовидный; Длина 150 мм; Для металла; Слесарный инструмент; Для заточки]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Профіль ромбовидний; Довжина 150 мм; Для металу; Слюсарний інструмент; Для заточування]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Напильник ромбовидный 150 мм по металлу — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Напилок ромбоподібний 150 мм по металу — 1 шт.]]></param>
+<weight>65</weight>
+<width>20</width>
+<height>5</height>
+<length>190</length>
+</offer>
+<offer id="5205" available="true">
+<price>38.91</price>
+<price_old>41.75</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7982082041_napilnik-treugolnyj-150.jpg</picture>
+<picture>https://images.prom.ua/6443728259_napilnik-treugolnyj-150.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Напильник трёхгранный 150 мм по металлу</name>
+<name lang="ua">Напилок тригранний 150 мм по металу</name>
+<description lang="ru"><![CDATA[<p><b>Напильник трёхгранный 150 мм</b></p><p>Трехгранный напильник заходит в углы, где плоский и круглый не помогают. Чаще всего им точат зубья ножовки и дисковых пил.</p><p>Острые ребра также пригодятся, чтобы поправить забитую резьбу или сделать риску для реза. Длина 150 мм.</p><p><b>Преимущества</b></p><ul><li>Доходит до внутренних углов</li><li>Подходит для заточки пил</li><li>Удобная длина 150 мм</li><li>Три рабочие грани</li></ul><p><b>Где пригодится</b></p><ul><li>Заточка ножовок по дереву</li><li>Внутренние углы и пазы</li><li>Восстановление резьбы</li><li>Слесарный ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: напильник слесарный</li><li>Профиль: трёхгранный</li><li>Длина: 150 мм</li></ul><p><b>Совет:</b> закрепите полотно пилы в тисках и делайте одинаковое число движений на каждый зуб. Нажимайте только при движении вперед, насечку очищайте щеткой. Не работайте без ручки.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Напилок тригранний 150 мм</b></p><p>Тригранний напилок заходить у кути, де плоский і круглий не допомагають. Найчастіше ним точать зуби ножівки та дискових пилок.</p><p>Гострі ребра також стануть у пригоді, щоб поправити забиту різьбу або зробити риску для різу. Довжина 150 мм.</p><p><b>Переваги</b></p><ul><li>Дістає до внутрішніх кутів</li><li>Підходить для заточування пилок</li><li>Зручна довжина 150 мм</li><li>Три робочі грані</li></ul><p><b>Де знадобиться</b></p><ul><li>Заточування ножівок по дереву</li><li>Внутрішні кути та пази</li><li>Відновлення різьби</li><li>Слюсарний ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: напилок слюсарний</li><li>Профіль: тригранний</li><li>Довжина: 150 мм</li></ul><p><b>Порада:</b> закріпіть полотно пилки в лещатах і робіть однакову кількість рухів на кожен зуб. Натискайте лише під час руху вперед, насічку очищайте щіткою. Не працюйте без ручки.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="0999b02110346fa2722fb876b3d35d09">по металу</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="e5ae201a23f1d97016254459b2c79c84">перехресна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[150]]></param>
+<param paramcode="8656" name="Вид" valuecode="0de1d38b028fbaa1da1ae761558b576d">напилок</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="a2130e2badec80fb6eec409eb13e0c94">трикутна</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Профиль треугольный; Длина 150 мм; Для металла; Слесарный инструмент; Для заточки]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Профіль трикутний; Довжина 150 мм; Для металу; Слюсарний інструмент; Для заточування]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Напильник трёхгранный 150 мм по металлу — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Напилок тригранний 150 мм по металу — 1 шт.]]></param>
+<weight>55</weight>
+<width>10</width>
+<height>10</height>
+<length>190</length>
+</offer>
+<offer id="5206" available="true">
+<price>48.13</price>
+<price_old>51.14</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<picture>https://images.prom.ua/7982081352_napilnik-treugolnyj-200.jpg</picture>
+<picture>https://images.prom.ua/6443728259_napilnik-treugolnyj-200.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Напильник трёхгранный 200 мм по металлу</name>
+<name lang="ua">Напилок тригранний 200 мм по металу</name>
+<description lang="ru"><![CDATA[<p><b>Напильник трёхгранный 200 мм</b></p><p>Трехгранный напильник заходит в углы, где плоский и круглый не помогают. Чаще всего им точат зубья ножовки и дисковых пил.</p><p>Острые ребра также пригодятся, чтобы поправить забитую резьбу или сделать риску для реза. Длина 200 мм.</p><p><b>Преимущества</b></p><ul><li>Доходит до внутренних углов</li><li>Подходит для заточки пил</li><li>Удобная длина 200 мм</li><li>Три рабочие грани</li></ul><p><b>Где пригодится</b></p><ul><li>Заточка ножовок по дереву</li><li>Внутренние углы и пазы</li><li>Восстановление резьбы</li><li>Слесарный ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: напильник слесарный</li><li>Профиль: трёхгранный</li><li>Длина: 200 мм</li></ul><p><b>Совет:</b> закрепите полотно пилы в тисках и делайте одинаковое число движений на каждый зуб. Нажимайте только при движении вперед, насечку очищайте щеткой. Не работайте без ручки.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Напилок тригранний 200 мм</b></p><p>Тригранний напилок заходить у кути, де плоский і круглий не допомагають. Найчастіше ним точать зуби ножівки та дискових пилок.</p><p>Гострі ребра також стануть у пригоді, щоб поправити забиту різьбу або зробити риску для різу. Довжина 200 мм.</p><p><b>Переваги</b></p><ul><li>Дістає до внутрішніх кутів</li><li>Підходить для заточування пилок</li><li>Зручна довжина 200 мм</li><li>Три робочі грані</li></ul><p><b>Де знадобиться</b></p><ul><li>Заточування ножівок по дереву</li><li>Внутрішні кути та пази</li><li>Відновлення різьби</li><li>Слюсарний ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: напилок слюсарний</li><li>Профіль: тригранний</li><li>Довжина: 200 мм</li></ul><p><b>Порада:</b> закріпіть полотно пилки в лещатах і робіть однакову кількість рухів на кожен зуб. Натискайте лише під час руху вперед, насічку очищайте щіткою. Не працюйте без ручки.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="0999b02110346fa2722fb876b3d35d09">по металу</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="e5ae201a23f1d97016254459b2c79c84">перехресна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[200]]></param>
+<param paramcode="8656" name="Вид" valuecode="0de1d38b028fbaa1da1ae761558b576d">напилок</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="a2130e2badec80fb6eec409eb13e0c94">трикутна</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Профиль треугольный; Длина 200 мм; Для металла; Слесарный инструмент; Для заточки]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Профіль трикутний; Довжина 200 мм; Для металу; Слюсарний інструмент; Для заточування]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Напильник трёхгранный 200 мм по металлу — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Напилок тригранний 200 мм по металу — 1 шт.]]></param>
+<weight>71</weight>
+<width>10</width>
+<height>10</height>
+<length>250</length>
+</offer>
+<offer id="6157" available="true">
+<price>92.11</price>
+<price_old>98.14</price_old>
+<availability>in_stock</availability>
+<category code="2625">Напилки</category>
+<attribute_set code="2625">Напилки</attribute_set>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Напильник плоский 250 мм</name>
+<name lang="ua">Напилок плоский 250 мм</name>
+<description lang="ru"><![CDATA[<p><b>Напильник плоский 250 мм по металлу и дереву</b></p><p>Плоский напильник для ручной обработки деталей: им снимают лишний слой, выравнивают плоскость и край, убирают заусенцы после резки болгаркой или ножовкой.</p><p>Длина 250 мм универсальна для домашней мастерской: ее хватает и для широкой кромки, и для точной подгонки. Кроме металла, напильник подходит для дерева, фанеры и пластика.</p><p><b>Преимущества</b></p><ul><li>Универсальная длина 250 мм</li><li>Подходит для металла и дерева</li><li>Работает без электричества</li><li>Ровно ведет широкую плоскость</li></ul><p><b>Где пригодится</b></p><ul><li>Снятие заусенцев и фасок</li><li>Заточка лопат, тяпок, топоров</li><li>Подгонка деталей и замков</li><li>Обработка краев дерева и фанеры</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: напильник плоский</li><li>Длина: 250 мм</li><li>Назначение: металл, дерево</li></ul><p><b>Совет:</b> нажимайте только при движении вперед. Очищайте насечку щеткой по металлу, а перед работой по мягкому металлу натрите ее мелом. Не используйте напильник без ручки и не бейте им: сталь твердая и хрупкая.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Напилок плоский 250 мм по металу та дереву</b></p><p>Плоский напилок для ручної обробки деталей: ним знімають зайвий шар, вирівнюють площину й край, прибирають задирки після різання болгаркою або ножівкою.</p><p>Довжина 250 мм універсальна для домашньої майстерні: її вистачає і для широкої кромки, і для точного припасування. Крім металу, напилок підходить для дерева, фанери та пластику.</p><p><b>Переваги</b></p><ul><li>Універсальна довжина 250 мм</li><li>Підходить для металу та дерева</li><li>Працює без електрики</li><li>Рівно веде широку площину</li></ul><p><b>Де знадобиться</b></p><ul><li>Зняття задирок і фасок</li><li>Заточування лопат, сап, сокир</li><li>Припасування деталей і замків</li><li>Обробка країв дерева та фанери</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: напилок плоский</li><li>Довжина: 250 мм</li><li>Призначення: метал, дерево</li></ul><p><b>Порада:</b> натискайте лише під час руху вперед. Очищайте насічку щіткою по металу, а перед роботою з м'яким металом натріть її крейдою. Не використовуйте напилок без ручки й не бийте ним: сталь тверда та крихка.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="8661" name="Призначення напилка" valuecode="0999b02110346fa2722fb876b3d35d09,a0138d66dcec8e9d9fe6559367150360">по металу, по дереву</param>
+<param paramcode="11494" name="Клас напильника"><![CDATA[2]]></param>
+<param paramcode="8657" name="Вид насічки напилка" valuecode="e5ae201a23f1d97016254459b2c79c84">перехресна</param>
+<param paramcode="8993" name="Кількість у наборі"><![CDATA[1]]></param>
+<param paramcode="9352" name="Довжина"><![CDATA[250]]></param>
+<param paramcode="8656" name="Вид" valuecode="0de1d38b028fbaa1da1ae761558b576d">напилок</param>
+<param paramcode="8663" name="Форма перерізу" valuecode="9b803b12da26c01a38b88233eb3cc623">плоска</param>
+<param paramcode="8662" name="Ручка" valuecode="2f2b4ae870c7fd0155002b1ed2ec8916">без ручки</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Тип: напильник; Форма: плоская; Длина: 250 мм; Назначение: металл, дерево]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Тип: напилок; Форма: плоска; Довжина: 250 мм; Призначення: метал, дерево]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Напильник плоский 250 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Напилок плоский 250 мм — 1 шт.]]></param>
+<weight>350</weight>
+<width>35</width>
+<height>12</height>
+<length>370</length>
+</offer>
+</offers>
+</yml_catalog>
