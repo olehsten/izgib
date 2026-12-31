@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 07:41">
+<offers>
+<offer id="4557" available="true">
+<price>493.91</price>
+<price_old>530.39</price_old>
+<availability>in_stock</availability>
+<category code="8718">Зарядні пристрої для акумуляторних батарей</category>
+<attribute_set code="8718">Зарядні пристрої для акумуляторних батарей</attribute_set>
+<picture>https://images.prom.ua/7881071941_zaryadnoe-ustrojstvo-varta.jpg</picture>
+<picture>https://images.prom.ua/6391935153_zaryadnoe-ustrojstvo-varta.jpg</picture>
+<vendor code="mpa02s1heny9p1sg">Varta</vendor>
+<name lang="ru">Зарядное устройство VARTA Mini Charger белое для аккумуляторов</name>
+<name lang="ua">Зарядний пристрій VARTA Mini Charger білий для акумуляторів</name>
+<description lang="ru"><![CDATA[<p><b>Зарядное устройство VARTA Mini Charger белое</b></p><p>Зарядное устройство VARTA Mini Charger белого цвета для зарядки аккумуляторов. Компактное зарядное устройство удобно брать в дорогу и использовать дома. Помогает заряжать аккумуляторы для пультов, фонарей, игрушек и другой бытовой техники. Перед использованием уточните совместимость с типом ваших аккумуляторов.</p><p><b>Преимущества</b></p><ul><li>Компактный размер</li><li>Белый цвет</li><li>Удобен в дороге и дома</li><li>Для зарядки аккумуляторов</li><li>Бренд VARTA</li><li>Серия Mini Charger</li></ul><p><b>Где пригодится</b></p><ul><li>Зарядка аккумуляторов для пультов</li><li>Зарядка аккумуляторов для фонарей</li><li>Путешествия и командировки</li><li>Домашнее использование</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: зарядное устройство</li><li>Бренд: VARTA</li><li>Модель: Mini Charger</li><li>Цвет: белый</li></ul><p><b>Безопасность и хранение:</b> используйте по назначению, берегите от влаги, не оставляйте без присмотра во время зарядки.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Зарядний пристрій VARTA Mini Charger білий</b></p><p>Зарядний пристрій VARTA Mini Charger білого кольору для зарядки акумуляторів. Компактний зарядний пристрій зручно брати в дорогу та використовувати вдома. Допомагає заряджати акумулятори для пультів, ліхтарів, іграшок та іншої побутової техніки. Перед використанням уточніть сумісність із типом ваших акумуляторів.</p><p><b>Переваги</b></p><ul><li>Компактний розмір</li><li>Білий колір</li><li>Зручний у дорозі й вдома</li><li>Для зарядки акумуляторів</li><li>Бренд VARTA</li><li>Серія Mini Charger</li></ul><p><b>Де знадобиться</b></p><ul><li>Зарядка акумуляторів для пультів</li><li>Зарядка акумуляторів для ліхтарів</li><li>Подорожі та відрядження</li><li>Домашнє використання</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: зарядний пристрій</li><li>Бренд: VARTA</li><li>Модель: Mini Charger</li><li>Колір: білий</li></ul><p><b>Безпека та зберігання:</b> використовуйте за призначенням, бережіть від вологи, не залишайте без нагляду під час зарядки.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[57656101401]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="5773" name="Кількість слотів"><![CDATA[2]]></param>
+<param paramcode="7335" name="Акумулятори в комплекті" valuecode="8ebc165aaaab6e45d044a41bb13033a3">відсутні</param>
+<param paramcode="237" name="Живлення" valuecode="78b0141f454f3e0c7a13321228a81f49">від мережі</param>
+<param paramcode="10699" name="Тип індикатора" valuecode="9adb3155d7634a66016f5e7202b63d83">світлова індикація</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Зарядное устройство VARTA Mini Charger белое для аккумуляторов — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Зарядний пристрій VARTA Mini Charger білий для акумуляторів — 1 шт.]]></param>
+<weight>150</weight>
+<width>120</width>
+<height>40</height>
+<length>180</length>
+</offer>
+</offers>
+</yml_catalog>
