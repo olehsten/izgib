@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 09:04">
+<offers>
+<offer id="5384" available="true">
+<price>378.78</price>
+<price_old>412.56</price_old>
+<availability>in_stock</availability>
+<category code="520">Решітки для гриля</category>
+<attribute_set code="520">Решітки для гриля</attribute_set>
+<picture>https://images.prom.ua/7981395924_reshetka-dlya-barbekyu.jpg</picture>
+<picture>https://images.prom.ua/6673629347_reshetka-dlya-barbekyu.jpg</picture>
+<picture>https://images.prom.ua/6673629346_reshetka-dlya-barbekyu.jpg</picture>
+<picture>https://images.prom.ua/6673629345_reshetka-dlya-barbekyu.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Решётка для барбекю с бортиком 40х32х7,5 см</name>
+<name lang="ua">Решітка для барбекю з бортиком 40х32х7,5 см</name>
+<description lang="ru"><![CDATA[<p><b>Решётка для барбекю с бортиком 40×32×7,5 см</b></p><p>Решётка с высокими бортиками держит мясо, рыбу и овощи над углями. Кусочки не скатываются в огонь, когда вы переворачиваете или двигаете решётку.</p><p>Площадь 40×32 см вмещает еду на небольшую компанию, а глубина 7,5 см подходит и для толстых стейков, и для куриных бёдер.</p><p><b>Преимущества</b></p><ul><li>Бортик 7,5 см удерживает продукты</li><li>Вмещает несколько порций сразу</li><li>Подходит для толстых кусков</li><li>Удобно брать на природу</li></ul><p><b>Где пригодится</b></p><ul><li>Мангал и гриль</li><li>Пикник и дача</li><li>Мясо, рыба, колбаски</li><li>Овощи и грибы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: решётка для барбекю</li><li>Размер: 40×32 см</li><li>Высота бортика: 7,5 см</li></ul><p><b>Совет:</b> перед готовкой прогрейте решётку над углями и смажьте маслом, тогда мясо не прилипнет. Мойте сразу после остывания и вытирайте насухо.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Решітка для барбекю з бортиком 40×32×7,5 см</b></p><p>Решітка з високими бортиками тримає м'ясо, рибу й овочі над вугіллям. Шматочки не скочуються у вогонь, коли ви перевертаєте чи рухаєте решітку.</p><p>Площа 40×32 см вміщує їжу на невелику компанію, а глибина 7,5 см підходить і для товстих стейків, і для курячих стегон.</p><p><b>Переваги</b></p><ul><li>Бортик 7,5 см утримує продукти</li><li>Вміщує кілька порцій одразу</li><li>Підходить для товстих шматків</li><li>Зручно брати на природу</li></ul><p><b>Де знадобиться</b></p><ul><li>Мангал і гриль</li><li>Пікнік і дача</li><li>М'ясо, риба, ковбаски</li><li>Овочі та гриби</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: решітка для барбекю</li><li>Розмір: 40×32 см</li><li>Висота бортика: 7,5 см</li></ul><p><b>Порада:</b> перед готуванням прогрійте решітку над вугіллям і змастіть олією, тоді м'ясо не прилипне. Мийте одразу після охолодження й витирайте насухо.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11283" name="Форма" valuecode="ab09448261e908c742ffdd5eced937bb">прямокутна</param>
+<param paramcode="9434" name="Оснащення" valuecode="777f8b454dd438a4565e2feb51158bce">з решіткою</param>
+<param paramcode="11282" name="Тип" valuecode="171a706d53320f6316c11f3f142e83a7">подвійна</param>
+<param paramcode="2481" name="Матеріал" valuecode="rmsxac2ohcxm5rqi">хромована сталь</param>
+<param paramcode="3119" name="Призначення решітки" valuecode="6b4e0ecad6d8808fe9bc3906fa080434">для барбекю</param>
+<param lang="ru" paramcode="10792" name="Розмір"><![CDATA[40×32×7.5]]></param>
+<param lang="ua" paramcode="10792" name="Розмір"><![CDATA[40×32×7.5]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: решётка для барбекю; Размер: 40×32×7,5 см; Особенность: бортик]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: решітка для барбекю; Розмір: 40×32×7,5 см; Особливість: бортик]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Решётка для барбекю с бортиком 40х32х7,5 см — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Решітка для барбекю з бортиком 40х32х7,5 см — 1 шт.]]></param>
+<weight>900</weight>
+<width>330</width>
+<height>80</height>
+<length>600</length>
+</offer>
+</offers>
+</yml_catalog>
