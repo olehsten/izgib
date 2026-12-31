@@ -1,0 +1,754 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 08:45">
+<offers>
+<offer id="4980" available="true">
+<price>43.6</price>
+<price_old>47.81</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/8014390696_grabli-veernye-plastikovye.jpg</picture>
+<picture>https://images.prom.ua/6482542267_grabli-veernye-plastikovye.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<name lang="ru">Грабли веерные пластиковые большие</name>
+<name lang="ua">Граблі віялові пластикові великі</name>
+<description lang="ru"><![CDATA[<p><b>Грабли веерные пластиковые большие, Польша</b></p><p>Легкие грабли для листьев и скошенной травы. Широкий веер захватывает много за один проход, а гибкие зубья не рвут газон.</p><p>Пластик не ржавеет, а большой размер ускоряет уборку газона и двора. О комплектации черенком уточните у менеджера.</p><p><b>Преимущества</b></p><ul><li>Легкие, руки не устают</li><li>Не повреждают траву</li><li>Не ржавеют</li><li>Большая ширина захвата</li></ul><p><b>Где пригодится</b></p><ul><li>Листья осенью</li><li>Скошенная трава и сено</li><li>Газон и клумбы</li><li>Двор и парк</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли веерные</li><li>Материал: пластик</li><li>Размер: большие</li><li>Страна: Польша</li></ul><p><b>Совет:</b> для листьев и травы веерные грабли удобнее обычных. Рыхлить землю и собирать камни ими не стоит. Не оставляйте на сильном морозе и солнце, так пластик служит дольше.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі віялові пластикові великі, Польща</b></p><p>Легкі граблі для листя та скошеної трави. Широке віяло захоплює багато за один прохід, а гнучкі зубці не рвуть газон.</p><p>Пластик не іржавіє, а великий розмір пришвидшує прибирання газону та двору. Про комплектацію держаком уточніть у менеджера.</p><p><b>Переваги</b></p><ul><li>Легкі, руки не втомлюються</li><li>Не пошкоджують траву</li><li>Не іржавіють</li><li>Велика ширина захвату</li></ul><p><b>Де знадобиться</b></p><ul><li>Листя восени</li><li>Скошена трава й сіно</li><li>Газон і клумби</li><li>Двір і парк</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі віялові</li><li>Матеріал: пластик</li><li>Розмір: великі</li><li>Країна: Польща</li></ul><p><b>Порада:</b> для листя й трави віялові граблі зручніші за звичайні. Розпушувати землю та збирати каміння ними не варто. Не залишайте на сильному морозі й сонці, так пластик служить довше.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="cwcwxpvb">пластик</param>
+<param paramcode="11000" name="Тип" valuecode="59f925c36bd3515bbb2bca5ccbae2c9c">віялові</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="452a31ff16372511b58bf26bb51e29cf">без держака</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[22]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="667d2d2ef888cf139d20490f84ecfa92">без ручки</param>
+<param paramcode="111" name="Ширина"><![CDATA[40]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[38]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="ac0618e4709ec085945b7429bfc0c8ed">26-40</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли веерные пластиковые; Размер: большие]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі віялові пластикові; Розмір: великі]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Уборка листьев и травы; Выравнивание почвы; Уход за газоном; Дача и огород]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Прибирання листя й трави; Розрівнювання ґрунту; Догляд за газоном; Дача й город]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.38]]></param>
+<weight>270</weight>
+<width>400</width>
+<height>30</height>
+<length>380</length>
+</offer>
+<offer id="4981" available="true">
+<price>23.64</price>
+<price_old>25.48</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/8014384766_grabli-veernye-plastikovye.jpg</picture>
+<picture>https://images.prom.ua/6540761206_grabli-veernye-plastikovye.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<name lang="ru">Грабли веерные пластиковые малые</name>
+<name lang="ua">Граблі віялові пластикові малі</name>
+<description lang="ru"><![CDATA[<p><b>Грабли веерные пластиковые малые, Украина</b></p><p>Легкие грабли для листьев и скошенной травы. Небольшой веер проходит между кустами и на клумбе, а гибкие зубья не рвут газон.</p><p>Пластик не ржавеет, а малый размер удобен в тесных местах. О комплектации черенком уточните у менеджера.</p><p><b>Преимущества</b></p><ul><li>Легкие, руки не устают</li><li>Не повреждают траву</li><li>Не ржавеют</li><li>Проходят в тесных местах</li></ul><p><b>Где пригодится</b></p><ul><li>Листья осенью</li><li>Скошенная трава и сено</li><li>Газон и клумбы</li><li>Двор и парк</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли веерные</li><li>Материал: пластик</li><li>Размер: малые</li><li>Страна: Украина</li></ul><p><b>Совет:</b> для листьев и травы веерные грабли удобнее обычных. Рыхлить землю и собирать камни ими не стоит. Не оставляйте на сильном морозе и солнце, так пластик служит дольше.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі віялові пластикові малі, Україна</b></p><p>Легкі граблі для листя та скошеної трави. Невелике віяло проходить між кущами та на клумбі, а гнучкі зубці не рвуть газон.</p><p>Пластик не іржавіє, а малий розмір зручний у тісних місцях. Про комплектацію держаком уточніть у менеджера.</p><p><b>Переваги</b></p><ul><li>Легкі, руки не втомлюються</li><li>Не пошкоджують траву</li><li>Не іржавіють</li><li>Проходять у тісних місцях</li></ul><p><b>Де знадобиться</b></p><ul><li>Листя восени</li><li>Скошена трава й сіно</li><li>Газон і клумби</li><li>Двір і парк</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі віялові</li><li>Матеріал: пластик</li><li>Розмір: малі</li><li>Країна: Україна</li></ul><p><b>Порада:</b> для листя й трави віялові граблі зручніші за звичайні. Розпушувати землю та збирати каміння ними не варто. Не залишайте на сильному морозі й сонці, так пластик служить довше.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="cwcwxpvb">пластик</param>
+<param paramcode="11000" name="Тип" valuecode="59f925c36bd3515bbb2bca5ccbae2c9c">віялові</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="452a31ff16372511b58bf26bb51e29cf">без держака</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[22]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="667d2d2ef888cf139d20490f84ecfa92">без ручки</param>
+<param paramcode="111" name="Ширина"><![CDATA[30]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[38]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="ac0618e4709ec085945b7429bfc0c8ed">26-40</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли веерные пластиковые; Размер: малые]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі віялові пластикові; Розмір: малі]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Уборка листьев и травы; Выравнивание почвы; Уход за газоном; Дача и огород]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Прибирання листя й трави; Розрівнювання ґрунту; Догляд за газоном; Дача й город]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.38]]></param>
+<weight>237</weight>
+<width>300</width>
+<height>30</height>
+<length>380</length>
+</offer>
+<offer id="6370" available="true">
+<price>52.59</price>
+<price_old>56.95</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/7967448559_grabli-veernye-plastikovye.jpg</picture>
+<picture>https://images.prom.ua/7047509036_grabli-veernye-plastikovye.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<name lang="ru">Грабли веерные пластиковые усиленные RAMP</name>
+<name lang="ua">Граблі віялові пластикові посилені RAMP</name>
+<description lang="ru"><![CDATA[<p><b>Грабли веерные пластиковые RAMP, усиленные, Польша</b></p><p>Легкие грабли для листьев и скошенной травы. Широкий веер захватывает много за один проход, а гибкие зубья не рвут газон.</p><p>Пластик не ржавеет, усиленная конструкция лучше держит нагрузку. О комплектации черенком уточните у менеджера.</p><p><b>Преимущества</b></p><ul><li>Легкие, руки не устают</li><li>Не повреждают траву</li><li>Не ржавеют</li><li>Усиленная конструкция</li></ul><p><b>Где пригодится</b></p><ul><li>Листья осенью</li><li>Скошенная трава и сено</li><li>Газон и клумбы</li><li>Двор и парк</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли веерные</li><li>Материал: пластик усиленный</li><li>Бренд: RAMP</li><li>Страна: Польша</li></ul><p><b>Совет:</b> для листьев и травы веерные грабли удобнее обычных. Рыхлить землю и собирать камни ими не стоит. Не оставляйте на сильном морозе и солнце, так пластик служит дольше.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі віялові пластикові RAMP, посилені, Польща</b></p><p>Легкі граблі для листя та скошеної трави. Широке віяло захоплює багато за один прохід, а гнучкі зубці не рвуть газон.</p><p>Пластик не іржавіє, посилена конструкція краще тримає навантаження. Про комплектацію держаком уточніть у менеджера.</p><p><b>Переваги</b></p><ul><li>Легкі, руки не втомлюються</li><li>Не пошкоджують траву</li><li>Не іржавіють</li><li>Посилена конструкція</li></ul><p><b>Де знадобиться</b></p><ul><li>Листя восени</li><li>Скошена трава й сіно</li><li>Газон і клумби</li><li>Двір і парк</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі віялові</li><li>Матеріал: пластик посилений</li><li>Бренд: RAMP</li><li>Країна: Польща</li></ul><p><b>Порада:</b> для листя й трави віялові граблі зручніші за звичайні. Розпушувати землю та збирати каміння ними не варто. Не залишайте на сильному морозі й сонці, так пластик служить довше.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="cwcwxpvb">пластик</param>
+<param paramcode="11000" name="Тип" valuecode="59f925c36bd3515bbb2bca5ccbae2c9c">віялові</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="452a31ff16372511b58bf26bb51e29cf">без держака</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[22]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="667d2d2ef888cf139d20490f84ecfa92">без ручки</param>
+<param paramcode="111" name="Ширина"><![CDATA[50]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[150]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="f88504e5faeeb41c91bb6d2a8ba80bbe">41-55</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли веерные; Материал: пластик усиленный]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі віялові; Матеріал: пластик посилений]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Сбор листьев; Сбор скошенной травы; Уборка газона; Уход за садом]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Збір листя; Збір скошеної трави; Прибирання газону; Догляд за садом]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[1.5]]></param>
+<weight>1000</weight>
+<width>500</width>
+<height>100</height>
+<length>1500</length>
+</offer>
+<offer id="4978" available="false">
+<price>104.65</price>
+<price_old>110.25</price_old>
+<availability>out_of_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/8014397166_grabli-veernye-razdvizhnye.jpg</picture>
+<picture>https://images.prom.ua/6405659757_grabli-veernye-razdvizhnye.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<name lang="ru">Грабли веерные раздвижные проволочные 22 зуба</name>
+<name lang="ua">Граблі віялові розсувні дротяні 22 зубці</name>
+<description lang="ru"><![CDATA[<p><b>Грабли веерные раздвижные проволочные, 22 зуба, Украина</b></p><p>Пружинные проволочные зубья собирают листья и скошенную траву и не вырывают газон. Ширину веера легко менять: узкий проходит между кустами, широкий быстро убирает лужайку.</p><p>Зубья закреплены пайкой, золотистое покрытие защищает проволоку от ржавчины. Наличие черенка уточните у менеджера.</p><p><b>Преимущества</b></p><ul><li>Меняется ширина захвата</li><li>22 пружинных зуба</li><li>Не повреждают траву</li><li>Производство Украина</li></ul><p><b>Где пригодится</b></p><ul><li>Опавшие листья</li><li>Скошенная трава</li><li>Места между кустами и у забора</li><li>Двор, дача, парк</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли веерные раздвижные</li><li>Зубья: проволочные, 22 шт.</li><li>Материал: металл</li><li>Цвет: золотистый</li><li>Страна: Украина</li></ul><p><b>Совет:</b> не рыхлите ими землю и не собирайте камни, проволока погнётся. На зиму сложите веер и уберите грабли в сухое место.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі віялові розсувні дротяні, 22 зубці, Україна</b></p><p>Пружинні дротяні зубці збирають листя та скошену траву й не виривають газон. Ширину віяла легко змінювати: вузьке проходить між кущами, широке швидко прибирає галявину.</p><p>Зубці закріплені пайкою, золотисте покриття захищає дріт від іржі. Наявність держака уточніть у менеджера.</p><p><b>Переваги</b></p><ul><li>Змінюється ширина захвату</li><li>22 пружинні зубці</li><li>Не пошкоджують траву</li><li>Виробництво Україна</li></ul><p><b>Де знадобиться</b></p><ul><li>Опале листя</li><li>Скошена трава</li><li>Місця між кущами та біля паркану</li><li>Двір, дача, парк</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі віялові розсувні</li><li>Зубці: дротяні, 22 шт.</li><li>Матеріал: метал</li><li>Колір: золотистий</li><li>Країна: Україна</li></ul><p><b>Порада:</b> не розпушуйте ними землю й не збирайте каміння, дріт погнеться. На зиму складіть віяло та приберіть граблі в сухе місце.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="xmetips5wyapztou">пружинна сталь</param>
+<param paramcode="11000" name="Тип" valuecode="59f925c36bd3515bbb2bca5ccbae2c9c">віялові</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="452a31ff16372511b58bf26bb51e29cf">без держака</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[15]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="667d2d2ef888cf139d20490f84ecfa92">без ручки</param>
+<param paramcode="111" name="Ширина"><![CDATA[25]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[37]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="3f9cc0d47d18c0334410c0d5f794680b">8-25</param>
+<param paramcode="78" name="Колір виробника" valuecode="d4a1e2a6ebc6e094c4dccb596c9d3024">золотистий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли веерные раздвижные; Зубья: проволочные; Цвет: золотистый]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі віялові розсувні; Зубці: дротяні; Колір: золотистий]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Уборка листьев и травы; Выравнивание почвы; Уход за газоном; Дача и огород]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Прибирання листя й трави; Розрівнювання ґрунту; Догляд за газоном; Дача й город]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.37]]></param>
+<weight>343</weight>
+<width>250</width>
+<height>80</height>
+<length>370</length>
+</offer>
+<offer id="5627" available="true">
+<price>336.74</price>
+<price_old>363.23</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/7913076763_grabli-veernye-razdvizhnye.jpg</picture>
+<picture>https://images.prom.ua/6902917353_grabli-veernye-razdvizhnye.jpg</picture>
+<vendor code="957cb9ada4d211e580cf42f2e9bc64ff">Господар</vendor>
+<name lang="ru">Грабли веерные раздвижные Господар 15 спиц 500х340 мм с черенком</name>
+<name lang="ua">Граблі віялові розсувні Господар 15 спиць 500х340 мм з держаком</name>
+<description lang="ru"><![CDATA[<p><b>Грабли веерные раздвижные ГОСПОДАР, 15 спиц, с черенком</b></p><p>Грабли собирают листья, скошенную траву и мелкий мусор, не вырывая газон. Ширину веера можно менять: широкий для открытой лужайки, узкий для мест между кустами.</p><p>15 пружинных спиц, рабочая часть 500×340 мм, окрашенное покрытие защищает от ржавчины. Грабли продаются с черенком,</p><p><b>Преимущества</b></p><ul><li>Регулируемая ширина веера</li><li>Сразу с черенком, готовы к работе</li><li>Не повреждают траву</li><li>Окрашенные спицы дольше не ржавеют</li></ul><p><b>Где пригодится</b></p><ul><li>Уборка опавших листьев</li><li>Скошенная трава на газоне</li><li>Места между кустами и у забора</li><li>Двор, дача, парк</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли веерные раздвижные</li><li>Количество спиц: 15</li><li>Размер: 500×340 мм</li><li>Черенок: в комплекте</li><li>Бренд: ГОСПОДАР</li><li>Артикул: 14-6296</li></ul><p><b>Совет:</b> листья легче собирать сухими. После работы сложите веер, так грабли занимают меньше места.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі віялові розсувні ГОСПОДАР, 15 спиць, з держаком</b></p><p>Граблі збирають листя, скошену траву та дрібне сміття, не вириваючи газон. Ширину віяла можна змінювати: широке для відкритої галявини, вузьке для місць між кущами.</p><p>15 пружинних спиць, робоча частина 500×340 мм, фарбоване покриття захищає від іржі. Граблі продаються з держаком,</p><p><b>Переваги</b></p><ul><li>Регульована ширина віяла</li><li>Одразу з держаком, готові до роботи</li><li>Не пошкоджують траву</li><li>Фарбовані спиці довше не іржавіють</li></ul><p><b>Де знадобиться</b></p><ul><li>Прибирання опалого листя</li><li>Скошена трава на газоні</li><li>Місця між кущами та біля паркану</li><li>Двір, дача, парк</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі віялові розсувні</li><li>Кількість спиць: 15</li><li>Розмір: 500×340 мм</li><li>Держак: у комплекті</li><li>Бренд: ГОСПОДАР</li><li>Артикул: 14-6296</li></ul><p><b>Порада:</b> листя легше збирати сухим. Після роботи складіть віяло, так граблі займають менше місця.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-6296]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="8k6pfzvd">сталь</param>
+<param paramcode="11000" name="Тип" valuecode="59f925c36bd3515bbb2bca5ccbae2c9c">віялові</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="5c9bf20198449edb34aa15c98eec0277">з держаком</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[15]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="667d2d2ef888cf139d20490f84ecfa92">без ручки</param>
+<param paramcode="111" name="Ширина"><![CDATA[34]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[50]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="f88504e5faeeb41c91bb6d2a8ba80bbe">41-55</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли веерные раздвижные; Спиц: 15; Размер: 500×340 мм; Покрытие: крашеные]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі віялові розсувні; Спиць: 15; Розмір: 500×340 мм; Покриття: фарбовані]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Сбор листьев; Сбор скошенной травы; Уборка газона; Уход за участком]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Збирання листя; Збирання скошеної трави; Прибирання газону; Догляд за ділянкою]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.5]]></param>
+<weight>1000</weight>
+<width>340</width>
+<height>100</height>
+<length>1210</length>
+</offer>
+<offer id="4399" available="true">
+<price>180.11</price>
+<price_old>195.04</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/7874574484_grabli-metalevi-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6384841443_grabli-metalevi-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Грабли металлические MASTERTOOL ГП-9 9 зубьев 430х60 мм</name>
+<name lang="ua">Граблі металеві MASTERTOOL ГП-9 9 зубів 430х60 мм</name>
+<description lang="ru"><![CDATA[<p><b>Грабли металлические MASTERTOOL ГП-9, 9 зубьев 430×60 мм</b></p><p>Металлические грабли MASTERTOOL ГП-9 с 9 зубьями и рабочей частью 430×60 мм. Грабли разрыхляют почву, выравнивают землю на грядках, собирают скошенную траву, листья и мелкие камни. Подходят для сада, огорода и дачи.</p><p>Металлические грабли ГП-9 с 9 зубьями и рабочей частью 430×60 мм. Подходят для рыхления и выравнивания грядок, разбивания комьев, уборки камней, листьев и скошенной травы на огороде и в саду.</p><p><b>Преимущества</b></p><ul><li>9 зубьев</li><li>Рабочая часть 430×60 мм</li><li>Металлические зубья</li><li>Для рыхления и выравнивания почвы</li><li>Для сбора травы и листьев</li><li>Модель ГП-9</li></ul><p><b>Где пригодится</b></p><ul><li>Рыхление почвы на грядках</li><li>Выравнивание земли</li><li>Сбор травы и листьев</li><li>Уход за садом и огородом</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли металлические</li><li>Бренд: MASTERTOOL</li><li>Модель: ГП-9</li><li>Количество зубьев: 9</li><li>Рабочая часть: 430×60 мм</li></ul><p><b>Уход:</b> после работы очищайте от земли, храните в сухом месте.</p><p><b>Совет:</b> после работы очищайте грабли от земли и храните в сухом месте — так металл не будет ржаветь.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі металеві MASTERTOOL ГП-9, 9 зубів 430×60 мм</b></p><p>Металеві граблі MASTERTOOL ГП-9 з 9 зубами та робочою частиною 430×60 мм. Граблі розпушують ґрунт, вирівнюють землю на грядках, збирають скошену траву, листя й дрібне каміння. Підходять для саду, городу та дачі.</p><p>Металеві граблі ГП-9 з 9 зубами й робочою частиною 430×60 мм. Підходять для розпушування та вирівнювання грядок, розбивання грудок, прибирання каміння, листя й скошеної трави на городі та в саду.</p><p><b>Переваги</b></p><ul><li>9 зубів</li><li>Робоча частина 430×60 мм</li><li>Металеві зуби</li><li>Для розпушування й вирівнювання ґрунту</li><li>Для збору трави та листя</li><li>Модель ГП-9</li></ul><p><b>Де знадобиться</b></p><ul><li>Розпушування ґрунту на грядках</li><li>Вирівнювання землі</li><li>Збирання трави та листя</li><li>Догляд за садом і городом</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі металеві</li><li>Бренд: MASTERTOOL</li><li>Модель: ГП-9</li><li>Кількість зубів: 9</li><li>Робоча частина: 430×60 мм</li></ul><p><b>Догляд:</b> після роботи очищайте від землі, зберігайте в сухому місці.</p><p><b>Порада:</b> після роботи очищайте граблі від землі й зберігайте в сухому місці — так метал не іржавітиме.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-6238]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="ohpuwj1j">метал</param>
+<param paramcode="11000" name="Тип" valuecode="ddc857f976e2bb444bfc2f5033ab2171">зубчасті</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="452a31ff16372511b58bf26bb51e29cf">без держака</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[9]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="667d2d2ef888cf139d20490f84ecfa92">без ручки</param>
+<param paramcode="111" name="Ширина"><![CDATA[6]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[43]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="f88504e5faeeb41c91bb6d2a8ba80bbe">41-55</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли металлические; Модель: ГП-9; Количество зубьев: 9; Рабочая часть: 430×60 мм]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі металеві; Модель: ГП-9; Кількість зубів: 9; Робоча частина: 430×60 мм]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Рыхление почвы на грядках; Выравнивание земли; Сбор травы и листьев; Уход за садом и огородом]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Розпушування ґрунту на грядках; Вирівнювання землі; Збирання трави та листя; Догляд за садом і городом]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.43]]></param>
+<weight>580</weight>
+<width>130</width>
+<height>80</height>
+<length>430</length>
+</offer>
+<offer id="4701" available="true">
+<price>195.52</price>
+<price_old>207.94</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/7903956151_grabli-metalevi-krucheni.jpg</picture>
+<picture>https://images.prom.ua/6384858384_grabli-metalevi-krucheni.jpg</picture>
+<vendor code="957cb9ada4d211e580cf42f2e9bc64ff">Господар</vendor>
+<name lang="ru">Грабли металлические витые Господар ГУ-12 12 зубьев 355х105 мм</name>
+<name lang="ua">Граблі металеві кручені Господар ГУ-12 12 зубів 355х105 мм</name>
+<description lang="ru"><![CDATA[<p><b>Грабли металлические витые ГОСПОДАР ГУ-12, 12 зубьев, 355×105 мм</b></p><p>Металлические грабли для работы с землёй: ими разбивают комья, выравнивают грядки и клумбы, сгребают камни, корни и прошлогоднюю траву.</p><p>12 витых зубьев на полотне шириной 355 мм, высота 105 мм. Черенок в комплект не входит, подберите его отдельно.</p><p><b>Преимущества</b></p><ul><li>Металлическое полотно</li><li>12 витых зубьев</li><li>Ширина захвата 355 мм</li><li>Подходит для плотной почвы</li></ul><p><b>Где пригодится</b></p><ul><li>Подготовка грядок к посеву</li><li>Выравнивание клумб и газона</li><li>Уборка камней и корней</li><li>Работы во дворе и на даче</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли металлические витые</li><li>Модель: ГУ-12</li><li>Количество зубьев: 12</li><li>Размер: 355×105 мм</li><li>Торговая марка: ГОСПОДАР</li><li>Артикул: 14-6293</li><li>Черенок: в комплект не входит</li></ul><p><b>Совет:</b> для выравнивания почвы держите грабли почти параллельно земле, а для рыхления ставьте зубья вертикально. После работы очистите их от земли.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі металеві кручені ГОСПОДАР ГУ-12, 12 зубів, 355×105 мм</b></p><p>Металеві граблі для роботи із землею: ними розбивають грудки, вирівнюють грядки й клумби, згрібають каміння, коріння та торішню траву.</p><p>12 кручених зубів на полотні завширшки 355 мм, висота 105 мм. Держак у комплект не входить, доберіть його окремо.</p><p><b>Переваги</b></p><ul><li>Металеве полотно</li><li>12 кручених зубів</li><li>Ширина захоплення 355 мм</li><li>Підходять для щільного ґрунту</li></ul><p><b>Де знадобиться</b></p><ul><li>Підготовка грядок до посіву</li><li>Вирівнювання клумб і газону</li><li>Прибирання каміння та коріння</li><li>Роботи на подвір'ї та дачі</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі металеві кручені</li><li>Модель: ГУ-12</li><li>Кількість зубів: 12</li><li>Розмір: 355×105 мм</li><li>Торгова марка: ГОСПОДАР</li><li>Артикул: 14-6293</li><li>Держак: у комплект не входить</li></ul><p><b>Порада:</b> для вирівнювання ґрунту тримайте граблі майже паралельно землі, а для розпушування ставте зуби вертикально. Після роботи очистьте їх від землі.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-6293]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="ohpuwj1j">метал</param>
+<param paramcode="11000" name="Тип" valuecode="ddc857f976e2bb444bfc2f5033ab2171">зубчасті</param>
+<param paramcode="8786" name="Тип зуба" valuecode="96f3b2419e6f1c1b80ca5e1f793b3812">витий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="5c9bf20198449edb34aa15c98eec0277">з держаком</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[12]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="667d2d2ef888cf139d20490f84ecfa92">без ручки</param>
+<param paramcode="111" name="Ширина"><![CDATA[10.5]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[35.5]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="ac0618e4709ec085945b7429bfc0c8ed">26-40</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли металлические витые; Модель: ГУ-12; Количество зубьев: 12; Размер: 355×105 мм]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі металеві кручені; Модель: ГУ-12; Кількість зубів: 12; Розмір: 355×105 мм]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Рыхление почвы; Выравнивание грядок; Сбор травы и листьев; Уборка участка]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Розпушування ґрунту; Вирівнювання грядок; Збір трави й листя; Прибирання ділянки]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.355]]></param>
+<weight>580</weight>
+<width>180</width>
+<height>100</height>
+<length>370</length>
+</offer>
+<offer id="4983" available="true">
+<price>53.5</price>
+<price_old>57.07</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/8014372336_grabli-plastikovye-18.jpg</picture>
+<picture>https://images.prom.ua/6405677719_grabli-plastikovye-18.jpg</picture>
+<vendor code="827b4a70220f11ea918e001e67ecc97b">Інше</vendor>
+<name lang="ru">Грабли пластиковые 18 зубьев</name>
+<name lang="ua">Граблі пластикові 18 зубів</name>
+<description lang="ru"><![CDATA[<p><b>Грабли пластиковые, 18 зубьев, Украина</b></p><p>Легкие грабли для листьев и скошенной травы. Широкая рабочая часть захватывает много за один проход, а гибкие зубья не рвут газон.</p><p>Пластик не ржавеет, 18 круглых зубьев хорошо собирают листья. О комплектации черенком уточните у менеджера.</p><p><b>Преимущества</b></p><ul><li>Легкие, руки не устают</li><li>Не повреждают траву</li><li>Не ржавеют</li><li>18 зубьев</li></ul><p><b>Где пригодится</b></p><ul><li>Листья осенью</li><li>Скошенная трава и сено</li><li>Газон и клумбы</li><li>Двор и парк</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли пластиковые</li><li>Материал: пластик</li><li>Количество зубьев: 18</li><li>Страна: Украина</li></ul><p><b>Совет:</b> для листьев и травы пластиковые грабли удобнее металлических. Рыхлить землю и собирать камни ими не стоит. Не оставляйте на сильном морозе и солнце, так пластик служит дольше.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі пластикові, 18 зубів, Україна</b></p><p>Легкі граблі для листя та скошеної трави. Широка робоча частина захоплює багато за один прохід, а гнучкі зубці не рвуть газон.</p><p>Пластик не іржавіє, 18 круглих зубів добре збирають листя. Про комплектацію держаком уточніть у менеджера.</p><p><b>Переваги</b></p><ul><li>Легкі, руки не втомлюються</li><li>Не пошкоджують траву</li><li>Не іржавіють</li><li>18 зубів</li></ul><p><b>Де знадобиться</b></p><ul><li>Листя восени</li><li>Скошена трава й сіно</li><li>Газон і клумби</li><li>Двір і парк</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі пластикові</li><li>Матеріал: пластик</li><li>Кількість зубів: 18</li><li>Країна: Україна</li></ul><p><b>Порада:</b> для листя й трави пластикові граблі зручніші за металеві. Розпушувати землю та збирати каміння ними не варто. Не залишайте на сильному морозі й сонці, так пластик служить довше.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="cwcwxpvb">пластик</param>
+<param paramcode="11000" name="Тип" valuecode="ddc857f976e2bb444bfc2f5033ab2171">зубчасті</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="452a31ff16372511b58bf26bb51e29cf">без держака</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[18]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="667d2d2ef888cf139d20490f84ecfa92">без ручки</param>
+<param paramcode="111" name="Ширина"><![CDATA[11]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[59]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="3f9cc0d47d18c0334410c0d5f794680b">8-25</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли пластиковые; Количество зубьев: 18]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі пластикові; Кількість зубів: 18]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Уборка листьев и травы; Выравнивание почвы; Уход за газоном; Дача и огород]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Прибирання листя й трави; Розрівнювання ґрунту; Догляд за газоном; Дача й город]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.59]]></param>
+<weight>320</weight>
+<width>110</width>
+<height>120</height>
+<length>590</length>
+</offer>
+<offer id="6569" available="true">
+<price>87.69</price>
+<price_old>95.99</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/7977134019_grabli-4-zuba.jpg</picture>
+<picture>https://images.prom.ua/7940249814_grabli-4-zuba.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Грабли 4 зуба с деревянной ручкой ручные садовые</name>
+<name lang="ua">Граблі 4 зуби з дерев'яною ручкою ручні садові</name>
+<description lang="ru"><![CDATA[<p><b>Грабли 4 зуба с деревянной ручкой, Украина</b></p><p>Небольшие грабли с четырьмя зубьями удобны там, где большие не пройдут: между рядами рассады, на клумбе, в теплице и возле кустов.</p><p>Ими рыхлят корку после полива, вычёсывают сорняки и разбивают мелкие комки. Деревянная ручка тёплая на ощупь и не скользит.</p><p><b>Преимущества</b></p><ul><li>Проходят между близкими рядами</li><li>Рыхлят и убирают сорняки</li><li>Приятная деревянная ручка</li><li>Украинское производство</li></ul><p><b>Где пригодится</b></p><ul><li>Клумбы и цветники</li><li>Грядки и теплица</li><li>Приствольные круги</li><li>Посадка рассады</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли садовые</li><li>Количество зубьев: 4</li><li>Ручка: деревянная</li><li>Страна: Украина</li></ul><p><b>Совет:</b> рыхлите землю на следующий день после полива, когда она чуть подсохла. После работы очистите зубья и храните инструмент в сухом месте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі 4 зуби з дерев'яною ручкою, Україна</b></p><p>Невеликі граблі з чотирма зубами зручні там, де великі не пройдуть: між рядами розсади, на клумбі, у теплиці та біля кущів.</p><p>Ними розпушують кірку після поливу, вичісують бур'яни й розбивають дрібні грудки. Дерев'яна ручка тепла на дотик і не ковзає.</p><p><b>Переваги</b></p><ul><li>Проходять між близькими рядами</li><li>Розпушують і прибирають бур'яни</li><li>Приємна дерев'яна ручка</li><li>Українське виробництво</li></ul><p><b>Де знадобиться</b></p><ul><li>Клумби та квітники</li><li>Грядки й теплиця</li><li>Пристовбурні кола</li><li>Висаджування розсади</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі садові</li><li>Кількість зубів: 4</li><li>Ручка: дерев'яна</li><li>Країна: Україна</li></ul><p><b>Порада:</b> розпушуйте землю наступного дня після поливу, коли вона трохи підсохла. Після роботи очистьте зуби й зберігайте інструмент у сухому місці.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="8k6pfzvd">сталь</param>
+<param paramcode="11000" name="Тип" valuecode="ddc857f976e2bb444bfc2f5033ab2171">зубчасті</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="5c9bf20198449edb34aa15c98eec0277">з держаком</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[4]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="01ffb22157cb87a93a07d66229d1f777">дерево</param>
+<param paramcode="111" name="Ширина"><![CDATA[9]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[30]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="3f9cc0d47d18c0334410c0d5f794680b">8-25</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли; Количество зубьев: 4; Ручка: деревянная]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі; Кількість зубів: 4; Ручка: дерев'яна]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Рыхление почвы; Выравнивание участка; Садовые работы; Огород]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Розпушування ґрунту; Вирівнювання ділянки; Садові роботи; Город]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.3]]></param>
+<weight>180</weight>
+<width>90</width>
+<height>60</height>
+<length>300</length>
+</offer>
+<offer id="6625" available="true">
+<price>178.7</price>
+<price_old>194.66</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/7977087499_grabli-viyalovi-plastikovi.jpg</picture>
+<picture>https://images.prom.ua/7581786634_grabli-viyalovi-plastikovi.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Грабли веерные пластиковые 2 в 1 с черенком</name>
+<name lang="ua">Граблі віялові пластикові 2 в 1 з держаком</name>
+<description lang="ru"><![CDATA[<p><b>Грабли веерные пластиковые 2 в 1 с черенком</b></p><p>Лёгкие грабли для осенней уборки. Широкий веер за один проход собирает много листьев, а гибкие зубья не вырывают траву.</p><p>Черенок уже в комплекте, поэтому грабли сразу готовы к работе. Пластик не ржавеет и не боится мокрой травы.</p><p><b>Преимущества</b></p><ul><li>Продаются с черенком</li><li>Лёгкие, руки не устают</li><li>Не ржавеют</li><li>Берегут газон</li></ul><p><b>Где пригодится</b></p><ul><li>Опавшие листья</li><li>Скошенная трава и сено</li><li>Дорожки, двор, газон</li><li>Мелкий садовый мусор</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли веерные</li><li>Материал: пластик</li><li>Формат: 2 в 1</li><li>Черенок: есть</li><li>Производство: Украина</li></ul><p><b>Совет:</b> не рыхлите пластиковыми граблями землю и не сгребайте камни. На зиму уберите их в сарай, чтобы зубья не потеряли гибкость на морозе.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі віялові пластикові 2 в 1 з держаком</b></p><p>Легкі граблі для осіннього прибирання. Широке віяло за один прохід збирає багато листя, а гнучкі зуби не виривають траву.</p><p>Держак уже в комплекті, тому граблі одразу готові до роботи. Пластик не іржавіє й не боїться мокрої трави.</p><p><b>Переваги</b></p><ul><li>Продаються з держаком</li><li>Легкі, руки не втомлюються</li><li>Не іржавіють</li><li>Бережуть газон</li></ul><p><b>Де знадобиться</b></p><ul><li>Опале листя</li><li>Скошена трава та сіно</li><li>Доріжки, двір, газон</li><li>Дрібне садове сміття</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі віялові</li><li>Матеріал: пластик</li><li>Формат: 2 в 1</li><li>Держак: є</li><li>Виробництво: Україна</li></ul><p><b>Порада:</b> не розпушуйте пластиковими граблями землю й не згрібайте каміння. На зиму приберіть їх у сарай, щоб зуби не втратили гнучкість на морозі.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="cwcwxpvb">пластик</param>
+<param paramcode="11000" name="Тип" valuecode="59f925c36bd3515bbb2bca5ccbae2c9c">віялові</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="5c9bf20198449edb34aa15c98eec0277">з держаком</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[15]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="667d2d2ef888cf139d20490f84ecfa92">без ручки</param>
+<param paramcode="111" name="Ширина"><![CDATA[40]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[150]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="ac0618e4709ec085945b7429bfc0c8ed">26-40</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли веерные; Материал: пластик; Формат: 2 в 1; Черенок: есть]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі віялові; Матеріал: пластик; Формат: 2 в 1; Держак: є]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Сбор листвы; Уборка газона; Уход за садом; Уборка территории]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Збір листя; Прибирання газону; Догляд за садом; Прибирання території]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[1.5]]></param>
+<weight>700</weight>
+<width>400</width>
+<height>50</height>
+<length>1500</length>
+</offer>
+<offer id="6603" available="true">
+<price>145.8</price>
+<price_old>153.43</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/7977106003_grabli-viyalovi-rozsuvni.jpg</picture>
+<picture>https://images.prom.ua/7581781909_grabli-viyalovi-rozsuvni.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Грабли веерные раздвижные с молотковым покрытием</name>
+<name lang="ua">Граблі віялові розсувні з молотковим покриттям</name>
+<description lang="ru"><![CDATA[<p><b>Грабли веерные раздвижные, молотковое покрытие</b></p><p>Ширину веера можно менять. Раскройте его полностью, чтобы быстро собрать листву с газона, или сузьте, чтобы пройти между кустами и вдоль забора.</p><p>Пружинные зубья скользят по траве и не вырывают её с корнем. Молотковое покрытие защищает металл от влаги. Наличие черенка уточните у менеджера.</p><p><b>Преимущества</b></p><ul><li>Регулируемая ширина захвата</li><li>Бережно к газону</li><li>Молотковое покрытие от ржавчины</li><li>В сложенном виде занимают мало места</li></ul><p><b>Где пригодится</b></p><ul><li>Уборка опавших листьев</li><li>Сбор скошенной травы</li><li>Чистка газона весной</li><li>Клумбы и места между кустами</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли веерные</li><li>Исполнение: раздвижные</li><li>Покрытие: молотковое</li><li>Производство: Украина</li></ul><p><b>Совет:</b> не используйте веерные грабли для рыхления земли: зубья рассчитаны на лёгкий мусор и могут погнуться.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі віялові розсувні, молоткове покриття</b></p><p>Ширину віяла можна змінювати. Розкрийте його повністю, щоб швидко зібрати листя з газону, або звузьте, щоб пройти між кущами та вздовж паркану.</p><p>Пружинні зуби ковзають по траві й не виривають її з корінням. Молоткове покриття захищає метал від вологи. Наявність держака уточніть у менеджера.</p><p><b>Переваги</b></p><ul><li>Регульована ширина захвату</li><li>Дбайливо до газону</li><li>Молоткове покриття від іржі</li><li>Складеними займають мало місця</li></ul><p><b>Де знадобиться</b></p><ul><li>Прибирання опалого листя</li><li>Збирання скошеної трави</li><li>Чищення газону навесні</li><li>Клумби й місця між кущами</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі віялові</li><li>Виконання: розсувні</li><li>Покриття: молоткове</li><li>Виробництво: Україна</li></ul><p><b>Порада:</b> не використовуйте віялові граблі для розпушування землі: зуби розраховані на легке сміття й можуть погнутися.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="8k6pfzvd">сталь</param>
+<param paramcode="11000" name="Тип" valuecode="59f925c36bd3515bbb2bca5ccbae2c9c">віялові</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="452a31ff16372511b58bf26bb51e29cf">без держака</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[15]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="667d2d2ef888cf139d20490f84ecfa92">без ручки</param>
+<param paramcode="111" name="Ширина"><![CDATA[25]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[55]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="3f9cc0d47d18c0334410c0d5f794680b">8-25</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли веерные; Исполнение: раздвижные]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі віялові; Виконання: розсувні]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Сбор листвы; Уборка газона; Уход за садом; Уборка территории]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Збір листя; Прибирання газону; Догляд за садом; Прибирання території]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.55]]></param>
+<weight>350</weight>
+<width>250</width>
+<height>50</height>
+<length>550</length>
+</offer>
+<offer id="6635" available="true">
+<price>153.22</price>
+<price_old>166.59</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/7977266333_grabli-viyalovi-rozsuvni.jpg</picture>
+<picture>https://images.prom.ua/7940256267_grabli-viyalovi-rozsuvni.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Грабли веерные раздвижные проволочные сварные золотистые</name>
+<name lang="ua">Граблі віялові розсувні дротові зварні золотисті</name>
+<description lang="ru"><![CDATA[<p><b>Грабли веерные раздвижные, проволочные сварные</b></p><p>Ширину веера можно менять. Раскройте его полностью, чтобы быстро собрать листву с газона, или сузьте, чтобы пройти между кустами и вдоль забора.</p><p>Пружинные зубья скользят по траве и не вырывают её с корнем. Зубья из проволоки приварены, поэтому не расшатываются и не выпадают. Наличие черенка уточните у менеджера.</p><p><b>Преимущества</b></p><ul><li>Регулируемая ширина захвата</li><li>Бережно к газону</li><li>Крепкое сварное соединение</li><li>В сложенном виде занимают мало места</li></ul><p><b>Где пригодится</b></p><ul><li>Уборка опавших листьев</li><li>Сбор скошенной травы</li><li>Чистка газона весной</li><li>Клумбы и места между кустами</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли веерные</li><li>Исполнение: раздвижные</li><li>Конструкция: проволочная, сварная</li><li>Цвет: золотистый</li><li>Производство: Украина</li></ul><p><b>Совет:</b> не используйте веерные грабли для рыхления земли: зубья рассчитаны на лёгкий мусор и могут погнуться.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі віялові розсувні, дротові зварні</b></p><p>Ширину віяла можна змінювати. Розкрийте його повністю, щоб швидко зібрати листя з газону, або звузьте, щоб пройти між кущами та вздовж паркану.</p><p>Пружинні зуби ковзають по траві й не виривають її з корінням. Зуби з дроту приварені, тому не розхитуються й не випадають. Наявність держака уточніть у менеджера.</p><p><b>Переваги</b></p><ul><li>Регульована ширина захвату</li><li>Дбайливо до газону</li><li>Міцне зварне з'єднання</li><li>Складеними займають мало місця</li></ul><p><b>Де знадобиться</b></p><ul><li>Прибирання опалого листя</li><li>Збирання скошеної трави</li><li>Чищення газону навесні</li><li>Клумби й місця між кущами</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі віялові</li><li>Виконання: розсувні</li><li>Конструкція: дротова, зварна</li><li>Колір: золотистий</li><li>Виробництво: Україна</li></ul><p><b>Порада:</b> не використовуйте віялові граблі для розпушування землі: зуби розраховані на легке сміття й можуть погнутися.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="xmetips5wyapztou">пружинна сталь</param>
+<param paramcode="11000" name="Тип" valuecode="59f925c36bd3515bbb2bca5ccbae2c9c">віялові</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="452a31ff16372511b58bf26bb51e29cf">без держака</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[15]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="667d2d2ef888cf139d20490f84ecfa92">без ручки</param>
+<param paramcode="111" name="Ширина"><![CDATA[25]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[38]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="3f9cc0d47d18c0334410c0d5f794680b">8-25</param>
+<param paramcode="78" name="Колір виробника" valuecode="d4a1e2a6ebc6e094c4dccb596c9d3024">золотистий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли веерные раздвижные; Конструкция: проволочная, сварная; Цвет: золотистый]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі віялові розсувні; Конструкція: дротова, зварна; Колір: золотистий]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Сбор листвы; Уборка газона; Уход за садом; Уборка территории]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Збір листя; Прибирання газону; Догляд за садом; Прибирання території]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.38]]></param>
+<weight>340</weight>
+<width>250</width>
+<height>60</height>
+<length>380</length>
+</offer>
+<offer id="6628" available="true">
+<price>158.03</price>
+<price_old>173.72</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/7977063260_grabli-metalevi-novinka.jpg</picture>
+<picture>https://images.prom.ua/7581786934_grabli-metalevi-novinka.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Грабли металлические Новинка 16 зубьев</name>
+<name lang="ua">Граблі металеві Новинка 16 зубів</name>
+<description lang="ru"><![CDATA[<p><b>Грабли металлические «Новинка», 16 зубьев</b></p><p>Грабли для работы с землёй: разбить комья после вскопки, выровнять грядку, закрыть семена и собрать сорняки. Металлические зубья не гнутся там, где пластик уже не справляется.</p><p>16 зубьев дают широкий захват, и грядка выравнивается за один-два прохода. Цвет ассорти, приходит тот, что есть на складе. Наличие черенка уточните у менеджера.</p><p><b>Преимущества</b></p><ul><li>Прочный металл</li><li>Широкий захват на 16 зубьев</li><li>Рыхлят и выравнивают почву</li><li>Подходят для грубого мусора</li></ul><p><b>Где пригодится</b></p><ul><li>Подготовка грядок к посеву</li><li>Рыхление после вскопки</li><li>Сбор травы, веток, ботвы</li><li>Разравнивание песка и гравия</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли металлические</li><li>Серия: «Новинка»</li><li>Количество зубьев: 16</li><li>Цвет: ассорти</li></ul><p><b>Безопасность:</b> не оставляйте грабли на земле зубьями вверх. После работы очистите их и храните в сухом месте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі металеві «Новинка», 16 зубів</b></p><p>Граблі для роботи із землею: розбити грудки після скопування, вирівняти грядку, загорнути насіння та зібрати бур'яни. Металеві зуби не гнуться там, де пластик уже не справляється.</p><p>16 зубів дають широкий захват, і грядка вирівнюється за один-два проходи. Колір асорті, надходить той, що є на складі. Наявність держака уточніть у менеджера.</p><p><b>Переваги</b></p><ul><li>Міцний метал</li><li>Широкий захват на 16 зубів</li><li>Розпушують і вирівнюють ґрунт</li><li>Підходять для грубого сміття</li></ul><p><b>Де знадобиться</b></p><ul><li>Підготовка грядок до посіву</li><li>Розпушування після скопування</li><li>Збирання трави, гілок, бадилля</li><li>Розрівнювання піску та гравію</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі металеві</li><li>Серія: «Новинка»</li><li>Кількість зубів: 16</li><li>Колір: асорті</li></ul><p><b>Безпека:</b> не лишайте граблі на землі зубами вгору. Після роботи очистьте їх і зберігайте в сухому місці.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="ohpuwj1j">метал</param>
+<param paramcode="11000" name="Тип" valuecode="ddc857f976e2bb444bfc2f5033ab2171">зубчасті</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="452a31ff16372511b58bf26bb51e29cf">без держака</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[16]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="667d2d2ef888cf139d20490f84ecfa92">без ручки</param>
+<param paramcode="111" name="Ширина"><![CDATA[10]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[42]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="3f9cc0d47d18c0334410c0d5f794680b">8-25</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли металлические; Количество зубьев: 16; Серия: Новинка; Цвет: ассорти]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі металеві; Кількість зубів: 16; Серія: Новинка; Колір: асорті]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Выравнивание почвы; Сбор травы; Уход за садом; Работа на огороде]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Вирівнювання ґрунту; Збір трави; Догляд за садом; Робота на городі]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.42]]></param>
+<weight>650</weight>
+<width>100</width>
+<height>90</height>
+<length>420</length>
+</offer>
+<offer id="4982" available="true">
+<price>60.66</price>
+<price_old>64.94</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/8014378673_grabli-plastikovye-12.jpg</picture>
+<picture>https://images.prom.ua/6708829311_grabli-plastikovye-12.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Грабли пластиковые 12 зубьев</name>
+<name lang="ua">Граблі пластикові 12 зубів</name>
+<description lang="ru"><![CDATA[<p><b>Грабли пластиковые, 12 зубьев, Польша</b></p><p>Легкие грабли для листьев и скошенной травы. Широкая рабочая часть захватывает много за один проход, а гибкие зубья не рвут газон.</p><p>Пластик не ржавеет, 12 зубьев хорошо собирают листья. О комплектации черенком уточните у менеджера.</p><p><b>Преимущества</b></p><ul><li>Легкие, руки не устают</li><li>Не повреждают траву</li><li>Не ржавеют</li><li>12 зубьев</li></ul><p><b>Где пригодится</b></p><ul><li>Листья осенью</li><li>Скошенная трава и сено</li><li>Газон и клумбы</li><li>Двор и парк</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли пластиковые</li><li>Материал: пластик</li><li>Количество зубьев: 12</li><li>Страна: Польша</li></ul><p><b>Совет:</b> для листьев и травы пластиковые грабли удобнее металлических. Рыхлить землю и собирать камни ими не стоит. Не оставляйте на сильном морозе и солнце, так пластик служит дольше.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі пластикові, 12 зубів, Польща</b></p><p>Легкі граблі для листя та скошеної трави. Широка робоча частина захоплює багато за один прохід, а гнучкі зубці не рвуть газон.</p><p>Пластик не іржавіє, 12 зубів добре збирають листя. Про комплектацію держаком уточніть у менеджера.</p><p><b>Переваги</b></p><ul><li>Легкі, руки не втомлюються</li><li>Не пошкоджують траву</li><li>Не іржавіють</li><li>12 зубів</li></ul><p><b>Де знадобиться</b></p><ul><li>Листя восени</li><li>Скошена трава й сіно</li><li>Газон і клумби</li><li>Двір і парк</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі пластикові</li><li>Матеріал: пластик</li><li>Кількість зубів: 12</li><li>Країна: Польща</li></ul><p><b>Порада:</b> для листя й трави пластикові граблі зручніші за металеві. Розпушувати землю та збирати каміння ними не варто. Не залишайте на сильному морозі й сонці, так пластик служить довше.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="cwcwxpvb">пластик</param>
+<param paramcode="11000" name="Тип" valuecode="ddc857f976e2bb444bfc2f5033ab2171">зубчасті</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="452a31ff16372511b58bf26bb51e29cf">без держака</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[12]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="667d2d2ef888cf139d20490f84ecfa92">без ручки</param>
+<param paramcode="111" name="Ширина"><![CDATA[11]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[40]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="3f9cc0d47d18c0334410c0d5f794680b">8-25</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли пластиковые; Количество зубьев: 12]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі пластикові; Кількість зубів: 12]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Уборка листьев и травы; Выравнивание почвы; Уход за газоном; Дача и огород]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Прибирання листя й трави; Розрівнювання ґрунту; Догляд за газоном; Дача й город]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.4]]></param>
+<weight>150</weight>
+<width>110</width>
+<height>150</height>
+<length>400</length>
+</offer>
+<offer id="6504" available="true">
+<price>39.99</price>
+<price_old>42.21</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/7972193219_grabli-plastikovi-18.jpg</picture>
+<picture>https://images.prom.ua/7581145576_grabli-plastikovi-18.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Грабли пластиковые 18 зубьев квадратный зуб</name>
+<name lang="ua">Граблі пластикові 18 зубів квадратний зуб</name>
+<description lang="ru"><![CDATA[<p><b>Грабли пластиковые 18 зубьев, квадратный зуб, Украина</b></p><p>Лёгкими пластиковыми граблями быстро сгребают сухие листья, скошенную траву и сено. Широкий ряд из 18 зубьев захватывает большую полосу за один проход.</p><p>Пластик не ржавеет, не царапает плитку и бережно проходит по газону. Квадратная форма зуба прочнее тонкого круглого.</p><p><b>Преимущества</b></p><ul><li>Широкий захват, 18 зубьев</li><li>Лёгкие, руки не устают</li><li>Не ржавеют после дождя</li><li>Не повреждают газон и дорожки</li></ul><p><b>Где пригодится</b></p><ul><li>Уборка листьев осенью</li><li>Сбор скошенной травы и сена</li><li>Уход за газоном и двором</li><li>Сад, парк и дача</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли</li><li>Материал: пластик</li><li>Количество зубьев: 18</li><li>Форма зуба: квадратная</li><li>Страна: Украина</li></ul><p><b>Совет:</b> для рыхления земли возьмите металлические грабли, а пластиковые берегите для листьев и травы. Наличие черенка уточните у менеджера.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі пластикові 18 зубів, квадратний зуб, Україна</b></p><p>Легкими пластиковими граблями швидко згрібають сухе листя, скошену траву та сіно. Широкий ряд із 18 зубів захоплює велику смугу за один прохід.</p><p>Пластик не іржавіє, не дряпає плитку й дбайливо проходить по газону. Квадратна форма зуба міцніша за тонку круглу.</p><p><b>Переваги</b></p><ul><li>Широкий захват, 18 зубів</li><li>Легкі, руки не втомлюються</li><li>Не іржавіють після дощу</li><li>Не пошкоджують газон і доріжки</li></ul><p><b>Де знадобиться</b></p><ul><li>Прибирання листя восени</li><li>Збирання скошеної трави та сіна</li><li>Догляд за газоном і двором</li><li>Сад, парк і дача</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі</li><li>Матеріал: пластик</li><li>Кількість зубів: 18</li><li>Форма зуба: квадратна</li><li>Країна: Україна</li></ul><p><b>Порада:</b> для розпушування землі візьміть металеві граблі, а пластикові бережіть для листя та трави. Наявність держака уточніть у менеджера.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="cwcwxpvb">пластик</param>
+<param paramcode="11000" name="Тип" valuecode="ddc857f976e2bb444bfc2f5033ab2171">зубчасті</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="452a31ff16372511b58bf26bb51e29cf">без держака</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[18]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="667d2d2ef888cf139d20490f84ecfa92">без ручки</param>
+<param paramcode="111" name="Ширина"><![CDATA[9]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[50]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="3f9cc0d47d18c0334410c0d5f794680b">8-25</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли; Материал: пластик; Количество зубьев: 18; Форма зуба: квадратная]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі; Матеріал: пластик; Кількість зубів: 18; Форма зуба: квадратна]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Сбор листвы; Уборка газона; Уход за садом; Уборка территории]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Збір листя; Прибирання газону; Догляд за садом; Прибирання території]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.5]]></param>
+<weight>300</weight>
+<width>90</width>
+<height>80</height>
+<length>500</length>
+</offer>
+<offer id="6803" available="true">
+<price>54.72</price>
+<price_old>57.54</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/7978400526_grabli-plastikovye-18.jpg</picture>
+<picture>https://images.prom.ua/7926530971_grabli-plastikovye-18.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Грабли пластиковые 18 зубьев</name>
+<name lang="ua">Граблі пластикові 18 зубів</name>
+<description lang="ru"><![CDATA[<p><b>Грабли пластиковые 18 зубьев, Польша</b></p><p>Лёгкими пластиковыми граблями быстро сгребают сухие листья, скошенную траву и сено. Широкий ряд из 18 зубьев захватывает большую полосу за один проход.</p><p>Пластик не ржавеет, не царапает плитку и бережно проходит по газону. Грабли лёгкие, поэтому большой двор убирать проще.</p><p><b>Преимущества</b></p><ul><li>Широкий захват, 18 зубьев</li><li>Лёгкие, руки не устают</li><li>Не ржавеют после дождя</li><li>Не повреждают газон и дорожки</li></ul><p><b>Где пригодится</b></p><ul><li>Уборка листьев осенью</li><li>Сбор скошенной травы и сена</li><li>Уход за газоном и двором</li><li>Сад, парк и дача</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли</li><li>Материал: пластик</li><li>Количество зубьев: 18</li><li>Назначение: листья, трава, сено</li><li>Страна: Польша</li></ul><p><b>Совет:</b> для рыхления земли возьмите металлические грабли, а пластиковые берегите для листьев и травы. Наличие черенка уточните у менеджера.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі пластикові 18 зубів, Польща</b></p><p>Легкими пластиковими граблями швидко згрібають сухе листя, скошену траву та сіно. Широкий ряд із 18 зубів захоплює велику смугу за один прохід.</p><p>Пластик не іржавіє, не дряпає плитку й дбайливо проходить по газону. Граблі легкі, тому великий двір прибирати простіше.</p><p><b>Переваги</b></p><ul><li>Широкий захват, 18 зубів</li><li>Легкі, руки не втомлюються</li><li>Не іржавіють після дощу</li><li>Не пошкоджують газон і доріжки</li></ul><p><b>Де знадобиться</b></p><ul><li>Прибирання листя восени</li><li>Збирання скошеної трави та сіна</li><li>Догляд за газоном і двором</li><li>Сад, парк і дача</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі</li><li>Матеріал: пластик</li><li>Кількість зубів: 18</li><li>Призначення: листя, трава, сіно</li><li>Країна: Польща</li></ul><p><b>Порада:</b> для розпушування землі візьміть металеві граблі, а пластикові бережіть для листя та трави. Наявність держака уточніть у менеджера.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="cwcwxpvb">пластик</param>
+<param paramcode="11000" name="Тип" valuecode="ddc857f976e2bb444bfc2f5033ab2171">зубчасті</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="452a31ff16372511b58bf26bb51e29cf">без держака</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[18]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="667d2d2ef888cf139d20490f84ecfa92">без ручки</param>
+<param paramcode="111" name="Ширина"><![CDATA[9]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[48]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="3f9cc0d47d18c0334410c0d5f794680b">8-25</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли; Материал: пластик; Количество зубьев: 18]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі; Матеріал: пластик; Кількість зубів: 18]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Сбор листьев; Уборка участка; Сбор скошенной травы; Уход за газоном]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Збір листя; Прибирання ділянки; Збір скошеної трави; Догляд за газоном]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.48]]></param>
+<weight>280</weight>
+<width>90</width>
+<height>80</height>
+<length>480</length>
+</offer>
+<offer id="5576" available="true">
+<price>54.73</price>
+<price_old>59.94</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/7912766290_grabli-sadovye-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902916437_grabli-sadovye-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Грабли садовые ручные 5 зубьев 255х95 мм MASTERTOOL 14-6191 с деревянной ручкой</name>
+<name lang="ua">Граблі садові ручні 5 зубів 255х95 мм MASTERTOOL 14-6191 з дерев'яною ручкою</name>
+<description lang="ru"><![CDATA[<p><b>Грабли садовые ручные 5 зубьев 255×95 мм, MASTERTOOL</b></p><p>Маленькие ручные грабли для ухода за клумбами и грядками. Выравнивают землю, собирают листья и мелкие сорняки там, где большие грабли не помещаются.</p><p>Пять зубьев, ширина 95 мм, длина 255 мм. Деревянная ручка тёплая и удобно лежит в руке.</p><p><b>Преимущества</b></p><ul><li>Проходят между растениями</li><li>Пять зубьев</li><li>Удобная деревянная ручка</li><li>Лёгкие, рука не устаёт</li></ul><p><b>Где пригодится</b></p><ul><li>Клумбы и цветники</li><li>Выравнивание грядок перед посевом</li><li>Уборка листьев и сорняков</li><li>Теплица и парник</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли садовые ручные</li><li>Зубьев: 5</li><li>Размер: 255×95 мм</li><li>Ручка: деревянная</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6191</li></ul><p><b>Совет:</b> возле корней работайте неглубоко. После работы очистите зубья от земли и вытрите насухо.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі садові ручні 5 зубів 255×95 мм, MASTERTOOL</b></p><p>Маленькі ручні граблі для догляду за клумбами й грядками. Вирівнюють землю, збирають листя та дрібні бур'яни там, де великі граблі не вміщуються.</p><p>П'ять зубів, ширина 95 мм, довжина 255 мм. Дерев'яна ручка тепла й зручно лежить у руці.</p><p><b>Переваги</b></p><ul><li>Проходять між рослинами</li><li>П'ять зубів</li><li>Зручна дерев'яна ручка</li><li>Легкі, рука не втомлюється</li></ul><p><b>Де знадобиться</b></p><ul><li>Клумби та квітники</li><li>Вирівнювання грядок перед посівом</li><li>Прибирання листя й бур'янів</li><li>Теплиця й парник</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі садові ручні</li><li>Зубів: 5</li><li>Розмір: 255×95 мм</li><li>Ручка: дерев'яна</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6191</li></ul><p><b>Порада:</b> біля коріння працюйте неглибоко. Після роботи очистьте зуби від землі та витріть насухо.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-6191]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="8k6pfzvd">сталь</param>
+<param paramcode="11000" name="Тип" valuecode="ddc857f976e2bb444bfc2f5033ab2171">зубчасті</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="5c9bf20198449edb34aa15c98eec0277">з держаком</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[5]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="01ffb22157cb87a93a07d66229d1f777">дерево</param>
+<param paramcode="111" name="Ширина"><![CDATA[9.5]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[25.5]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="ac0618e4709ec085945b7429bfc0c8ed">26-40</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли садовые; Зубьев: 5; Размер: 255×95 мм; Ручка: деревянной]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі садові; Зубів: 5; Розмір: 255×95 мм; Ручка: дерев'яною]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Выравнивание почвы; Сбор листьев и травы; Рыхление грядок; Уход за участком]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Вирівнювання ґрунту; Збирання листя й трави; Розпушування грядок; Догляд за ділянкою]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.255]]></param>
+<weight>170</weight>
+<width>95</width>
+<height>60</height>
+<length>260</length>
+</offer>
+<offer id="5584" available="true">
+<price>62.38</price>
+<price_old>65.9</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/7912753894_grabli-sadovye-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902916623_grabli-sadovye-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Грабли садовые ручные 5 зубьев 300х90 мм MASTERTOOL 14-6183 с пластиковой ручкой</name>
+<name lang="ua">Граблі садові ручні 5 зубів 300х90 мм MASTERTOOL 14-6183 з пластиковою ручкою</name>
+<description lang="ru"><![CDATA[<p><b>Грабли садовые ручные 5 зубьев 300×90 мм, MASTERTOOL</b></p><p>Маленькие ручные грабли для ухода за клумбами и грядками. Выравнивают землю, собирают листья и мелкие сорняки там, где большие грабли не помещаются.</p><p>Пять зубьев, ширина 90 мм, длина 300 мм. Пластиковая ручка лёгкая и не боится влаги.</p><p><b>Преимущества</b></p><ul><li>Проходят между растениями</li><li>Пять зубьев</li><li>Удобная пластиковая ручка</li><li>Лёгкие, рука не устаёт</li></ul><p><b>Где пригодится</b></p><ul><li>Клумбы и цветники</li><li>Выравнивание грядок перед посевом</li><li>Уборка листьев и сорняков</li><li>Теплица и парник</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли садовые ручные</li><li>Зубьев: 5</li><li>Размер: 300×90 мм</li><li>Ручка: пластиковая</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6183</li></ul><p><b>Совет:</b> возле корней работайте неглубоко. После работы очистите зубья от земли и вытрите насухо.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі садові ручні 5 зубів 300×90 мм, MASTERTOOL</b></p><p>Маленькі ручні граблі для догляду за клумбами й грядками. Вирівнюють землю, збирають листя та дрібні бур'яни там, де великі граблі не вміщуються.</p><p>П'ять зубів, ширина 90 мм, довжина 300 мм. Пластикова ручка легка й не боїться вологи.</p><p><b>Переваги</b></p><ul><li>Проходять між рослинами</li><li>П'ять зубів</li><li>Зручна пластикова ручка</li><li>Легкі, рука не втомлюється</li></ul><p><b>Де знадобиться</b></p><ul><li>Клумби та квітники</li><li>Вирівнювання грядок перед посівом</li><li>Прибирання листя й бур'янів</li><li>Теплиця й парник</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі садові ручні</li><li>Зубів: 5</li><li>Розмір: 300×90 мм</li><li>Ручка: пластикова</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6183</li></ul><p><b>Порада:</b> біля коріння працюйте неглибоко. Після роботи очистьте зуби від землі та витріть насухо.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-6183]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="cwcwxpvb">пластик</param>
+<param paramcode="11000" name="Тип" valuecode="ddc857f976e2bb444bfc2f5033ab2171">зубчасті</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="5c9bf20198449edb34aa15c98eec0277">з держаком</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[5]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88438519b7502e75e774f87996c21539">пластик</param>
+<param paramcode="111" name="Ширина"><![CDATA[9]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[30]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="ac0618e4709ec085945b7429bfc0c8ed">26-40</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли садовые; Зубьев: 5; Размер: 300×90 мм; Ручка: пластиковой]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі садові; Зубів: 5; Розмір: 300×90 мм; Ручка: пластиковою]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Выравнивание почвы; Сбор листьев и травы; Рыхление грядок; Уход за участком]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Вирівнювання ґрунту; Збирання листя й трави; Розпушування грядок; Догляд за ділянкою]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.3]]></param>
+<weight>160</weight>
+<width>90</width>
+<height>60</height>
+<length>305</length>
+</offer>
+<offer id="4109" available="true">
+<price>58.64</price>
+<price_old>62.33</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/7863536933_grabli-sadovi-viyalovi.jpg</picture>
+<picture>https://images.prom.ua/6384851777_grabli-sadovi-viyalovi.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Грабли садовые веерные MASTERTOOL 9 зубьев 400х135 мм с пластиковой ручкой</name>
+<name lang="ua">Граблі садові віялові MASTERTOOL 9 зубів 400х135 мм з пластиковою ручкою</name>
+<description lang="ru"><![CDATA[<p><b>Грабли садовые веерные MASTERTOOL 9 зубьев 400×135 мм с пластиковой ручкой</b></p><p>Садовые веерные грабли MASTERTOOL с 9 зубьями, рабочая часть 400×135 мм и пластиковая ручка. Веерные грабли легко собирают листья, скошенную траву, мелкий мусор и хворост на газоне, даче и в саду. Лёгкая конструкция не утомляет при длительной работе.</p><p>Веерные грабли с 9 пружинящими зубьями не повреждают газон и легко собирают опавшие листья, скошенную траву, мох и мелкий мусор. Ими убирают двор, сад, огород и газон осенью и весной. Пластиковая ручка лёгкая и не боится влаги.</p><p><b>Преимущества</b></p><ul><li>9 зубьев</li><li>Рабочая часть 400×135 мм</li><li>Пластиковая ручка</li><li>Для листьев и скошенной травы</li><li>Лёгкие в работе</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Сбор листьев осенью</li><li>Уборка скошенной травы</li><li>Уборка мелкого мусора на участке</li><li>Уход за газоном</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли садовые веерные</li><li>Бренд: MASTERTOOL</li><li>Количество зубьев: 9</li><li>Размер рабочей части: 400×135 мм</li><li>Ручка: пластиковая</li></ul><p><b>Уход:</b> после работы очищайте от земли и травы, храните в сухом месте.</p><p><b>Совет:</b> работайте граблями лёгкими движениями к себе, не прижимая сильно к земле, — так зубья дольше сохранят форму.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі садові віялові MASTERTOOL 9 зубів 400×135 мм з пластиковою ручкою</b></p><p>Садові віялові граблі MASTERTOOL з 9 зубами, робоча частина 400×135 мм і пластикова ручка. Віялові граблі легко збирають листя, скошену траву, дрібне сміття та хмиз на газоні, дачі й у саду. Легка конструкція не втомлює при тривалій роботі.</p><p>Віялові граблі з 9 пружними зубами не пошкоджують газон і легко збирають опале листя, скошену траву, мох і дрібне сміття. Ними прибирають двір, сад, город і газон восени та навесні. Пластикова ручка легка й не боїться вологи.</p><p><b>Переваги</b></p><ul><li>9 зубів</li><li>Робоча частина 400×135 мм</li><li>Пластикова ручка</li><li>Для листя й скошеної трави</li><li>Легкі в роботі</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Збирання листя восени</li><li>Прибирання скошеної трави</li><li>Прибирання дрібного сміття на ділянці</li><li>Догляд за газоном</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі садові віялові</li><li>Бренд: MASTERTOOL</li><li>Кількість зубів: 9</li><li>Розмір робочої частини: 400×135 мм</li><li>Ручка: пластикова</li></ul><p><b>Догляд:</b> після роботи очищайте від землі й трави, зберігайте в сухому місці.</p><p><b>Порада:</b> працюйте граблями легкими рухами до себе, не притискаючи сильно до землі, — так зуби довше збережуть форму.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-6184]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="cwcwxpvb">пластик</param>
+<param paramcode="11000" name="Тип" valuecode="59f925c36bd3515bbb2bca5ccbae2c9c">віялові</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="5c9bf20198449edb34aa15c98eec0277">з держаком</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[9]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88438519b7502e75e774f87996c21539">пластик</param>
+<param paramcode="111" name="Ширина"><![CDATA[13.5]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[40]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="ac0618e4709ec085945b7429bfc0c8ed">26-40</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли садовые веерные; Количество зубьев: 9; Размер рабочей части: 400×135 мм; Ручка: пластиковая]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі садові віялові; Кількість зубів: 9; Розмір робочої частини: 400×135 мм; Ручка: пластикова]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Сбор листьев осенью; Уборка скошенной травы; Уборка мелкого мусора на участке; Уход за газоном]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Збирання листя восени; Прибирання скошеної трави; Прибирання дрібного сміття на ділянці; Догляд за газоном]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.4]]></param>
+<weight>275</weight>
+<width>100</width>
+<height>20</height>
+<length>270</length>
+</offer>
+<offer id="5634" available="true">
+<price>132.71</price>
+<price_old>143.73</price_old>
+<availability>in_stock</availability>
+<category code="3821">Граблі</category>
+<attribute_set code="3821">Граблі</attribute_set>
+<picture>https://images.prom.ua/7913030762_grabli-sadovye-veernye.jpg</picture>
+<picture>https://images.prom.ua/6902917542_grabli-sadovye-veernye.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Грабли веерные ручные MASTERTOOL 9 зубьев 510х160 мм с удлинённой металлической ручкой</name>
+<name lang="ua">Граблі віялові ручні MASTERTOOL 9 зубів 510х160 мм з подовженою металевою ручкою</name>
+<description lang="ru"><![CDATA[<p><b>Грабли веерные MASTERTOOL, 9 зубьев, 510×160 мм</b></p><p>Небольшие веерные грабли для мест, где большие не развернуть: клумбы, рокарий, между кустами и под ними. Упругие зубья собирают листья и не ломают растения.</p><p>Общий размер 510×160 мм. Удлинённая металлическая ручка помогает дотянуться дальше и меньше наклоняться.</p><p><b>Преимущества</b></p><ul><li>Проходят между растениями</li><li>Удлинённая металлическая ручка</li><li>Упругие зубья не вырывают траву</li><li>Лёгкие и компактные</li></ul><p><b>Где пригодится</b></p><ul><li>Клумбы и цветники</li><li>Листья под кустами</li><li>Небольшой газон</li><li>Теплица и грядки</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: грабли веерные ручные</li><li>Количество зубьев: 9</li><li>Размер: 510×160 мм</li><li>Ручка: металлическая удлинённая</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6168</li></ul><p><b>Совет:</b> ведите грабли без нажима, упругие зубья сами подхватят листья. После работы стряхните землю и поставьте сушиться.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Граблі віялові MASTERTOOL, 9 зубів, 510×160 мм</b></p><p>Невеликі віялові граблі для місць, де великі не розвернути: клумби, рокарій, між кущами та під ними. Пружні зуби збирають листя й не ламають рослини.</p><p>Загальний розмір 510×160 мм. Подовжена металева ручка допомагає дотягнутися далі та менше нахилятися.</p><p><b>Переваги</b></p><ul><li>Проходять між рослинами</li><li>Подовжена металева ручка</li><li>Пружні зуби не виривають траву</li><li>Легкі та компактні</li></ul><p><b>Де знадобиться</b></p><ul><li>Клумби та квітники</li><li>Листя під кущами</li><li>Невеликий газон</li><li>Теплиця та грядки</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: граблі віялові ручні</li><li>Кількість зубів: 9</li><li>Розмір: 510×160 мм</li><li>Ручка: металева подовжена</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6168</li></ul><p><b>Порада:</b> ведіть граблі без натиску, пружні зуби самі підхоплять листя. Після роботи струсіть землю та поставте сушитися.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-6168]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2481" name="Матеріал" valuecode="8k6pfzvd">сталь</param>
+<param paramcode="11000" name="Тип" valuecode="59f925c36bd3515bbb2bca5ccbae2c9c">віялові</param>
+<param paramcode="8786" name="Тип зуба" valuecode="4e33c2a777b1367dec4f1aefe782e7a0">прямий</param>
+<param paramcode="10989" name="Наявність держака" valuecode="452a31ff16372511b58bf26bb51e29cf">без держака</param>
+<param paramcode="8127" name="Кількість зубців"><![CDATA[9]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="a8d187f0fe0a6caf04b267a29a354235">метал</param>
+<param paramcode="111" name="Ширина"><![CDATA[16]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[51]]></param>
+<param paramcode="13102" name="Робоча ширина" valuecode="f88504e5faeeb41c91bb6d2a8ba80bbe">41-55</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: грабли веерные; Зубьев: 9; Размер: 510×160 мм; Ручка: металлическая удлинённая]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: граблі віялові; Зубів: 9; Розмір: 510×160 мм; Ручка: металева подовжена]]></param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Сбор листьев; Уборка газона; Работа между кустами; Уход за участком]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Збирання листя; Прибирання газону; Робота між кущами; Догляд за ділянкою]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.51]]></param>
+<weight>250</weight>
+<width>165</width>
+<height>60</height>
+<length>515</length>
+</offer>
+</offers>
+</yml_catalog>
