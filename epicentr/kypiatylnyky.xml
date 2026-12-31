@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 09:21">
+<offers>
+<offer id="5762" available="true">
+<price>53.19</price>
+<price_old>56.92</price_old>
+<availability>in_stock</availability>
+<category code="9416">Кип'ятильники</category>
+<attribute_set code="9416">Кип'ятильники</attribute_set>
+<picture>https://images.prom.ua/7935538239_kipyatilnik-malenkij.jpg</picture>
+<picture>https://images.prom.ua/7044995046_kipyatilnik-malenkij.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Кипятильник электрический маленький</name>
+<name lang="ua">Кип'ятильник електричний маленький</name>
+<description lang="ru"><![CDATA[<p><b>Кипятильник маленький электрический</b></p><p>Компактный кипятильник быстро греет воду прямо в кружке или стакане. Выручает там, где нет чайника и плиты.</p><p>Занимает мало места в сумке и ящике стола. Мощность и длину шнура уточните у менеджера.</p><p><b>Преимущества</b></p><ul><li>Маленький, помещается в сумку</li><li>Греет ровно столько воды, сколько нужно</li><li>Не нужен чайник</li><li>Простое включение в розетку</li></ul><p><b>Где пригодится</b></p><ul><li>Поездки и командировки</li><li>Общежитие и съёмная комната</li><li>Бытовка, гараж, дача</li><li>Чай, кофе, суп быстрого приготовления</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: кипятильник электрический</li><li>Размер: маленький</li><li>Для кружки и стакана</li></ul><p><b>Безопасность:</b> сначала опустите спираль в воду, потом включайте в розетку, а вынимайте только после отключения. Не оставляйте без присмотра, берите термостойкую посуду, держите подальше от детей.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Кип'ятильник маленький електричний</b></p><p>Компактний кип'ятильник швидко гріє воду просто в кружці чи склянці. Виручає там, де немає чайника та плити.</p><p>Займає мало місця в сумці й шухляді столу. Потужність і довжину шнура уточніть у менеджера.</p><p><b>Переваги</b></p><ul><li>Маленький, поміщається в сумку</li><li>Гріє рівно стільки води, скільки треба</li><li>Не потрібен чайник</li><li>Просте ввімкнення в розетку</li></ul><p><b>Де знадобиться</b></p><ul><li>Поїздки та відрядження</li><li>Гуртожиток і орендована кімната</li><li>Побутівка, гараж, дача</li><li>Чай, кава, суп швидкого приготування</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: кип'ятильник електричний</li><li>Розмір: маленький</li><li>Для кружки та склянки</li></ul><p><b>Безпека:</b> спочатку опустіть спіраль у воду, потім вмикайте в розетку, а виймайте лише після вимкнення. Не залишайте без нагляду, беріть термостійкий посуд, тримайте подалі від дітей.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="1628" name="Потужність"><![CDATA[500]]></param>
+<param paramcode="10385" name="Автовідключення" valuecode="d3b09711d2cdbfc7b29553c261b1c714">ні</param>
+<param paramcode="10384" name="Наявність захисту від перегріву" valuecode="336e47a4bde14aebd9d554fe2b41c190">ні</param>
+<param paramcode="10320" name="Матеріал корпусу/ручки" valuecode="442d1ea34d95c8d08d7eef9cb3598bec">пластик</param>
+<param paramcode="10294" name="Матеріал нагрівального елемента" valuecode="6a0d7c9ee7c102893ed6df1e2d161d15">нержавіюча сталь</param>
+<param paramcode="10283" name="Тип підключення" valuecode="880e97d5acc85246e1a2a8314ef6e2b9">від мережі</param>
+<param paramcode="10276" name="Призначення" valuecode="10957c6488ea5eaf223362d01292795c">для подорожі</param>
+<param paramcode="10391" name="Складені/знімні елементи" valuecode="fa5bf4d68022ebe5fc9a7d87cfd94196">ні</param>
+<param paramcode="10389" name="Можливість регулювання температури" valuecode="489a378452561a8949320694a7e62f9c">ні</param>
+<param paramcode="10386" name="Світлова індикація роботи" valuecode="6937674250bf096a254c0e03f0377480">ні</param>
+<param paramcode="10454" name="Напруга живлення" valuecode="dda3364716392d39d4b27f2205a8186c">220 В</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Кипятильник электрический маленький — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Кип'ятильник електричний маленький — 1 шт.]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="103" name="Потужність"><![CDATA[500]]></param>
+<param paramcode="52" name="Матеріал" valuecode="olwf3wauotersowj">нержавіюча сталь</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>90</weight>
+<width>40</width>
+<height>30</height>
+<length>170</length>
+</offer>
+</offers>
+</yml_catalog>
