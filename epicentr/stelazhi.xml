@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 09:12">
+<offers>
+<offer id="5895" available="false">
+<price>3840</price>
+<price_old>4114.7</price_old>
+<availability>out_of_stock</availability>
+<category code="4241">Стелажі</category>
+<attribute_set code="4241">Стелажі</attribute_set>
+<picture>https://images.prom.ua/7935612485_stellazh-formator-tip.jpg</picture>
+<picture>https://images.prom.ua/7051956903_stellazh-formator-tip.jpg</picture>
+<vendor code="1d65a1845a6f243e5b028816b25de99f">Formator</vendor>
+<name lang="ru">Стеллаж Formator тип 3</name>
+<name lang="ua">Стелаж Formator тип 3</name>
+<description lang="ru"><![CDATA[<p><b>Стеллаж Formator, тип 3</b></p><p>Стеллаж помогает разложить товар или инструмент так, чтобы всё было видно и до нужного легко дотянуться. Место у стены используется по высоте, а не только на полу.</p><p>Модель Formator тип 3. Размеры, количество полок и допустимую нагрузку уточните у менеджера перед заказом.</p><p><b>Преимущества</b></p><ul><li>Порядок и быстрый поиск</li><li>Экономит место на полу</li><li>Товар на виду</li><li>Для магазина и дома</li></ul><p><b>Где пригодится</b></p><ul><li>Торговый зал</li><li>Склад и подсобка</li><li>Мастерская и гараж</li><li>Подвал и кладовая</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: стеллаж</li><li>Бренд: Formator</li><li>Модель: тип 3</li></ul><p><b>Безопасность:</b> тяжёлое кладите на нижние полки, высокий стеллаж закрепите к стене и ставьте на ровный пол.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стелаж Formator, тип 3</b></p><p>Стелаж допомагає розкласти товар чи інструмент так, щоб усе було видно й до потрібного легко дотягнутися. Місце біля стіни використовується за висотою, а не лише на підлозі.</p><p>Модель Formator тип 3. Розміри, кількість полиць і допустиме навантаження уточніть у менеджера перед замовленням.</p><p><b>Переваги</b></p><ul><li>Порядок і швидкий пошук</li><li>Економить місце на підлозі</li><li>Товар на видноті</li><li>Для магазину та дому</li></ul><p><b>Де знадобиться</b></p><ul><li>Торговий зал</li><li>Склад і підсобка</li><li>Майстерня та гараж</li><li>Підвал і комора</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: стелаж</li><li>Бренд: Formator</li><li>Модель: тип 3</li></ul><p><b>Безпека:</b> важке кладіть на нижні полиці, високий стелаж закріпіть до стіни й ставте на рівну підлогу.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6455" name="Ширина"><![CDATA[250]]></param>
+<param paramcode="12571" name="Тип" valuecode="61dea42c14f8f3ce2d80829328ed2c4c">стелаж</param>
+<param paramcode="5932" name="Глибина"><![CDATA[350]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
+<param paramcode="3239" name="Кількість полиць"><![CDATA[4]]></param>
+<param paramcode="12097" name="Базовий колір" valuecode="59474de51f852">сірий</param>
+<param paramcode="13377" name="Покриття каркаса" valuecode="1c63a7f85999a81dbdb0b83c69cef3ef">фарбований</param>
+<param paramcode="10343" name="Матеріал каркаса" valuecode="526374c9d669a8e4c16dad9daac34cb4">метал</param>
+<param paramcode="10347" name="Призначення" valuecode="a6b096498704bfe11a4c273179137a62,87cebeaea6ca734c40f8a9721b44756f,995a378e56da3c53a236e8d51d9def3e">для зберігання, для гаража, для комори</param>
+<param paramcode="4814" name="Висота"><![CDATA[700]]></param>
+<param paramcode="5134" name="Стиль" valuecode="f338f268110fc41c6e91f858e91c21c1">модерн</param>
+<param paramcode="1121" name="Вид" valuecode="3702212914923607c23b81e43e3e8b3d,f20e314549dff8f2c9cd5009d547fbe6">розбірні, господарські</param>
+<param paramcode="2563" name="Тип установки" valuecode="b5a9d7312da2d3230391bf679b3e0908">підлоговий</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: стеллаж; Модель: тип 3]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: стелаж; Модель: тип 3]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="10923" name="Особливості"><![CDATA[Тип 3; Для хранения вещей; Для гаража и кладовой; Экономит место]]></param>
+<param lang="ua" paramcode="10923" name="Особливості"><![CDATA[Тип 3; Для зберігання речей; Для гаража й комори; Економить місце]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Стеллаж Formator тип 3 — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Стелаж Formator тип 3 — 1 шт.]]></param>
+<weight>16000</weight>
+<width>420</width>
+<height>100</height>
+<length>1900</length>
+</offer>
+<offer id="5991" available="true">
+<price>243.2</price>
+<price_old>260.09</price_old>
+<availability>in_stock</availability>
+<category code="4241">Стелажі</category>
+<attribute_set code="4241">Стелажі</attribute_set>
+<picture>https://images.prom.ua/7959882573_stellazh-dlya-batareek.jpg</picture>
+<picture>https://images.prom.ua/7051969296_stellazh-dlya-batareek.jpg</picture>
+<vendor code="lk5mwrjpeuytkfjf">Enerlight</vendor>
+<name lang="ru">Стеллаж для батареек маленький на 4 держателя металлический торговый</name>
+<name lang="ua">Стелаж для батарейок малий на 4 тримачі металевий торговий</name>
+<description lang="ru"><![CDATA[<p><b>Стеллаж для батареек маленький, 4 держателя</b></p><p>Компактная торговая стойка из металлической проволоки предназначена для выкладки батареек и других мелких товаров в блистерах. Узкая форма занимает мало места на стене, стеллаже или возле кассы.</p><p>Четыре держателя расположены друг под другом, поэтому покупатель сразу видит разные типоразмеры. На держателях есть место для ценника. Вверху расположена рекламная табличка.</p><p><b>Преимущества</b></p><ul><li>Узкая и компактная</li><li>4 держателя для блистеров</li><li>Место для ценников</li><li>Прочный металлический каркас</li></ul><p><b>Где пригодится</b></p><ul><li>Прикассовая зона магазина</li><li>Хозяйственный или строительный магазин</li><li>Киоск, автозаправка</li><li>Выкладка зажигалок, брелоков, мелочей</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: стеллаж торговый для батареек</li><li>Материал: металл</li><li>Количество держателей: 4</li><li>Размер: маленький</li></ul><p><b>Обратите внимание:</b> батарейки в комплект не входят. Габариты и способ крепления уточните у продавца перед заказом.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стелаж для батарейок малий, 4 тримачі</b></p><p>Компактна торгова стійка з металевого дроту призначена для викладки батарейок та інших дрібних товарів у блістерах. Вузька форма займає мало місця на стіні, стелажі або біля каси.</p><p>Чотири тримачі розташовані один під одним, тому покупець одразу бачить різні типорозміри. На тримачах є місце для цінника. Угорі розташована рекламна табличка.</p><p><b>Переваги</b></p><ul><li>Вузька й компактна</li><li>4 тримачі для блістерів</li><li>Місце для цінників</li><li>Міцний металевий каркас</li></ul><p><b>Де знадобиться</b></p><ul><li>Прикасова зона магазину</li><li>Господарський або будівельний магазин</li><li>Кіоск, автозаправка</li><li>Викладка запальничок, брелоків, дрібниць</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: стелаж торговий для батарейок</li><li>Матеріал: метал</li><li>Кількість тримачів: 4</li><li>Розмір: малий</li></ul><p><b>Зверніть увагу:</b> батарейки в комплект не входять. Габарити та спосіб кріплення уточніть у продавця перед замовленням.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6455" name="Ширина"><![CDATA[100]]></param>
+<param paramcode="12571" name="Тип" valuecode="61dea42c14f8f3ce2d80829328ed2c4c">стелаж</param>
+<param paramcode="5932" name="Глибина"><![CDATA[120]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="3239" name="Кількість полиць"><![CDATA[4]]></param>
+<param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
+<param paramcode="13377" name="Покриття каркаса" valuecode="1c63a7f85999a81dbdb0b83c69cef3ef">фарбований</param>
+<param paramcode="10343" name="Матеріал каркаса" valuecode="526374c9d669a8e4c16dad9daac34cb4">метал</param>
+<param paramcode="10347" name="Призначення" valuecode="9662698f84cd9c446821cb48336de0f4,514bde465a466e01496d3bc2bf604f7a">для магазину, для складу</param>
+<param paramcode="4814" name="Висота"><![CDATA[500]]></param>
+<param paramcode="5134" name="Стиль" valuecode="ae1579b997193dee0204e434bc6b2b7a">хай-тек</param>
+<param paramcode="1121" name="Вид" valuecode="3702212914923607c23b81e43e3e8b3d,f20e314549dff8f2c9cd5009d547fbe6">розбірні, господарські</param>
+<param paramcode="2563" name="Тип установки" valuecode="b5a9d7312da2d3230391bf679b3e0908">підлоговий</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: стеллаж для батареек; Количество держателей: 4; Размер: малый]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: стелаж для батарейок; Кількість тримачів: 4; Розмір: малий]]></param>
+<param paramcode="10354" name="Оснащення" valuecode="1c19db434504524c2a6a4a6b4afa9512">металевий каркас</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="10344" name="Матеріал фасаду" valuecode="0e90cbec9cde789f301026f41ba57fb3">метал</param>
+<param lang="ru" paramcode="10923" name="Особливості"><![CDATA[4 держателя; Компактный размер; Для батареек; Торговое оборудование; Удобная выкладка]]></param>
+<param lang="ua" paramcode="10923" name="Особливості"><![CDATA[4 тримачі; Компактний розмір; Для батарейок; Торгове обладнання; Зручна викладка]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Стеллаж для батареек маленький на 4 держателя металлический торговый — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Стелаж для батарейок малий на 4 тримачі металевий торговий — 1 шт.]]></param>
+<param paramcode="616" name="Матеріал полиць" valuecode="31a144aadaf2be40ccf98434300e800c">метал</param>
+<weight>700</weight>
+<width>200</width>
+<height>60</height>
+<length>300</length>
+</offer>
+<offer id="6924" available="true">
+<price>320</price>
+<price_old>339.07</price_old>
+<availability>in_stock</availability>
+<category code="4241">Стелажі</category>
+<attribute_set code="4241">Стелажі</attribute_set>
+<picture>https://images.prom.ua/7979792184_stellazh-dlya-batareek.jpg</picture>
+<picture>https://images.prom.ua/7919255549_stellazh-dlya-batareek.jpg</picture>
+<vendor code="lk5mwrjpeuytkfjf">Enerlight</vendor>
+<name lang="ru">Стеллаж для батареек малый на 5 держателей ENERLIGHT торговая стойка-дисплей</name>
+<name lang="ua">Стелаж для батарейок малий на 5 тримачів ENERLIGHT торгова стійка-дисплей</name>
+<description lang="ru"><![CDATA[<p><b>Стеллаж для батареек малый, 5 держателей, ENERLIGHT</b></p><p>Компактная стойка для продажи батареек в блистерах. Покупатель сразу видит все размеры и берёт нужный сам, а продавец не ищет товар в ящике.</p><p>Пять держателей хватает, чтобы разложить ходовые типы: AA, AAA, «Крону» и дисковые. Стойка занимает мало места, поэтому помещается у кассы.</p><p><b>Преимущества</b></p><ul><li>Товар на виду у покупателя</li><li>5 держателей для разных типов</li><li>Занимает мало места</li><li>Удобно пополнять и пересчитывать</li></ul><p><b>Где пригодится</b></p><ul><li>Прикассовая зона</li><li>Хозяйственный магазин, киоск</li><li>АЗС, супермаркет</li><li>Мелкие товары в блистерах</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: стеллаж для батареек</li><li>Размер: малый</li><li>Количество держателей: 5</li><li>Бренд: ENERLIGHT</li></ul><p><b>Совет:</b> вешайте вперёд батарейки с меньшим сроком годности и ставьте стойку подальше от солнца и отопления.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стелаж для батарейок малий, 5 тримачів, ENERLIGHT</b></p><p>Компактна стійка для продажу батарейок у блістерах. Покупець одразу бачить усі розміри й бере потрібний сам, а продавець не шукає товар у шухляді.</p><p>П'яти тримачів вистачає, щоб розкласти ходові типи: AA, AAA, «Крону» та дискові. Стійка займає мало місця, тому поміщається біля каси.</p><p><b>Переваги</b></p><ul><li>Товар на видноті у покупця</li><li>5 тримачів для різних типів</li><li>Займає мало місця</li><li>Зручно поповнювати й перераховувати</li></ul><p><b>Де знадобиться</b></p><ul><li>Прикасова зона</li><li>Господарський магазин, кіоск</li><li>АЗС, супермаркет</li><li>Дрібні товари в блістерах</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: стелаж для батарейок</li><li>Розмір: малий</li><li>Кількість тримачів: 5</li><li>Бренд: ENERLIGHT</li></ul><p><b>Порада:</b> вішайте наперед батарейки з меншим терміном придатності й ставте стійку подалі від сонця та опалення.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6455" name="Ширина"><![CDATA[100]]></param>
+<param paramcode="12571" name="Тип" valuecode="61dea42c14f8f3ce2d80829328ed2c4c">стелаж</param>
+<param paramcode="5932" name="Глибина"><![CDATA[120]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="3239" name="Кількість полиць"><![CDATA[5]]></param>
+<param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
+<param paramcode="13377" name="Покриття каркаса" valuecode="1c63a7f85999a81dbdb0b83c69cef3ef">фарбований</param>
+<param paramcode="10343" name="Матеріал каркаса" valuecode="526374c9d669a8e4c16dad9daac34cb4">метал</param>
+<param paramcode="10347" name="Призначення" valuecode="a6b096498704bfe11a4c273179137a62">для зберігання</param>
+<param paramcode="4814" name="Висота"><![CDATA[600]]></param>
+<param paramcode="5134" name="Стиль" valuecode="ae1579b997193dee0204e434bc6b2b7a">хай-тек</param>
+<param paramcode="1121" name="Вид" valuecode="3702212914923607c23b81e43e3e8b3d,f20e314549dff8f2c9cd5009d547fbe6">розбірні, господарські</param>
+<param paramcode="2563" name="Тип установки" valuecode="b5a9d7312da2d3230391bf679b3e0908">підлоговий</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: стеллаж для батареек; Размер: малый; Количество держателей: 5]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: стелаж для батарейок; Розмір: малий; Кількість тримачів: 5]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="10923" name="Особливості"><![CDATA[Малый; 5 держателей; Для батареек]]></param>
+<param lang="ua" paramcode="10923" name="Особливості"><![CDATA[Малий; 5 тримачів; Для батарейок]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Стеллаж для батареек малый на 5 держателей ENERLIGHT торговая стойка-дисплей — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Стелаж для батарейок малий на 5 тримачів ENERLIGHT торгова стійка-дисплей — 1 шт.]]></param>
+<weight>850</weight>
+<width>200</width>
+<height>60</height>
+<length>350</length>
+</offer>
+<offer id="6789" available="true">
+<price>4959</price>
+<price_old>5334.31</price_old>
+<availability>in_stock</availability>
+<category code="4241">Стелажі</category>
+<attribute_set code="4241">Стелажі</attribute_set>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Стеллаж полный 2,4 м с перфорацией и поддоном</name>
+<name lang="ua">Стелаж повний 2,4 м з перфорацією і піддоном</name>
+<description lang="ru"><![CDATA[<p><b>Стеллаж полный 2,4 м: перфорация, стойка, поддон</b></p><p>Стеллаж в полном комплекте помогает аккуратно разместить товар, инструмент или запасы. В набор входят стойка, перфорированная панель и поддон.</p><p>На перфорацию удобно вешать крючки с мелким товаром, а поддон внизу держит тяжёлые вещи. Высота 2,4 м экономит место на полу.</p><p><b>Преимущества</b></p><ul><li>Полный комплект: перфорация, стойка, поддон</li><li>Использует высоту помещения</li><li>Расположение крючков легко менять</li><li>Товар и инструмент всегда на виду</li></ul><p><b>Где пригодится</b></p><ul><li>Торговый зал магазина</li><li>Склад и кладовая</li><li>Гараж и мастерская</li><li>Хранение инструмента и крепежа</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: стеллаж</li><li>Размер: 2,4 м</li><li>Комплектация: перфорация, стойка, поддон</li><li>Крючки и полки: уточните у менеджера</li></ul><p><b>Безопасность:</b> ставьте стеллаж на ровный пол, тяжёлые вещи размещайте внизу, высокий стеллаж закрепите к стене.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Стелаж повний 2,4 м: перфорація, стійка, піддон</b></p><p>Стелаж у повному комплекті допомагає акуратно розмістити товар, інструмент або запаси. До набору входять стійка, перфорована панель і піддон.</p><p>На перфорацію зручно вішати гачки з дрібним товаром, а піддон унизу тримає важкі речі. Висота 2,4 м економить місце на підлозі.</p><p><b>Переваги</b></p><ul><li>Повний комплект: перфорація, стійка, піддон</li><li>Використовує висоту приміщення</li><li>Розташування гачків легко змінювати</li><li>Товар та інструмент завжди на видноті</li></ul><p><b>Де знадобиться</b></p><ul><li>Торговий зал магазину</li><li>Склад і комора</li><li>Гараж і майстерня</li><li>Зберігання інструменту та кріплення</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: стелаж</li><li>Розмір: 2,4 м</li><li>Комплектація: перфорація, стійка, піддон</li><li>Гачки та полиці: уточніть у менеджера</li></ul><p><b>Безпека:</b> ставте стелаж на рівну підлогу, важкі речі розміщуйте внизу, високий стелаж закріпіть до стіни.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6455" name="Ширина"><![CDATA[950]]></param>
+<param paramcode="12571" name="Тип" valuecode="61dea42c14f8f3ce2d80829328ed2c4c">стелаж</param>
+<param paramcode="5932" name="Глибина"><![CDATA[400]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="3239" name="Кількість полиць"><![CDATA[1]]></param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="13377" name="Покриття каркаса" valuecode="1c63a7f85999a81dbdb0b83c69cef3ef">фарбований</param>
+<param paramcode="10343" name="Матеріал каркаса" valuecode="526374c9d669a8e4c16dad9daac34cb4">метал</param>
+<param paramcode="10347" name="Призначення" valuecode="a6b096498704bfe11a4c273179137a62">для зберігання</param>
+<param paramcode="4814" name="Висота"><![CDATA[2400]]></param>
+<param paramcode="5134" name="Стиль" valuecode="ae1579b997193dee0204e434bc6b2b7a">хай-тек</param>
+<param paramcode="1121" name="Вид" valuecode="3702212914923607c23b81e43e3e8b3d,f20e314549dff8f2c9cd5009d547fbe6">розбірні, господарські</param>
+<param paramcode="2563" name="Тип установки" valuecode="b5a9d7312da2d3230391bf679b3e0908">підлоговий</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: стеллаж; Размер: 2,4 м; Комплектация: перфорация, стойка, поддон]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: стелаж; Розмір: 2,4 м; Комплектація: перфорація, стійка, піддон]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="10923" name="Особливості"><![CDATA[Размер 2,4 м; Полный комплект; Перфорация; Стойка; Поддон]]></param>
+<param lang="ua" paramcode="10923" name="Особливості"><![CDATA[Розмір 2,4 м; Повний комплект; Перфорація; Стійка; Піддон]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[перфорация, стойка, поддон]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[перфорація, стійка, піддон]]></param>
+<weight>35000</weight>
+<width>500</width>
+<height>200</height>
+<length>2400</length>
+</offer>
+</offers>
+</yml_catalog>
