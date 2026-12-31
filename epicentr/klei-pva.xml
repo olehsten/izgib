@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 07:18">
+<offers>
+<offer id="4621" available="true">
+<price>101.84</price>
+<price_old>110.26</price_old>
+<availability>in_stock</availability>
+<category code="4043">Клей ПВА</category>
+<attribute_set code="4043">Клей ПВА</attribute_set>
+<picture>https://images.prom.ua/7903979264_klej-pva-1.jpg</picture>
+<picture>https://images.prom.ua/6402172938_klej-pva-1.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Клей ПВА 1 кг универсальный</name>
+<name lang="ua">Клей ПВА 1 кг універсальний</name>
+<description lang="ru"><![CDATA[<p><b>Клей ПВА 1 кг универсальный</b></p><p>Клей ПВА объёмом 1 кг — универсальный клей на водной основе для склеивания бумаги, картона, дерева, ткани и других пористых материалов. Используется в быту, школе, для рукоделия и мелкого ремонта. Удобный объём для регулярного использования и мастерской.</p><p><b>Преимущества</b></p><ul><li>Объём 1 кг</li><li>Водная основа</li><li>Для бумаги, картона, дерева, ткани</li><li>Универсальный</li><li>Для дома, школы, рукоделия</li><li>Прост в использовании</li></ul><p><b>Где пригодится</b></p><ul><li>Склеивание бумаги и картона</li><li>Склеивание дерева и ткани</li><li>Рукоделие и творчество</li><li>Мелкий бытовой ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: клей ПВА</li><li>Объём: 1 кг</li><li>Основа: водная</li></ul><p><b>Хранение:</b> храните в закрытой упаковке в прохладном месте, не допускайте замерзания.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Клей ПВА 1 кг універсальний</b></p><p>Клей ПВА об'ємом 1 кг — універсальний клей на водній основі для склеювання паперу, картону, дерева, тканини та інших пористих матеріалів. Використовується в побуті, школі, для рукоділля й дрібного ремонту. Зручний об’єм для регулярного використання та майстерні.</p><p><b>Переваги</b></p><ul><li>Об'єм 1 кг</li><li>Водна основа</li><li>Для паперу, картону, дерева, тканини</li><li>Універсальний</li><li>Для дому, школи, рукоділля</li><li>Простий у використанні</li></ul><p><b>Де знадобиться</b></p><ul><li>Склеювання паперу й картону</li><li>Склеювання дерева та тканини</li><li>Рукоділля та творчість</li><li>Дрібний побутовий ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: клей ПВА</li><li>Об'єм: 1 кг</li><li>Основа: водна</li></ul><p><b>Зберігання:</b> зберігайте в закритій упаковці в прохолодному місці, не допускайте замерзання.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10084" name="Час склеювання"><![CDATA[24]]></param>
+<param paramcode="762" name="Вага"><![CDATA[1]]></param>
+<param paramcode="10087" name="Клас водостійкості" valuecode="e7c0ea226accd52b425e4cefd2e4436c">D2</param>
+<param paramcode="9932" name="Об'єм"><![CDATA[1]]></param>
+<param paramcode="10089" name="Консистенція" valuecode="622be07b3c3c79da3e41189eda7c3e3f">рідкий</param>
+<param paramcode="9991" name="Упаковка" valuecode="69f1c2caf6cc44cfccc3109f10de005b">банка</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: клей ПВА; Объём: 1 кг; Основа: водная]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: клей ПВА; Об'єм: 1 кг; Основа: водна]]></param>
+<weight>1024</weight>
+<width>90</width>
+<height>90</height>
+<length>210</length>
+</offer>
+<offer id="4623" available="true">
+<price>36.66</price>
+<price_old>40.28</price_old>
+<availability>in_stock</availability>
+<category code="4043">Клей ПВА</category>
+<attribute_set code="4043">Клей ПВА</attribute_set>
+<picture>https://images.prom.ua/7903980381_klej-pva-250.jpg</picture>
+<picture>https://images.prom.ua/7896998845_klej-pva-250.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Клей ПВА 250 мл универсальный</name>
+<name lang="ua">Клей ПВА 250 мл універсальний</name>
+<description lang="ru"><![CDATA[<p><b>Клей ПВА 250 мл универсальный</b></p><p>Клей ПВА объёмом 250 мл — универсальный клей на водной основе для склеивания бумаги, картона, дерева, ткани и других пористых материалов. Используется в быту, школе, для рукоделия и мелкого ремонта. Удобная упаковка для домашних дел и творчества.</p><p><b>Преимущества</b></p><ul><li>Объём 250 мл</li><li>Водная основа</li><li>Для бумаги, картона, дерева, ткани</li><li>Универсальный</li><li>Для дома, школы, рукоделия</li><li>Прост в использовании</li></ul><p><b>Где пригодится</b></p><ul><li>Склеивание бумаги и картона</li><li>Склеивание дерева и ткани</li><li>Рукоделие и творчество</li><li>Мелкий бытовой ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: клей ПВА</li><li>Объём: 250 мл</li><li>Основа: водная</li></ul><p><b>Хранение:</b> храните в закрытой упаковке в прохладном месте, не допускайте замерзания.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Клей ПВА 250 мл універсальний</b></p><p>Клей ПВА об'ємом 250 мл — універсальний клей на водній основі для склеювання паперу, картону, дерева, тканини та інших пористих матеріалів. Використовується в побуті, школі, для рукоділля й дрібного ремонту. Зручна упаковка для домашніх справ і творчості.</p><p><b>Переваги</b></p><ul><li>Об'єм 250 мл</li><li>Водна основа</li><li>Для паперу, картону, дерева, тканини</li><li>Універсальний</li><li>Для дому, школи, рукоділля</li><li>Простий у використанні</li></ul><p><b>Де знадобиться</b></p><ul><li>Склеювання паперу й картону</li><li>Склеювання дерева та тканини</li><li>Рукоділля та творчість</li><li>Дрібний побутовий ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: клей ПВА</li><li>Об'єм: 250 мл</li><li>Основа: водна</li></ul><p><b>Зберігання:</b> зберігайте в закритій упаковці в прохолодному місці, не допускайте замерзання.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10084" name="Час склеювання"><![CDATA[24]]></param>
+<param paramcode="762" name="Вага"><![CDATA[0.26]]></param>
+<param paramcode="10087" name="Клас водостійкості" valuecode="e7c0ea226accd52b425e4cefd2e4436c">D2</param>
+<param paramcode="9932" name="Об'єм"><![CDATA[0.25]]></param>
+<param paramcode="10089" name="Консистенція" valuecode="622be07b3c3c79da3e41189eda7c3e3f">рідкий</param>
+<param paramcode="9991" name="Упаковка" valuecode="74282aeb8be0337d16c5071656224440">пляшка</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: клей ПВА; Объём: 250 мл; Основа: водная]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: клей ПВА; Об'єм: 250 мл; Основа: водна]]></param>
+<weight>273</weight>
+<width>60</width>
+<height>40</height>
+<length>190</length>
+</offer>
+<offer id="4624" available="true">
+<price>45.69</price>
+<price_old>49.91</price_old>
+<availability>in_stock</availability>
+<category code="4043">Клей ПВА</category>
+<attribute_set code="4043">Клей ПВА</attribute_set>
+<picture>https://images.prom.ua/7903989881_klej-pva-380.jpg</picture>
+<picture>https://images.prom.ua/6402173677_klej-pva-380.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Клей ПВА 380 мл универсальный</name>
+<name lang="ua">Клей ПВА 380 мл універсальний</name>
+<description lang="ru"><![CDATA[<p><b>Клей ПВА 380 мл универсальный</b></p><p>Клей ПВА объёмом 380 мл — универсальный клей на водной основе для склеивания бумаги, картона, дерева, ткани и других пористых материалов. Используется в быту, школе, для рукоделия и мелкого ремонта. Удобная упаковка для домашних дел и творчества.</p><p><b>Преимущества</b></p><ul><li>Объём 380 мл</li><li>Водная основа</li><li>Для бумаги, картона, дерева, ткани</li><li>Универсальный</li><li>Для дома, школы, рукоделия</li><li>Прост в использовании</li></ul><p><b>Где пригодится</b></p><ul><li>Склеивание бумаги и картона</li><li>Склеивание дерева и ткани</li><li>Рукоделие и творчество</li><li>Мелкий бытовой ремонт</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: клей ПВА</li><li>Объём: 380 мл</li><li>Основа: водная</li></ul><p><b>Хранение:</b> храните в закрытой упаковке в прохладном месте, не допускайте замерзания.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Клей ПВА 380 мл універсальний</b></p><p>Клей ПВА об'ємом 380 мл — універсальний клей на водній основі для склеювання паперу, картону, дерева, тканини та інших пористих матеріалів. Використовується в побуті, школі, для рукоділля й дрібного ремонту. Зручна упаковка для домашніх справ і творчості.</p><p><b>Переваги</b></p><ul><li>Об'єм 380 мл</li><li>Водна основа</li><li>Для паперу, картону, дерева, тканини</li><li>Універсальний</li><li>Для дому, школи, рукоділля</li><li>Простий у використанні</li></ul><p><b>Де знадобиться</b></p><ul><li>Склеювання паперу й картону</li><li>Склеювання дерева та тканини</li><li>Рукоділля та творчість</li><li>Дрібний побутовий ремонт</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: клей ПВА</li><li>Об'єм: 380 мл</li><li>Основа: водна</li></ul><p><b>Зберігання:</b> зберігайте в закритій упаковці в прохолодному місці, не допускайте замерзання.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10084" name="Час склеювання"><![CDATA[24]]></param>
+<param paramcode="762" name="Вага"><![CDATA[0.4]]></param>
+<param paramcode="10087" name="Клас водостійкості" valuecode="e7c0ea226accd52b425e4cefd2e4436c">D2</param>
+<param paramcode="9932" name="Об'єм"><![CDATA[0.38]]></param>
+<param paramcode="10089" name="Консистенція" valuecode="622be07b3c3c79da3e41189eda7c3e3f">рідкий</param>
+<param paramcode="9991" name="Упаковка" valuecode="74282aeb8be0337d16c5071656224440">пляшка</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: клей ПВА; Объём: 380 мл; Основа: водная]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: клей ПВА; Об'єм: 380 мл; Основа: водна]]></param>
+<weight>387</weight>
+<width>60</width>
+<height>60</height>
+<length>230</length>
+</offer>
+</offers>
+</yml_catalog>
