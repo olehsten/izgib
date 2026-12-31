@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 08:21">
+<offers>
+<offer id="5630" available="true">
+<price>127.57</price>
+<price_old>137.08</price_old>
+<availability>in_stock</availability>
+<category code="6656">Зрошувачі</category>
+<attribute_set code="6656">Зрошувачі</attribute_set>
+<picture>https://images.prom.ua/7913068001_orositel-dlya-poliva.jpg</picture>
+<picture>https://images.prom.ua/6384857512_orositel-dlya-poliva.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Ороситель вращающийся MASTERTOOL 1/2 дюйм 360 градусов на подставке до 9 м</name>
+<name lang="ua">Зрошувач обертовий MASTERTOOL 1/2 дюйм 360 градусів на підставці до 9 м</name>
+<description lang="ru"><![CDATA[<p><b>Ороситель MASTERTOOL 1/2", 360°, на подставке</b></p><p>Ороситель равномерно поливает участок по кругу, пока вы заняты другим делом. Подставка позволяет поставить его и на землю, и на плитку, вбивать ничего не нужно.</p><p>Зона полива до 9 м, поворот на 360°. Подключается к садовому шлангу 1/2".</p><p><b>Преимущества</b></p><ul><li>Полив по кругу 360°</li><li>Устойчивая подставка</li><li>Легко перенести на новое место</li><li>Подходит для шланга 1/2"</li></ul><p><b>Где пригодится</b></p><ul><li>Газон возле дома</li><li>Клумбы и цветники</li><li>Грядки и рассада</li><li>Двор и дача</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ороситель круговой</li><li>Подключение: 1/2"</li><li>Угол полива: 360°</li><li>Зона полива: до 9 м</li><li>Опора: подставка</li><li>Бренд: MASTERTOOL</li><li>Артикул: 92-9333</li></ul><p><b>Совет:</b> радиус полива зависит от давления в сети. Если вода летит слишком далеко, немного прикройте кран.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Зрошувач MASTERTOOL 1/2", 360°, на підставці</b></p><p>Зрошувач рівномірно поливає ділянку по колу, поки ви зайняті іншою справою. Підставка дозволяє поставити його і на землю, і на плитку, забивати нічого не треба.</p><p>Зона поливу до 9 м, поворот на 360°. Під'єднується до садового шланга 1/2".</p><p><b>Переваги</b></p><ul><li>Полив по колу 360°</li><li>Стійка підставка</li><li>Легко перенести на нове місце</li><li>Підходить для шланга 1/2"</li></ul><p><b>Де знадобиться</b></p><ul><li>Газон біля будинку</li><li>Клумби та квітники</li><li>Грядки й розсада</li><li>Двір і дача</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: зрошувач круговий</li><li>Підключення: 1/2"</li><li>Кут поливу: 360°</li><li>Зона поливу: до 9 м</li><li>Опора: підставка</li><li>Бренд: MASTERTOOL</li><li>Артикул: 92-9333</li></ul><p><b>Порада:</b> радіус поливу залежить від тиску в мережі. Якщо вода летить надто далеко, трохи прикрийте кран.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[92-9333]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="585" name="Режим поливу" valuecode="0a24bace55c92ffe8a00a2b0e595a92a">коло</param>
+<param paramcode="10398" name="Тип розпилення" valuecode="8e31403ba998bef0cdd5f8ac739729f2">круговий</param>
+<param paramcode="11230" name="Тип" valuecode="e9654cfc97260c145a6b3a63a7b014a5">зрошувачі</param>
+<param paramcode="2481" name="Матеріал" valuecode="cwcwxpvb">пластик</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Ороситель вращающийся MASTERTOOL 1/2 дюйм 360 градусов на подставке до 9 м — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Зрошувач обертовий MASTERTOOL 1/2 дюйм 360 градусів на підставці до 9 м — 1 шт.]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Полив газона; Полив клумб; Полив огорода; Дача и сад]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Полив газону; Полив клумб; Полив городу; Дача й сад]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Подключение 1/2"; Полив 360°; Зона до 9 м; На пьедестале]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Підключення 1/2"; Полив 360°; Зона до 9 м; На п'єдесталі]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<weight>200</weight>
+<width>170</width>
+<height>140</height>
+<length>230</length>
+</offer>
+<offer id="5629" available="true">
+<price>222.41</price>
+<price_old>238.87</price_old>
+<availability>in_stock</availability>
+<category code="6656">Зрошувачі</category>
+<attribute_set code="6656">Зрошувачі</attribute_set>
+<picture>https://images.prom.ua/7913071314_orositel-dlya-poliva.jpg</picture>
+<picture>https://images.prom.ua/6902917355_orositel-dlya-poliva.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Ороситель импульсный MASTERTOOL 1/2 дюйм на металлической ножке 3 режима до 20 м</name>
+<name lang="ua">Зрошувач імпульсний MASTERTOOL 1/2 дюйм на металевій ніжці 3 режими до 20 м</name>
+<description lang="ru"><![CDATA[<p><b>Ороситель импульсный MASTERTOOL 1/2", 3 режима</b></p><p>Ороситель сам поливает большой участок: струя бьёт короткими импульсами и поворачивается по кругу. Достаточно воткнуть ножку в землю и подключить шланг.</p><p>Зона полива до 20 м, расход 5,3–13,5 л/мин в зависимости от режима и давления. Металлическая ножка держится в почве устойчиво.</p><p><b>Преимущества</b></p><ul><li>Поливает без вашего участия</li><li>Зона полива до 20 м</li><li>3 режима работы</li><li>Крепкая металлическая ножка</li></ul><p><b>Где пригодится</b></p><ul><li>Газон и лужайка</li><li>Грядки и картофель</li><li>Молодой сад</li><li>Клумбы и цветники</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ороситель импульсный</li><li>Подключение: 1/2"</li><li>Режимы: 3</li><li>Зона полива: до 20 м</li><li>Расход воды: 5,3–13,5 л/мин</li><li>Ножка: металлическая</li><li>Бренд: MASTERTOOL</li><li>Артикул: 92-9329</li></ul><p><b>Совет:</b> поливайте рано утром или вечером, так меньше воды испаряется и на листьях не остаётся ожогов.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Зрошувач імпульсний MASTERTOOL 1/2", 3 режими</b></p><p>Зрошувач сам поливає велику ділянку: струмінь б'є короткими імпульсами й повертається по колу. Досить устромити ніжку в землю та під'єднати шланг.</p><p>Зона поливу до 20 м, витрата 5,3–13,5 л/хв залежно від режиму й тиску. Металева ніжка тримається в ґрунті стійко.</p><p><b>Переваги</b></p><ul><li>Поливає без вашої участі</li><li>Зона поливу до 20 м</li><li>3 режими роботи</li><li>Міцна металева ніжка</li></ul><p><b>Де знадобиться</b></p><ul><li>Газон і галявина</li><li>Грядки та картопля</li><li>Молодий сад</li><li>Клумби та квітники</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: зрошувач імпульсний</li><li>Підключення: 1/2"</li><li>Режими: 3</li><li>Зона поливу: до 20 м</li><li>Витрата води: 5,3–13,5 л/хв</li><li>Ніжка: металева</li><li>Бренд: MASTERTOOL</li><li>Артикул: 92-9329</li></ul><p><b>Порада:</b> поливайте рано-вранці або ввечері, так менше води випаровується й на листі не лишається опіків.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[92-9329]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="585" name="Режим поливу" valuecode="384f67733a1eed937f5c6999b379d463,3595bc81dce36a3dca07a214ff313aae">струмінь, сектор</param>
+<param paramcode="10398" name="Тип розпилення" valuecode="5813dc9593efe472f6d97b5e354f2686">імпульсний</param>
+<param paramcode="11230" name="Тип" valuecode="e9654cfc97260c145a6b3a63a7b014a5">зрошувачі</param>
+<param paramcode="2481" name="Матеріал" valuecode="ohpuwj1j">метал</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Ороситель импульсный MASTERTOOL 1/2 дюйм на металлической ножке 3 режима до 20 м — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Зрошувач імпульсний MASTERTOOL 1/2 дюйм на металевій ніжці 3 режими до 20 м — 1 шт.]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Полив газона; Полив клумб; Полив огорода; Дача и сад]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Полив газону; Полив клумб; Полив городу; Дача й сад]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Подключение 1/2"; 3 режима полива; Зона до 20 м; Расход 5,3–13,5 л/мин; Металлическая ножка]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Підключення 1/2"; 3 режими поливу; Зона до 20 м; Витрата 5,3–13,5 л/хв; Металева ніжка]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<weight>420</weight>
+<width>160</width>
+<height>70</height>
+<length>300</length>
+</offer>
+<offer id="3292" available="true">
+<price>152.61</price>
+<price_old>166.92</price_old>
+<availability>in_stock</availability>
+<category code="6656">Зрошувачі</category>
+<attribute_set code="6656">Зрошувачі</attribute_set>
+<picture>https://images.prom.ua/7794836168_razbryzgivatel-orositel-sadovyj.jpg</picture>
+<picture>https://images.prom.ua/207387355_razbryzgivatel-orositel-sadovyj.jpg</picture>
+<vendor code="6850e20b6a084fc0aecbc8f3e2ab04f6">Palisad</vendor>
+<name lang="ru">Разбрызгиватель ороситель садовый пластиковый Palisad вращающийся с 3 лопастями</name>
+<name lang="ua">Розприскувач зрошувач садовий пластиковий Palisad обертовий з 3 лопатями</name>
+<description lang="ru"><![CDATA[<p><b>Разбрызгиватель пластиковый Palisad вращающийся с 3 лопастями</b></p><p>Пластиковый вращающийся разбрызгиватель Palisad с тремя лопастями для полива газона и грядок. Вода вращает лопасти, поэтому распыляется по кругу и охватывает большую площадь без постоянного перемещения шланга.</p><p><b>Преимущества</b></p><ul><li>Вращающиеся лопасти — равномерный полив по кругу</li><li>Три лопасти для охвата площади</li><li>Пластиковый корпус — лёгкий</li><li>Бренд Palisad</li><li>Подходит для газона, грядок, цветников</li><li>Прост в использовании</li></ul><p><b>Где пригодится</b></p><ul><li>Полив газона</li><li>Полив грядок и цветников</li><li>Орошение участка и сада</li><li>Уход за приусадебной территорией</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: разбрызгиватель (ороситель) садовый, вращающийся</li><li>Бренд: Palisad</li><li>Материал: пластик</li><li>Лопасти: 3 шт.</li></ul><p><b>Уход:</b> после сезона промойте от песка и налёта, слейте воду, храните в помещении от мороза.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Розприскувач пластиковий Palisad обертовий з 3 лопатями</b></p><p>Пластиковий обертовий розприскувач Palisad з трьома лопатями для поливу газону та грядок. Вода обертає лопаті, тому розпилюється по колу й охоплює велику площу без постійного переміщення шланга.</p><p><b>Переваги</b></p><ul><li>Обертові лопаті — рівномірний полив по колу</li><li>Три лопаті для охоплення площі</li><li>Пластиковий корпус — легкий</li><li>Бренд Palisad</li><li>Підходить для газону, грядок, квітників</li><li>Простий у використанні</li></ul><p><b>Де знадобиться</b></p><ul><li>Полив газону</li><li>Полив грядок і квітників</li><li>Зрошення ділянки та саду</li><li>Догляд за присадибною територією</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: розприскувач (зрошувач) садовий, обертовий</li><li>Бренд: Palisad</li><li>Матеріал: пластик</li><li>Лопаті: 3 шт.</li></ul><p><b>Догляд:</b> після сезону промийте від піску й налипів, злийте воду, зберігайте в приміщенні від морозу.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="585" name="Режим поливу" valuecode="0a24bace55c92ffe8a00a2b0e595a92a">коло</param>
+<param paramcode="10398" name="Тип розпилення" valuecode="8e31403ba998bef0cdd5f8ac739729f2">круговий</param>
+<param paramcode="11230" name="Тип" valuecode="e9654cfc97260c145a6b3a63a7b014a5">зрошувачі</param>
+<param paramcode="2481" name="Матеріал" valuecode="cwcwxpvb">пластик</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Разбрызгиватель ороситель садовый пластиковый Palisad вращающийся с 3 лопастями — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Розприскувач зрошувач садовий пластиковий Palisad обертовий з 3 лопатями — 1 шт.]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Полив газона; Полив грядок и цветников; Орошение участка и сада; Уход за приусадебной территорией]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Полив газону; Полив грядок і квітників; Зрошення ділянки та саду; Догляд за присадибною територією]]></param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Вращающиеся лопасти — равномерный полив по кругу; Три лопасти для охвата площади; Пластиковый корпус — лёгкий; Подходит для газона, грядок, цветников; Прост в использовании]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Обертові лопаті — рівномірний полив по колу; Три лопаті для охоплення площі; Пластиковий корпус — легкий; Підходить для газону, грядок, квітників; Простий у використанні]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="deu">Німеччина</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<weight>150</weight>
+<width>200</width>
+<height>110</height>
+<length>210</length>
+</offer>
+</offers>
+</yml_catalog>
