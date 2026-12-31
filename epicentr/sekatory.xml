@@ -1,0 +1,834 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 08:55">
+<offers>
+<offer id="5320" available="true">
+<price>657.99</price>
+<price_old>716.95</price_old>
+<availability>in_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7981537536_sekator-s-kovadlom.jpg</picture>
+<picture>https://images.prom.ua/6543674510_sekator-s-kovadlom.jpg</picture>
+<vendor code="8x5eylmqsvqsuo6r">Gruntek</vendor>
+<name lang="ru">Секатор с наковальней храповый GRUNTEK Kakadu 205 мм срез до 24 мм</name>
+<name lang="ua">Секатор з ковадлом храповий GRUNTEK Kakadu 205 мм зріз до 24 мм</name>
+<description lang="ru"><![CDATA[<p><b>Секатор с наковальней GRUNTEK Kakadu, 205 мм</b></p><p>Лезвие опускается на плоскую наковальню и перерезает ветку сверху, поэтому секатор хорошо справляется с сухой и твёрдой древесиной.</p><p>Храповый механизм работает в двух режимах: тонкую ветку срезают за одно нажатие, толстую за несколько коротких. Рука устаёт меньше. Максимальный срез 24 мм,</p><p><b>Преимущества</b></p><ul><li>Режет ветки до 24 мм</li><li>Храповый механизм, 2 режима</li><li>Меньше усилие на ручках</li><li>Подходит для сухих веток</li></ul><p><b>Где пригодится</b></p><ul><li>Санитарная обрезка сада</li><li>Удаление сухих веток</li><li>Старые кусты и виноградная лоза</li><li>Подготовка веток на компост</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: секатор с наковальней</li><li>Механизм: храповый, двухрежимный</li><li>Модель: Kakadu</li><li>Длина: 205 мм</li><li>Максимальный срез: 24 мм</li><li>Бренд: GRUNTEK</li><li>Артикул производителя: 295205202</li></ul><p><b>Совет:</b> молодые зелёные побеги и цветы лучше срезать обводным секатором, он не прижимает стебель. После работы очистите лезвие и смажьте механизм.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Секатор з ковадлом GRUNTEK Kakadu, 205 мм</b></p><p>Лезо опускається на пласке ковадло й перерізає гілку зверху, тому секатор добре справляється із сухою та твердою деревиною.</p><p>Храповий механізм працює у двох режимах: тонку гілку зрізають за одне натискання, товсту за кілька коротких. Рука втомлюється менше. Максимальний зріз 24 мм,</p><p><b>Переваги</b></p><ul><li>Ріже гілки до 24 мм</li><li>Храповий механізм, 2 режими</li><li>Менше зусилля на ручках</li><li>Підходить для сухих гілок</li></ul><p><b>Де знадобиться</b></p><ul><li>Санітарна обрізка саду</li><li>Видалення сухих гілок</li><li>Старі кущі та виноградна лоза</li><li>Підготовка гілок на компост</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: секатор з ковадлом</li><li>Механізм: храповий, дворежимний</li><li>Модель: Kakadu</li><li>Довжина: 205 мм</li><li>Максимальний зріз: 24 мм</li><li>Бренд: GRUNTEK</li><li>Артикул виробника: 295205202</li></ul><p><b>Порада:</b> молоді зелені пагони та квіти краще зрізати обвідним секатором, він не притискає стебло. Після роботи очистьте лезо й змастіть механізм.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Kakadu]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="7b69b88174a98b4d1426cc2fa11f1731,98b9836724d3966a2aedd0efc05651c3">для обрізки, для квітів</param>
+<param paramcode="81" name="Конструкція" valuecode="f22a8e7a49eb7458fccf89b5810102ba">з ковадлом</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[24]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88438519b7502e75e774f87996c21539">пластик</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="41a5130a9aba183041214468daa91e63">вуглецева сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Обрезка плодовых деревьев; Обрезка кустов и лозы; Уход за розами; Уход за садом]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Обрізка плодових дерев; Обрізка кущів і лози; Догляд за трояндами; Догляд за садом]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.205]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[20.5]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Срез до 24 мм; Длина 205 мм; Тип: с наковальней; Модель Kakadu; Двухрежимный храповой механизм]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Зріз до 24 мм; Довжина 205 мм; Тип: з ковадлом; Модель Kakadu; Двохрежимний храповий механізм]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Секатор с наковальней храповый GRUNTEK Kakadu 205 мм срез до 24 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Секатор з ковадлом храповий GRUNTEK Kakadu 205 мм зріз до 24 мм — 1 шт.]]></param>
+<weight>261</weight>
+<width>110</width>
+<height>280</height>
+<length>30</length>
+</offer>
+<offer id="6462" available="false">
+<price>13.68</price>
+<price_old>14.45</price_old>
+<availability>out_of_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7971740265_pruzhina-dlya-sekatora.jpg</picture>
+<picture>https://images.prom.ua/7616921646_pruzhina-dlya-sekatora.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Пружина для секатора 5,5 см запасная</name>
+<name lang="ua">Пружина для секатора 5,5 см запасна</name>
+<description lang="ru"><![CDATA[<p><b>Пружина для секатора 5,5 см</b></p><p>Возвратная пружина разводит ручки секатора после каждого реза. Когда она лопнула, ослабла или потерялась, инструмент приходится открывать руками, хотя лезвия ещё служат.</p><p>Замена занимает пару минут и обходится дешевле нового секатора. Перед заказом сравните длину своей пружины: здесь 5,5 см.</p><p><b>Преимущества</b></p><ul><li>Возвращает секатору лёгкий ход</li><li>Ставится без специального инструмента</li><li>Дешевле покупки нового секатора</li><li>Удобно держать в запасе на сезон</li></ul><p><b>Где пригодится</b></p><ul><li>Ремонт садового секатора</li><li>Садовые ножницы с такой же пружиной</li><li>Обрезка деревьев, кустов и винограда</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: пружина для секатора</li><li>Длина: 5,5 см</li><li>Назначение: запасная деталь</li></ul><p><b>Совет:</b> при замене зафиксируйте ручки, чтобы пружина не выскочила, и капните масла на ось и концы пружины.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Пружина для секатора 5,5 см</b></p><p>Зворотна пружина розводить ручки секатора після кожного різу. Коли вона лопнула, ослабла чи загубилася, інструмент доводиться відкривати руками, хоча леза ще служать.</p><p>Заміна займає кілька хвилин і коштує дешевше за новий секатор. Перед замовленням порівняйте довжину своєї пружини: тут 5,5 см.</p><p><b>Переваги</b></p><ul><li>Повертає секатору легкий хід</li><li>Ставиться без спеціального інструмента</li><li>Дешевше за купівлю нового секатора</li><li>Зручно тримати про запас на сезон</li></ul><p><b>Де знадобиться</b></p><ul><li>Ремонт садового секатора</li><li>Садові ножиці з такою самою пружиною</li><li>Обрізання дерев, кущів і винограду</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: пружина для секатора</li><li>Довжина: 5,5 см</li><li>Призначення: запасна деталь</li></ul><p><b>Порада:</b> під час заміни зафіксуйте ручки, щоб пружина не вискочила, і капніть оливи на вісь та кінці пружини.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="5107d1d45317fd1a20baacd29d24b168,7b69b88174a98b4d1426cc2fa11f1731">для винограду, для обрізки</param>
+<param paramcode="81" name="Конструкція" valuecode="d329401c2fada82f6710defadf52a470">площинні (обвідні)</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[20]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="a8d187f0fe0a6caf04b267a29a354235">метал</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="f68c6e2bd4c47b0227a6382b8099b7ed">сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Ремонт секатора; Садовые работы; Уход за деревьями; Замена изношенной пружины]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Ремонт секатора; Садові роботи; Догляд за деревами; Заміна зношеної пружини]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.055]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[5.5]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Длина 5,5 см; Запасная пружина; Для секатора; Простая замена; Продлевает срок службы инструмента]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Довжина 5,5 см; Запасна пружина; Для секатора; Проста заміна; Подовжує термін служби інструмента]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Пружина для секатора 5,5 см запасная — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Пружина для секатора 5,5 см запасна — 1 шт.]]></param>
+<weight>6</weight>
+<width>15</width>
+<height>10</height>
+<length>60</length>
+</offer>
+<offer id="5316" available="true">
+<price>33.8</price>
+<price_old>35.93</price_old>
+<availability>in_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7981540737_pruzhina-dlya-sekatora.jpg</picture>
+<picture>https://images.prom.ua/6543497865_pruzhina-dlya-sekatora.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Пружина для секатора 6 см запасная</name>
+<name lang="ua">Пружина для секатора 6 см запасна</name>
+<description lang="ru"><![CDATA[<p><b>Пружина для секатора 6 см</b></p><p>Возвратная пружина разводит ручки секатора после каждого реза. Когда она лопнула, ослабла или потерялась, инструмент приходится открывать руками, хотя лезвия ещё служат.</p><p>Замена занимает пару минут и обходится дешевле нового секатора. Перед заказом сравните длину своей пружины: здесь 6 см.</p><p><b>Преимущества</b></p><ul><li>Возвращает секатору лёгкий ход</li><li>Ставится без специального инструмента</li><li>Дешевле покупки нового секатора</li><li>Удобно держать в запасе на сезон</li></ul><p><b>Где пригодится</b></p><ul><li>Ремонт садового секатора</li><li>Прививочные и садовые ножницы</li><li>Обрезка деревьев, кустов и винограда</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: пружина для секатора</li><li>Длина: 6 см</li><li>Назначение: запасная деталь</li></ul><p><b>Совет:</b> при замене зафиксируйте ручки, чтобы пружина не выскочила, и капните масла на ось и концы пружины.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Пружина для секатора 6 см</b></p><p>Зворотна пружина розводить ручки секатора після кожного різу. Коли вона лопнула, ослабла чи загубилася, інструмент доводиться відкривати руками, хоча леза ще служать.</p><p>Заміна займає кілька хвилин і коштує дешевше за новий секатор. Перед замовленням порівняйте довжину своєї пружини: тут 6 см.</p><p><b>Переваги</b></p><ul><li>Повертає секатору легкий хід</li><li>Ставиться без спеціального інструмента</li><li>Дешевше за купівлю нового секатора</li><li>Зручно тримати про запас на сезон</li></ul><p><b>Де знадобиться</b></p><ul><li>Ремонт садового секатора</li><li>Щеплювальні та садові ножиці</li><li>Обрізання дерев, кущів і винограду</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: пружина для секатора</li><li>Довжина: 6 см</li><li>Призначення: запасна деталь</li></ul><p><b>Порада:</b> під час заміни зафіксуйте ручки, щоб пружина не вискочила, і капніть оливи на вісь та кінці пружини.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="881d886621fee5ccedc7477b7e452df7">щеплювальні</param>
+<param paramcode="81" name="Конструкція" valuecode="d329401c2fada82f6710defadf52a470">площинні (обвідні)</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[20]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="a8d187f0fe0a6caf04b267a29a354235">метал</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="f68c6e2bd4c47b0227a6382b8099b7ed">сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Ремонт секатора; Ремонт прививочных ножниц; Уход за садовым инструментом; Дача и сад]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Ремонт секатора; Ремонт щеплювальних ножиць; Догляд за садовим інструментом; Дача й сад]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.06]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[6]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Длина 6 см; Запасная пружина; Для секаторов и прививочных ножниц; Ремонт инструмента; Простая замена]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Довжина 6 см; Запасна пружина; Для секаторів і щеплювальних ножиць; Ремонт інструмента; Проста заміна]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Пружина для секатора 6 см запасная — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Пружина для секатора 6 см запасна — 1 шт.]]></param>
+<weight>7</weight>
+<width>10</width>
+<height>10</height>
+<length>60</length>
+</offer>
+<offer id="5031" available="true">
+<price>1435.44</price>
+<price_old>1532.75</price_old>
+<availability>in_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/8014167746_sekator-dlya-vetok.jpg</picture>
+<picture>https://images.prom.ua/6917594131_sekator-dlya-vetok.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Сучкорез садовый 780 мм рез до 44 мм косой срез с длинными ручками</name>
+<name lang="ua">Гілкоріз садовий 780 мм зріз до 44 мм косий зріз з довгими ручками</name>
+<description lang="ru"><![CDATA[<p><b>Сучкорез садовый 780 мм, рез до 44 мм, косой срез</b></p><p>Длинные ручки работают как рычаг: ветку толщиной до 44 мм можно срезать без пилы. Ими же легче дотянуться до середины кроны.</p><p>Косой срез получается ровным, вода с него стекает, и рана на дереве заживает быстрее.</p><p><b>Преимущества</b></p><ul><li>Рез веток до 44 мм</li><li>Длинные ручки, нужно меньше силы</li><li>Достаёт до высоких веток</li><li>Чистый косой срез</li></ul><p><b>Где пригодится</b></p><ul><li>Обрезка плодовых деревьев</li><li>Старые кусты и виноград</li><li>Живая изгородь</li><li>Подготовка веток к дроблению</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: сучкорез садовый</li><li>Длина: 780 мм</li><li>Максимальный диаметр реза: 44 мм</li><li>Срез: косой</li></ul><p><b>Совет:</b> не крутите инструмент из стороны в сторону, лезвия разойдутся. После работы протрите их от сока и смажьте. Толстые срезы замажьте садовым варом.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Гілкоріз садовий 780 мм, зріз до 44 мм, косий зріз</b></p><p>Довгі ручки працюють як важіль: гілку завтовшки до 44 мм можна зрізати без пилки. Ними ж легше дотягнутися до середини крони.</p><p>Косий зріз виходить рівним, вода з нього стікає, і рана на дереві загоюється швидше.</p><p><b>Переваги</b></p><ul><li>Зріз гілок до 44 мм</li><li>Довгі ручки, потрібно менше сили</li><li>Дістає до високих гілок</li><li>Чистий косий зріз</li></ul><p><b>Де знадобиться</b></p><ul><li>Обрізання плодових дерев</li><li>Старі кущі та виноград</li><li>Живопліт</li><li>Підготовка гілок до подрібнення</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: гілкоріз садовий</li><li>Довжина: 780 мм</li><li>Максимальний діаметр зрізу: 44 мм</li><li>Зріз: косий</li></ul><p><b>Порада:</b> не крутіть інструмент з боку в бік, леза розійдуться. Після роботи протріть їх від соку та змастіть. Товсті зрізи замажте садовим варом.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="7b69b88174a98b4d1426cc2fa11f1731">для обрізки</param>
+<param paramcode="81" name="Конструкція" valuecode="d329401c2fada82f6710defadf52a470">площинні (обвідні)</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[44]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88438519b7502e75e774f87996c21539">пластик</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="41a5130a9aba183041214468daa91e63">вуглецева сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Обрезка плодовых деревьев; Обрезка кустарников; Удаление толстых веток; Санитарная обрезка сада]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Обрізка плодових дерев; Обрізка чагарників; Видалення товстих гілок; Санітарна обрізка саду]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.78]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[78]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Длина 780 мм; Срез до 44 мм; Косой срез; Длинные ручки — рычаг; Для толстых веток]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Довжина 780 мм; Зріз до 44 мм; Косий зріз; Довгі ручки — важіль; Для товстих гілок]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Сучкорез садовый 780 мм рез до 44 мм косой срез с длинными ручками — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Гілкоріз садовий 780 мм зріз до 44 мм косий зріз з довгими ручками — 1 шт.]]></param>
+<weight>1300</weight>
+<width>200</width>
+<height>45</height>
+<length>790</length>
+</offer>
+<offer id="5318" available="true">
+<price>377.39</price>
+<price_old>413.93</price_old>
+<availability>in_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7981539680_sekator-obvodnoj-albatross.jpg</picture>
+<picture>https://images.prom.ua/6543500513_sekator-obvodnoj-albatross.jpg</picture>
+<vendor code="8x5eylmqsvqsuo6r">Gruntek</vendor>
+<name lang="ru">Секатор садовый обводной GRUNTEK Albatross 205 мм срез до 18 мм</name>
+<name lang="ua">Секатор садовий обвідний GRUNTEK Albatross 205 мм зріз до 18 мм</name>
+<description lang="ru"><![CDATA[<p><b>Секатор садовый GRUNTEK Albatross, 205 мм</b></p><p>Обводной секатор режет как ножницы: лезвие проходит рядом с упором и не сдавливает ветку. Срез получается чистым, и растение быстрее заживляет рану.</p><p>Модель рассчитана на живые ветки толщиной до 18 мм. Длина секатора 205 мм.</p><p><b>Преимущества</b></p><ul><li>Чистый срез без раздавливания</li><li>Режет ветки до 18 мм</li><li>Подходит для живой, зелёной древесины</li><li>Удобно работать одной рукой</li></ul><p><b>Где пригодится</b></p><ul><li>Обрезка плодовых деревьев</li><li>Виноград, малина, смородина</li><li>Розы и декоративные кусты</li><li>Срезка цветов и побегов</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: секатор обводной (байпасный)</li><li>Модель: Albatross</li><li>Длина: 205 мм</li><li>Максимальный срез: 18 мм</li><li>Бренд: GRUNTEK</li><li>Артикул производителя: 295216020</li></ul><p><b>Совет:</b> после работы вытрите лезвие от сока и капните масла на ось. Сухие и слишком толстые ветки лучше резать сучкорезом или пилой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Секатор садовий GRUNTEK Albatross, 205 мм</b></p><p>Обвідний секатор ріже як ножиці: лезо проходить поруч з упором і не здавлює гілку. Зріз виходить чистим, і рослина швидше загоює рану.</p><p>Модель розрахована на живі гілки завтовшки до 18 мм. Довжина секатора 205 мм.</p><p><b>Переваги</b></p><ul><li>Чистий зріз без роздавлювання</li><li>Ріже гілки до 18 мм</li><li>Підходить для живої, зеленої деревини</li><li>Зручно працювати однією рукою</li></ul><p><b>Де знадобиться</b></p><ul><li>Обрізка плодових дерев</li><li>Виноград, малина, смородина</li><li>Троянди та декоративні кущі</li><li>Зрізання квітів і пагонів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: секатор обвідний (байпасний)</li><li>Модель: Albatross</li><li>Довжина: 205 мм</li><li>Максимальний зріз: 18 мм</li><li>Бренд: GRUNTEK</li><li>Артикул виробника: 295216020</li></ul><p><b>Порада:</b> після роботи витріть лезо від соку та капніть оливи на вісь. Сухі й надто товсті гілки краще різати сучкорізом або пилкою.</p>]]></description>
+<country_of_origin code="twn">Тайвань</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Albatross]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="7b69b88174a98b4d1426cc2fa11f1731,98b9836724d3966a2aedd0efc05651c3">для обрізки, для квітів</param>
+<param paramcode="81" name="Конструкція" valuecode="d329401c2fada82f6710defadf52a470">площинні (обвідні)</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[18]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88438519b7502e75e774f87996c21539">пластик</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="41a5130a9aba183041214468daa91e63">вуглецева сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Обрезка плодовых деревьев; Обрезка кустов и лозы; Уход за розами; Уход за садом]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Обрізка плодових дерев; Обрізка кущів і лози; Догляд за трояндами; Догляд за садом]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.205]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[20.5]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Срез до 18 мм; Длина 205 мм; Тип: обводной; Модель Albatross]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Зріз до 18 мм; Довжина 205 мм; Тип: обвідний; Модель Albatross]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Секатор садовый обводной GRUNTEK Albatross 205 мм срез до 18 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Секатор садовий обвідний GRUNTEK Albatross 205 мм зріз до 18 мм — 1 шт.]]></param>
+<weight>251</weight>
+<width>90</width>
+<height>260</height>
+<length>20</length>
+</offer>
+<offer id="5319" available="true">
+<price>533.04</price>
+<price_old>561.73</price_old>
+<availability>in_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7981537990_sekator-obvodnoj-flamingo.jpg</picture>
+<picture>https://images.prom.ua/6543678065_sekator-obvodnoj-flamingo.jpg</picture>
+<vendor code="8x5eylmqsvqsuo6r">Gruntek</vendor>
+<name lang="ru">Секатор садовый обводной GRUNTEK Flamingo 205 мм срез до 21 мм</name>
+<name lang="ua">Секатор садовий обвідний GRUNTEK Flamingo 205 мм зріз до 21 мм</name>
+<description lang="ru"><![CDATA[<p><b>Секатор садовый GRUNTEK Flamingo, 205 мм</b></p><p>Обводной секатор режет как ножницы: лезвие проходит рядом с упором и не сдавливает ветку. Срез получается чистым, и растение быстрее заживляет рану.</p><p>Модель рассчитана на живые ветки толщиной до 21 мм. Длина секатора 205 мм.</p><p><b>Преимущества</b></p><ul><li>Чистый срез без раздавливания</li><li>Режет ветки до 21 мм</li><li>Подходит для живой, зелёной древесины</li><li>Два рабочих положения</li></ul><p><b>Где пригодится</b></p><ul><li>Обрезка плодовых деревьев</li><li>Виноград, малина, смородина</li><li>Розы и декоративные кусты</li><li>Срезка цветов и побегов</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: секатор обводной (байпасный)</li><li>Модель: Flamingo</li><li>Положения: 2 (двухпозиционный)</li><li>Длина: 205 мм</li><li>Максимальный срез: 21 мм</li><li>Бренд: GRUNTEK</li><li>Артикул производителя: 295210187</li></ul><p><b>Совет:</b> после работы вытрите лезвие от сока и капните масла на ось. Сухие и слишком толстые ветки лучше резать сучкорезом или пилой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Секатор садовий GRUNTEK Flamingo, 205 мм</b></p><p>Обвідний секатор ріже як ножиці: лезо проходить поруч з упором і не здавлює гілку. Зріз виходить чистим, і рослина швидше загоює рану.</p><p>Модель розрахована на живі гілки завтовшки до 21 мм. Довжина секатора 205 мм.</p><p><b>Переваги</b></p><ul><li>Чистий зріз без роздавлювання</li><li>Ріже гілки до 21 мм</li><li>Підходить для живої, зеленої деревини</li><li>Два робочі положення</li></ul><p><b>Де знадобиться</b></p><ul><li>Обрізка плодових дерев</li><li>Виноград, малина, смородина</li><li>Троянди та декоративні кущі</li><li>Зрізання квітів і пагонів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: секатор обвідний (байпасний)</li><li>Модель: Flamingo</li><li>Положення: 2 (двопозиційний)</li><li>Довжина: 205 мм</li><li>Максимальний зріз: 21 мм</li><li>Бренд: GRUNTEK</li><li>Артикул виробника: 295210187</li></ul><p><b>Порада:</b> після роботи витріть лезо від соку та капніть оливи на вісь. Сухі й надто товсті гілки краще різати сучкорізом або пилкою.</p>]]></description>
+<country_of_origin code="twn">Тайвань</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Flamingo]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="7b69b88174a98b4d1426cc2fa11f1731,98b9836724d3966a2aedd0efc05651c3">для обрізки, для квітів</param>
+<param paramcode="81" name="Конструкція" valuecode="d329401c2fada82f6710defadf52a470">площинні (обвідні)</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[21]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88438519b7502e75e774f87996c21539">пластик</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="41a5130a9aba183041214468daa91e63">вуглецева сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Обрезка плодовых деревьев; Обрезка кустов и лозы; Уход за розами; Уход за садом]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Обрізка плодових дерев; Обрізка кущів і лози; Догляд за трояндами; Догляд за садом]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.205]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[20.5]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Срез до 21 мм; Длина 205 мм; Тип: обводной; Модель Flamingo; Двухпозиционный]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Зріз до 21 мм; Довжина 205 мм; Тип: обвідний; Модель Flamingo; Двопозиційний]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Секатор садовый обводной GRUNTEK Flamingo 205 мм срез до 21 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Секатор садовий обвідний GRUNTEK Flamingo 205 мм зріз до 21 мм — 1 шт.]]></param>
+<weight>252</weight>
+<width>90</width>
+<height>270</height>
+<length>30</length>
+</offer>
+<offer id="5321" available="true">
+<price>248.81</price>
+<price_old>273.44</price_old>
+<availability>in_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7981537161_sekator-obvodnoj-pirol.jpg</picture>
+<picture>https://images.prom.ua/6543679245_sekator-obvodnoj-pirol.jpg</picture>
+<vendor code="8x5eylmqsvqsuo6r">Gruntek</vendor>
+<name lang="ru">Секатор садовый обводной GRUNTEK Pirol 195 мм срез до 19 мм</name>
+<name lang="ua">Секатор садовий обвідний GRUNTEK Pirol 195 мм зріз до 19 мм</name>
+<description lang="ru"><![CDATA[<p><b>Секатор садовый GRUNTEK Pirol, 195 мм</b></p><p>Обводной секатор режет как ножницы: лезвие проходит рядом с упором и не сдавливает ветку. Срез получается чистым, и растение быстрее заживляет рану.</p><p>Модель рассчитана на живые ветки толщиной до 19 мм. Длина секатора 195 мм.</p><p><b>Преимущества</b></p><ul><li>Чистый срез без раздавливания</li><li>Режет ветки до 19 мм</li><li>Подходит для живой, зелёной древесины</li><li>Удобно работать одной рукой</li></ul><p><b>Где пригодится</b></p><ul><li>Обрезка плодовых деревьев</li><li>Виноград, малина, смородина</li><li>Розы и декоративные кусты</li><li>Срезка цветов и побегов</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: секатор обводной (байпасный)</li><li>Модель: Pirol</li><li>Длина: 195 мм</li><li>Максимальный срез: 19 мм</li><li>Бренд: GRUNTEK</li><li>Артикул производителя: 295195019</li></ul><p><b>Совет:</b> после работы вытрите лезвие от сока и капните масла на ось. Сухие и слишком толстые ветки лучше резать сучкорезом или пилой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Секатор садовий GRUNTEK Pirol, 195 мм</b></p><p>Обвідний секатор ріже як ножиці: лезо проходить поруч з упором і не здавлює гілку. Зріз виходить чистим, і рослина швидше загоює рану.</p><p>Модель розрахована на живі гілки завтовшки до 19 мм. Довжина секатора 195 мм.</p><p><b>Переваги</b></p><ul><li>Чистий зріз без роздавлювання</li><li>Ріже гілки до 19 мм</li><li>Підходить для живої, зеленої деревини</li><li>Зручно працювати однією рукою</li></ul><p><b>Де знадобиться</b></p><ul><li>Обрізка плодових дерев</li><li>Виноград, малина, смородина</li><li>Троянди та декоративні кущі</li><li>Зрізання квітів і пагонів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: секатор обвідний (байпасний)</li><li>Модель: Pirol</li><li>Довжина: 195 мм</li><li>Максимальний зріз: 19 мм</li><li>Бренд: GRUNTEK</li><li>Артикул виробника: 295195019</li></ul><p><b>Порада:</b> після роботи витріть лезо від соку та капніть оливи на вісь. Сухі й надто товсті гілки краще різати сучкорізом або пилкою.</p>]]></description>
+<country_of_origin code="twn">Тайвань</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Pirol]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="7b69b88174a98b4d1426cc2fa11f1731,98b9836724d3966a2aedd0efc05651c3">для обрізки, для квітів</param>
+<param paramcode="81" name="Конструкція" valuecode="d329401c2fada82f6710defadf52a470">площинні (обвідні)</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[19]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88438519b7502e75e774f87996c21539">пластик</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="41a5130a9aba183041214468daa91e63">вуглецева сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Обрезка плодовых деревьев; Обрезка кустов и лозы; Уход за розами; Уход за садом]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Обрізка плодових дерев; Обрізка кущів і лози; Догляд за трояндами; Догляд за садом]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.195]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[19.5]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Срез до 19 мм; Длина 195 мм; Тип: обводной; Модель Pirol]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Зріз до 19 мм; Довжина 195 мм; Тип: обвідний; Модель Pirol]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Секатор садовый обводной GRUNTEK Pirol 195 мм срез до 19 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Секатор садовий обвідний GRUNTEK Pirol 195 мм зріз до 19 мм — 1 шт.]]></param>
+<weight>198</weight>
+<width>100</width>
+<height>270</height>
+<length>30</length>
+</offer>
+<offer id="5322" available="false">
+<price>227</price>
+<price_old>247.22</price_old>
+<availability>out_of_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7981536326_sekator-obvodnoj-reiher.jpg</picture>
+<picture>https://images.prom.ua/6543733631_sekator-obvodnoj-reiher.jpg</picture>
+<vendor code="8x5eylmqsvqsuo6r">Gruntek</vendor>
+<name lang="ru">Секатор садовый обводной GRUNTEK Reiher 210 мм срез до 19 мм</name>
+<name lang="ua">Секатор садовий обвідний GRUNTEK Reiher 210 мм зріз до 19 мм</name>
+<description lang="ru"><![CDATA[<p><b>Секатор садовый GRUNTEK Reiher, 210 мм</b></p><p>Обводной секатор режет как ножницы: лезвие проходит рядом с упором и не сдавливает ветку. Срез получается чистым, и растение быстрее заживляет рану.</p><p>Модель рассчитана на живые ветки толщиной до 19 мм. Длина секатора 210 мм.</p><p><b>Преимущества</b></p><ul><li>Чистый срез без раздавливания</li><li>Режет ветки до 19 мм</li><li>Подходит для живой, зелёной древесины</li><li>Удобно работать одной рукой</li></ul><p><b>Где пригодится</b></p><ul><li>Обрезка плодовых деревьев</li><li>Виноград, малина, смородина</li><li>Розы и декоративные кусты</li><li>Срезка цветов и побегов</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: секатор обводной (байпасный)</li><li>Модель: Reiher</li><li>Длина: 210 мм</li><li>Максимальный срез: 19 мм</li><li>Бренд: GRUNTEK</li></ul><p><b>Совет:</b> после работы вытрите лезвие от сока и капните масла на ось. Сухие и слишком толстые ветки лучше резать сучкорезом или пилой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Секатор садовий GRUNTEK Reiher, 210 мм</b></p><p>Обвідний секатор ріже як ножиці: лезо проходить поруч з упором і не здавлює гілку. Зріз виходить чистим, і рослина швидше загоює рану.</p><p>Модель розрахована на живі гілки завтовшки до 19 мм. Довжина секатора 210 мм.</p><p><b>Переваги</b></p><ul><li>Чистий зріз без роздавлювання</li><li>Ріже гілки до 19 мм</li><li>Підходить для живої, зеленої деревини</li><li>Зручно працювати однією рукою</li></ul><p><b>Де знадобиться</b></p><ul><li>Обрізка плодових дерев</li><li>Виноград, малина, смородина</li><li>Троянди та декоративні кущі</li><li>Зрізання квітів і пагонів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: секатор обвідний (байпасний)</li><li>Модель: Reiher</li><li>Довжина: 210 мм</li><li>Максимальний зріз: 19 мм</li><li>Бренд: GRUNTEK</li></ul><p><b>Порада:</b> після роботи витріть лезо від соку та капніть оливи на вісь. Сухі й надто товсті гілки краще різати сучкорізом або пилкою.</p>]]></description>
+<country_of_origin code="twn">Тайвань</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Reiher]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="7b69b88174a98b4d1426cc2fa11f1731,98b9836724d3966a2aedd0efc05651c3">для обрізки, для квітів</param>
+<param paramcode="81" name="Конструкція" valuecode="d329401c2fada82f6710defadf52a470">площинні (обвідні)</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[19]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88438519b7502e75e774f87996c21539">пластик</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="41a5130a9aba183041214468daa91e63">вуглецева сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Обрезка плодовых деревьев; Обрезка кустов и лозы; Уход за розами; Уход за садом]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Обрізка плодових дерев; Обрізка кущів і лози; Догляд за трояндами; Догляд за садом]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.21]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[21]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Срез до 19 мм; Длина 210 мм; Тип: обводной; Модель Reiher]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Зріз до 19 мм; Довжина 210 мм; Тип: обвідний; Модель Reiher]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Секатор садовый обводной GRUNTEK Reiher 210 мм срез до 19 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Секатор садовий обвідний GRUNTEK Reiher 210 мм зріз до 19 мм — 1 шт.]]></param>
+<weight>223</weight>
+<width>100</width>
+<height>270</height>
+<length>20</length>
+</offer>
+<offer id="5323" available="true">
+<price>967.66</price>
+<price_old>1021.87</price_old>
+<availability>in_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7981535602_sekator-obvodnoj-silber-schnitt.jpg</picture>
+<picture>https://images.prom.ua/6543728617_sekator-obvodnoj-silber-schnitt.jpg</picture>
+<vendor code="8x5eylmqsvqsuo6r">Gruntek</vendor>
+<name lang="ru">Секатор садовый обводной GRUNTEK Silber-Schnitt 230 мм срез до 25 мм</name>
+<name lang="ua">Секатор садовий обвідний GRUNTEK Silber-Schnitt 230 мм зріз до 25 мм</name>
+<description lang="ru"><![CDATA[<p><b>Секатор садовый GRUNTEK Silber-Schnitt, 230 мм</b></p><p>Обводной секатор режет как ножницы: лезвие проходит рядом с упором и не сдавливает ветку. Срез получается чистым, и растение быстрее заживляет рану.</p><p>Модель рассчитана на живые ветки толщиной до 25 мм. Длина секатора 230 мм.</p><p><b>Преимущества</b></p><ul><li>Чистый срез без раздавливания</li><li>Режет ветки до 25 мм</li><li>Подходит для живой, зелёной древесины</li><li>Алюминиевый корпус</li></ul><p><b>Где пригодится</b></p><ul><li>Обрезка плодовых деревьев</li><li>Виноград, малина, смородина</li><li>Розы и декоративные кусты</li><li>Срезка цветов и побегов</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: секатор обводной (байпасный)</li><li>Модель: Silber-Schnitt</li><li>Длина: 230 мм</li><li>Максимальный срез: 25 мм</li><li>Корпус: алюминий</li><li>Бренд: GRUNTEK</li><li>Артикул производителя: 295230220</li></ul><p><b>Совет:</b> после работы вытрите лезвие от сока и капните масла на ось. Сухие и слишком толстые ветки лучше резать сучкорезом или пилой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Секатор садовий GRUNTEK Silber-Schnitt, 230 мм</b></p><p>Обвідний секатор ріже як ножиці: лезо проходить поруч з упором і не здавлює гілку. Зріз виходить чистим, і рослина швидше загоює рану.</p><p>Модель розрахована на живі гілки завтовшки до 25 мм. Довжина секатора 230 мм.</p><p><b>Переваги</b></p><ul><li>Чистий зріз без роздавлювання</li><li>Ріже гілки до 25 мм</li><li>Підходить для живої, зеленої деревини</li><li>Алюмінієвий корпус</li></ul><p><b>Де знадобиться</b></p><ul><li>Обрізка плодових дерев</li><li>Виноград, малина, смородина</li><li>Троянди та декоративні кущі</li><li>Зрізання квітів і пагонів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: секатор обвідний (байпасний)</li><li>Модель: Silber-Schnitt</li><li>Довжина: 230 мм</li><li>Максимальний зріз: 25 мм</li><li>Корпус: алюміній</li><li>Бренд: GRUNTEK</li><li>Артикул виробника: 295230220</li></ul><p><b>Порада:</b> після роботи витріть лезо від соку та капніть оливи на вісь. Сухі й надто товсті гілки краще різати сучкорізом або пилкою.</p>]]></description>
+<country_of_origin code="twn">Тайвань</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Silber-Schnitt]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="7b69b88174a98b4d1426cc2fa11f1731,98b9836724d3966a2aedd0efc05651c3">для обрізки, для квітів</param>
+<param paramcode="81" name="Конструкція" valuecode="d329401c2fada82f6710defadf52a470">площинні (обвідні)</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[25]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88438519b7502e75e774f87996c21539">пластик</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="41a5130a9aba183041214468daa91e63">вуглецева сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Обрезка плодовых деревьев; Обрезка кустов и лозы; Уход за розами; Уход за садом]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Обрізка плодових дерев; Обрізка кущів і лози; Догляд за трояндами; Догляд за садом]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.23]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[23]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Срез до 25 мм; Длина 230 мм; Тип: обводной; Модель Silber-Schnitt; Алюминиевый корпус]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Зріз до 25 мм; Довжина 230 мм; Тип: обвідний; Модель Silber-Schnitt; Алюмінієвий корпус]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Секатор садовый обводной GRUNTEK Silber-Schnitt 230 мм срез до 25 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Секатор садовий обвідний GRUNTEK Silber-Schnitt 230 мм зріз до 25 мм — 1 шт.]]></param>
+<weight>325</weight>
+<width>100</width>
+<height>280</height>
+<length>30</length>
+</offer>
+<offer id="5324" available="true">
+<price>381.53</price>
+<price_old>408.03</price_old>
+<availability>in_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7981534084_sekator-obvodnoj-specht.jpg</picture>
+<picture>https://images.prom.ua/6543730946_sekator-obvodnoj-specht.jpg</picture>
+<vendor code="8x5eylmqsvqsuo6r">Gruntek</vendor>
+<name lang="ru">Секатор садовый обводной GRUNTEK Specht 215 мм срез до 20 мм</name>
+<name lang="ua">Секатор садовий обвідний GRUNTEK Specht 215 мм зріз до 20 мм</name>
+<description lang="ru"><![CDATA[<p><b>Секатор садовый GRUNTEK Specht, 215 мм</b></p><p>Обводной секатор режет как ножницы: лезвие проходит рядом с упором и не сдавливает ветку. Срез получается чистым, и растение быстрее заживляет рану.</p><p>Модель рассчитана на живые ветки толщиной до 20 мм. Длина секатора 215 мм.</p><p><b>Преимущества</b></p><ul><li>Чистый срез без раздавливания</li><li>Режет ветки до 20 мм</li><li>Подходит для живой, зелёной древесины</li><li>Удобно работать одной рукой</li></ul><p><b>Где пригодится</b></p><ul><li>Обрезка плодовых деревьев</li><li>Виноград, малина, смородина</li><li>Розы и декоративные кусты</li><li>Срезка цветов и побегов</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: секатор обводной (байпасный)</li><li>Модель: Specht</li><li>Длина: 215 мм</li><li>Максимальный срез: 20 мм</li><li>Бренд: GRUNTEK</li><li>Артикул производителя: 295107215</li></ul><p><b>Совет:</b> после работы вытрите лезвие от сока и капните масла на ось. Сухие и слишком толстые ветки лучше резать сучкорезом или пилой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Секатор садовий GRUNTEK Specht, 215 мм</b></p><p>Обвідний секатор ріже як ножиці: лезо проходить поруч з упором і не здавлює гілку. Зріз виходить чистим, і рослина швидше загоює рану.</p><p>Модель розрахована на живі гілки завтовшки до 20 мм. Довжина секатора 215 мм.</p><p><b>Переваги</b></p><ul><li>Чистий зріз без роздавлювання</li><li>Ріже гілки до 20 мм</li><li>Підходить для живої, зеленої деревини</li><li>Зручно працювати однією рукою</li></ul><p><b>Де знадобиться</b></p><ul><li>Обрізка плодових дерев</li><li>Виноград, малина, смородина</li><li>Троянди та декоративні кущі</li><li>Зрізання квітів і пагонів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: секатор обвідний (байпасний)</li><li>Модель: Specht</li><li>Довжина: 215 мм</li><li>Максимальний зріз: 20 мм</li><li>Бренд: GRUNTEK</li><li>Артикул виробника: 295107215</li></ul><p><b>Порада:</b> після роботи витріть лезо від соку та капніть оливи на вісь. Сухі й надто товсті гілки краще різати сучкорізом або пилкою.</p>]]></description>
+<country_of_origin code="twn">Тайвань</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Specht]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="7b69b88174a98b4d1426cc2fa11f1731,98b9836724d3966a2aedd0efc05651c3">для обрізки, для квітів</param>
+<param paramcode="81" name="Конструкція" valuecode="d329401c2fada82f6710defadf52a470">площинні (обвідні)</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[20]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88438519b7502e75e774f87996c21539">пластик</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="41a5130a9aba183041214468daa91e63">вуглецева сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Обрезка плодовых деревьев; Обрезка кустов и лозы; Уход за розами; Уход за садом]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Обрізка плодових дерев; Обрізка кущів і лози; Догляд за трояндами; Догляд за садом]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.215]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[21.5]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Срез до 20 мм; Длина 215 мм; Тип: обводной; Модель Specht]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Зріз до 20 мм; Довжина 215 мм; Тип: обвідний; Модель Specht]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Секатор садовый обводной GRUNTEK Specht 215 мм срез до 20 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Секатор садовий обвідний GRUNTEK Specht 215 мм зріз до 20 мм — 1 шт.]]></param>
+<weight>276</weight>
+<width>90</width>
+<height>270</height>
+<length>20</length>
+</offer>
+<offer id="5325" available="true">
+<price>431.29</price>
+<price_old>457.26</price_old>
+<availability>in_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7981533067_sekator-obvodnoj-taube.jpg</picture>
+<picture>https://images.prom.ua/6543557062_sekator-obvodnoj-taube.jpg</picture>
+<vendor code="8x5eylmqsvqsuo6r">Gruntek</vendor>
+<name lang="ru">Секатор садовый обводной GRUNTEK Taube 200 мм срез до 16 мм</name>
+<name lang="ua">Секатор садовий обвідний GRUNTEK Taube 200 мм зріз до 16 мм</name>
+<description lang="ru"><![CDATA[<p><b>Секатор садовый GRUNTEK Taube, 200 мм</b></p><p>Обводной секатор режет как ножницы: лезвие проходит рядом с упором и не сдавливает ветку. Срез получается чистым, и растение быстрее заживляет рану.</p><p>Модель рассчитана на живые ветки толщиной до 16 мм. Длина секатора 200 мм.</p><p><b>Преимущества</b></p><ul><li>Чистый срез без раздавливания</li><li>Режет ветки до 16 мм</li><li>Подходит для живой, зелёной древесины</li><li>Удобно работать одной рукой</li></ul><p><b>Где пригодится</b></p><ul><li>Обрезка плодовых деревьев</li><li>Виноград, малина, смородина</li><li>Розы и декоративные кусты</li><li>Срезка цветов и побегов</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: секатор обводной (байпасный)</li><li>Модель: Taube</li><li>Длина: 200 мм</li><li>Максимальный срез: 16 мм</li><li>Бренд: GRUNTEK</li><li>Артикул производителя: 295016200</li></ul><p><b>Совет:</b> после работы вытрите лезвие от сока и капните масла на ось. Сухие и слишком толстые ветки лучше резать сучкорезом или пилой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Секатор садовий GRUNTEK Taube, 200 мм</b></p><p>Обвідний секатор ріже як ножиці: лезо проходить поруч з упором і не здавлює гілку. Зріз виходить чистим, і рослина швидше загоює рану.</p><p>Модель розрахована на живі гілки завтовшки до 16 мм. Довжина секатора 200 мм.</p><p><b>Переваги</b></p><ul><li>Чистий зріз без роздавлювання</li><li>Ріже гілки до 16 мм</li><li>Підходить для живої, зеленої деревини</li><li>Зручно працювати однією рукою</li></ul><p><b>Де знадобиться</b></p><ul><li>Обрізка плодових дерев</li><li>Виноград, малина, смородина</li><li>Троянди та декоративні кущі</li><li>Зрізання квітів і пагонів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: секатор обвідний (байпасний)</li><li>Модель: Taube</li><li>Довжина: 200 мм</li><li>Максимальний зріз: 16 мм</li><li>Бренд: GRUNTEK</li><li>Артикул виробника: 295016200</li></ul><p><b>Порада:</b> після роботи витріть лезо від соку та капніть оливи на вісь. Сухі й надто товсті гілки краще різати сучкорізом або пилкою.</p>]]></description>
+<country_of_origin code="twn">Тайвань</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[Taube]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="7b69b88174a98b4d1426cc2fa11f1731,98b9836724d3966a2aedd0efc05651c3">для обрізки, для квітів</param>
+<param paramcode="81" name="Конструкція" valuecode="d329401c2fada82f6710defadf52a470">площинні (обвідні)</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[16]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88438519b7502e75e774f87996c21539">пластик</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="41a5130a9aba183041214468daa91e63">вуглецева сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Обрезка плодовых деревьев; Обрезка кустов и лозы; Уход за розами; Уход за садом]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Обрізка плодових дерев; Обрізка кущів і лози; Догляд за трояндами; Догляд за садом]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.2]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[20]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Срез до 16 мм; Длина 200 мм; Тип: обводной; Модель Taube]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Зріз до 16 мм; Довжина 200 мм; Тип: обвідний; Модель Taube]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Секатор садовый обводной GRUNTEK Taube 200 мм срез до 16 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Секатор садовий обвідний GRUNTEK Taube 200 мм зріз до 16 мм — 1 шт.]]></param>
+<weight>278</weight>
+<width>100</width>
+<height>270</height>
+<length>20</length>
+</offer>
+<offer id="6648" available="true">
+<price>203.9</price>
+<price_old>215.73</price_old>
+<availability>in_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7977217271_sekator-sadovij-200.jpg</picture>
+<picture>https://images.prom.ua/7581788784_sekator-sadovij-200.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Секатор садовый 200 мм MASTERTOOL 14-6119 тефлоновое лезвие Mn65</name>
+<name lang="ua">Секатор садовий 200 мм MASTERTOOL 14-6119 тефлонове лезо Mn65</name>
+<description lang="ru"><![CDATA[<p><b>Секатор садовый 200 мм MASTERTOOL 14-6119</b></p><p>Секатор для обрезки веток, кустов и цветов. Лезвие из стали Mn65 делает чистый срез, поэтому растение быстрее заживляет рану.</p><p>Тефлоновое покрытие уменьшает трение: сок и смола меньше налипают, лезвие легче очистить. Ручки из ABS-пластика с мягким покрытием TPR не скользят в руке.</p><p><b>Преимущества</b></p><ul><li>Чистый срез, меньше вреда растению</li><li>Тефлоновое лезвие легко чистить</li><li>Нескользящие ручки ABS + TPR</li><li>Компактная длина 200 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Обрезка плодовых деревьев и кустов</li><li>Виноград, розы, малина</li><li>Срезка цветов</li><li>Весенний и осенний уход за садом</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: секатор садовый</li><li>Длина: 200 мм</li><li>Лезвие: сталь Mn65, тефлоновое покрытие</li><li>Ручки: ABS-пластик с покрытием TPR</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6119</li></ul><p><b>Совет:</b> протирайте лезвие после работы и дезинфицируйте между растениями. Не перекусывайте проволоку и слишком толстые ветки.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Секатор садовий 200 мм MASTERTOOL 14-6119</b></p><p>Секатор для обрізки гілок, кущів і квітів. Лезо зі сталі Mn65 робить чистий зріз, тому рослина швидше загоює рану.</p><p>Тефлонове покриття зменшує тертя: сік і смола менше налипають, лезо легше очистити. Ручки з ABS-пластику з м'яким покриттям TPR не ковзають у руці.</p><p><b>Переваги</b></p><ul><li>Чистий зріз, менше шкоди рослині</li><li>Тефлонове лезо легко чистити</li><li>Неслизькі ручки ABS + TPR</li><li>Компактна довжина 200 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Обрізка плодових дерев і кущів</li><li>Виноград, троянди, малина</li><li>Зрізання квітів</li><li>Весняний та осінній догляд за садом</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: секатор садовий</li><li>Довжина: 200 мм</li><li>Лезо: сталь Mn65, тефлонове покриття</li><li>Ручки: ABS-пластик із покриттям TPR</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6119</li></ul><p><b>Порада:</b> протирайте лезо після роботи й дезінфікуйте між рослинами. Не перекушуйте дріт і надто товсті гілки.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-6119]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="7b69b88174a98b4d1426cc2fa11f1731">для обрізки</param>
+<param paramcode="81" name="Конструкція" valuecode="d329401c2fada82f6710defadf52a470">площинні (обвідні)</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[20]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88438519b7502e75e774f87996c21539">пластик</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="f68c6e2bd4c47b0227a6382b8099b7ed">сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Обрезка веток; Формирование кроны; Уход за садом; Работа на огороде]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Обрізка гілок; Формування крони; Догляд за садом; Робота на городі]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.2]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[20]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Длина 200 мм; Ручки ABS с TPR-покрытием; Тефлоновое лезвие; Сталь Mn65; Байпасный рез]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Довжина 200 мм; Ручки ABS із TPR-покриттям; Тефлонове лезо; Сталь Mn65; Байпасний різ]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Секатор садовый 200 мм MASTERTOOL 14-6119 тефлоновое лезвие Mn65 — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Секатор садовий 200 мм MASTERTOOL 14-6119 тефлонове лезо Mn65 — 1 шт.]]></param>
+<weight>200</weight>
+<width>60</width>
+<height>25</height>
+<length>210</length>
+</offer>
+<offer id="5569" available="true">
+<price>236.6</price>
+<price_old>257.15</price_old>
+<availability>in_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7912794310_sekator-sadovyj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6543707532_sekator-sadovyj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Секатор садовый 190 мм MASTERTOOL 14-6108 с металлическими ручками лезвие Mn65</name>
+<name lang="ua">Секатор садовий 190 мм MASTERTOOL 14-6108 з металевими ручками лезо Mn65</name>
+<description lang="ru"><![CDATA[<p><b>Секатор садовый MASTERTOOL 190 мм, металлические ручки</b></p><p>Компактный секатор для обрезки деревьев, кустов и винограда. Лезвие из стали Mn65 делает ровный срез, и растение быстрее заживляет рану.</p><p>Ручки металлические, поэтому не трескаются на солнце и морозе. Длина 190 мм.</p><p><b>Преимущества</b></p><ul><li>Крепкие металлические ручки</li><li>Лезвие из стали Mn65</li><li>Ровный чистый срез</li><li>Легко заточить и почистить</li></ul><p><b>Где пригодится</b></p><ul><li>Обрезка плодовых деревьев</li><li>Виноград, малина, смородина</li><li>Розы и декоративные кусты</li><li>Весенний и осенний уход за садом</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: секатор садовый</li><li>Длина: 190 мм</li><li>Лезвие: сталь Mn65</li><li>Ручки: металл</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6108</li></ul><p><b>Совет:</b> после работы вытрите лезвие и смажьте каплей масла. Между растениями протирайте лезвие спиртом, чтобы не переносить болезни.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Секатор садовий MASTERTOOL 190 мм, металеві ручки</b></p><p>Компактний секатор для обрізки дерев, кущів і винограду. Лезо зі сталі Mn65 робить рівний зріз, і рослина швидше загоює рану.</p><p>Ручки металеві, тому не тріскаються на сонці й морозі. Довжина 190 мм.</p><p><b>Переваги</b></p><ul><li>Міцні металеві ручки</li><li>Лезо зі сталі Mn65</li><li>Рівний чистий зріз</li><li>Легко нагострити й почистити</li></ul><p><b>Де знадобиться</b></p><ul><li>Обрізка плодових дерев</li><li>Виноград, малина, смородина</li><li>Троянди та декоративні кущі</li><li>Весняний і осінній догляд за садом</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: секатор садовий</li><li>Довжина: 190 мм</li><li>Лезо: сталь Mn65</li><li>Ручки: метал</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6108</li></ul><p><b>Порада:</b> після роботи витріть лезо й змастіть краплею оливи. Між рослинами протирайте лезо спиртом, щоб не переносити хвороби.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-6108]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="7b69b88174a98b4d1426cc2fa11f1731,98b9836724d3966a2aedd0efc05651c3">для обрізки, для квітів</param>
+<param paramcode="81" name="Конструкція" valuecode="d329401c2fada82f6710defadf52a470">площинні (обвідні)</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[20]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="a8d187f0fe0a6caf04b267a29a354235">метал</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="f68c6e2bd4c47b0227a6382b8099b7ed">сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Обрезка деревьев и кустов; Обрезка винограда; Уход за цветами; Сад и огород]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Обрізка дерев і кущів; Обрізка винограду; Догляд за квітами; Сад і город]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.19]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[19]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Длина 190 мм; Металлические ручки; Лезвие Mn65]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Довжина 190 мм; Металеві ручки; Лезо Mn65]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Секатор садовый 190 мм MASTERTOOL 14-6108 с металлическими ручками лезвие Mn65 — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Секатор садовий 190 мм MASTERTOOL 14-6108 з металевими ручками лезо Mn65 — 1 шт.]]></param>
+<weight>250</weight>
+<width>60</width>
+<height>25</height>
+<length>200</length>
+</offer>
+<offer id="5590" available="true">
+<price>370.39</price>
+<price_old>393.8</price_old>
+<availability>in_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7912742999_sekator-sadovyj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902916753_sekator-sadovyj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Секатор садовый 200 мм MASTERTOOL 14-6123 тефлоновое лезвие SK5</name>
+<name lang="ua">Секатор садовий 200 мм MASTERTOOL 14-6123 тефлонове лезо SK5</name>
+<description lang="ru"><![CDATA[<p><b>Секатор садовый 200 мм MASTERTOOL 14-6123</b></p><p>Секатор для обрезки веток, кустов и цветов. Лезвие из стали SK5 делает чистый срез, поэтому растение быстрее заживляет рану.</p><p>Тефлоновое покрытие уменьшает трение: сок и смола меньше налипают, лезвие легче очистить. Алюминиевые ручки лёгкие и прочные, накладки не скользят в руке.</p><p><b>Преимущества</b></p><ul><li>Чистый срез, меньше вреда растению</li><li>Тефлоновое лезвие легко чистить</li><li>Лёгкие алюминиевые ручки</li><li>Компактная длина 200 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Обрезка плодовых деревьев и кустов</li><li>Виноград, розы, малина</li><li>Срезка цветов</li><li>Весенний и осенний уход за садом</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: секатор садовый</li><li>Длина: 200 мм</li><li>Лезвие: сталь SK5, тефлоновое покрытие</li><li>Ручки: алюминий с накладками</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6123</li></ul><p><b>Совет:</b> протирайте лезвие после работы и дезинфицируйте между растениями. Не перекусывайте проволоку и слишком толстые ветки.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Секатор садовий 200 мм MASTERTOOL 14-6123</b></p><p>Секатор для обрізки гілок, кущів і квітів. Лезо зі сталі SK5 робить чистий зріз, тому рослина швидше загоює рану.</p><p>Тефлонове покриття зменшує тертя: сік і смола менше налипають, лезо легше очистити. Алюмінієві ручки легкі й міцні, накладки не ковзають у руці.</p><p><b>Переваги</b></p><ul><li>Чистий зріз, менше шкоди рослині</li><li>Тефлонове лезо легко чистити</li><li>Легкі алюмінієві ручки</li><li>Компактна довжина 200 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Обрізка плодових дерев і кущів</li><li>Виноград, троянди, малина</li><li>Зрізання квітів</li><li>Весняний та осінній догляд за садом</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: секатор садовий</li><li>Довжина: 200 мм</li><li>Лезо: сталь SK5, тефлонове покриття</li><li>Ручки: алюміній з накладками</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6123</li></ul><p><b>Порада:</b> протирайте лезо після роботи й дезінфікуйте між рослинами. Не перекушуйте дріт і надто товсті гілки.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-6123]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="7b69b88174a98b4d1426cc2fa11f1731,98b9836724d3966a2aedd0efc05651c3">для обрізки, для квітів</param>
+<param paramcode="81" name="Конструкція" valuecode="d329401c2fada82f6710defadf52a470">площинні (обвідні)</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[20]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88db3220c388eb210d2433eb8b303ad9">алюміній</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="f68c6e2bd4c47b0227a6382b8099b7ed">сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Обрезка деревьев и кустов; Обрезка винограда; Уход за цветами; Сад и огород]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Обрізка дерев і кущів; Обрізка винограду; Догляд за квітами; Сад і город]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.2]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[20]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Длина 200 мм; Алюминиевые ручки; Накладки на ручках; Тефлоновое лезвие SK5]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Довжина 200 мм; Алюмінієві ручки; Накладки на ручках; Тефлонове лезо SK5]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Секатор садовый 200 мм MASTERTOOL 14-6123 тефлоновое лезвие SK5 — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Секатор садовий 200 мм MASTERTOOL 14-6123 тефлонове лезо SK5 — 1 шт.]]></param>
+<weight>260</weight>
+<width>65</width>
+<height>25</height>
+<length>215</length>
+</offer>
+<offer id="5568" available="true">
+<price>411.28</price>
+<price_old>440.43</price_old>
+<availability>in_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7912798186_sekator-sadovyj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6543705581_sekator-sadovyj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Секатор садовый 200 мм MASTERTOOL 14-6125 тефлоновое лезвие SK5</name>
+<name lang="ua">Секатор садовий 200 мм MASTERTOOL 14-6125 тефлонове лезо SK5</name>
+<description lang="ru"><![CDATA[<p><b>Секатор садовый 200 мм MASTERTOOL 14-6125</b></p><p>Секатор для обрезки веток, кустов и цветов. Регулятор раскрытия подстраивает секатор под руку и толщину ветки. Лезвие из стали SK5 делает чистый срез, поэтому растение быстрее заживляет рану.</p><p>Тефлоновое покрытие уменьшает трение: сок и смола меньше налипают, лезвие легче очистить. Ручки из ABS-пластика с мягким покрытием TPR не скользят в руке.</p><p><b>Преимущества</b></p><ul><li>Чистый срез, меньше вреда растению</li><li>Тефлоновое лезвие легко чистить</li><li>Нескользящие ручки ABS + TPR</li><li>Регулятор раскрытия лезвий</li></ul><p><b>Где пригодится</b></p><ul><li>Обрезка плодовых деревьев и кустов</li><li>Виноград, розы, малина</li><li>Срезка цветов</li><li>Весенний и осенний уход за садом</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: секатор садовый</li><li>Длина: 200 мм</li><li>Лезвие: сталь SK5, тефлоновое покрытие</li><li>Ручки: ABS-пластик с покрытием TPR</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6125</li></ul><p><b>Совет:</b> протирайте лезвие после работы и дезинфицируйте между растениями. Не перекусывайте проволоку и слишком толстые ветки.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Секатор садовий 200 мм MASTERTOOL 14-6125</b></p><p>Секатор для обрізки гілок, кущів і квітів. Регулятор розкриття підлаштовує секатор під руку й товщину гілки. Лезо зі сталі SK5 робить чистий зріз, тому рослина швидше загоює рану.</p><p>Тефлонове покриття зменшує тертя: сік і смола менше налипають, лезо легше очистити. Ручки з ABS-пластику з м'яким покриттям TPR не ковзають у руці.</p><p><b>Переваги</b></p><ul><li>Чистий зріз, менше шкоди рослині</li><li>Тефлонове лезо легко чистити</li><li>Неслизькі ручки ABS + TPR</li><li>Регулятор розкриття лез</li></ul><p><b>Де знадобиться</b></p><ul><li>Обрізка плодових дерев і кущів</li><li>Виноград, троянди, малина</li><li>Зрізання квітів</li><li>Весняний та осінній догляд за садом</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: секатор садовий</li><li>Довжина: 200 мм</li><li>Лезо: сталь SK5, тефлонове покриття</li><li>Ручки: ABS-пластик із покриттям TPR</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6125</li></ul><p><b>Порада:</b> протирайте лезо після роботи й дезінфікуйте між рослинами. Не перекушуйте дріт і надто товсті гілки.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-6125]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="7b69b88174a98b4d1426cc2fa11f1731,98b9836724d3966a2aedd0efc05651c3">для обрізки, для квітів</param>
+<param paramcode="81" name="Конструкція" valuecode="d329401c2fada82f6710defadf52a470">площинні (обвідні)</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[20]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88438519b7502e75e774f87996c21539">пластик</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="f68c6e2bd4c47b0227a6382b8099b7ed">сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Обрезка деревьев и кустов; Обрезка винограда; Уход за цветами; Сад и огород]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Обрізка дерев і кущів; Обрізка винограду; Догляд за квітами; Сад і город]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.2]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[20]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Длина 200 мм; Ручки ABS с TPR; Тефлоновое лезвие SK5; Регулятор раскрытия лезвий]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Довжина 200 мм; Ручки ABS з TPR; Тефлонове лезо SK5; Регулятор розкриття лез]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Секатор садовый 200 мм MASTERTOOL 14-6125 тефлоновое лезвие SK5 — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Секатор садовий 200 мм MASTERTOOL 14-6125 тефлонове лезо SK5 — 1 шт.]]></param>
+<weight>230</weight>
+<width>65</width>
+<height>25</height>
+<length>215</length>
+</offer>
+<offer id="5550" available="true">
+<price>442.18</price>
+<price_old>480.16</price_old>
+<availability>in_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7912858288_sekator-sadovyj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902915977_sekator-sadovyj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Секатор садовый храповый с наковальней 200 мм MASTERTOOL 14-6112 тефлоновое лезвие</name>
+<name lang="ua">Секатор садовий храповий з ковадлом 200 мм MASTERTOOL 14-6112 тефлонове лезо</name>
+<description lang="ru"><![CDATA[<p><b>Секатор храповый с наковальней 200 мм, MASTERTOOL</b></p><p>Храповый механизм перерезает ветку в несколько лёгких нажатий. Руке нужно меньше усилий, поэтому секатор удобен для толстых и сухих веток.</p><p>Лезвие опускается на упор-наковальню и не застревает. Тефлоновое покрытие отталкивает смолу, алюминиевые ручки с покрытием TPR лёгкие и не скользят.</p><p><b>Преимущества</b></p><ul><li>Меньше нагрузки на руку</li><li>Режет толще обычного секатора</li><li>Тефлоновое лезвие легко чистить</li><li>Лёгкие нескользящие ручки</li></ul><p><b>Где пригодится</b></p><ul><li>Сухие и твёрдые ветки</li><li>Обрезка яблонь, груш, слив</li><li>Виноград и смородина</li><li>Работа для людей со слабой хваткой</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: секатор храповый с наковальней</li><li>Длина: 200 мм</li><li>Лезвие: сталь Mn65, тефлоновое покрытие</li><li>Ручки: алюминий с покрытием TPR</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6112</li></ul><p><b>Совет:</b> нажимайте плавно и отпускайте ручку, механизм сам перейдёт на следующий зуб. Для молодых зелёных побегов лучше плоскостной секатор, он меньше мнёт кору.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Секатор храповий з ковадлом 200 мм, MASTERTOOL</b></p><p>Храповий механізм перерізає гілку за кілька легких натискань. Руці потрібно менше зусиль, тому секатор зручний для товстих і сухих гілок.</p><p>Лезо опускається на упор-ковадло й не застрягає. Тефлонове покриття відштовхує смолу, алюмінієві ручки з покриттям TPR легкі й не ковзають.</p><p><b>Переваги</b></p><ul><li>Менше навантаження на руку</li><li>Ріже товще за звичайний секатор</li><li>Тефлонове лезо легко чистити</li><li>Легкі неслизькі ручки</li></ul><p><b>Де знадобиться</b></p><ul><li>Сухі й тверді гілки</li><li>Обрізка яблунь, груш, слив</li><li>Виноград і смородина</li><li>Робота для людей зі слабкою хваткою</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: секатор храповий з ковадлом</li><li>Довжина: 200 мм</li><li>Лезо: сталь Mn65, тефлонове покриття</li><li>Ручки: алюміній із покриттям TPR</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6112</li></ul><p><b>Порада:</b> натискайте плавно й відпускайте ручку, механізм сам перейде на наступний зуб. Для молодих зелених пагонів краще площинний секатор, він менше мне кору.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-6112]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="7b69b88174a98b4d1426cc2fa11f1731,98b9836724d3966a2aedd0efc05651c3">для обрізки, для квітів</param>
+<param paramcode="81" name="Конструкція" valuecode="f22a8e7a49eb7458fccf89b5810102ba">з ковадлом</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[20]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88db3220c388eb210d2433eb8b303ad9">алюміній</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="41a5130a9aba183041214468daa91e63">вуглецева сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Обрезка деревьев и кустов; Обрезка винограда; Уход за цветами; Сад и огород]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Обрізка дерев і кущів; Обрізка винограду; Догляд за квітами; Сад і город]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.2]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[20]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Длина 200 мм; Наковальня и храповой механизм; Ручки алюминий + TPR; Тефлоновое лезвие Mn65]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Довжина 200 мм; Ковадло й храпових механізм; Ручки алюміній + TPR; Тефлонове лезо Mn65]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Секатор садовый храповый с наковальней 200 мм MASTERTOOL 14-6112 тефлоновое лезвие — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Секатор садовий храповий з ковадлом 200 мм MASTERTOOL 14-6112 тефлонове лезо — 1 шт.]]></param>
+<weight>250</weight>
+<width>65</width>
+<height>30</height>
+<length>215</length>
+</offer>
+<offer id="5518" available="false">
+<price>260.65</price>
+<price_old>278.91</price_old>
+<availability>out_of_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7910490913_sekator-sadovyj-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902915191_sekator-sadovyj-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Секатор садовый 225 мм MASTERTOOL 14-6109 с металлическими ручками лезвие Mn65</name>
+<name lang="ua">Секатор садовий 225 мм MASTERTOOL 14-6109 з металевими ручками лезо Mn65</name>
+<description lang="ru"><![CDATA[<p><b>Секатор садовый MASTERTOOL 225 мм, металлические ручки</b></p><p>Прочный секатор для обрезки деревьев, кустов и винограда. Лезвие из стали Mn65 делает ровный срез, и растение быстрее заживляет рану.</p><p>Ручки металлические, поэтому не трескаются на солнце и морозе. Длина 225 мм.</p><p><b>Преимущества</b></p><ul><li>Крепкие металлические ручки</li><li>Лезвие из стали Mn65</li><li>Ровный чистый срез</li><li>Легко заточить и почистить</li></ul><p><b>Где пригодится</b></p><ul><li>Обрезка плодовых деревьев</li><li>Виноград, малина, смородина</li><li>Розы и декоративные кусты</li><li>Весенний и осенний уход за садом</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: секатор садовый</li><li>Длина: 225 мм</li><li>Лезвие: сталь Mn65</li><li>Ручки: металл</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6109</li></ul><p><b>Совет:</b> после работы вытрите лезвие и смажьте каплей масла. Между растениями протирайте лезвие спиртом, чтобы не переносить болезни.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Секатор садовий MASTERTOOL 225 мм, металеві ручки</b></p><p>Міцний секатор для обрізки дерев, кущів і винограду. Лезо зі сталі Mn65 робить рівний зріз, і рослина швидше загоює рану.</p><p>Ручки металеві, тому не тріскаються на сонці й морозі. Довжина 225 мм.</p><p><b>Переваги</b></p><ul><li>Міцні металеві ручки</li><li>Лезо зі сталі Mn65</li><li>Рівний чистий зріз</li><li>Легко нагострити й почистити</li></ul><p><b>Де знадобиться</b></p><ul><li>Обрізка плодових дерев</li><li>Виноград, малина, смородина</li><li>Троянди та декоративні кущі</li><li>Весняний і осінній догляд за садом</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: секатор садовий</li><li>Довжина: 225 мм</li><li>Лезо: сталь Mn65</li><li>Ручки: метал</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6109</li></ul><p><b>Порада:</b> після роботи витріть лезо й змастіть краплею оливи. Між рослинами протирайте лезо спиртом, щоб не переносити хвороби.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-6109]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="7b69b88174a98b4d1426cc2fa11f1731,98b9836724d3966a2aedd0efc05651c3">для обрізки, для квітів</param>
+<param paramcode="81" name="Конструкція" valuecode="d329401c2fada82f6710defadf52a470">площинні (обвідні)</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[20]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="a8d187f0fe0a6caf04b267a29a354235">метал</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="f68c6e2bd4c47b0227a6382b8099b7ed">сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Обрезка деревьев и кустов; Обрезка винограда; Уход за цветами; Сад и огород]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Обрізка дерев і кущів; Обрізка винограду; Догляд за квітами; Сад і город]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.225]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[22.5]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Длина 225 мм; Металлические ручки; Лезвие Mn65; Для веток и лозы]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Довжина 225 мм; Металеві ручки; Лезо Mn65; Для гілок і лози]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Секатор садовый 225 мм MASTERTOOL 14-6109 с металлическими ручками лезвие Mn65 — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Секатор садовий 225 мм MASTERTOOL 14-6109 з металевими ручками лезо Mn65 — 1 шт.]]></param>
+<weight>290</weight>
+<width>65</width>
+<height>25</height>
+<length>235</length>
+</offer>
+<offer id="5328" available="true">
+<price>73.38</price>
+<price_old>78.15</price_old>
+<availability>in_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7981532305_sadovyj-sekator-pruner.jpg</picture>
+<picture>https://images.prom.ua/6543744452_sadovyj-sekator-pruner.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Секатор садовый Pruner 200 мм с пружиной срез до 16 мм</name>
+<name lang="ua">Секатор садовий Pruner 200 мм з пружиною зріз до 16 мм</name>
+<description lang="ru"><![CDATA[<p><b>Секатор садовый Pruner 200 мм с пружиной</b></p><p>Простой секатор на каждый день для сада и дачи. Им удобно подрезать ветки, побеги, лозу и цветы толщиной до 16 мм.</p><p>Пружина сама разводит ручки после каждого среза, поэтому рука меньше устаёт. Длина 200 мм.</p><p><b>Преимущества</b></p><ul><li>Возвратная пружина</li><li>Срез до 16 мм</li><li>Удобная длина 200 мм</li><li>Доступная цена</li></ul><p><b>Где пригодится</b></p><ul><li>Обрезка кустов и молодых деревьев</li><li>Виноград, малина, смородина</li><li>Розы и цветы</li><li>Уход за комнатными растениями</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: секатор садовый</li><li>Модель: Pruner</li><li>Длина: 200 мм</li><li>Максимальный срез: 16 мм</li><li>Механизм: с возвратной пружиной</li></ul><p><b>Совет:</b> не выкручивайте секатор на ветке, лучше сделайте второй срез. После работы протрите лезвие насухо и капните масла на ось и пружину.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Секатор садовий Pruner 200 мм з пружиною</b></p><p>Простий секатор на щодень для саду та дачі. Ним зручно підрізати гілки, пагони, лозу та квіти завтовшки до 16 мм.</p><p>Пружина сама розводить ручки після кожного зрізу, тому рука менше втомлюється. Довжина 200 мм.</p><p><b>Переваги</b></p><ul><li>Зворотна пружина</li><li>Зріз до 16 мм</li><li>Зручна довжина 200 мм</li><li>Доступна ціна</li></ul><p><b>Де знадобиться</b></p><ul><li>Обрізка кущів і молодих дерев</li><li>Виноград, малина, смородина</li><li>Троянди та квіти</li><li>Догляд за кімнатними рослинами</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: секатор садовий</li><li>Модель: Pruner</li><li>Довжина: 200 мм</li><li>Максимальний зріз: 16 мм</li><li>Механізм: зі зворотною пружиною</li></ul><p><b>Порада:</b> не викручуйте секатор на гілці, краще зробіть другий зріз. Після роботи протріть лезо насухо та капніть оливи на вісь і пружину.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="7b69b88174a98b4d1426cc2fa11f1731,98b9836724d3966a2aedd0efc05651c3">для обрізки, для квітів</param>
+<param paramcode="81" name="Конструкція" valuecode="d329401c2fada82f6710defadf52a470">площинні (обвідні)</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[20]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88438519b7502e75e774f87996c21539">пластик</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="41a5130a9aba183041214468daa91e63">вуглецева сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Обрезка кустов; Обрезка лозы; Уход за садом; Уход за цветами]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Обрізка кущів; Обрізка лози; Догляд за садом; Догляд за квітами]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.2]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[20]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Длина 200 мм; С пружиной; Для веток и лозы; Для кустов и цветов; Модель Pruner]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Довжина 200 мм; З пружиною; Для гілок і лози; Для кущів і квітів; Модель Pruner]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Секатор садовый Pruner 200 мм с пружиной срез до 16 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Секатор садовий Pruner 200 мм з пружиною зріз до 16 мм — 1 шт.]]></param>
+<weight>195</weight>
+<width>80</width>
+<height>20</height>
+<length>250</length>
+</offer>
+<offer id="6655" available="true">
+<price>217.72</price>
+<price_old>237.46</price_old>
+<availability>in_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7977197886_sekator-sadovij-z.jpg</picture>
+<picture>https://images.prom.ua/7581972110_sekator-sadovij-z.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Секатор садовый с наковальней 200 мм MASTERTOOL 14-6124 тефлоновое лезвие Mn65</name>
+<name lang="ua">Секатор садовий з ковадлом 200 мм MASTERTOOL 14-6124 тефлонове лезо Mn65</name>
+<description lang="ru"><![CDATA[<p><b>Секатор садовый с наковальней 200 мм MASTERTOOL 14-6124</b></p><p>В этом секаторе лезвие из стали Mn65 опускается на плоскую площадку, наковальню. Усилие идёт прямо в ветку, поэтому сухую и твёрдую древесину резать легче.</p><p>Тефлоновое покрытие уменьшает трение: сок и смола меньше налипают, лезвие легче очистить. Ручки из ABS-пластика с мягким покрытием TPR не скользят в руке.</p><p><b>Преимущества</b></p><ul><li>Легче режет сухие ветки</li><li>Тефлоновое лезвие легко чистить</li><li>Нескользящие ручки ABS + TPR</li><li>Компактная длина 200 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Обрезка плодовых деревьев и кустов</li><li>Удаление сухих веток</li><li>Измельчение обрезков для компоста</li><li>Весенний и осенний уход за садом</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: секатор садовый с наковальней</li><li>Длина: 200 мм</li><li>Лезвие: сталь Mn65, тефлоновое покрытие</li><li>Ручки: ABS-пластик с покрытием TPR</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6124</li></ul><p><b>Совет:</b> протирайте лезвие после работы и дезинфицируйте между растениями. Не перекусывайте проволоку и слишком толстые ветки.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Секатор садовий з ковадлом 200 мм MASTERTOOL 14-6124</b></p><p>У цьому секаторі лезо зі сталі Mn65 опускається на плоску площадку, ковадло. Зусилля йде прямо в гілку, тому суху й тверду деревину різати легше.</p><p>Тефлонове покриття зменшує тертя: сік і смола менше налипають, лезо легше очистити. Ручки з ABS-пластику з м'яким покриттям TPR не ковзають у руці.</p><p><b>Переваги</b></p><ul><li>Легше ріже сухі гілки</li><li>Тефлонове лезо легко чистити</li><li>Неслизькі ручки ABS + TPR</li><li>Компактна довжина 200 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Обрізка плодових дерев і кущів</li><li>Видалення сухих гілок</li><li>Подрібнення обрізків для компосту</li><li>Весняний та осінній догляд за садом</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: секатор садовий з ковадлом</li><li>Довжина: 200 мм</li><li>Лезо: сталь Mn65, тефлонове покриття</li><li>Ручки: ABS-пластик із покриттям TPR</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6124</li></ul><p><b>Порада:</b> протирайте лезо після роботи й дезінфікуйте між рослинами. Не перекушуйте дріт і надто товсті гілки.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-6124]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="7b69b88174a98b4d1426cc2fa11f1731">для обрізки</param>
+<param paramcode="81" name="Конструкція" valuecode="f22a8e7a49eb7458fccf89b5810102ba">з ковадлом</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[20]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88438519b7502e75e774f87996c21539">пластик</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="f68c6e2bd4c47b0227a6382b8099b7ed">сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Обрезка веток; Формирование кроны; Уход за садом; Работа на огороде]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Обрізка гілок; Формування крони; Догляд за садом; Робота на городі]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.2]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[20]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Длина 200 мм; Ручки ABS с TPR-покрытием; Тефлоновое лезвие; Сталь Mn65; Наковальня]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Довжина 200 мм; Ручки ABS із TPR-покриттям; Тефлонове лезо; Сталь Mn65; Ковадло]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Секатор садовый с наковальней 200 мм MASTERTOOL 14-6124 тефлоновое лезвие Mn65 — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Секатор садовий з ковадлом 200 мм MASTERTOOL 14-6124 тефлонове лезо Mn65 — 1 шт.]]></param>
+<weight>210</weight>
+<width>60</width>
+<height>25</height>
+<length>210</length>
+</offer>
+<offer id="5032" available="true">
+<price>808.81</price>
+<price_old>883.02</price_old>
+<availability>in_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/8014161648_sekator-titanovyj-200.jpg</picture>
+<picture>https://images.prom.ua/6917594136_sekator-titanovyj-200.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Секатор садовый титановое покрытие 200 мм рез до 25 мм прямой срез</name>
+<name lang="ua">Секатор садовий титанове покриття 200 мм зріз до 25 мм прямий зріз</name>
+<description lang="ru"><![CDATA[<p><b>Секатор садовый с титановым покрытием 200 мм, рез до 25 мм</b></p><p>Секатор с прямым срезом перекусывает ветку, опирая её на упор. Такой способ удобен для сухих и твёрдых веток толщиной до 25 мм.</p><p>Титановое покрытие делает лезвие твёрже, к нему меньше прилипает сок. Длина 200 мм подходит на среднюю руку.</p><p><b>Преимущества</b></p><ul><li>Титановое покрытие лезвия</li><li>Рез веток до 25 мм</li><li>Прямой срез для сухих веток</li><li>Удобная длина 200 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Обрезка деревьев и кустов</li><li>Виноград и розы</li><li>Сухие ветки</li><li>Уход за клумбой</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: секатор садовый</li><li>Длина: 200 мм</li><li>Максимальный диаметр реза: 25 мм</li><li>Срез: прямой</li><li>Покрытие лезвия: титан</li></ul><p><b>Совет:</b> кладите ветку ближе к основанию лезвия, там усилие больше. После работы протрите секатор, капните масла на ось и закройте фиксатор.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Секатор садовий з титановим покриттям 200 мм, зріз до 25 мм</b></p><p>Секатор із прямим зрізом перекушує гілку, спираючи її на упор. Такий спосіб зручний для сухих і твердих гілок завтовшки до 25 мм.</p><p>Титанове покриття робить лезо твердішим, до нього менше прилипає сік. Довжина 200 мм підходить на середню руку.</p><p><b>Переваги</b></p><ul><li>Титанове покриття леза</li><li>Зріз гілок до 25 мм</li><li>Прямий зріз для сухих гілок</li><li>Зручна довжина 200 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Обрізання дерев і кущів</li><li>Виноград і троянди</li><li>Сухі гілки</li><li>Догляд за клумбою</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: секатор садовий</li><li>Довжина: 200 мм</li><li>Максимальний діаметр зрізу: 25 мм</li><li>Зріз: прямий</li><li>Покриття леза: титан</li></ul><p><b>Порада:</b> кладіть гілку ближче до основи леза, там зусилля більше. Після роботи протріть секатор, капніть оливи на вісь і закрийте фіксатор.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="7b69b88174a98b4d1426cc2fa11f1731,98b9836724d3966a2aedd0efc05651c3">для обрізки, для квітів</param>
+<param paramcode="81" name="Конструкція" valuecode="d329401c2fada82f6710defadf52a470">площинні (обвідні)</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[25]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88438519b7502e75e774f87996c21539">пластик</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="4b81f198a536764de02f61cc6ff7ac28">титан</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Обрезка кустов и деревьев; Обрезка лозы; Работа с цветами; Уход за садом]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Обрізка кущів і дерев; Обрізка лози; Робота з квітами; Догляд за садом]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.2]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[20]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Титановые лезвия; Длина 200 мм; Срез до 25 мм; Прямой срез; Для сада и лозы]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Титанові леза; Довжина 200 мм; Зріз до 25 мм; Прямий зріз; Для саду й лози]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Секатор садовый титановое покрытие 200 мм рез до 25 мм прямой срез — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Секатор садовий титанове покриття 200 мм зріз до 25 мм прямий зріз — 1 шт.]]></param>
+<weight>220</weight>
+<width>60</width>
+<height>25</height>
+<length>210</length>
+</offer>
+<offer id="5449" available="true">
+<price>316.89</price>
+<price_old>334.23</price_old>
+<availability>in_stock</availability>
+<category code="472">Секатори</category>
+<attribute_set code="472">Секатори</attribute_set>
+<picture>https://images.prom.ua/7910674537_sekator-scheplyayuschij-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6902912934_sekator-scheplyayuschij-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Секатор прививочный MASTERTOOL 14-6116 210 мм сменные лезвия</name>
+<name lang="ua">Секатор щеплювальний MASTERTOOL 14-6116 210 мм змінні леза</name>
+<description lang="ru"><![CDATA[<p><b>Секатор прививочный 210 мм со сменными лезвиями, MASTERTOOL</b></p><p>Секатор вырезает на подвое и привое одинаковый замок. Срезы совпадают плотно, поэтому прививка держится лучше, чем при работе ножом.</p><p>Лезвия сменные, трёх форм: V, U и Ω. Форму подбирают под толщину и вид растения. Сталь SK5, длина 210 мм.</p><p><b>Преимущества</b></p><ul><li>Три формы среза в одном инструменте</li><li>Ровное соединение подвоя и привоя</li><li>Лезвия из стали SK5</li><li>Подходит начинающим садоводам</li></ul><p><b>Где пригодится</b></p><ul><li>Прививка яблони, груши, сливы</li><li>Прививка винограда</li><li>Питомники и сады</li><li>Приусадебный участок</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: секатор прививочный</li><li>Длина: 210 мм</li><li>Лезвия: сменные V, U, Ω</li><li>Сталь лезвий: SK5</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6116</li></ul><p><b>Совет:</b> берите подвой и привой одной толщины, перед срезом протрите лезвие спиртом. Место прививки сразу обмотайте лентой и закройте садовым варом.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Секатор щеплювальний 210 мм зі змінними лезами, MASTERTOOL</b></p><p>Секатор вирізає на підщепі та прищепі однаковий замок. Зрізи збігаються щільно, тому щеплення тримається краще, ніж під час роботи ножем.</p><p>Леза змінні, трьох форм: V, U та Ω. Форму добирають під товщину й вид рослини. Сталь SK5, довжина 210 мм.</p><p><b>Переваги</b></p><ul><li>Три форми зрізу в одному інструменті</li><li>Рівне з'єднання підщепи й прищепи</li><li>Леза зі сталі SK5</li><li>Підходить садівникам-початківцям</li></ul><p><b>Де знадобиться</b></p><ul><li>Щеплення яблуні, груші, сливи</li><li>Щеплення винограду</li><li>Розсадники та сади</li><li>Присадибна ділянка</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: секатор щеплювальний</li><li>Довжина: 210 мм</li><li>Леза: змінні V, U, Ω</li><li>Сталь лез: SK5</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-6116</li></ul><p><b>Порада:</b> беріть підщепу й прищепу однакової товщини, перед зрізом протріть лезо спиртом. Місце щеплення одразу обмотайте стрічкою та закрийте садовим варом.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-6116]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="2129" name="Особливості" valuecode="0ef56d82c5ed38f65617ab51559fb52c">посилені</param>
+<param paramcode="4777" name="Призначення" valuecode="881d886621fee5ccedc7477b7e452df7">щеплювальні</param>
+<param paramcode="81" name="Конструкція" valuecode="d329401c2fada82f6710defadf52a470">площинні (обвідні)</param>
+<param paramcode="10995" name="Діаметр зрізу"><![CDATA[12]]></param>
+<param paramcode="10998" name="Матеріал ручки" valuecode="88438519b7502e75e774f87996c21539">пластик</param>
+<param paramcode="10997" name="Матеріал леза" valuecode="41a5130a9aba183041214468daa91e63">вуглецева сталь</param>
+<param paramcode="10996" name="Тип" valuecode="e7d27678111e3482bdf0523b293cd397">ручні</param>
+<param lang="ru" paramcode="2111" name="Додатково"><![CDATA[Прививка плодовых деревьев; Прививка винограда; Садоводство; Питомник и огород]]></param>
+<param lang="ua" paramcode="2111" name="Додатково"><![CDATA[Щеплення плодових дерев; Щеплення винограду; Садівництво; Розсадник і город]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.21]]></param>
+<param paramcode="2470" name="Довжина"><![CDATA[21]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2860" name="Особливості"><![CDATA[Длина 210 мм; Сменные лезвия V/U/Ω; Сталь SK5; Чёткие срезы для прививки]]></param>
+<param lang="ua" paramcode="2860" name="Особливості"><![CDATA[Довжина 210 мм; Змінні леза V/U/Ω; Сталь SK5; Чіткі зрізи для щеплення]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Секатор прививочный MASTERTOOL 14-6116 210 мм сменные лезвия — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Секатор щеплювальний MASTERTOOL 14-6116 210 мм змінні леза — 1 шт.]]></param>
+<weight>450</weight>
+<width>160</width>
+<height>40</height>
+<length>260</length>
+</offer>
+</offers>
+</yml_catalog>
