@@ -1,0 +1,1178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 08:28">
+<offers>
+<offer id="588" available="true">
+<price>6018.47</price>
+<price_old>6557.99</price_old>
+<availability>in_stock</availability>
+<category code="3718">Плівка для теплиць</category>
+<attribute_set code="3718">Плівка для теплиць</attribute_set>
+<picture>https://images.prom.ua/7758233353_plenka-mnogoletnyaya-dlya.jpg</picture>
+<picture>https://images.prom.ua/7015163464_plenka-mnogoletnyaya-dlya.jpg</picture>
+<picture>https://images.prom.ua/6681471332_plenka-mnogoletnyaya-dlya.jpg</picture>
+<picture>https://images.prom.ua/6395406436_plenka-mnogoletnyaya-dlya.jpg</picture>
+<picture>https://images.prom.ua/6395375218_plenka-mnogoletnyaya-dlya.jpg</picture>
+<picture>https://images.prom.ua/6395413284_plenka-mnogoletnyaya-dlya.jpg</picture>
+<picture>https://images.prom.ua/6395656826_plenka-mnogoletnyaya-dlya.jpg</picture>
+<vendor code="950d51a41e4940d8b18eb764762961dd">RULON</vendor>
+<name lang="ru">Пленка для теплиц многолетняя RULON 150 мкм 1,5х50 м УФ 36 месяцев рукав</name>
+<name lang="ua">Плівка для теплиць багаторічна RULON 150 мкм 1,5х50 м УФ 36 місяців рукав</name>
+<description lang="ru"><![CDATA[<p><b>Розовая пленка &laquo;RULON&raquo; 36 месяцев (150 мкм, 1.5х50 м)</b></p>
+<p>Высококачественная многолетняя пленка в стандартном формате рукава (1,5 м). <b>Толщина 150 мкм</b> и премиальная стабилизация на 36 месяцев (розовая) делают ее оптимальным выбором для небольших, но капитальных теплиц, эксплуатируемых круглогодично.</p>
+
+<p><b>Преимущества эксплуатации</b></p>
+<ul>
+<li><b>Долговечность:</b> 6 сезонов гарантированной эксплуатации без трещин и помутнения.</li>
+<li><b>Прочность:</b> Толщина 150 мкм обеспечивает высокую устойчивость к механическим повреждениям (град, ветки, ветер).</li>
+<li><b>Оптимальный световой спектр:</b> Розовый цвет пленки способствует лучшему росту растений за счет оптимизации светового потока.</li>
+</ul>
+<p><b>Характеристики</b></p>
+<table border="1">
+
+<tr>
+<th>Параметр</th>
+<th>Значение</th>
+</tr>
+<tr>
+<td>Цвет</td>
+<td>Розовый (36 мес.)</td>
+</tr>
+<tr>
+<td>Толщина</td>
+<td>150 мкм</td>
+</tr>
+<tr>
+<td>Ширина рукава</td>
+<td>1,5 м</td>
+</tr>
+<tr>
+<td>Длина рулона</td>
+<td>50 м</td>
+</tr>
+
+</table>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рожева плівка &laquo;RULON&raquo; 36 місяців (150 мкм, 1.5х50 м)</b></p>
+<p>Високоякісна багаторічна плівка у стандартному форматі рукава (1,5 м). <b>Товщина 150 мкм</b> та преміальна стабілізація на 36 місяців (рожева) роблять її оптимальним вибором для невеликих, але капітальних теплиць, що експлуатуються цілорічно.</p>
+
+<p><b>Переваги експлуатації</b></p>
+<ul>
+<li><b>Довговічність:</b> 6 сезонів гарантованої експлуатації без тріщин та помутніння.</li>
+<li><b>Міцність:</b> Товщина 150 мкм забезпечує високу стійкість до механічних пошкоджень (град, гілки, вітер).</li>
+<li><b>Оптимальний світловий спектр:</b> Рожевий колір плівки сприяє кращому росту рослин за рахунок оптимізації світлового потоку.</li>
+</ul>
+<p><b>Характеристики</b></p>
+<table border="1">
+
+<tr>
+<th>Параметр</th>
+<th>Значення</th>
+</tr>
+<tr>
+<td>Колір</td>
+<td>Рожевий (36 міс.)</td>
+</tr>
+<tr>
+<td>Товщина</td>
+<td>150 мкм</td>
+</tr>
+<tr>
+<td>Ширина рукава</td>
+<td>1,5 м</td>
+</tr>
+<tr>
+<td>Довжина рулону</td>
+<td>50 м</td>
+</tr>
+
+</table>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9995" name="Ширина"><![CDATA[1.5]]></param>
+<param paramcode="10793" name="Кількість у рулоні"><![CDATA[50]]></param>
+<param paramcode="10207" name="Щільність" valuecode="ead59d74e4d39f5f396099b004be9e0e">150</param>
+<param paramcode="12411" name="Вид плівки" valuecode="0b9ba09729ae1a25a61131dafeaf12af">рукав</param>
+<param paramcode="9993" name="Колір" valuecode="pq7innsvwoedxtbh">рожевий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<weight>19600</weight>
+<width>170</width>
+<height>1550</height>
+<length>170</length>
+</offer>
+<offer id="595" available="true">
+<price>6950.71</price>
+<price_old>7456.92</price_old>
+<availability>in_stock</availability>
+<category code="3718">Плівка для теплиць</category>
+<attribute_set code="3718">Плівка для теплиць</attribute_set>
+<picture>https://images.prom.ua/7750567130_plenka-dlya-teplits.jpg</picture>
+<picture>https://images.prom.ua/6681471338_plenka-dlya-teplits.jpg</picture>
+<vendor code="950d51a41e4940d8b18eb764762961dd">RULON</vendor>
+<name lang="ru">Пленка для теплиц RULON 100 мкм 1,5х100 м УФ 12 месяцев рукав</name>
+<name lang="ua">Плівка для теплиць RULON 100 мкм 1,5х100 м УФ 12 місяців рукав</name>
+<description lang="ru"><![CDATA[<p><b>Пленка полиэтиленовая стабилизированная RULON 1500&times;100 мкм&times;100 м 12 месяцев</b></p><p><b>Пленка полиэтиленовая стабилизированная RULON 1500&times;100 мкм&times;100 м</b> &mdash; УФ-стабилизированная полиэтиленовая пленка для укрытия теплиц, парников и других сельскохозяйственных конструкций. Изготовлена из первичного полиэтилена высокого давления методом экструзии, что обеспечивает равномерную толщину материала и высокую прочность. Рукавный формат шириной 1500 мм, толщиной 100 мкм и длиной 100 м рассчитан на эксплуатацию в течение 12 месяцев.</p><p><b>Преимущества</b></p><ul><li>УФ-стабилизация для защиты материала от воздействия солнечного излучения;</li><li>изготовлена из первичного полиэтилена высокого давления;</li><li>метод экструзии обеспечивает равномерную толщину пленки;</li><li>толщина 100 мкм обеспечивает прочность во время эксплуатации;</li><li>рукавный формат удобен для укрытия теплиц и парников;</li><li>подходит для рассадников и промышленного овощеводства;</li></ul><p><b>Основные характеристики</b></p><ul>
+<li><b>Бренд:</b> RULON</li>
+<li><b>Тип:</b> полиэтиленовая стабилизированная пленка</li>
+<li><b>Материал:</b> первичный полиэтилен высокого давления</li>
+<li><b>Стабилизация:</b> УФ-стабилизированная</li>
+<li><b>Формат:</b> рукав</li>
+<li><b>Ширина:</b> 1500 мм</li>
+<li><b>Толщина:</b> 100 мкм</li>
+<li><b>Длина:</b> 100 м</li>
+<li><b>Срок эксплуатации:</b> 12 месяцев</li>
+<li><b>Способ производства:</b> экструзия</li>
+<li><b>Назначение:</b> теплицы, парники, рассадники, туннельные конструкции, виноградарство, ягодные плантации, временные укрытия растений</li>
+</ul>]]></description>
+<description lang="ua"><![CDATA[<p><b>Плівка поліетиленова стабілізована RULON 1500&times;100 мкм&times;100 м 12 місяців</b></p><p><b>Плівка поліетиленова стабілізована RULON 1500&times;100 мкм&times;100 м</b> &mdash; УФ-стабілізована поліетиленова плівка для укриття теплиць, парників та інших сільськогосподарських конструкцій. Виготовлена з первинного поліетилену високого тиску методом екструдування, що забезпечує рівномірну товщину матеріалу та високу міцність. Рукавний формат шириною 1500 мм, товщиною 100 мкм і довжиною 100 м розрахований на експлуатацію протягом 12 місяців.</p><p><b>Переваги</b></p><ul><li>УФ-стабілізація для захисту матеріалу від впливу сонячного випромінювання;</li><li>виготовлена з первинного поліетилену високого тиску;</li><li>метод екструдування забезпечує рівномірну товщину плівки;</li><li>товщина 100 мкм забезпечує міцність під час експлуатації;</li><li>рукавний формат зручний для укриття теплиць і парників;</li><li>підходить для розсадників та промислового овочевого вирощування;</li></ul><p><b>Основні характеристики</b></p><ul>
+<li><b>Бренд:</b> RULON</li>
+<li><b>Тип:</b> поліетиленова стабілізована плівка</li>
+<li><b>Матеріал:</b> первинний поліетилен високого тиску</li>
+<li><b>Стабілізація:</b> УФ-стабілізована</li>
+<li><b>Формат:</b> рукав</li>
+<li><b>Ширина:</b> 1500 мм</li>
+<li><b>Товщина:</b> 100 мкм</li>
+<li><b>Довжина:</b> 100 м</li>
+<li><b>Термін експлуатації:</b> 12 місяців</li>
+<li><b>Спосіб виробництва:</b> екструдування</li>
+<li><b>Призначення:</b> теплиці, парники, розсадники, тунельні конструкції, виноградарство, ягідні плантації, тимчасові укриття рослин</li>
+</ul>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9995" name="Ширина"><![CDATA[1.5]]></param>
+<param paramcode="10793" name="Кількість у рулоні"><![CDATA[100]]></param>
+<param paramcode="10207" name="Щільність" valuecode="738fd748baee63cd8572c2ca0b11c8de">100</param>
+<param paramcode="12411" name="Вид плівки" valuecode="0b9ba09729ae1a25a61131dafeaf12af">рукав</param>
+<param paramcode="9993" name="Колір" valuecode="cs4bekin">прозорий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="1172" name="Довжина"><![CDATA[100]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="10944" name="Основа" valuecode="gexppeub">поліетилен</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: полиэтиленовая стабилизированная пленка; Материал: первичный полиэтилен высокого давления; Стабилизация: УФ-стабилизированная; Формат: рукав; Ширина: 1500 мм; Толщина: 100 мкм; Длина: 100 м; Срок эксплуатации: 12 месяцев; Способ производства: экструзия; Назначение: теплицы, парники, рассадники, туннельные конструкции, виноградарство, ягодные плантации, временные укрытия растений]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: поліетиленова стабілізована плівка; Матеріал: первинний поліетилен високого тиску; Стабілізація: УФ-стабілізована; Формат: рукав; Ширина: 1500 мм; Товщина: 100 мкм; Довжина: 100 м; Термін експлуатації: 12 місяців; Спосіб виробництва: екструдування; Призначення: теплиці, парники, розсадники, тунельні конструкції, виноградарство, ягідні плантації, тимчасові укриття рослин]]></param>
+<weight>21000</weight>
+<width>150</width>
+<height>150</height>
+<length>1500</length>
+</offer>
+<offer id="565" available="true">
+<price>9002.52</price>
+<price_old>9772.23</price_old>
+<availability>in_stock</availability>
+<category code="3718">Плівка для теплиць</category>
+<attribute_set code="3718">Плівка для теплиць</attribute_set>
+<picture>https://images.prom.ua/7762997265_plenka-dlya-teplits.jpg</picture>
+<picture>https://images.prom.ua/7015163081_plenka-dlya-teplits.jpg</picture>
+<picture>https://images.prom.ua/6681471335_plenka-dlya-teplits.jpg</picture>
+<picture>https://images.prom.ua/6395374929_plenka-dlya-teplits.jpg</picture>
+<picture>https://images.prom.ua/6395413284_plenka-dlya-teplits.jpg</picture>
+<picture>https://images.prom.ua/6395633415_plenka-dlya-teplits.jpg</picture>
+<picture>https://images.prom.ua/6399768984_plenka-dlya-teplits.jpg</picture>
+<picture>https://images.prom.ua/6399769349_plenka-dlya-teplits.jpg</picture>
+<vendor code="950d51a41e4940d8b18eb764762961dd">RULON</vendor>
+<name lang="ru">Пленка для теплиц многолетняя RULON 120 мкм 3х100 м УФ 24 месяца</name>
+<name lang="ua">Плівка для теплиць багаторічна RULON 120 мкм 3х100 м УФ 24 місяці</name>
+<description lang="ru"><![CDATA[<p><b>Пленка теплическая всесезонная &laquo;RULON&raquo; 24 месяца (120 мкм, 3х100 м)</b></p>
+<p>Оптимальный выбор для домашнего теплического хозяйства. <b>Пленка плотностью 120 мкм</b> оранжевого цвета сочетает высокую механическую прочность с длительной устойчивостью к солнечному излучению.</p>
+
+<p><b>Преимущества эксплуатации</b></p>
+<ul>
+<li><b>Долговечность:</b> Гарантированный срок службы &mdash; 4 сезона (2 года), реальный &mdash; часто до 3-х лет.</li>
+<li><b>Устойчивость к граду:</b> Плотная структура 120 мкм эффективно противостоит ударам града и другим механическим воздействиям.</li>
+<li><b>Теплосбережение:</b> Способствует созданию "парникового эффекта", ускоряя созревание урожая.</li>
+</ul>
+<p><b>Характеристики</b></p>
+<table border="1">
+
+<tr>
+<th>Параметр</th>
+<th>Значение</th>
+</tr>
+<tr>
+<td>Тип</td>
+<td>Многолетняя (24 мес.)</td>
+</tr>
+<tr>
+<td>Толщина</td>
+<td>120 мкм</td>
+</tr>
+<tr>
+<td>Размер</td>
+<td>3 х 100 м</td>
+</tr>
+<tr>
+<td>Вес</td>
+<td>~33 кг</td>
+</tr>
+
+</table>]]></description>
+<description lang="ua"><![CDATA[<p><b>Плівка теплична всесезонна &laquo;RULON&raquo; 24 місяці (120 мкм, 3х100 м)</b></p>
+<p>Оптимальний вибір для домашнього тепличного господарства. <b>Плівка щільністю 120 мкм</b> помаранчевого кольору поєднує високу механічну міцність з тривалою стійкістю до сонячного випромінювання.</p>
+
+<p><b>Переваги експлуатації</b></p>
+<ul>
+<li><b>Довговічність:</b> Гарантований термін служби &mdash; 4 сезони (2 роки), реальний &mdash; часто до 3-х років.</li>
+<li><b>Стійкість до граду:</b> Щільна структура 120 мкм ефективно протистоїть ударам граду та іншим механічним впливам.</li>
+<li><b>Теплозбереження:</b> Сприяє створенню "парникового ефекту", прискорюючи дозрівання врожаю.</li>
+</ul>
+<p><b>Характеристики</b></p>
+<table border="1">
+
+<tr>
+<th>Параметр</th>
+<th>Значення</th>
+</tr>
+<tr>
+<td>Тип</td>
+<td>Багаторічна (24 міс.)</td>
+</tr>
+<tr>
+<td>Товщина</td>
+<td>120 мкм</td>
+</tr>
+<tr>
+<td>Розмір</td>
+<td>3 х 100 м</td>
+</tr>
+<tr>
+<td>Вага</td>
+<td>~33 кг</td>
+</tr>
+
+</table>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9995" name="Ширина"><![CDATA[1.5]]></param>
+<param paramcode="10793" name="Кількість у рулоні"><![CDATA[100]]></param>
+<param paramcode="10207" name="Щільність" valuecode="53717467ad7f69ef9b3e26c1fd8a64a3">120</param>
+<param paramcode="12411" name="Вид плівки" valuecode="1dc01d29d51eef2f438fdf6b99f922de">стабілізована</param>
+<param paramcode="9993" name="Колір" valuecode="k86pofjvxdhklcbp">помаранчевий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="1172" name="Довжина"><![CDATA[100]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="10944" name="Основа" valuecode="gexppeub">поліетилен</param>
+<weight>29000</weight>
+<width>180</width>
+<height>1550</height>
+<length>180</length>
+</offer>
+<offer id="567" available="true">
+<price>11927.01</price>
+<price_old>12757.08</price_old>
+<availability>in_stock</availability>
+<category code="3718">Плівка для теплиць</category>
+<attribute_set code="3718">Плівка для теплиць</attribute_set>
+<picture>https://images.prom.ua/7762967497_plenka-dlya-teplits.jpg</picture>
+<picture>https://images.prom.ua/7015168036_plenka-dlya-teplits.jpg</picture>
+<picture>https://images.prom.ua/6681471332_plenka-dlya-teplits.jpg</picture>
+<picture>https://images.prom.ua/6395406436_plenka-dlya-teplits.jpg</picture>
+<picture>https://images.prom.ua/6395382040_plenka-dlya-teplits.jpg</picture>
+<picture>https://images.prom.ua/6395413284_plenka-dlya-teplits.jpg</picture>
+<picture>https://images.prom.ua/6395656826_plenka-dlya-teplits.jpg</picture>
+<picture>https://images.prom.ua/6390075935_plenka-dlya-teplits.jpg</picture>
+<picture>https://images.prom.ua/6399770489_plenka-dlya-teplits.jpg</picture>
+<vendor code="950d51a41e4940d8b18eb764762961dd">RULON</vendor>
+<name lang="ru">Пленка для теплиц многолетняя RULON 200 мкм 6х50 м УФ 36 месяцев рукав 3 м</name>
+<name lang="ua">Плівка для теплиць багаторічна RULON 200 мкм 6х50 м УФ 36 місяців рукав 3 м</name>
+<description lang="ru"><![CDATA[<p><b>Многолетняя теплическая пленка &laquo;RULON&raquo; 36 месяцев (200 мкм, 6х50 м, розовая)</b></p>
+<p>Элитная серия тепличных пленок RULON для круглогодичной эксплуатации. <b>Пленка повышенной плотности 200 мкм</b> розового цвета содержит тройную дозу УФ-стабилизаторов и специальные модификаторы, укрепляющие молекулярную структуру полиэтилена, обеспечивая рекордный срок службы до 36 месяцев.</p>
+
+<p><b>Преимущества эксплуатации</b></p>
+<ul>
+<li><b>Максимальный ресурс:</b> Рассчитана на непрерывную работу в течение 3 лет (до 6 аграрных сезонов) без потери прозрачности и эластичности.</li>
+<li><b>Экономия на обслуживании:</b> Одноразовый монтаж позволяет полностью исключить затраты на ежедневную замену покрытия.</li>
+<li><b>Широкоформатное покрытие:</b> Рукав шириной 3 м после разрезания образует полотно 6 м, что идеально подходит для больших стационарных теплиц и промышленных комплексов.</li>
+</ul>
+<p><b>Характеристики</b></p>
+<table border="1">
+
+<tr>
+<th>Параметр</th>
+<th>Значение</th>
+</tr>
+<tr>
+<td>Тип</td>
+<td>Многолетняя, стабилизированная (розовая)</td>
+</tr>
+<tr>
+<td>Толщина</td>
+<td>200 мкм</td>
+</tr>
+<tr>
+<td>Стабилизация</td>
+<td>36 месяцев (до 6 сезонов)</td>
+</tr>
+<tr>
+<td>Ширина</td>
+<td>6.0 м (в развороте)</td>
+</tr>
+<tr>
+<td>Длина</td>
+<td>50 м</td>
+</tr>
+
+</table>]]></description>
+<description lang="ua"><![CDATA[<p><b>Багаторічна теплична плівка &laquo;RULON&raquo; 36 місяців (200 мкм, 6х50 м, рожева)</b></p>
+<p>Елітна серія тепличних плівок RULON для цілорічної експлуатації. <b>Плівка підвищеної щільності 200 мкм</b> рожевого кольору містить потрійну дозу УФ-стабілізаторів та спеціальні модифікатори, що зміцнюють молекулярну структуру поліетилену, забезпечуючи рекордний термін служби до 36 місяців.</p>
+
+<p><b>Переваги експлуатації</b></p>
+<ul>
+<li><b>Максимальний ресурс:</b> Розрахована на безперервну роботу протягом 3 років (до 6 аграрних сезонів) без втрати прозорості та еластичності.</li>
+<li><b>Економія на обслуговуванні:</b> Одноразовий монтаж дозволяє повністю виключити витрати на щорічну заміну покриття.</li>
+<li><b>Широкоформатне покриття:</b> Рукав шириною 3 м після розрізання утворює полотно 6 м, що ідеально підходить для великих стаціонарних теплиць та промислових комплексів.</li>
+</ul>
+<p><b>Характеристики</b></p>
+<table border="1">
+
+<tr>
+<th>Параметр</th>
+<th>Значення</th>
+</tr>
+<tr>
+<td>Тип</td>
+<td>Багаторічна, стабілізована (рожева)</td>
+</tr>
+<tr>
+<td>Товщина</td>
+<td>200 мкм</td>
+</tr>
+<tr>
+<td>Стабілізація</td>
+<td>36 місяців (до 6 сезонів)</td>
+</tr>
+<tr>
+<td>Ширина</td>
+<td>6,0 м (у розвороті)</td>
+</tr>
+<tr>
+<td>Довжина</td>
+<td>50 м</td>
+</tr>
+
+</table>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9995" name="Ширина"><![CDATA[3]]></param>
+<param paramcode="10793" name="Кількість у рулоні"><![CDATA[50]]></param>
+<param paramcode="10207" name="Щільність" valuecode="2bee4ac67d820668e1e61b287a4447e2">200</param>
+<param paramcode="12411" name="Вид плівки" valuecode="0b9ba09729ae1a25a61131dafeaf12af">рукав</param>
+<param paramcode="9993" name="Колір" valuecode="pq7innsvwoedxtbh">рожевий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="1172" name="Довжина"><![CDATA[50]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<weight>48400</weight>
+<width>230</width>
+<height>1550</height>
+<length>230</length>
+</offer>
+<offer id="572" available="true">
+<price>7096</price>
+<price_old>7664.42</price_old>
+<availability>in_stock</availability>
+<category code="3718">Плівка для теплиць</category>
+<attribute_set code="3718">Плівка для теплиць</attribute_set>
+<picture>https://images.prom.ua/7762900206_plenka-dlya-teplitsy.jpg</picture>
+<picture>https://images.prom.ua/7015171973_plenka-dlya-teplitsy.jpg</picture>
+<picture>https://images.prom.ua/6681471332_plenka-dlya-teplitsy.jpg</picture>
+<picture>https://images.prom.ua/6395382040_plenka-dlya-teplitsy.jpg</picture>
+<picture>https://images.prom.ua/6395413284_plenka-dlya-teplitsy.jpg</picture>
+<picture>https://images.prom.ua/6395656826_plenka-dlya-teplitsy.jpg</picture>
+<picture>https://images.prom.ua/6390075935_plenka-dlya-teplitsy.jpg</picture>
+<picture>https://images.prom.ua/6399770489_plenka-dlya-teplitsy.jpg</picture>
+<vendor code="950d51a41e4940d8b18eb764762961dd">RULON</vendor>
+<name lang="ru">Пленка для теплиц многолетняя RULON 100 мкм 6х50 м УФ 36 месяцев</name>
+<name lang="ua">Плівка для теплиць багаторічна RULON 100 мкм 6х50 м УФ 36 місяців</name>
+<description lang="ru"><![CDATA[<p><b>Легкая многолетняя теплическая пленка &laquo;RULON&raquo; 36 месяцев (100 мкм, 6х50 м, розовая)</b></p>
+<p>Уникальное предложение для легких тепличных конструкций. <b>Пленка уменьшенной толщины 100 мкм</b> розового цвета оснащена максимальным пакетом УФ-стабилизации на 36 месяцев, что обеспечивает длительный срок службы даже под интенсивным солнечным излучением.</p>
+
+<p><b>Преимущества эксплуатации</b></p>
+<ul>
+<li><b>Экономичность:</b> Меньший вес и более доступная цена рулона при сохранении полноценного ресурса до 3 лет (6 сезонов).</li>
+<li><b>Максимальная прозрачность:</b> Тоньше структура 100 мкм пропускает больше солнечного света, что особенно важно для ранней рассады и светолюбивых культур.</li>
+<li><b>Долговечность под солнцем:</b> Премиальный пакет стабилизаторов эффективно защищает пленку от разрушения и потери эластичности.</li>
+<li><b>Легкая идентификация:</b> Розовый цвет подтверждает класс стабилизации &laquo;6 сезонов&raquo;.</li>
+</ul>
+<p><b>Характеристики</b></p>
+<table border="1">
+
+<tr>
+<th>Параметр</th>
+<th>Значение</th>
+</tr>
+<tr>
+<td>Тип</td>
+<td>Многолетняя, стабилизированная (розовая)</td>
+</tr>
+<tr>
+<td>Толщина</td>
+<td>100 мкм</td>
+</tr>
+<tr>
+<td>Стабилизация</td>
+<td>36 месяцев (до 6 сезонов)</td>
+</tr>
+<tr>
+<td>Ширина</td>
+<td>6.0 м (в развороте)</td>
+</tr>
+<tr>
+<td>Длина</td>
+<td>50 м</td>
+</tr>
+
+</table>]]></description>
+<description lang="ua"><![CDATA[<p><b>Легка багаторічна теплична плівка &laquo;RULON&raquo; 36 місяців (100 мкм, 6х50 м, рожева)</b></p>
+<p>Унікальна пропозиція для легких тепличних конструкцій. <b>Плівка зменшеної товщини 100 мкм</b> рожевого кольору оснащена максимальним пакетом УФ-стабілізації на 36 місяців, що забезпечує тривалий термін служби навіть під інтенсивним сонячним випромінюванням.</p>
+
+<p><b>Переваги експлуатації</b></p>
+<ul>
+<li><b>Економічність:</b> Менша вага та доступніша ціна рулону при збереженні повноцінного ресурсу до 3 років (6 сезонів).</li>
+<li><b>Максимальна прозорість:</b> Тонша структура 100 мкм пропускає більше сонячного світла, що особливо важливо для ранньої розсади та світлолюбних культур.</li>
+<li><b>Довговічність під сонцем:</b> Преміальний пакет стабілізаторів ефективно захищає плівку від руйнування та втрати еластичності.</li>
+<li><b>Легка ідентифікація:</b> Рожевий колір підтверджує клас стабілізації &laquo;6 сезонів&raquo;.</li>
+</ul>
+<p><b>Характеристики</b></p>
+<table border="1">
+
+<tr>
+<th>Параметр</th>
+<th>Значення</th>
+</tr>
+<tr>
+<td>Тип</td>
+<td>Багаторічна, стабілізована (рожева)</td>
+</tr>
+<tr>
+<td>Товщина</td>
+<td>100 мкм</td>
+</tr>
+<tr>
+<td>Стабілізація</td>
+<td>36 місяців (до 6 сезонів)</td>
+</tr>
+<tr>
+<td>Ширина</td>
+<td>6,0 м (у розвороті)</td>
+</tr>
+<tr>
+<td>Довжина</td>
+<td>50 м</td>
+</tr>
+
+</table>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9995" name="Ширина"><![CDATA[3]]></param>
+<param paramcode="10793" name="Кількість у рулоні"><![CDATA[50]]></param>
+<param paramcode="10207" name="Щільність" valuecode="738fd748baee63cd8572c2ca0b11c8de">100</param>
+<param paramcode="12411" name="Вид плівки" valuecode="1dc01d29d51eef2f438fdf6b99f922de">стабілізована</param>
+<param paramcode="9993" name="Колір" valuecode="pq7innsvwoedxtbh">рожевий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="1172" name="Довжина"><![CDATA[50]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<weight>26900</weight>
+<width>170</width>
+<height>170</height>
+<length>1500</length>
+</offer>
+<offer id="570" available="true">
+<price>9014.26</price>
+<price_old>9885.27</price_old>
+<availability>in_stock</availability>
+<category code="3718">Плівка для теплиць</category>
+<attribute_set code="3718">Плівка для теплиць</attribute_set>
+<picture>https://images.prom.ua/7762953906_plenka-teplichnaya-rulon.jpg</picture>
+<picture>https://images.prom.ua/7015170824_plenka-teplichnaya-rulon.jpg</picture>
+<picture>https://images.prom.ua/6681471338_plenka-teplichnaya-rulon.jpg</picture>
+<picture>https://images.prom.ua/6395382040_plenka-teplichnaya-rulon.jpg</picture>
+<picture>https://images.prom.ua/6395413284_plenka-teplichnaya-rulon.jpg</picture>
+<picture>https://images.prom.ua/6395633415_plenka-teplichnaya-rulon.jpg</picture>
+<picture>https://images.prom.ua/6399768984_plenka-teplichnaya-rulon.jpg</picture>
+<vendor code="950d51a41e4940d8b18eb764762961dd">RULON</vendor>
+<name lang="ru">Пленка для теплиц RULON 150 мкм 6х50 м УФ 12 месяцев Желтая</name>
+<name lang="ua">Плівка для теплиць RULON 150 мкм 6х50 м УФ 12 місяців Жовта</name>
+<description lang="ru"><![CDATA[<p><b>Прочная тепличная пленка &laquo;RULON&raquo; 12 месяцев (150 мкм, 6х50 м, желтая)</b></p>
+<p>Усиленная версия сезонной стабилизированной пленки для сложных погодных условий. <b>Пленка толщиной 150 мкм</b> желтого цвета обеспечивает повышенную стойкость к механическим повреждениям, граду и порывистому ветру, оставаясь оптимальным выбором для эксплуатации в течение одного года.</p>
+
+<p><b>Преимущества эксплуатации</b></p>
+<ul>
+<li><b>Повышенная прочность:</b> Толщина 150 мкм значительно превосходит стандартные 100&ndash;120 мкм аналоги по устойчивости к проколам и разрывам.</li>
+<li><b>Надежная сезонная защита:</b> УФ-стабилизация на 12 месяцев (желтый маркер) гарантирует сохранение свойств пленки в течение всего аграрного сезона.</li>
+<li><b>Широкоформатное покрытие:</b> Формат рукава 3 м в развороте образует полотно 6 м, что уменьшает количество стыков и повышает герметичность укрытия.</li>
+</ul>
+<p><b>Область применения</b></p>
+<ul>
+<li>Покрытие теплиц в ветреных и открытых регионах.</li>
+<li>Гидроизоляция фундаментов и кровельных конструкций.</li>
+<li>Временное укрытие зерна, дров и строительных материалов.</li>
+</ul>
+<p><b>Характеристики</b></p>
+<table border="1">
+
+<tr>
+<th>Параметр</th>
+<th>Значение</th>
+</tr>
+<tr>
+<td>Тип</td>
+<td>Стабилизированная (желтая)</td>
+</tr>
+<tr>
+<td>Толщина</td>
+<td>150 мкм</td>
+</tr>
+<tr>
+<td>Стабилизация</td>
+<td>12 месяцев</td>
+</tr>
+<tr>
+<td>Ширина</td>
+<td>6.0 м (в развороте)</td>
+</tr>
+<tr>
+<td>Длина</td>
+<td>50 м</td>
+</tr>
+
+</table>]]></description>
+<description lang="ua"><![CDATA[<p><b>Міцна теплична плівка &laquo;RULON&raquo; 12 місяців (150 мкм, 6х50 м, жовта)</b></p>
+<p>Посилена версія сезонної стабілізованої плівки для складних погодних умов. <b>Плівка товщиною 150 мкм</b> жовтого кольору забезпечує підвищену стійкість до механічних пошкоджень, граду та поривчастого вітру, залишаючись оптимальним вибором для експлуатації протягом одного року.</p>
+
+<p><b>Переваги експлуатації</b></p>
+<ul>
+<li><b>Підвищена міцність:</b> Товщина 150 мкм значно перевершує стандартні 100&ndash;120 мкм аналоги за стійкістю до проколів і розривів.</li>
+<li><b>Надійний сезонний захист:</b> УФ-стабілізація на 12 місяців (жовтий маркер) гарантує збереження властивостей плівки протягом усього аграрного сезону.</li>
+<li><b>Широкоформатне покриття:</b> Формат рукава 3 м у розвороті утворює полотно 6 м, що зменшує кількість стиків та підвищує герметичність укриття.</li>
+</ul>
+<p><b>Сфера застосування</b></p>
+<ul>
+<li>Покриття теплиць у вітряних та відкритих регіонах.</li>
+<li>Гідроізоляція фундаментів і покрівельних конструкцій.</li>
+<li>Тимчасове укриття зерна, дров та будівельних матеріалів.</li>
+</ul>
+<p><b>Характеристики</b></p>
+<table border="1">
+
+<tr>
+<th>Параметр</th>
+<th>Значення</th>
+</tr>
+<tr>
+<td>Тип</td>
+<td>Стабілізована (жовта)</td>
+</tr>
+<tr>
+<td>Товщина</td>
+<td>150 мкм</td>
+</tr>
+<tr>
+<td>Стабілізація</td>
+<td>12 місяців</td>
+</tr>
+<tr>
+<td>Ширина</td>
+<td>6,0 м (у розвороті)</td>
+</tr>
+<tr>
+<td>Довжина</td>
+<td>50 м</td>
+</tr>
+
+</table>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9995" name="Ширина"><![CDATA[3]]></param>
+<param paramcode="10793" name="Кількість у рулоні"><![CDATA[50]]></param>
+<param paramcode="10207" name="Щільність" valuecode="ead59d74e4d39f5f396099b004be9e0e">150</param>
+<param paramcode="12411" name="Вид плівки" valuecode="1dc01d29d51eef2f438fdf6b99f922de">стабілізована</param>
+<param paramcode="9993" name="Колір" valuecode="kabzimuu">жовтий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="1172" name="Довжина"><![CDATA[50]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ji7xemhv">жовтий</param>
+<weight>37800</weight>
+<width>200</width>
+<height>1550</height>
+<length>200</length>
+</offer>
+<offer id="593" available="true">
+<price>7496.52</price>
+<price_old>7876.83</price_old>
+<availability>in_stock</availability>
+<category code="3718">Плівка для теплиць</category>
+<attribute_set code="3718">Плівка для теплиць</attribute_set>
+<picture>https://images.prom.ua/7752682894_plenka-teplichnaya-morozostojkaya.jpg</picture>
+<picture>https://images.prom.ua/7015160700_plenka-teplichnaya-morozostojkaya.jpg</picture>
+<picture>https://images.prom.ua/6681471335_plenka-teplichnaya-morozostojkaya.jpg</picture>
+<picture>https://images.prom.ua/6395374929_plenka-teplichnaya-morozostojkaya.jpg</picture>
+<picture>https://images.prom.ua/6395434720_plenka-teplichnaya-morozostojkaya.jpg</picture>
+<picture>https://images.prom.ua/6399768984_plenka-teplichnaya-morozostojkaya.jpg</picture>
+<vendor code="950d51a41e4940d8b18eb764762961dd">RULON</vendor>
+<name lang="ru">Пленка тепличная морозостойкая Интерком 100 мкм 3х100 м УФ 24 месяца многолетняя полиэтиленовая</name>
+<name lang="ua">Плівка теплична морозостійка Інтерком 100 мкм 3х100 м УФ 24 місяці багаторічна поліетиленова</name>
+<description lang="ru"><![CDATA[<p><b>Пленка тепличная морозостойкая &laquo;Интерком&raquo; 24 месяца (100 мкм, 3х100 м)</b></p>
+<p><b>Оранжевая стабилизированная пленка</b> &mdash; это современное решение для стационарных парников. Благодаря введению специальных примесей, материал приобретает устойчивость к ультрафиолету и низким температурам, что позволяет эксплуатировать его в течение 24 месяцев (4 сезона).</p>
+
+<p><b>Ключевые особенности</b></p>
+<ul>
+<li><b>Всесезонность:</b> Не требует демонтажа на зиму, выдерживает морозы и снежные нагрузки (при правильном уходе).</li>
+<li><b>Экономия времени:</b> Расходите время на выращивание, а не на ежедневную замену пленки.</li>
+<li><b>Спектральные свойства:</b> Оранжевый цвет обеспечивает правильное рассеивание света, необходимое для фотосинтеза.</li>
+</ul>
+<p><b>Спецификация</b></p>
+<table border="1">
+
+<tr>
+<td>Срок службы</td>
+<td>24 месяца (гарантия)</td>
+</tr>
+<tr>
+<td>Толщина</td>
+<td>100 мкм</td>
+</tr>
+<tr>
+<td>Ширина</td>
+<td>3 метра (в развороте)</td>
+</tr>
+<tr>
+<td>Цвет</td>
+<td>Оранжевый</td>
+</tr>
+
+</table>]]></description>
+<description lang="ua"><![CDATA[<p><b>Плівка теплична морозостійка &laquo;Інтерком&raquo; 24 місяці (100 мкм, 3х100 м)</b></p>
+<p><b>Помаранчева стабілізована плівка</b> &mdash; це сучасне рішення для стаціонарних парників. Завдяки введенню спеціальних домішок, матеріал набуває стійкості до ультрафіолету та низьких температур, що дозволяє експлуатувати його протягом 24 місяців (4 сезони).</p>
+
+<p><b>Ключові особливості</b></p>
+<ul>
+<li><b>Всесезонність:</b> Не потребує демонтажу на зиму, витримує морози та снігові навантаження (при правильному догляді).</li>
+<li><b>Економія часу:</b> Витрачайте час на вирощування, а не на щорічну заміну плівки.</li>
+<li><b>Спектральні властивості:</b> Помаранчевий колір забезпечує правильне розсіювання світла, необхідне для фотосинтезу.</li>
+</ul>
+<p><b>Специфікація</b></p>
+<table border="1">
+
+<tr>
+<td>Термін експлуатації</td>
+<td>24 місяці (гарантія)</td>
+</tr>
+<tr>
+<td>Товщина</td>
+<td>100 мкм</td>
+</tr>
+<tr>
+<td>Ширина</td>
+<td>3 метри (у розвороті)</td>
+</tr>
+<tr>
+<td>Колір</td>
+<td>Помаранчевий</td>
+</tr>
+
+</table>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9995" name="Ширина"><![CDATA[1.5]]></param>
+<param paramcode="10793" name="Кількість у рулоні"><![CDATA[100]]></param>
+<param paramcode="10207" name="Щільність" valuecode="738fd748baee63cd8572c2ca0b11c8de">100</param>
+<param paramcode="12411" name="Вид плівки" valuecode="1dc01d29d51eef2f438fdf6b99f922de">стабілізована</param>
+<param paramcode="9993" name="Колір" valuecode="k86pofjvxdhklcbp">помаранчевий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="10944" name="Основа" valuecode="gexppeub">поліетилен</param>
+<weight>20900</weight>
+<width>150</width>
+<height>150</height>
+<length>1550</length>
+</offer>
+<offer id="6786" available="true">
+<price>5719.68</price>
+<price_old>6226.68</price_old>
+<availability>in_stock</availability>
+<category code="3718">Плівка для теплиць</category>
+<attribute_set code="3718">Плівка для теплиць</attribute_set>
+<picture>https://images.prom.ua/7648182678_plenka-teplichnaya-polietilenovaya.jpg</picture>
+<picture>https://images.prom.ua/7648126795_plenka-teplichnaya-polietilenovaya.jpg</picture>
+<picture>https://images.prom.ua/7648208326_plenka-teplichnaya-polietilenovaya.jpg</picture>
+<picture>https://images.prom.ua/7617128349_plenka-teplichnaya-polietilenovaya.jpg</picture>
+<vendor code="950d51a41e4940d8b18eb764762961dd">RULON</vendor>
+<name lang="ru">Пленка тепличная полиэтиленовая 100 мкм 3х50 м стабилизированная УФ 12 месяцев</name>
+<name lang="ua">Плівка теплична поліетиленова 100 мкм 3х50 м стабілізована УФ 12 місяців</name>
+<description lang="ru"><![CDATA[<p><b>Плёнка тепличная полиэтиленовая 100 мкм, 3 &times; 50 м, УФ 12 месяцев</b></p>
+<p>Стабилизированная полиэтиленовая плёнка для парников, тоннелей и сезонного укрытия: ширина 3 м, длина 50 м, толщина 100 мкм &mdash; это 150 м&sup2; покрытия с одного рулона. Толщина 100 мкм &mdash; оптимум для конструкций, которые накрывают весной и снимают осенью: полотно достаточно прочное, чтобы выдержать сезон ветров и дождей, но легче и податливее 120 мкм, поэтому его проще натягивать на дуги и аккуратно сматывать после сбора урожая. УФ-стабилизатор в составе не даёт ультрафиолету разрушать структуру полиэтилена &mdash; плёнка отрабатывает полный сезон и не рассыпается на солнце к августу.</p>
+
+<p><b>Преимущества</b></p>
+<ul>
+<li>Толщина 100 мкм &mdash; прочная на сезон, при этом лёгкая в монтаже</li>
+<li>УФ-стабилизация 12 месяцев &mdash; полный сезон без замены полотна</li>
+<li>Рулон 3 &times; 50 м &mdash; 150 м&sup2; покрытия, хватает на несколько тоннелей</li>
+<li>Пропускает свет, необходимый для роста культур</li>
+<li>Легко натягивается на дуги &mdash; не &laquo;дубеет&raquo; и не заламывается</li>
+<li>Подходит для парников, тоннелей, рассадников и укрытия грядок</li>
+</ul>
+<p><b>Основные характеристики</b></p>
+<ul>
+<li>Тип: плёнка полиэтиленовая тепличная</li>
+<li>Толщина: 100 мкм</li>
+<li>Ширина: 3 м</li>
+<li>Длина в рулоне: 50 м</li>
+<li>Площадь рулона: 150 м&sup2;</li>
+<li>УФ-стабилизация: 12 месяцев</li>
+</ul>
+<p><b>Монтаж:</b> натягивайте плёнку в сухую безветренную погоду при плюсовой температуре &mdash; на холоде полиэтилен жёсткий и рвётся на креплениях. Крепите клипсами или через мягкую прокладку, чтобы не прорезать полотно на рёбрах каркаса.</p>
+<p><b>Хранение:</b> в свёрнутом виде, в сухом месте, без прямых солнечных лучей.</p>
+<p><b>Комплектация:</b> рулон плёнки &mdash; 1 шт.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Плівка теплична поліетиленова 100 мкм, 3 &times; 50 м, УФ 12 місяців</b></p>
+<p>Стабілізована поліетиленова плівка для парників, тунелів і сезонного укриття: ширина 3 м, довжина 50 м, товщина 100 мкм &mdash; це 150 м&sup2; покриття з одного рулону. Товщина 100 мкм &mdash; оптимум для конструкцій, які накривають навесні та знімають восени: полотно достатньо міцне, щоб витримати сезон вітрів і дощів, але легше й податливіше за 120 мкм, тому його простіше натягувати на дуги й акуратно змотувати після збору врожаю. УФ-стабілізатор у складі не дає ультрафіолету руйнувати структуру поліетилену &mdash; плівка відпрацьовує повний сезон і не розсипається на сонці до серпня.</p>
+
+<p><b>Переваги</b></p>
+<ul>
+<li>Товщина 100 мкм &mdash; міцна на сезон, при цьому легка в монтажі</li>
+<li>УФ-стабілізація 12 місяців &mdash; повний сезон без заміни полотна</li>
+<li>Рулон 3 &times; 50 м &mdash; 150 м&sup2; покриття, вистачає на кілька тунелів</li>
+<li>Пропускає світло, необхідне для росту культур</li>
+<li>Легко натягується на дуги &mdash; не &laquo;дубіє&raquo; і не заламується</li>
+<li>Підходить для парників, тунелів, розсадників і укриття грядок</li>
+</ul>
+<p><b>Основні характеристики</b></p>
+<ul>
+<li>Тип: плівка поліетиленова теплична</li>
+<li>Товщина: 100 мкм</li>
+<li>Ширина: 3 м</li>
+<li>Довжина в рулоні: 50 м</li>
+<li>Площа рулону: 150 м&sup2;</li>
+<li>УФ-стабілізація: 12 місяців</li>
+</ul>
+<p><b>Монтаж:</b> натягуйте плівку в суху безвітряну погоду при плюсовій температурі &mdash; на холоді поліетилен жорсткий і рветься на кріпленнях. Кріпіть кліпсами або через м&#39;яку прокладку, щоб не прорізати полотно на ребрах каркаса.</p>
+<p><b>Зберігання:</b> у згорнутому вигляді, у сухому місці, без прямого сонця.</p>
+<p><b>Комплектація:</b> рулон плівки &mdash; 1 шт.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9995" name="Ширина"><![CDATA[3]]></param>
+<param paramcode="10793" name="Кількість у рулоні"><![CDATA[50]]></param>
+<param paramcode="10207" name="Щільність" valuecode="738fd748baee63cd8572c2ca0b11c8de">100</param>
+<param paramcode="12411" name="Вид плівки" valuecode="1dc01d29d51eef2f438fdf6b99f922de">стабілізована</param>
+<param paramcode="9993" name="Колір" valuecode="cs4bekin">прозорий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="1172" name="Довжина"><![CDATA[50]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="10944" name="Основа" valuecode="gexppeub">поліетилен</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: плёнка полиэтиленовая тепличная; Толщина: 100 мкм; Ширина: 3 м; Длина в рулоне: 50 м; Площадь рулона: 150 м²; УФ-стабилизация: 12 месяцев]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: плівка поліетиленова теплична; Товщина: 100 мкм; Ширина: 3 м; Довжина в рулоні: 50 м; Площа рулону: 150 м²; УФ-стабілізація: 12 місяців]]></param>
+<weight>25000</weight>
+<width>160</width>
+<height>160</height>
+<length>1500</length>
+</offer>
+<offer id="566" available="true">
+<price>11468.83</price>
+<price_old>12142.1</price_old>
+<availability>in_stock</availability>
+<category code="3718">Плівка для теплиць</category>
+<attribute_set code="3718">Плівка для теплиць</attribute_set>
+<picture>https://images.prom.ua/7762982297_plenka-teplichnaya-usilennaya.jpg</picture>
+<picture>https://images.prom.ua/7015167808_plenka-teplichnaya-usilennaya.jpg</picture>
+<picture>https://images.prom.ua/6681471335_plenka-teplichnaya-usilennaya.jpg</picture>
+<picture>https://images.prom.ua/6395382040_plenka-teplichnaya-usilennaya.jpg</picture>
+<picture>https://images.prom.ua/6395413284_plenka-teplichnaya-usilennaya.jpg</picture>
+<picture>https://images.prom.ua/6395633415_plenka-teplichnaya-usilennaya.jpg</picture>
+<picture>https://images.prom.ua/6399768984_plenka-teplichnaya-usilennaya.jpg</picture>
+<vendor code="950d51a41e4940d8b18eb764762961dd">RULON</vendor>
+<name lang="ru">Пленка для теплиц усиленная RULON 200 мкм 6х50 м УФ 24 месяца рукав 3 м</name>
+<name lang="ua">Плівка для теплиць посилена RULON 200 мкм 6х50 м УФ 24 місяці рукав 3 м</name>
+<description lang="ru"><![CDATA[<p><b>Сверхпрочная теплическая пленка &laquo;RULON&raquo; 24 месяца (200 мкм, 6х50 м)</b></p>
+<p>Профессиональное решение для капитальных тепличных конструкций. <b>Пленка повышенной плотности 200 мкм</b> оранжевый цвет представляет собой &laquo;тяжеловесие&raquo; в линейке RULON и рассчитана на эксплуатацию в условиях экстремальных ветровых и снежных нагрузок.</p>
+
+<p><b>Преимущества эксплуатации</b></p>
+<ul>
+<li><b>Максимальная прочность:</b> Толщина 200 мкм обеспечивает высочайшую устойчивость к проколам, разрывам и истиранию о элементы каркаса.</li>
+<li><b>Долговечность:</b> Усиленная УФ-стабилизация на 24 месяца позволяет использовать пленку до 4 аграрных сезонов, включая зимовку на каркасе.</li>
+<li><b>Широкое покрытие:</b> Формат рукава 3 м после разрезания образует бесшовное полотно шириной 6 м, уменьшая количество стыков и повышая герметичность теплицы.</li>
+</ul>
+<p><b>Характеристики</b></p>
+<table border="1">
+
+<tr>
+<th>Параметр</th>
+<th>Значение</th>
+</tr>
+<tr>
+<td>Бренд</td>
+<td>RULON</td>
+</tr>
+<tr>
+<td>Тип</td>
+<td>Многолетняя, стабилизированная (оранжевая)</td>
+</tr>
+<tr>
+<td>Толщина</td>
+<td>200 мкм</td>
+</tr>
+<tr>
+<td>Ширина</td>
+<td>6.0 м (в развороте)</td>
+</tr>
+<tr>
+<td>Длина</td>
+<td>50 м</td>
+</tr>
+<tr>
+<td>Срок службы</td>
+<td>24 месяца (до 4 сезонов)</td>
+</tr>
+
+</table>]]></description>
+<description lang="ua"><![CDATA[<p><b>Надміцна теплична плівка &laquo;RULON&raquo; 24 місяці (200 мкм, 6х50 м)</b></p>
+<p>Професійне рішення для капітальних тепличних конструкцій. <b>Плівка підвищеної щільності 200 мкм</b> помаранчевого кольору є &laquo;важковаговиком&raquo; у лінійці RULON та розрахована на експлуатацію в умовах екстремальних вітрових і снігових навантажень.</p>
+
+<p><b>Переваги експлуатації</b></p>
+<ul>
+<li><b>Максимальна міцність:</b> Товщина 200 мкм забезпечує найвищу стійкість до проколів, розривів і стирання об елементи каркаса.</li>
+<li><b>Довговічність:</b> Посилена УФ-стабілізація на 24 місяці дозволяє використовувати плівку до 4 аграрних сезонів, включно з зимівлею на каркасі.</li>
+<li><b>Широке покриття:</b> Формат рукава 3 м після розрізання утворює безшовне полотно шириною 6 м, зменшуючи кількість стиків та підвищуючи герметичність теплиці.</li>
+</ul>
+<p><b>Характеристики</b></p>
+<table border="1">
+
+<tr>
+<th>Параметр</th>
+<th>Значення</th>
+</tr>
+<tr>
+<td>Бренд</td>
+<td>RULON</td>
+</tr>
+<tr>
+<td>Тип</td>
+<td>Багаторічна, стабілізована (помаранчева)</td>
+</tr>
+<tr>
+<td>Товщина</td>
+<td>200 мкм</td>
+</tr>
+<tr>
+<td>Ширина</td>
+<td>6,0 м (у розвороті)</td>
+</tr>
+<tr>
+<td>Довжина</td>
+<td>50 м</td>
+</tr>
+<tr>
+<td>Термін служби</td>
+<td>24 місяці (до 4 сезонів)</td>
+</tr>
+
+</table>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9995" name="Ширина"><![CDATA[3]]></param>
+<param paramcode="10793" name="Кількість у рулоні"><![CDATA[50]]></param>
+<param paramcode="10207" name="Щільність" valuecode="2bee4ac67d820668e1e61b287a4447e2">200</param>
+<param paramcode="12411" name="Вид плівки" valuecode="0b9ba09729ae1a25a61131dafeaf12af">рукав</param>
+<param paramcode="9993" name="Колір" valuecode="k86pofjvxdhklcbp">помаранчевий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="1172" name="Довжина"><![CDATA[50]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="10944" name="Основа" valuecode="gexppeub">поліетилен</param>
+<weight>48300</weight>
+<width>240</width>
+<height>1550</height>
+<length>240</length>
+</offer>
+<offer id="587" available="true">
+<price>5651.35</price>
+<price_old>6146.4</price_old>
+<availability>in_stock</availability>
+<category code="3718">Плівка для теплиць</category>
+<attribute_set code="3718">Плівка для теплиць</attribute_set>
+<picture>https://images.prom.ua/7694321455_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/7015171973_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/6681471335_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/6395382040_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/6395413284_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/6395633415_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<vendor code="950d51a41e4940d8b18eb764762961dd">RULON</vendor>
+<name lang="ru">Пленка для теплиц стабилизированная 100 мкм рукав 3 м 6х50 м УФ 24 месяца</name>
+<name lang="ua">Плівка для теплиць стабілізована 100 мкм рукав 3 м 6х50 м УФ 24 місяці</name>
+<description lang="ru"><![CDATA[<p><b>🌱 Плёнка тепличная стабилизированная, 100 мкм, рукав 3 м / разворот 6 &times; 50 м</b></p><p>Широкая тепличная плёнка для крупногабаритных теплиц и фермерских тоннелей. Поставляется рукавом 3 метра, который разворачивается до <b>6 метров сплошного полотна</b> &mdash; это 300 м&sup2; покрытия без единого шва. Бесшовность здесь не косметика: каждый стык &mdash; это место, где тепло уходит наружу, а вода и ветер заходят внутрь. Одним полотном накрывается вся арка тоннеля.</p><p>Толщина 100 мкм держит ветровую нагрузку и натяжение на дугах. Главное &mdash; <b>УФ-стабилизатор на 24 месяца</b>: он не даёт ультрафиолету разрушать структуру полиэтилена, поэтому плёнка отрабатывает два полных сезона без перекрытия теплицы. Оранжевый цвет &mdash; это заводская маркировка серии со стабилизацией на два года.</p><p>💪 <b>Преимущества</b></p><ul><li><b>Разворот 6 м</b> &mdash; бесшовное покрытие арочной теплицы, 300 м&sup2; с рулона</li><li><b>УФ-стабилизация 24 месяца</b> &mdash; два сезона вместо одного</li><li><b>Толщина 100 мкм</b> &mdash; держит ветер и натяжение на дугах</li><li><b>Рукав 3 м</b> &mdash; компактный в перевозке, разворачивается на месте</li><li><b>Устойчивость к перепадам температур</b></li></ul><p>🏡 <b>Где пригодится</b></p><ul>
+<li>Фермерские теплицы и арочные тоннели</li>
+<li>Крупногабаритные конструкции, где важно отсутствие швов</li>
+<li>Парники и временные укрытия на два сезона</li>
+<li>Защита посадок от ветра и дождя</li>
+</ul><p>📋 <b>Основные характеристики</b></p><ul>
+<li>Тип: плёнка полиэтиленовая тепличная стабилизированная</li>
+<li>Форма: рукав</li>
+<li>Ширина сложенная: 3 м</li>
+<li>Ширина в развороте: 6 м</li>
+<li>Длина в рулоне: 50 м</li>
+<li>Площадь в развороте: 300 м&sup2;</li>
+<li>Толщина: 100 мкм</li>
+<li>Срок службы: 24 месяца</li>
+</ul>]]></description>
+<description lang="ua"><![CDATA[<p><b>🌱 Плівка теплична стабілізована, 100 мкм, рукав 3 м / розворот 6 &times; 50 м</b></p><p>Широка теплична плівка для великогабаритних теплиць і фермерських тунелів. Постачається рукавом 3 метри, який розгортається до <b>6 метрів суцільного полотна</b> &mdash; це 300 м&sup2; покриття без жодного шва. Безшовність тут не косметика: кожен стик &mdash; це місце, де тепло йде назовні, а вода й вітер заходять усередину. Одним полотном накривається вся арка тунелю.</p><p>Товщина 100 мкм тримає вітрове навантаження й натяг на дугах. Головне &mdash; <b>УФ-стабілізатор на 24 місяці</b>: він не дає ультрафіолету руйнувати структуру поліетилену, тому плівка відпрацьовує два повні сезони без перекриття теплиці. Помаранчевий колір &mdash; це заводське маркування серії зі стабілізацією на два роки.</p><p>💪 <b>Переваги</b></p><ul>
+<li><b>Розворот 6 м</b> &mdash; безшовне покриття арочної теплиці, 300 м&sup2; з рулону</li>
+<li><b>УФ-стабілізація 24 місяці</b> &mdash; два сезони замість одного</li>
+<li><b>Товщина 100 мкм</b> &mdash; тримає вітер і натяг на дугах</li>
+<li><b>Рукав 3 м</b> &mdash; компактний у перевезенні, розгортається на місці</li>
+<li><b>Стійкість до перепадів температур</b></li>
+<li><b>Пропускає світло, потрібне для росту культур</b></li>
+</ul><p>🏡 <b>Де знадобиться</b></p><ul>
+<li>Фермерські теплиці й арочні тунелі</li>
+<li>Великогабаритні конструкції, де важлива відсутність швів</li>
+<li>Парники й тимчасові укриття на два сезони</li>
+<li>Захист посадок від вітру й дощу</li>
+</ul><p>📋 <b>Основні характеристики</b></p><ul>
+<li>Тип: плівка поліетиленова теплична стабілізована</li>
+<li>Форма: рукав</li>
+<li>Ширина складена: 3 м</li>
+<li>Ширина в розвороті: 6 м</li>
+<li>Довжина в рулоні: 50 м</li>
+<li>Площа в розвороті: 300 м&sup2;</li>
+<li>Товщина: 100 мкм</li>
+<li>Термін служби: 24 місяці</li>
+</ul>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9995" name="Ширина"><![CDATA[3]]></param>
+<param paramcode="10793" name="Кількість у рулоні"><![CDATA[50]]></param>
+<param paramcode="10207" name="Щільність" valuecode="738fd748baee63cd8572c2ca0b11c8de">100</param>
+<param paramcode="12411" name="Вид плівки" valuecode="1dc01d29d51eef2f438fdf6b99f922de,0b9ba09729ae1a25a61131dafeaf12af">стабілізована, рукав</param>
+<param paramcode="9993" name="Колір" valuecode="k86pofjvxdhklcbp">помаранчевий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="10944" name="Основа" valuecode="gexppeub">поліетилен</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: плёнка полиэтиленовая тепличная стабилизированная; Форма: рукав; Ширина сложенная: 3 м; Ширина в развороте: 6 м; Длина в рулоне: 50 м; Площадь в развороте: 300 м²; Толщина: 100 мкм; Срок службы: 24 месяца]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: плівка поліетиленова теплична стабілізована; Форма: рукав; Ширина складена: 3 м; Ширина в розвороті: 6 м; Довжина в рулоні: 50 м; Площа в розвороті: 300 м²; Товщина: 100 мкм; Термін служби: 24 місяці]]></param>
+<weight>25200</weight>
+<width>170</width>
+<height>170</height>
+<length>1600</length>
+</offer>
+<offer id="564" available="true">
+<price>8229.03</price>
+<price_old>9026.46</price_old>
+<availability>in_stock</availability>
+<category code="3718">Плівка для теплиць</category>
+<attribute_set code="3718">Плівка для теплиць</attribute_set>
+<picture>https://images.prom.ua/7694342841_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/7015162513_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/6681471338_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/6395374929_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/6395413284_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/6395633415_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/6399768984_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/6399769349_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<vendor code="950d51a41e4940d8b18eb764762961dd">RULON</vendor>
+<name lang="ru">Пленка для теплиц стабилизированная 120 мкм рукав 1,5 м 3х100 м УФ 12 месяцев Желтая</name>
+<name lang="ua">Плівка для теплиць стабілізована 120 мкм рукав 1,5 м 3х100 м УФ 12 місяців Жовта</name>
+<description lang="ru"><![CDATA[<p><b>🌱 Плёнка тепличная стабилизированная, 120 мкм, рукав 1,5 м / разворот 3 &times; 100 м</b></p><p>Классическое решение для укрытия теплиц и парников среднего размера. Поставляется рукавом 1,5 метра, который после разрезания даёт <b>полотно 3 метра</b> &mdash; это 300 м&sup2; покрытия с одного рулона. Три метра сплошной ширины закрывают типовую дачную теплицу или тоннель без продольных стыков, а каждый лишний стык &mdash; это место, где тепло уходит наружу, а вода и ветер заходят внутрь.</p><p>💪 <b>Преимущества</b></p><ul><li><b>Разворот 3 м</b> &mdash; теплица накрывается без продольных стыков</li><li><b>Рулон 100 м</b> &mdash; 300 м&sup2; покрытия, хватает на несколько конструкций</li><li><b>УФ-стабилизация 12 месяцев</b> на пакете HALS</li><li><b>Толщина 120 мкм</b> &mdash; баланс эластичности и прочности</li></ul><p>🏡 <b>Где пригодится</b></p><ul>
+<li>Дачные и фермерские теплицы среднего размера</li>
+<li>Арочные тоннели и парники</li>
+<li>Сезонное укрытие грядок</li>
+<li>Защита посадок от ветра, дождя и града</li>
+</ul><p>📋 <b>Основные характеристики</b></p><ul>
+<li>Тип: плёнка полиэтиленовая тепличная стабилизированная</li>
+<li>Цвет: жёлтый</li>
+<li>Форма: рукав</li>
+<li>Ширина сложенная: 1,5 м</li>
+<li>Ширина в развороте: 3 м</li>
+<li>Длина в рулоне: 100 м</li>
+<li>Площадь в развороте: 300 м&sup2;</li>
+<li>Толщина: 120 мкм</li>
+<li>Срок стабилизации: 12 месяцев</li>
+</ul>]]></description>
+<description lang="ua"><![CDATA[<p><b>🌱 Плівка теплична стабілізована, 120 мкм, рукав 1,5 м / розворот 3 &times; 100 м</b></p><p>Класичне рішення для укриття теплиць і парників середнього розміру. Постачається рукавом 1,5 метра, який після розрізання дає <b>полотно 3 метри</b> &mdash; це 300 м&sup2; покриття з одного рулону. Три метри суцільної ширини закривають типову дачну теплицю або тунель без поздовжніх стиків, а кожен зайвий стик &mdash; це місце, де тепло йде назовні, а вода й вітер заходять усередину.</p><p>Товщина 120 мкм тримає баланс: полотно достатньо еластичне, щоб зручно натягуватися на дуги, і достатньо міцне, щоб витримати вітер і зливу. <b>УФ-стабілізація на 12 місяців</b> побудована на пакеті стабілізаторів HALS &mdash; це присадки, які перехоплюють руйнівну дію ультрафіолету й не дають поліетилену розсипатися на сонці вже до серпня. Жовтий колір &mdash; заводське маркування стабілізованої серії.</p><p>💪 <b>Переваги</b></p><ul><li><b>Розворот 3 м</b> &mdash; теплиця накривається без поздовжніх стиків</li><li><b>Рулон 100 м</b> &mdash; 300 м&sup2; покриття, вистачає на кілька конструкцій</li><li><b>УФ-стабілізація 12 місяців</b> на пакеті HALS</li><li><b>Товщина 120 мкм</b> &mdash; баланс еластичності й міцності</li></ul><p>🏡 <b>Де знадобиться</b></p><ul>
+<li>Дачні та фермерські теплиці середнього розміру</li>
+<li>Арочні тунелі й парники</li>
+<li>Сезонне укриття грядок</li>
+<li>Захист посадок від вітру, дощу й граду</li>
+</ul><p>📋 <b>Основні характеристики</b></p><ul>
+<li>Тип: плівка поліетиленова теплична стабілізована</li>
+<li>Колір: жовтий</li>
+<li>Форма: рукав</li>
+<li>Ширина складена: 1,5 м</li>
+<li>Ширина в розвороті: 3 м</li>
+<li>Довжина в рулоні: 100 м</li>
+<li>Площа в розвороті: 300 м&sup2;</li>
+<li>Товщина: 120 мкм</li>
+<li>Термін стабілізації: 12 місяців</li>
+</ul>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9995" name="Ширина"><![CDATA[1.5]]></param>
+<param paramcode="10793" name="Кількість у рулоні"><![CDATA[100]]></param>
+<param paramcode="10207" name="Щільність" valuecode="53717467ad7f69ef9b3e26c1fd8a64a3">120</param>
+<param paramcode="12411" name="Вид плівки" valuecode="1dc01d29d51eef2f438fdf6b99f922de,0b9ba09729ae1a25a61131dafeaf12af">стабілізована, рукав</param>
+<param paramcode="9993" name="Колір" valuecode="kabzimuu">жовтий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ji7xemhv">жовтий</param>
+<param paramcode="10944" name="Основа" valuecode="gexppeub">поліетилен</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: плёнка полиэтиленовая тепличная стабилизированная; Цвет: жёлтый; Форма: рукав; Ширина сложенная: 1,5 м; Ширина в развороте: 3 м; Длина в рулоне: 100 м; Площадь в развороте: 300 м²; Толщина: 120 мкм; Срок стабилизации: 12 месяцев]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: плівка поліетиленова теплична стабілізована; Колір: жовтий; Форма: рукав; Ширина складена: 1,5 м; Ширина в розвороті: 3 м; Довжина в рулоні: 100 м; Площа в розвороті: 300 м²; Товщина: 120 мкм; Термін стабілізації: 12 місяців]]></param>
+<weight>29000</weight>
+<width>190</width>
+<height>1550</height>
+<length>190</length>
+</offer>
+<offer id="569" available="false">
+<price>8006.14</price>
+<price_old>8530.43</price_old>
+<availability>out_of_stock</availability>
+<category code="3718">Плівка для теплиць</category>
+<attribute_set code="3718">Плівка для теплиць</attribute_set>
+<picture>https://images.prom.ua/7694345439_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/7015170137_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/6681471332_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/6395406436_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/6395382040_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/6395413284_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/6395656828_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/6390075935_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<picture>https://images.prom.ua/6399770489_plenka-teplichnaya-stabilizirovannaya.jpg</picture>
+<vendor code="950d51a41e4940d8b18eb764762961dd">RULON</vendor>
+<name lang="ru">Пленка для теплиц стабилизированная 120 мкм рукав 3 м 6х50 м УФ 36 месяцев Розовая</name>
+<name lang="ua">Плівка для теплиць стабілізована 120 мкм рукав 3 м 6х50 м УФ 36 місяців Рожева</name>
+<description lang="ru"><![CDATA[<p><b>🌸 Плёнка тепличная стабилизированная розовая, 120 мкм, рукав 3 м / разворот 6 &times; 50 м</b></p><p>Долговечная тепличная плёнка для тех, кто не хочет перекрывать теплицу каждую весну. Стандартная рабочая толщина 120 мкм плюс <b>усиленный пакет УФ-стабилизации на 36 месяцев</b> &mdash; это втрое больший ресурс, чем у обычной сезонной плёнки. Три года одно полотно держит теплицу, а не одно лето.</p><p>Поставляется рукавом 3 метра, который после разрезания даёт <b>сплошное полотно 6 метров</b> &mdash; 300 м&sup2; покрытия без продольных стыков. Каждый стык на теплице это потеря тепла и место, куда заходит вода, поэтому широкое полотно работает не только на скорость монтажа, но и на микроклимат внутри.</p><p>💪 <b>Преимущества</b></p><ul><li><b>Стабилизация 36 месяцев</b> &mdash; три года вместо одного сезона</li><li><b>Разворот 6 м</b> &mdash; 300 м&sup2; без продольных стыков</li><li><b>Толщина 120 мкм</b> &mdash; держит ветер, ливень и натяжение на дугах</li><li><b>Рассеянное светопропускание</b> &mdash; равномерное освещение без ожогов на листьях</li></ul><p>🏡 <b>Где пригодится</b></p><ul>
+<li>Стационарные теплицы, которые накрывают надолго</li>
+<li>Фермерские тоннели и крупногабаритные конструкции</li>
+<li>Хозяйства, где ежегодная замена плёнки невыгодна</li>
+<li>Защита посадок от ветра, дождя и града</li>
+</ul><p>📋 <b>Основные характеристики</b></p><ul>
+<li>Тип: плёнка полиэтиленовая тепличная стабилизированная, многолетняя</li>
+<li>Цвет: розовый</li>
+<li>Форма: рукав</li>
+<li>Ширина сложенная: 3 м</li>
+<li>Ширина в развороте: 6 м</li>
+<li>Длина в рулоне: 50 м</li>
+<li>Площадь покрытия: 300 м&sup2;</li>
+<li>Толщина: 120 мкм</li>
+<li>Срок стабилизации: 36 месяцев</li>
+</ul>]]></description>
+<description lang="ua"><![CDATA[<p><b>🌸 Плівка теплична стабілізована рожева, 120 мкм, рукав 3 м / розворот 6 &times; 50 м</b></p><p>Довговічна теплична плівка для тих, хто не хоче перекривати теплицю щовесни. Стандартна робоча товщина 120 мкм плюс <b>посилений пакет УФ-стабілізації на 36 місяців</b> &mdash; це втричі довший ресурс, ніж у звичайної сезонної плівки. Три роки одне полотно тримає теплицю, а не одне літо.</p><p>Постачається рукавом 3 метри, який після розрізання дає <b>суцільне полотно 6 метрів</b> &mdash; 300 м&sup2; покриття без поздовжніх стиків. Кожен стик на теплиці це втрата тепла й місце, куди заходить вода, тож широке полотно працює не тільки на швидкість монтажу, а й на мікроклімат усередині.</p><p>💪 <b>Переваги</b></p><ul><li><b>Стабілізація 36 місяців</b> &mdash; три роки замість одного сезону</li><li><b>Розворот 6 м</b> &mdash; 300 м&sup2; без поздовжніх стиків</li><li><b>Товщина 120 мкм</b> &mdash; тримає вітер, зливу й натяг на дугах</li><li><b>Розсіяне світлопропускання</b> &mdash; рівномірне освітлення без опіків на листі</li></ul><p>🏡 <b>Де знадобиться</b></p><ul>
+<li>Стаціонарні теплиці, які накривають надовго</li>
+<li>Фермерські тунелі й великогабаритні конструкції</li>
+<li>Господарства, де щорічна заміна плівки невигідна</li>
+<li>Захист посадок від вітру, дощу й граду</li>
+</ul><p>📋 <b>Основні характеристики</b></p><ul>
+<li>Тип: плівка поліетиленова теплична стабілізована, багаторічна</li>
+<li>Колір: рожевий</li>
+<li>Форма: рукав</li>
+<li>Ширина складена: 3 м</li>
+<li>Ширина в розвороті: 6 м</li>
+<li>Довжина в рулоні: 50 м</li>
+<li>Площа покриття: 300 м&sup2;</li>
+<li>Товщина: 120 мкм</li>
+<li>Термін стабілізації: 36 місяців</li>
+</ul>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9995" name="Ширина"><![CDATA[3]]></param>
+<param paramcode="10793" name="Кількість у рулоні"><![CDATA[50]]></param>
+<param paramcode="10207" name="Щільність" valuecode="53717467ad7f69ef9b3e26c1fd8a64a3">120</param>
+<param paramcode="12411" name="Вид плівки" valuecode="1dc01d29d51eef2f438fdf6b99f922de,0b9ba09729ae1a25a61131dafeaf12af">стабілізована, рукав</param>
+<param paramcode="9993" name="Колір" valuecode="pq7innsvwoedxtbh">рожевий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="10944" name="Основа" valuecode="gexppeub">поліетилен</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: плёнка полиэтиленовая тепличная стабилизированная, многолетняя; Цвет: розовый; Форма: рукав; Ширина сложенная: 3 м; Ширина в развороте: 6 м; Длина в рулоне: 50 м; Площадь покрытия: 300 м²; Толщина: 120 мкм; Срок стабилизации: 36 месяцев]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: плівка поліетиленова теплична стабілізована, багаторічна; Колір: рожевий; Форма: рукав; Ширина складена: 3 м; Ширина в розвороті: 6 м; Довжина в рулоні: 50 м; Площа покриття: 300 м²; Товщина: 120 мкм; Термін стабілізації: 36 місяців]]></param>
+<weight>29000</weight>
+<width>190</width>
+<height>1550</height>
+<length>190</length>
+</offer>
+<offer id="6792" available="true">
+<price>7049.23</price>
+<price_old>7661.15</price_old>
+<availability>in_stock</availability>
+<category code="3718">Плівка для теплиць</category>
+<attribute_set code="3718">Плівка для теплиць</attribute_set>
+<picture>https://images.prom.ua/7648099399_plenka-teplichnaya-polietilenovaya.jpg</picture>
+<picture>https://images.prom.ua/7648107199_plenka-teplichnaya-polietilenovaya.jpg</picture>
+<picture>https://images.prom.ua/7648126795_plenka-teplichnaya-polietilenovaya.jpg</picture>
+<picture>https://images.prom.ua/7582064713_plenka-teplichnaya-polietilenovaya.jpg</picture>
+<vendor code="950d51a41e4940d8b18eb764762961dd">RULON</vendor>
+<name lang="ru">Пленка тепличная полиэтиленовая 120 мкм 3х50 м стабилизированная УФ 24 месяца</name>
+<name lang="ua">Плівка теплична поліетиленова 120 мкм 3х50 м стабілізована УФ 24 місяці</name>
+<description lang="ru"><![CDATA[<p><b>Плёнка тепличная полиэтиленовая 120 мкм, 3 &times; 50 м, УФ 24 месяца</b></p>
+<p>Стабилизированная полиэтиленовая плёнка для теплиц, парников и тоннелей: ширина 3 м, длина 50 м, толщина 120 мкм &mdash; это 150 м&sup2; покрытия с одного рулона. Толщина 120 мкм &mdash; рабочий диапазон для стационарной теплицы: плёнка держит ветер и ливень, не рвётся на креплениях и не вытягивается за сезон, как тонкие 60&mdash;80 мкм. Главное &mdash; УФ-стабилизатор в составе: он не даёт ультрафиолету разрушать структуру полиэтилена, поэтому плёнка служит 24 месяца, то есть два полных сезона без перекрытия теплицы.</p>
+
+<p><b>Преимущества</b></p>
+<ul>
+<li>Толщина 120 мкм &mdash; выдерживает ветровую нагрузку и не рвётся на дугах</li>
+<li>УФ-стабилизация &mdash; 24 месяца службы вместо одного сезона</li>
+<li>Рулон 3 &times; 50 м &mdash; 150 м&sup2; покрытия, хватает на теплицу или несколько тоннелей</li>
+<li>Пропускает свет, необходимый для роста культур</li>
+<li>Не желтеет и не рассыпается на солнце к концу первого лета</li>
+<li>Легко крепится к деревянному и металлическому каркасу</li>
+</ul>
+<p><b>Основные характеристики</b></p>
+<ul>
+<li>Тип: плёнка полиэтиленовая тепличная</li>
+<li>Толщина: 120 мкм</li>
+<li>Ширина: 3 м</li>
+<li>Длина в рулоне: 50 м</li>
+<li>Площадь рулона: 150 м&sup2;</li>
+<li>УФ-стабилизация: 24 месяца</li>
+</ul>
+<p><b>Монтаж:</b> натягивайте плёнку в сухую безветренную погоду при плюсовой температуре &mdash; на холоде полиэтилен жёсткий и рвётся на креплениях. Крепите клипсами или через мягкую прокладку, чтобы не прорезать полотно на рёбрах каркаса.</p>
+<p><b>Хранение:</b> в свёрнутом виде, в сухом месте, без прямых солнечных лучей.</p>
+<p><b>Комплектация:</b> рулон плёнки &mdash; 1 шт.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Плівка теплична поліетиленова 120 мкм, 3 &times; 50 м, УФ 24 місяці</b></p>
+<p>Стабілізована поліетиленова плівка для теплиць, парників і тунелів: ширина 3 м, довжина 50 м, товщина 120 мкм &mdash; це 150 м&sup2; покриття з одного рулону. Товщина 120 мкм &mdash; робочий діапазон для стаціонарної теплиці: плівка тримає вітер і зливу, не рветься на кріпленнях і не витягується за сезон, як тонкі 60&mdash;80 мкм. Головне &mdash; УФ-стабілізатор у складі: він не дає ультрафіолету руйнувати структуру поліетилену, тому плівка служить 24 місяці, тобто два повні сезони без перекриття теплиці.</p>
+
+<p><b>Переваги</b></p>
+<ul>
+<li>Товщина 120 мкм &mdash; витримує вітрове навантаження і не рветься на дугах</li>
+<li>УФ-стабілізація &mdash; 24 місяці служби замість одного сезону</li>
+<li>Рулон 3 &times; 50 м &mdash; 150 м&sup2; покриття, вистачає на теплицю або кілька тунелів</li>
+<li>Пропускає світло, необхідне для росту культур</li>
+<li>Не жовкне і не розсипається на сонці до кінця першого літа</li>
+<li>Легко кріпиться до дерев&#39;яного і металевого каркаса</li>
+</ul>
+<p><b>Основні характеристики</b></p>
+<ul>
+<li>Тип: плівка поліетиленова теплична</li>
+<li>Товщина: 120 мкм</li>
+<li>Ширина: 3 м</li>
+<li>Довжина в рулоні: 50 м</li>
+<li>Площа рулону: 150 м&sup2;</li>
+<li>УФ-стабілізація: 24 місяці</li>
+</ul>
+<p><b>Монтаж:</b> натягуйте плівку в суху безвітряну погоду при плюсовій температурі &mdash; на холоді поліетилен жорсткий і рветься на кріпленнях. Кріпіть кліпсами або через м&#39;яку прокладку, щоб не прорізати полотно на ребрах каркаса.</p>
+<p><b>Зберігання:</b> у згорнутому вигляді, у сухому місці, без прямого сонця.</p>
+<p><b>Комплектація:</b> рулон плівки &mdash; 1 шт.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="9995" name="Ширина"><![CDATA[3]]></param>
+<param paramcode="10793" name="Кількість у рулоні"><![CDATA[50]]></param>
+<param paramcode="10207" name="Щільність" valuecode="53717467ad7f69ef9b3e26c1fd8a64a3">120</param>
+<param paramcode="12411" name="Вид плівки" valuecode="1dc01d29d51eef2f438fdf6b99f922de">стабілізована</param>
+<param paramcode="9993" name="Колір" valuecode="cs4bekin">прозорий</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="1172" name="Довжина"><![CDATA[50]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="10944" name="Основа" valuecode="gexppeub">поліетилен</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: плёнка полиэтиленовая тепличная; Толщина: 120 мкм; Ширина: 3 м; Длина в рулоне: 50 м; Площадь рулона: 150 м²; УФ-стабилизация: 24 месяца]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: плівка поліетиленова теплична; Товщина: 120 мкм; Ширина: 3 м; Довжина в рулоні: 50 м; Площа рулону: 150 м²; УФ-стабілізація: 24 місяці]]></param>
+<weight>16500</weight>
+<width>160</width>
+<height>160</height>
+<length>1550</length>
+</offer>
+</offers>
+</yml_catalog>
