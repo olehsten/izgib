@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 07:41">
+<offers>
+<offer id="6542" available="true">
+<price>66.59</price>
+<price_old>72.71</price_old>
+<availability>in_stock</availability>
+<category code="3529">Вимикачі</category>
+<attribute_set code="3529">Вимикачі</attribute_set>
+<picture>https://images.prom.ua/7972040685_vimikach-2-kl.jpg</picture>
+<picture>https://images.prom.ua/7616946471_vimikach-2-kl.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Выключатель двухклавишный 6 А Пралеска А5 6-134</name>
+<name lang="ua">Вимикач двоклавішний 6 А Пралеска А5 6-134</name>
+<description lang="ru"><![CDATA[<p><b>Выключатель двухклавишный 6 А «Пралеска» (А5 6-134)</b></p><p>Двумя клавишами удобно управлять люстрой с двумя группами ламп или двумя светильниками из одного места. Включаете половину ламп или все сразу и не тратите лишнее электричество.</p><p>Выключатель серии «Пралеска» рассчитан на ток до 6 А. Этого достаточно для освещения в комнате, коридоре или кухне.</p><p><b>Преимущества</b></p><ul><li>Две линии света в одном корпусе</li><li>Простая и привычная конструкция</li><li>Экономия электричества</li><li>Подходит для ремонта и новой проводки</li></ul><p><b>Где пригодится</b></p><ul><li>Люстра с двумя группами ламп</li><li>Ванная и туалет с одного места</li><li>Дача, гараж, подсобка</li><li>Замена старого выключателя</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: выключатель</li><li>Количество клавиш: 2</li><li>Номинальный ток: 6 А</li><li>Серия: «Пралеска»</li><li>Артикул производителя: А5 6-134</li></ul><p><b>Безопасность:</b> перед монтажом отключите автомат и проверьте отсутствие напряжения пробником. Если нет опыта, доверьте подключение электрику.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Вимикач двоклавішний 6 А «Пралеска» (А5 6-134)</b></p><p>Двома клавішами зручно керувати люстрою з двома групами ламп або двома світильниками з одного місця. Вмикаєте половину ламп або всі одразу й не витрачаєте зайву електрику.</p><p>Вимикач серії «Пралеска» розрахований на струм до 6 А. Цього достатньо для освітлення в кімнаті, коридорі чи кухні.</p><p><b>Переваги</b></p><ul><li>Дві лінії світла в одному корпусі</li><li>Проста та звична конструкція</li><li>Економія електрики</li><li>Підходить для ремонту й нової проводки</li></ul><p><b>Де знадобиться</b></p><ul><li>Люстра з двома групами ламп</li><li>Ванна й туалет з одного місця</li><li>Дача, гараж, комірчина</li><li>Заміна старого вимикача</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: вимикач</li><li>Кількість клавіш: 2</li><li>Номінальний струм: 6 А</li><li>Серія: «Пралеска»</li><li>Артикул виробника: А5 6-134</li></ul><p><b>Безпека:</b> перед монтажем вимкніть автомат і перевірте відсутність напруги пробником. Якщо немає досвіду, довірте підключення електрику.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[А5 6-134]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6022" name="Комплектація виробу" valuecode="c7aa3efac8bee2b4639b108003e4dd96">виріб у зборі</param>
+<param paramcode="78" name="Колір виробника" valuecode="ophru6z8">білий</param>
+<param paramcode="2987" name="Кількість клавіш" valuecode="bb815dd761523cf96944fb835c9f5f23">двоклавішний</param>
+<param paramcode="6351" name="Ступінь захисту" valuecode="9fbf26a5b78a9c4b1fcc8b6215792c66">IP20</param>
+<param paramcode="12097" name="Базовий колір" valuecode="cb8a8dc6861023bc621f964a491c94d4">білий</param>
+<param paramcode="6297" name="Тип монтажу" valuecode="5fa299f92abb0534d23e7bbc06a06b8c">прихований</param>
+<param paramcode="1120" name="Призначення" valuecode="6476280f5144f5be9fe270fbc31898f0,289d78ad4732a6cc2f4d5cfd72f193f3,c96cf52b87de7d2a8759e229dedd652c">для кімнати, для ремонту, для приміщення</param>
+<param paramcode="6164" name="Підсвітка" valuecode="990caf0a656758d8580d589013ef7a42">без підсвітки</param>
+<param paramcode="6050" name="Матеріал корпусу" valuecode="8bdf74da281553a40ec25e899f03ddda">ABS-пластик</param>
+<param paramcode="2231" name="Тип вимикача" valuecode="4af2d8e06a1a867097f4969f7e933ffd">звичайний</param>
+<param paramcode="50" name="Тип" valuecode="d4da53d936896c219a4e0489d52d8384">вимикач</param>
+<param paramcode="2222" name="Форма" valuecode="ca82d89fcdb045f4fca8c9e7f535eb42">квадратна</param>
+<param paramcode="2906" name="Спосіб підключення" valuecode="0390b7941b05d857cf735c09a1bce356">дротове</param>
+<param paramcode="4854" name="Дизайн " valuecode="6de88280369cfca0f966cffbdaac3134">класика</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: выключатель; Количество клавиш: 2; Номинальный ток: 6 А; Серия: Пралеска]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: вимикач; Кількість клавіш: 2; Номінальний струм: 6 А; Серія: Пралеска]]></param>
+<weight>100</weight>
+<width>80</width>
+<height>55</height>
+<length>80</length>
+</offer>
+</offers>
+</yml_catalog>
