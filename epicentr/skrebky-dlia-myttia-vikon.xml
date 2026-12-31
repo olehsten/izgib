@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 09:07">
+<offers>
+<offer id="4700" available="false">
+<price>80.86</price>
+<price_old>85.23</price_old>
+<availability>out_of_stock</availability>
+<category code="9154">Скребки для миття вікон</category>
+<attribute_set code="9154">Скребки для миття вікон</attribute_set>
+<picture>https://images.prom.ua/8015358645_vodozgin-mastertool-200h260.jpg</picture>
+<picture>https://images.prom.ua/6384857321_vodozgin-mastertool-200h260.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Водосгон MASTERTOOL 200х260 мм с ручкой с TPR покрытием</name>
+<name lang="ua">Водозгін MASTERTOOL 200х260 мм з ручкою з TPR покриттям</name>
+<description lang="ru"><![CDATA[<p><b>Водосгон MASTERTOOL 200×260 мм с ручкой TPR</b></p><p>Водосгон снимает воду и моющий раствор со стекла одним движением, без разводов и капель. Им быстро моют окна, витрины, зеркала, кафель и стенки душевой кабины.</p><p>Рабочая ширина около 200 мм, общий размер 200×260 мм. Ручка с покрытием TPR не скользит в мокрой руке.</p><p><b>Преимущества</b></p><ul><li>Стекло без разводов</li><li>Нескользящая ручка TPR</li><li>Быстрая работа на больших окнах</li><li>Компактный размер</li></ul><p><b>Где пригодится</b></p><ul><li>Окна и балконы</li><li>Витрины и стеклянные двери</li><li>Душевые кабины и зеркала</li><li>Кафель на кухне и в ванной</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: водосгон ручной</li><li>Размер: 200×260 мм</li><li>Ручка: с покрытием TPR</li><li>Бренд: MASTERTOOL</li><li>Артикул: 84-0006</li></ul><p><b>Совет:</b> ведите водосгон сверху вниз с небольшим наклоном и после каждого прохода вытирайте резинку сухой тряпкой. Тогда на стекле не останется полос.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Водозгін MASTERTOOL 200×260 мм з ручкою TPR</b></p><p>Водозгін знімає воду й мийний розчин зі скла одним рухом, без розводів і крапель. Ним швидко миють вікна, вітрини, дзеркала, кахель і стінки душової кабіни.</p><p>Робоча ширина близько 200 мм, загальний розмір 200×260 мм. Ручка з покриттям TPR не ковзає в мокрій руці.</p><p><b>Переваги</b></p><ul><li>Скло без розводів</li><li>Ручка TPR не ковзає</li><li>Швидка робота на великих вікнах</li><li>Компактний розмір</li></ul><p><b>Де знадобиться</b></p><ul><li>Вікна й балкони</li><li>Вітрини та скляні двері</li><li>Душові кабіни й дзеркала</li><li>Кахель на кухні та у ванній</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: водозгін ручний</li><li>Розмір: 200×260 мм</li><li>Ручка: з покриттям TPR</li><li>Бренд: MASTERTOOL</li><li>Артикул: 84-0006</li></ul><p><b>Порада:</b> ведіть водозгін згори донизу з невеликим нахилом і після кожного проходу витирайте гумку сухою ганчіркою. Тоді на склі не лишиться смуг.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[84-0006]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="12097" name="Базовий колір" valuecode="7474159555fd1f85a1773df29241afbb">синій</param>
+<param paramcode="78" name="Колір виробника" valuecode="roiaf3xb">синій</param>
+<param paramcode="2962" name="Матеріал робочої частини" valuecode="7cdcab67ac487c80540e0824260cd8d2">гума</param>
+<param paramcode="2963" name="Матеріал ручки/держака" valuecode="a0fb739a85d1147ab1dc5a8a6f3d25ea">пластик</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Водосгон MASTERTOOL 200х260 мм с ручкой с TPR покрытием — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Водозгін MASTERTOOL 200х260 мм з ручкою з TPR покриттям — 1 шт.]]></param>
+<weight>150</weight>
+<width>200</width>
+<height>40</height>
+<length>260</length>
+</offer>
+<offer id="5805" available="true">
+<price>182.98</price>
+<price_old>193.94</price_old>
+<availability>in_stock</availability>
+<category code="9154">Скребки для миття вікон</category>
+<attribute_set code="9154">Скребки для миття вікон</attribute_set>
+<picture>https://images.prom.ua/7935478759_gubka-s-rezinkoj.jpg</picture>
+<picture>https://images.prom.ua/7045528103_gubka-s-rezinkoj.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Губка для мытья окон с водосгоном деревянная ручка</name>
+<name lang="ua">Губка для миття вікон з водозгоном дерев'яна ручка</name>
+<description lang="ru"><![CDATA[<p><b>Губка для стекла с резинкой, деревянная ручка</b></p><p>Два инструмента в одном: губка смывает грязь, а резиновая кромка сгоняет воду. Стекло остаётся чистым и без разводов.</p><p>Ручка помогает достать до верха окна и не мочить руки.</p><p><b>Преимущества</b></p><ul><li>Губка и водосгон вместе</li><li>Чистое стекло без разводов</li><li>Деревянная ручка, удобно держать</li><li>Мягкая губка не царапает стекло</li></ul><p><b>Где пригодится</b></p><ul><li>Окна дома и на балконе</li><li>Витрины и стеклянные двери</li><li>Зеркала и кафель</li><li>Стёкла автомобиля</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: губка для стекла с водосгоном</li><li>Кромка: резиновая</li><li>Ручка: деревянная</li></ul><p><b>Совет:</b> сгоняйте воду сверху вниз и вытирайте резинку после каждого прохода. Мойте окна в тени: на солнце средство быстро сохнет и оставляет полосы.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Губка для скла з гумкою, дерев'яна ручка</b></p><p>Два інструменти в одному: губка змиває бруд, а гумова кромка зганяє воду. Скло лишається чистим і без розводів.</p><p>Ручка допомагає дістати до верху вікна й не мочити руки.</p><p><b>Переваги</b></p><ul><li>Губка й водозгін разом</li><li>Чисте скло без розводів</li><li>Дерев'яна ручка, зручно тримати</li><li>М'яка губка не дряпає скло</li></ul><p><b>Де знадобиться</b></p><ul><li>Вікна вдома та на балконі</li><li>Вітрини й скляні двері</li><li>Дзеркала та кахель</li><li>Скло автомобіля</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: губка для скла з водозгоном</li><li>Кромка: гумова</li><li>Ручка: дерев'яна</li></ul><p><b>Порада:</b> зганяйте воду згори вниз і витирайте гумку після кожного проходу. Мийте вікна в затінку: на сонці засіб швидко сохне й лишає смуги.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="12097" name="Базовий колір" valuecode="c0ac579117df213cfe2a942ace8f1eca">червоний</param>
+<param paramcode="78" name="Колір виробника" valuecode="5uooq3p5">червоний</param>
+<param paramcode="2962" name="Матеріал робочої частини" valuecode="7cdcab67ac487c80540e0824260cd8d2">гума</param>
+<param paramcode="2963" name="Матеріал ручки/держака" valuecode="f17816a0796e1c746a1a1fddc8210af2">бамбук</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Губка для мытья окон с водосгоном деревянная ручка — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Губка для миття вікон з водозгоном дерев'яна ручка — 1 шт.]]></param>
+<weight>180</weight>
+<width>200</width>
+<height>40</height>
+<length>400</length>
+</offer>
+</offers>
+</yml_catalog>
