@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 05:04">
+<offers>
+<offer id="3691" available="true">
+<price>80.23</price>
+<price_old>85.36</price_old>
+<availability>in_stock</availability>
+<category code="2619">Ножівки по дереву</category>
+<attribute_set code="2619">Ножівки по дереву</attribute_set>
+<picture>https://images.prom.ua/7818705631_nozhovka-po-derevu.jpg</picture>
+<picture>https://images.prom.ua/6479042162_nozhovka-po-derevu.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Ножовка по дереву 400 мм</name>
+<name lang="ua">Ножівка для дерева 400 мм</name>
+<description lang="ru"><![CDATA[<p><b>Ножовка по дереву 400 мм, Украина</b></p><p>Ножовка по дереву с полотном длиной 400 мм, производство Украина. Предназначена для ручной распиловки досок, брусков, ДСП и фанеры в бытовых, столярных и строительных работах.</p><p>Полотно 400 мм подходит для распила досок, бруса, ДСП и фанеры в хозяйстве, на даче и при мелком ремонте. Пластиковая ручка удобно лежит в руке и не боится влаги.</p><p><b>Преимущества</b></p><ul><li>Полотно 400 мм</li><li>Для распиловки древесины</li><li>Подходит для досок и брусков</li><li>Производство Украина</li><li>Ручная работа без электричества</li><li>Бытовое и строительное применение</li></ul><p><b>Где пригодится</b></p><ul><li>Распиловка досок и брусков</li><li>Резка ДСП и фанеры</li><li>Столярные и строительные работы</li><li>Садовые и хозяйственные работы</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ножовка по дереву</li><li>Длина полотна: 400 мм</li><li>Страна производитель: Украина</li><li>Ручка: пластиковая</li></ul><p><b>Уход:</b> храните в сухом месте, оберегайте зубья от ударов и влаги.</p><p><b>Совет:</b> начинайте пропил несколькими короткими движениями на себя и не давите на ножовку — пусть режут зубья, так полотно не уводит в сторону.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ножівка для дерева 400 мм, Україна</b></p><p>Ножівка для дерева з полотном довжиною 400 мм, виробництво Україна. Призначена для ручного розпилювання дошок, брусків, ДСП та фанери в побутових, столярних і будівельних роботах.</p><p>Полотно 400 мм підходить для розпилювання дощок, бруса, ДСП і фанери в господарстві, на дачі та під час дрібного ремонту. Пластикова ручка зручно лежить у руці й не боїться вологи.</p><p><b>Переваги</b></p><ul><li>Полотно 400 мм</li><li>Для розпилювання деревини</li><li>Підходить для дошок і брусків</li><li>Виробництво Україна</li><li>Ручна робота без електрики</li><li>Побутове та будівельне застосування</li></ul><p><b>Де знадобиться</b></p><ul><li>Розпилювання дошок і брусків</li><li>Різання ДСП і фанери</li><li>Столярні та будівельні роботи</li><li>Садові та господарські роботи</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ножівка для дерева</li><li>Довжина полотна: 400 мм</li><li>Країна виробник: Україна</li><li>Ручка: пластикова</li></ul><p><b>Догляд:</b> зберігайте в сухому місці, оберігайте зуби від ударів і вологи.</p><p><b>Порада:</b> починайте пропил кількома короткими рухами на себе й не тисніть на ножівку — нехай ріжуть зуби, так полотно не відводить убік.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7829" name="Довжина пили"><![CDATA[400]]></param>
+<param paramcode="8783" name="Можливість фіксації заготовки" valuecode="no">ні</param>
+<param paramcode="8785" name="Регулювання глибини пропилу" valuecode="no">ні</param>
+<param paramcode="8786" name="Тип зуба" valuecode="db44950a2a245f510075999e7d02e768">універсальний</param>
+<param paramcode="2481" name="Матеріал" valuecode="8k6pfzvd,cwcwxpvb">сталь, пластик</param>
+<param paramcode="8781" name="Вид" valuecode="118407f6b98c46c76492207185dae96b">пила по дереву</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Ножовка по дереву 400 мм — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ножівка для дерева 400 мм — 1 шт.]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножовка по дереву; Длина полотна: 400 мм]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножівка для дерева; Довжина полотна: 400 мм]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Полотно 400 мм; Для распиловки древесины; Подходит для досок и брусков; Ручная работа без электричества; Бытовое и строительное применение]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Полотно 400 мм; Для розпилювання деревини; Підходить для дошок і брусків; Ручна робота без електрики; Побутове та будівельне застосування]]></param>
+<weight>250</weight>
+<width>110</width>
+<height>20</height>
+<length>490</length>
+</offer>
+<offer id="4032" available="false">
+<price>276.03</price>
+<price_old>300.87</price_old>
+<availability>out_of_stock</availability>
+<category code="2619">Ножівки по дереву</category>
+<attribute_set code="2619">Ножівки по дереву</attribute_set>
+<picture>https://images.prom.ua/7849368147_nozhivka-stolyarna-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6384850537_nozhivka-stolyarna-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Ножовка столярная MASTERTOOL MAX CUT 400 мм 4 TPI зуб 2-D</name>
+<name lang="ua">Ножівка столярна MASTERTOOL MAX CUT 400 мм 4 TPI зуб 2-D</name>
+<description lang="ru"><![CDATA[<p><b>Ножовка столярная MASTERTOOL 4 TPI MAX CUT 400 мм, закалённый зуб 2-D, полированная</b></p><p>Столярная ножовка MASTERTOOL MAX CUT длиной 400 мм с шагом зубьев 4 TPI. Закалённый зуб 2-D с заточкой по трём плоскостям быстро пилит древесину вдоль и поперёк волокон. Полированное полотно уменьшает трение в пропиле. Подходит для столярных работ, строительства и дачи.</p><p>Ножовка 400 мм с крупным зубом 4 TPI предназначена для быстрого реза бруса, досок, веток и дров. Закалённый зуб 2-D режет в обе стороны и долго остаётся острым, а полированное полотно меньше застревает в древесине.</p><p><b>Преимущества</b></p><ul><li>Длина 400 мм, шаг зуба 4 TPI</li><li>Закалённый зуб 2-D</li><li>Заточка — быстрый и чистый рез</li><li>Полированное полотно — меньше трения</li><li>Для резки дерева вдоль и поперёк</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Столярные и плотницкие работы</li><li>Резка досок и брусьев</li><li>Строительство и ремонт</li><li>Дача, сад, хозяйство</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ножовка столярная</li><li>Бренд: MASTERTOOL</li><li>Длина: 400 мм</li><li>Шаг зуба: 4 TPI</li><li>Зуб: закалённый 2-D</li><li>Полотно: полированное</li><li>Материал обработки: дерево</li></ul><p><b>Уход:</b> после работы протрите полотно, храните в сухом месте.</p><p><b>Совет:</b> крупный зуб 4 TPI режет быстро, но оставляет грубый срез; для чистого реза ламината и фанеры выбирайте ножовку с мелким зубом.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ножівка столярна MASTERTOOL 4 TPI MAX CUT 400 мм, загартований зуб 2-D, полірована</b></p><p>Столярна ножівка MASTERTOOL MAX CUT довжиною 400 мм із кроком зубів 4 TPI. Загартований зуб 2-D із заточуванням по трьох площинах швидко пиляє деревину вздовж і впоперек волокон. Поліроване полотно зменшує тертя в різі. Підходить для столярних робіт, будівництва та дачі.</p><p>Ножівка 400 мм із великим зубом 4 TPI призначена для швидкого різання бруса, дощок, гілок і дров. Загартований зуб 2-D ріже в обидва боки й довго залишається гострим, а поліроване полотно менше застрягає в деревині.</p><p><b>Переваги</b></p><ul><li>Довжина 400 мм, крок зуба 4 TPI</li><li>Загартований зуб 2-D</li><li>Заточування — швидке й чисте різання</li><li>Поліроване полотно — менше тертя</li><li>Для різання дерева вздовж і впоперек</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Столярні та теслярські роботи</li><li>Різання дошок і брусів</li><li>Будівництво та ремонт</li><li>Дача, сад, господарство</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ножівка столярна</li><li>Бренд: MASTERTOOL</li><li>Довжина: 400 мм</li><li>Крок зуба: 4 TPI</li><li>Зуб: загартований 2-D</li><li>Полотно: поліроване</li><li>Матеріал обробки: дерево</li></ul><p><b>Догляд:</b> після роботи протріть полотно, зберігайте в сухому місці.</p><p><b>Порада:</b> великий зуб 4 TPI ріже швидко, але залишає грубий зріз; для чистого різу ламінату й фанери обирайте ножівку з дрібним зубом.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-2640]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7829" name="Довжина пили"><![CDATA[400]]></param>
+<param paramcode="8783" name="Можливість фіксації заготовки" valuecode="no">ні</param>
+<param paramcode="8785" name="Регулювання глибини пропилу" valuecode="no">ні</param>
+<param paramcode="8786" name="Тип зуба" valuecode="efcb04420d0e0de682f7e82094e08bb5">гартований</param>
+<param paramcode="2481" name="Матеріал" valuecode="8k6pfzvd,cwcwxpvb">сталь, пластик</param>
+<param paramcode="8781" name="Вид" valuecode="118407f6b98c46c76492207185dae96b">пила по дереву</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="11770" name="Крок зубців"><![CDATA[4 TPI]]></param>
+<param lang="ua" paramcode="11770" name="Крок зубців"><![CDATA[4 TPI]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Ножовка столярная MASTERTOOL MAX CUT 400 мм 4 TPI зуб 2-D — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ножівка столярна MASTERTOOL MAX CUT 400 мм 4 TPI зуб 2-D — 1 шт.]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножовка столярная; Длина: 400 мм; Шаг зуба: 4 TPI; Зуб: закалённый 2-D; Полотно: полированное]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножівка столярна; Довжина: 400 мм; Крок зуба: 4 TPI; Зуб: загартований 2-D; Полотно: поліроване]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 400 мм, шаг зуба 4 TPI; Закалённый зуб 2-D; Заточка — быстрый и чистый рез; Полированное полотно — меньше трения; Для резки дерева вдоль и поперёк]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 400 мм, крок зуба 4 TPI; Загартований зуб 2-D; Заточування — швидке й чисте різання; Поліроване полотно — менше тертя; Для різання дерева вздовж і впоперек]]></param>
+<weight>333</weight>
+<width>135</width>
+<height>25</height>
+<length>510</length>
+</offer>
+<offer id="4205" available="true">
+<price>293.79</price>
+<price_old>314.89</price_old>
+<availability>in_stock</availability>
+<category code="2619">Ножівки по дереву</category>
+<attribute_set code="2619">Ножівки по дереву</attribute_set>
+<picture>https://images.prom.ua/7868211948_nozhivka-stolyarna-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6384846704_nozhivka-stolyarna-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Ножовка столярная MASTERTOOL MAX CUT 450 мм 4 TPI зуб 2-D</name>
+<name lang="ua">Ножівка столярна MASTERTOOL MAX CUT 450 мм 4 TPI зуб 2-D</name>
+<description lang="ru"><![CDATA[<p><b>Ножовка столярная MASTERTOOL 4 TPI MAX CUT 450 мм, закалённый зуб 2-D, полированная</b></p><p>Столярная ножовка MASTERTOOL MAX CUT длиной 450 мм с шагом зубьев 4 TPI. Закалённый зуб 2-D с заточкой по трём плоскостям быстро пилит древесину вдоль и поперёк волокон. Полированное полотно уменьшает трение в пропиле. Подходит для столярных работ, строительства и дачи.</p><p><b>Преимущества</b></p><ul><li>Длина 450 мм</li><li>Шаг зуба 4 TPI</li><li>Закалённый зуб 2-D</li><li>Полированное полотно — меньше трения</li><li>Для резки дерева</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Столярные и плотницкие работы</li><li>Резка досок и брусьев</li><li>Строительство и ремонт</li><li>Дача, сад, хозяйство</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ножовка столярная</li><li>Бренд: MASTERTOOL</li><li>Длина: 450 мм</li><li>Шаг зуба: 4 TPI</li><li>Зуб: закалённый 2-D</li></ul><p><b>Уход:</b> после работы протрите полотно, храните в сухом месте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ножівка столярна MASTERTOOL 4 TPI MAX CUT 450 мм, загартований зуб 2-D, полірована</b></p><p>Столярна ножівка MASTERTOOL MAX CUT довжиною 450 мм із кроком зубів 4 TPI. Загартований зуб 2-D із заточуванням по трьох площинах швидко пиляє деревину вздовж і впоперек волокон. Поліроване полотно зменшує тертя в різі. Підходить для столярних робіт, будівництва та дачі.</p><p><b>Переваги</b></p><ul><li>Довжина 450 мм</li><li>Крок зуба 4 TPI</li><li>Загартований зуб 2-D</li><li>Поліроване полотно — менше тертя</li><li>Для різання дерева</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Столярні та теслярські роботи</li><li>Різання дошок і брусів</li><li>Будівництво та ремонт</li><li>Дача, сад, господарство</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ножівка столярна</li><li>Бренд: MASTERTOOL</li><li>Довжина: 450 мм</li><li>Крок зуба: 4 TPI</li><li>Зуб: загартований 2-D</li></ul><p><b>Догляд:</b> після роботи протріть полотно, зберігайте в сухому місці.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-2645]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7829" name="Довжина пили"><![CDATA[450]]></param>
+<param paramcode="8783" name="Можливість фіксації заготовки" valuecode="no">ні</param>
+<param paramcode="8785" name="Регулювання глибини пропилу" valuecode="no">ні</param>
+<param paramcode="8786" name="Тип зуба" valuecode="efcb04420d0e0de682f7e82094e08bb5">гартований</param>
+<param paramcode="2481" name="Матеріал" valuecode="8k6pfzvd,cwcwxpvb">сталь, пластик</param>
+<param paramcode="8781" name="Вид" valuecode="118407f6b98c46c76492207185dae96b">пила по дереву</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="11770" name="Крок зубців"><![CDATA[4 TPI]]></param>
+<param lang="ua" paramcode="11770" name="Крок зубців"><![CDATA[4 TPI]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Ножовка столярная MASTERTOOL MAX CUT 450 мм 4 TPI зуб 2-D — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ножівка столярна MASTERTOOL MAX CUT 450 мм 4 TPI зуб 2-D — 1 шт.]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножовка столярная; Длина: 450 мм; Шаг зуба: 4 TPI; Зуб: закалённый 2-D]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножівка столярна; Довжина: 450 мм; Крок зуба: 4 TPI; Зуб: загартований 2-D]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 450 мм; Шаг зуба 4 TPI; Закалённый зуб 2-D; Полированное полотно — меньше трения; Для резки дерева]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 450 мм; Крок зуба 4 TPI; Загартований зуб 2-D; Поліроване полотно — менше тертя; Для різання дерева]]></param>
+<weight>354</weight>
+<width>135</width>
+<height>25</height>
+<length>560</length>
+</offer>
+<offer id="4262" available="true">
+<price>234.41</price>
+<price_old>250.16</price_old>
+<availability>in_stock</availability>
+<category code="2619">Ножівки по дереву</category>
+<attribute_set code="2619">Ножівки по дереву</attribute_set>
+<picture>https://images.prom.ua/7868107305_nozhivka-stolyarna-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6384848001_nozhivka-stolyarna-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Ножовка столярная MASTERTOOL MAX CUT 400 мм 7 TPI зуб 3-D</name>
+<name lang="ua">Ножівка столярна MASTERTOOL MAX CUT 400 мм 7 TPI зуб 3-D</name>
+<description lang="ru"><![CDATA[<p><b>Ножовка столярная MASTERTOOL 7 TPI MAX CUT 400 мм, закалённый зуб 3-D, полированное</b></p><p>Столярная ножовка MASTERTOOL MAX CUT длиной 400 мм с шагом зубьев 7 TPI. Закалённый зуб 3-D с трёхгранной заточкой быстро пилит древесину и даёт чистый рез. Полотно полированное, что уменьшает трение в пропиле. Подходит для столярных работ, строительства и дачи.</p><p><b>Преимущества</b></p><ul><li>Длина 400 мм</li><li>Шаг зуба 7 TPI</li><li>Закалённый зуб 3-D</li><li>Полотно полированное</li><li>Для резки дерева</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Столярные и плотницкие работы</li><li>Резка досок и брусьев</li><li>Строительство и ремонт</li><li>Дача, сад, хозяйство</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ножовка столярная</li><li>Бренд: MASTERTOOL</li><li>Длина: 400 мм</li><li>Шаг зуба: 7 TPI</li><li>Зуб: закалённый 3-D</li></ul><p><b>Уход:</b> после работы протрите полотно, храните в сухом месте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ножівка столярна MASTERTOOL 7 TPI MAX CUT 400 мм, загартований зуб 3-D, поліроване</b></p><p>Столярна ножівка MASTERTOOL MAX CUT довжиною 400 мм із кроком зубів 7 TPI. Загартований зуб 3-D із тришаровим заточуванням швидко пиляє деревину та дає чистий різ. Полотно поліроване, що зменшує тертя в різі. Підходить для столярних робіт, будівництва та дачі.</p><p><b>Переваги</b></p><ul><li>Довжина 400 мм</li><li>Крок зуба 7 TPI</li><li>Загартований зуб 3-D</li><li>Полотно поліроване</li><li>Для різання дерева</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Столярні та теслярські роботи</li><li>Різання дошок і брусів</li><li>Будівництво та ремонт</li><li>Дача, сад, господарство</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ножівка столярна</li><li>Бренд: MASTERTOOL</li><li>Довжина: 400 мм</li><li>Крок зуба: 7 TPI</li><li>Зуб: загартований 3-D</li></ul><p><b>Догляд:</b> після роботи протріть полотно, зберігайте в сухому місці.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-2040]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7829" name="Довжина пили"><![CDATA[400]]></param>
+<param paramcode="8783" name="Можливість фіксації заготовки" valuecode="no">ні</param>
+<param paramcode="8785" name="Регулювання глибини пропилу" valuecode="no">ні</param>
+<param paramcode="8786" name="Тип зуба" valuecode="efcb04420d0e0de682f7e82094e08bb5">гартований</param>
+<param paramcode="2481" name="Матеріал" valuecode="8k6pfzvd,cwcwxpvb">сталь, пластик</param>
+<param paramcode="8781" name="Вид" valuecode="118407f6b98c46c76492207185dae96b">пила по дереву</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="11770" name="Крок зубців"><![CDATA[7 TPI]]></param>
+<param lang="ua" paramcode="11770" name="Крок зубців"><![CDATA[7 TPI]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Ножовка столярная MASTERTOOL MAX CUT 400 мм 7 TPI зуб 3-D — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ножівка столярна MASTERTOOL MAX CUT 400 мм 7 TPI зуб 3-D — 1 шт.]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножовка столярная; Длина: 400 мм; Шаг зуба: 7 TPI; Зуб: закалённый 3-D]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножівка столярна; Довжина: 400 мм; Крок зуба: 7 TPI; Зуб: загартований 3-D]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 400 мм; Шаг зуба 7 TPI; Закалённый зуб 3-D; Полотно полированное; Для резки дерева]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 400 мм; Крок зуба 7 TPI; Загартований зуб 3-D; Полотно поліроване; Для різання дерева]]></param>
+<weight>375</weight>
+<width>23</width>
+<height>33</height>
+<length>530</length>
+</offer>
+<offer id="4442" available="true">
+<price>255.53</price>
+<price_old>277.72</price_old>
+<availability>in_stock</availability>
+<category code="2619">Ножівки по дереву</category>
+<attribute_set code="2619">Ножівки по дереву</attribute_set>
+<picture>https://images.prom.ua/7881048592_nozhivka-stolyarna-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6384843038_nozhivka-stolyarna-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Ножовка столярная MASTERTOOL MAX CUT 450 мм 7 TPI зуб 3-D</name>
+<name lang="ua">Ножівка столярна MASTERTOOL MAX CUT 450 мм 7 TPI зуб 3-D</name>
+<description lang="ru"><![CDATA[<p><b>Ножовка столярная MASTERTOOL 7 TPI MAX CUT 450 мм, закалённый зуб 3-D, полированное</b></p><p>Столярная ножовка MASTERTOOL MAX CUT длиной 450 мм с шагом зубьев 7 TPI. Закалённый зуб 3-D с трёхгранной заточкой быстро пилит древесину и даёт чистый рез. Полотно полированное, что уменьшает трение в пропиле. Подходит для столярных работ, строительства и дачи.</p><p><b>Преимущества</b></p><ul><li>Длина 450 мм</li><li>Шаг зуба 7 TPI</li><li>Закалённый зуб 3-D</li><li>Полотно полированное</li><li>Для резки дерева</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Столярные и плотницкие работы</li><li>Резка досок и брусьев</li><li>Строительство и ремонт</li><li>Дача, сад, хозяйство</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ножовка столярная</li><li>Бренд: MASTERTOOL</li><li>Длина: 450 мм</li><li>Шаг зуба: 7 TPI</li><li>Зуб: закалённый 3-D</li></ul><p><b>Уход:</b> после работы протрите полотно, храните в сухом месте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ножівка столярна MASTERTOOL 7 TPI MAX CUT 450 мм, загартований зуб 3-D, поліроване</b></p><p>Столярна ножівка MASTERTOOL MAX CUT довжиною 450 мм із кроком зубів 7 TPI. Загартований зуб 3-D із тришаровим заточуванням швидко пиляє деревину та дає чистий різ. Полотно поліроване, що зменшує тертя в різі. Підходить для столярних робіт, будівництва та дачі.</p><p><b>Переваги</b></p><ul><li>Довжина 450 мм</li><li>Крок зуба 7 TPI</li><li>Загартований зуб 3-D</li><li>Полотно поліроване</li><li>Для різання дерева</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Столярні та теслярські роботи</li><li>Різання дошок і брусів</li><li>Будівництво та ремонт</li><li>Дача, сад, господарство</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ножівка столярна</li><li>Бренд: MASTERTOOL</li><li>Довжина: 450 мм</li><li>Крок зуба: 7 TPI</li><li>Зуб: загартований 3-D</li></ul><p><b>Догляд:</b> після роботи протріть полотно, зберігайте в сухому місці.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-2045]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7829" name="Довжина пили"><![CDATA[450]]></param>
+<param paramcode="8783" name="Можливість фіксації заготовки" valuecode="no">ні</param>
+<param paramcode="8785" name="Регулювання глибини пропилу" valuecode="no">ні</param>
+<param paramcode="8786" name="Тип зуба" valuecode="efcb04420d0e0de682f7e82094e08bb5">гартований</param>
+<param paramcode="2481" name="Матеріал" valuecode="8k6pfzvd,cwcwxpvb">сталь, пластик</param>
+<param paramcode="8781" name="Вид" valuecode="118407f6b98c46c76492207185dae96b">пила по дереву</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="11770" name="Крок зубців"><![CDATA[7 TPI]]></param>
+<param lang="ua" paramcode="11770" name="Крок зубців"><![CDATA[7 TPI]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Ножовка столярная MASTERTOOL MAX CUT 450 мм 7 TPI зуб 3-D — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ножівка столярна MASTERTOOL MAX CUT 450 мм 7 TPI зуб 3-D — 1 шт.]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножовка столярная; Длина: 450 мм; Шаг зуба: 7 TPI; Зуб: закалённый 3-D]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножівка столярна; Довжина: 450 мм; Крок зуба: 7 TPI; Зуб: загартований 3-D]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 450 мм; Шаг зуба 7 TPI; Закалённый зуб 3-D; Полотно полированное; Для резки дерева]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 450 мм; Крок зуба 7 TPI; Загартований зуб 3-D; Полотно поліроване; Для різання дерева]]></param>
+<weight>412</weight>
+<width>150</width>
+<height>30</height>
+<length>555</length>
+</offer>
+<offer id="4243" available="true">
+<price>279.81</price>
+<price_old>305.87</price_old>
+<availability>in_stock</availability>
+<category code="2619">Ножівки по дереву</category>
+<attribute_set code="2619">Ножівки по дереву</attribute_set>
+<picture>https://images.prom.ua/7868126852_nozhivka-stolyarna-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6384847469_nozhivka-stolyarna-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Ножовка столярная MASTERTOOL Black Alligator 400 мм 9 TPI тефлоновое покрытие</name>
+<name lang="ua">Ножівка столярна MASTERTOOL Black Alligator 400 мм 9 TPI тефлонове покриття</name>
+<description lang="ru"><![CDATA[<p><b>Ножовка столярная MASTERTOOL BLACK ALLIGATOR 9 TPI MAX CUT 400 мм, закалённый зуб 3-D, с тефлоновым покрытием</b></p><p>Столярная ножовка MASTERTOOL BLACK ALLIGATOR MAX CUT длиной 400 мм с шагом зубьев 9 TPI. Закалённый зуб 3-D с трёхгранной заточкой быстро пилит древесину и даёт чистый рез. Полотно с тефлоновым покрытием, что уменьшает трение в пропиле. Подходит для столярных работ, строительства и дачи.</p><p><b>Преимущества</b></p><ul><li>Длина 400 мм</li><li>Шаг зуба 9 TPI</li><li>Закалённый зуб 3-D</li><li>Полотно с тефлоновым покрытием</li><li>Для резки дерева</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Столярные и плотницкие работы</li><li>Резка досок и брусьев</li><li>Строительство и ремонт</li><li>Дача, сад, хозяйство</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ножовка столярная</li><li>Бренд: MASTERTOOL</li><li>Длина: 400 мм</li><li>Шаг зуба: 9 TPI</li><li>Зуб: закалённый 3-D</li></ul><p><b>Уход:</b> после работы протрите полотно, храните в сухом месте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ножівка столярна MASTERTOOL BLACK ALLIGATOR 9 TPI MAX CUT 400 мм, загартований зуб 3-D, з тефлоновим покриттям</b></p><p>Столярна ножівка MASTERTOOL BLACK ALLIGATOR MAX CUT довжиною 400 мм із кроком зубів 9 TPI. Загартований зуб 3-D із тришаровим заточуванням швидко пиляє деревину та дає чистий різ. Полотно з тефлоновим покриттям, що зменшує тертя в різі. Підходить для столярних робіт, будівництва та дачі.</p><p><b>Переваги</b></p><ul><li>Довжина 400 мм</li><li>Крок зуба 9 TPI</li><li>Загартований зуб 3-D</li><li>Полотно з тефлоновим покриттям</li><li>Для різання дерева</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Столярні та теслярські роботи</li><li>Різання дошок і брусів</li><li>Будівництво та ремонт</li><li>Дача, сад, господарство</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ножівка столярна</li><li>Бренд: MASTERTOOL</li><li>Довжина: 400 мм</li><li>Крок зуба: 9 TPI</li><li>Зуб: загартований 3-D</li></ul><p><b>Догляд:</b> після роботи протріть полотно, зберігайте в сухому місці.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-2440]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7829" name="Довжина пили"><![CDATA[400]]></param>
+<param paramcode="8783" name="Можливість фіксації заготовки" valuecode="no">ні</param>
+<param paramcode="8785" name="Регулювання глибини пропилу" valuecode="no">ні</param>
+<param paramcode="8786" name="Тип зуба" valuecode="efcb04420d0e0de682f7e82094e08bb5">гартований</param>
+<param paramcode="2481" name="Матеріал" valuecode="8k6pfzvd,cwcwxpvb">сталь, пластик</param>
+<param paramcode="8781" name="Вид" valuecode="118407f6b98c46c76492207185dae96b">пила по дереву</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="11770" name="Крок зубців"><![CDATA[9 TPI]]></param>
+<param lang="ua" paramcode="11770" name="Крок зубців"><![CDATA[9 TPI]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Ножовка столярная MASTERTOOL Black Alligator 400 мм 9 TPI тефлоновое покрытие — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ножівка столярна MASTERTOOL Black Alligator 400 мм 9 TPI тефлонове покриття — 1 шт.]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножовка столярная; Длина: 400 мм; Шаг зуба: 9 TPI; Зуб: закалённый 3-D]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножівка столярна; Довжина: 400 мм; Крок зуба: 9 TPI; Зуб: загартований 3-D]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 400 мм; Шаг зуба 9 TPI; Закалённый зуб 3-D; Полотно с тефлоновым покрытием; Для резки дерева]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 400 мм; Крок зуба 9 TPI; Загартований зуб 3-D; Полотно з тефлоновим покриттям; Для різання дерева]]></param>
+<weight>417</weight>
+<width>135</width>
+<height>30</height>
+<length>510</length>
+</offer>
+<offer id="4278" available="true">
+<price>317.8</price>
+<price_old>345.01</price_old>
+<availability>in_stock</availability>
+<category code="2619">Ножівки по дереву</category>
+<attribute_set code="2619">Ножівки по дереву</attribute_set>
+<picture>https://images.prom.ua/7868219476_nozhivka-stolyarna-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6384848437_nozhivka-stolyarna-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Ножовка столярная MASTERTOOL Black Alligator 450 мм 9 TPI тефлоновое покрытие</name>
+<name lang="ua">Ножівка столярна MASTERTOOL Black Alligator 450 мм 9 TPI тефлонове покриття</name>
+<description lang="ru"><![CDATA[<p><b>Ножовка столярная MASTERTOOL BLACK ALLIGATOR 9 TPI MAX CUT 450 мм, закалённый зуб 3-D, с тефлоновым покрытием</b></p><p>Столярная ножовка MASTERTOOL BLACK ALLIGATOR MAX CUT длиной 450 мм с шагом зубьев 9 TPI. Закалённый зуб 3-D с трёхгранной заточкой быстро пилит древесину и даёт чистый рез. Полотно с тефлоновым покрытием, что уменьшает трение в пропиле. Подходит для столярных работ, строительства и дачи.</p><p><b>Преимущества</b></p><ul><li>Длина 450 мм</li><li>Шаг зуба 9 TPI</li><li>Закалённый зуб 3-D</li><li>Полотно с тефлоновым покрытием</li><li>Для резки дерева</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Столярные и плотницкие работы</li><li>Резка досок и брусьев</li><li>Строительство и ремонт</li><li>Дача, сад, хозяйство</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ножовка столярная</li><li>Бренд: MASTERTOOL</li><li>Длина: 450 мм</li><li>Шаг зуба: 9 TPI</li><li>Зуб: закалённый 3-D</li></ul><p><b>Уход:</b> после работы протрите полотно, храните в сухом месте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ножівка столярна MASTERTOOL BLACK ALLIGATOR 9 TPI MAX CUT 450 мм, загартований зуб 3-D, з тефлоновим покриттям</b></p><p>Столярна ножівка MASTERTOOL BLACK ALLIGATOR MAX CUT довжиною 450 мм із кроком зубів 9 TPI. Загартований зуб 3-D із тришаровим заточуванням швидко пиляє деревину та дає чистий різ. Полотно з тефлоновим покриттям, що зменшує тертя в різі. Підходить для столярних робіт, будівництва та дачі.</p><p><b>Переваги</b></p><ul><li>Довжина 450 мм</li><li>Крок зуба 9 TPI</li><li>Загартований зуб 3-D</li><li>Полотно з тефлоновим покриттям</li><li>Для різання дерева</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Столярні та теслярські роботи</li><li>Різання дошок і брусів</li><li>Будівництво та ремонт</li><li>Дача, сад, господарство</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ножівка столярна</li><li>Бренд: MASTERTOOL</li><li>Довжина: 450 мм</li><li>Крок зуба: 9 TPI</li><li>Зуб: загартований 3-D</li></ul><p><b>Догляд:</b> після роботи протріть полотно, зберігайте в сухому місці.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-2445]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7829" name="Довжина пили"><![CDATA[450]]></param>
+<param paramcode="8783" name="Можливість фіксації заготовки" valuecode="no">ні</param>
+<param paramcode="8785" name="Регулювання глибини пропилу" valuecode="no">ні</param>
+<param paramcode="8786" name="Тип зуба" valuecode="efcb04420d0e0de682f7e82094e08bb5">гартований</param>
+<param paramcode="2481" name="Матеріал" valuecode="8k6pfzvd,cwcwxpvb">сталь, пластик</param>
+<param paramcode="8781" name="Вид" valuecode="118407f6b98c46c76492207185dae96b">пила по дереву</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="11770" name="Крок зубців"><![CDATA[9 TPI]]></param>
+<param lang="ua" paramcode="11770" name="Крок зубців"><![CDATA[9 TPI]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Ножовка столярная MASTERTOOL Black Alligator 450 мм 9 TPI тефлоновое покрытие — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ножівка столярна MASTERTOOL Black Alligator 450 мм 9 TPI тефлонове покриття — 1 шт.]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножовка столярная; Длина: 450 мм; Шаг зуба: 9 TPI; Зуб: закалённый 3-D]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножівка столярна; Довжина: 450 мм; Крок зуба: 9 TPI; Зуб: загартований 3-D]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 450 мм; Шаг зуба 9 TPI; Закалённый зуб 3-D; Полотно с тефлоновым покрытием; Для резки дерева]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 450 мм; Крок зуба 9 TPI; Загартований зуб 3-D; Полотно з тефлоновим покриттям; Для різання дерева]]></param>
+<weight>438</weight>
+<width>140</width>
+<height>30</height>
+<length>560</length>
+</offer>
+<offer id="5573" available="false">
+<price>199.09</price>
+<price_old>218.21</price_old>
+<availability>out_of_stock</availability>
+<category code="2619">Ножівки по дереву</category>
+<attribute_set code="2619">Ножівки по дереву</attribute_set>
+<picture>https://images.prom.ua/7912782484_nozhovka-dlya-gipsokartonnyh.jpg</picture>
+<picture>https://images.prom.ua/6902916434_nozhovka-dlya-gipsokartonnyh.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Ножовка по гипсокартону 180 мм 9TPI MASTERTOOL 14-2716 закалённый зуб для вырезов</name>
+<name lang="ua">Ножівка по гіпсокартону 180 мм 9TPI MASTERTOOL 14-2716 загартований зуб для вирізів</name>
+<description lang="ru"><![CDATA[<p><b>Ножовка по гипсокартону 180 мм, 9TPI, MASTERTOOL</b></p><p>Узкая ножовка для фигурных и внутренних вырезов в гипсокартоне. Ею удобно делать отверстия под розетки, выключатели, трубы и светильники.</p><p>Полотно 180 мм из стали Mn65, зуб 9TPI закалён и имеет заточку с двух сторон (2-D), поэтому дольше остаётся острым.</p><p><b>Преимущества</b></p><ul><li>Закалённые зубья</li><li>Узкое полотно для кривых вырезов</li><li>Мелкий зуб, меньше сколов</li><li>Прочная сталь Mn65</li></ul><p><b>Где пригодится</b></p><ul><li>Вырезы под розетки и выключатели</li><li>Отверстия под точечные светильники</li><li>Проходы для труб и кабеля</li><li>Ремонт стен и потолков</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ножовка по гипсокартону</li><li>Длина полотна: 180 мм</li><li>Шаг зуба: 9TPI</li><li>Заточка: 2-D, зуб закалён</li><li>Материал: сталь Mn65</li><li>Бренд: MASTERTOOL, артикул 14-2716</li></ul><p><b>Безопасность:</b> перед вырезом убедитесь, что за листом нет проводки и труб. Работайте в очках и респираторе, гипсовая пыль вредна для лёгких.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ножівка по гіпсокартону 180 мм, 9TPI, MASTERTOOL</b></p><p>Вузька ножівка для фігурних і внутрішніх вирізів у гіпсокартоні. Нею зручно робити отвори під розетки, вимикачі, труби та світильники.</p><p>Полотно 180 мм зі сталі Mn65, зуб 9TPI загартований і має заточку з двох боків (2-D), тому довше лишається гострим.</p><p><b>Переваги</b></p><ul><li>Загартовані зуби</li><li>Вузьке полотно для кривих вирізів</li><li>Дрібний зуб, менше сколів</li><li>Міцна сталь Mn65</li></ul><p><b>Де знадобиться</b></p><ul><li>Вирізи під розетки й вимикачі</li><li>Отвори під точкові світильники</li><li>Проходи для труб і кабелю</li><li>Ремонт стін і стель</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ножівка по гіпсокартону</li><li>Довжина полотна: 180 мм</li><li>Крок зуба: 9TPI</li><li>Заточка: 2-D, зуб загартований</li><li>Матеріал: сталь Mn65</li><li>Бренд: MASTERTOOL, артикул 14-2716</li></ul><p><b>Безпека:</b> перед вирізом переконайтеся, що за листом немає проводки й труб. Працюйте в окулярах і респіраторі, гіпсовий пил шкідливий для легень.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-2716]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7829" name="Довжина пили"><![CDATA[180]]></param>
+<param paramcode="8783" name="Можливість фіксації заготовки" valuecode="no">ні</param>
+<param paramcode="8785" name="Регулювання глибини пропилу" valuecode="no">ні</param>
+<param paramcode="8786" name="Тип зуба" valuecode="efcb04420d0e0de682f7e82094e08bb5">гартований</param>
+<param paramcode="2481" name="Матеріал" valuecode="8k6pfzvd,cwcwxpvb">сталь, пластик</param>
+<param paramcode="8781" name="Вид" valuecode="fff4d73c9cd50d745e82bc6547f9f25f">пила по гіпсокартону</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="11770" name="Крок зубців"><![CDATA[9 TPI]]></param>
+<param lang="ua" paramcode="11770" name="Крок зубців"><![CDATA[9 TPI]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Ножовка по гипсокартону 180 мм 9TPI MASTERTOOL 14-2716 закалённый зуб для вырезов — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ножівка по гіпсокартону 180 мм 9TPI MASTERTOOL 14-2716 загартований зуб для вирізів — 1 шт.]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножовка для гипсокартона; Полотно: 180 мм; Зубья: 9 TPI, закалённые; Заточка: 2-D]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножівка для гіпсокартону; Полотно: 180 мм; Зуби: 9 TPI, загартовані; Заточка: 2-D]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Полотно 180 мм; 9 TPI; Закалённые зубья; 2-D заточка]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Полотно 180 мм; 9 TPI; Загартовані зуби; 2-D заточка]]></param>
+<weight>130</weight>
+<width>60</width>
+<height>25</height>
+<length>330</length>
+</offer>
+<offer id="4317" available="true">
+<price>316.39</price>
+<price_old>342.82</price_old>
+<availability>in_stock</availability>
+<category code="2619">Ножівки по дереву</category>
+<attribute_set code="2619">Ножівки по дереву</attribute_set>
+<picture>https://images.prom.ua/7874572950_nozhivka-stolyarna-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6384849334_nozhivka-stolyarna-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Ножовка столярная MASTERTOOL MAX CUT 500 мм 4 TPI зуб 2-D</name>
+<name lang="ua">Ножівка столярна MASTERTOOL MAX CUT 500 мм 4 TPI зуб 2-D</name>
+<description lang="ru"><![CDATA[<p><b>Ножовка столярная MASTERTOOL 4 TPI MAX CUT 500 мм, закалённый зуб 2-D, полированная</b></p><p>Столярная ножовка MASTERTOOL MAX CUT длиной 500 мм с шагом зубьев 4 TPI. Закалённый зуб 2-D с заточкой по трём плоскостям быстро пилит древесину вдоль и поперёк волокон. Полированное полотно уменьшает трение в пропиле. Подходит для столярных работ, строительства и дачи.</p><p><b>Преимущества</b></p><ul><li>Длина 500 мм</li><li>Шаг зуба 4 TPI</li><li>Закалённый зуб 2-D</li><li>Полированное полотно — меньше трения</li><li>Для резки дерева</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Столярные и плотницкие работы</li><li>Резка досок и брусьев</li><li>Строительство и ремонт</li><li>Дача, сад, хозяйство</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ножовка столярная</li><li>Бренд: MASTERTOOL</li><li>Длина: 500 мм</li><li>Шаг зуба: 4 TPI</li><li>Зуб: закалённый 2-D</li></ul><p><b>Уход:</b> после работы протрите полотно, храните в сухом месте.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ножівка столярна MASTERTOOL 4 TPI MAX CUT 500 мм, загартований зуб 2-D, полірована</b></p><p>Столярна ножівка MASTERTOOL MAX CUT довжиною 500 мм із кроком зубів 4 TPI. Загартований зуб 2-D із заточуванням по трьох площинах швидко пиляє деревину вздовж і впоперек волокон. Поліроване полотно зменшує тертя в різі. Підходить для столярних робіт, будівництва та дачі.</p><p><b>Переваги</b></p><ul><li>Довжина 500 мм</li><li>Крок зуба 4 TPI</li><li>Загартований зуб 2-D</li><li>Поліроване полотно — менше тертя</li><li>Для різання дерева</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Столярні та теслярські роботи</li><li>Різання дошок і брусів</li><li>Будівництво та ремонт</li><li>Дача, сад, господарство</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ножівка столярна</li><li>Бренд: MASTERTOOL</li><li>Довжина: 500 мм</li><li>Крок зуба: 4 TPI</li><li>Зуб: загартований 2-D</li></ul><p><b>Догляд:</b> після роботи протріть полотно, зберігайте в сухому місці.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-2650]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7829" name="Довжина пили"><![CDATA[500]]></param>
+<param paramcode="8783" name="Можливість фіксації заготовки" valuecode="no">ні</param>
+<param paramcode="8785" name="Регулювання глибини пропилу" valuecode="no">ні</param>
+<param paramcode="8786" name="Тип зуба" valuecode="efcb04420d0e0de682f7e82094e08bb5">гартований</param>
+<param paramcode="2481" name="Матеріал" valuecode="8k6pfzvd,cwcwxpvb">сталь, пластик</param>
+<param paramcode="8781" name="Вид" valuecode="118407f6b98c46c76492207185dae96b">пила по дереву</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="11770" name="Крок зубців"><![CDATA[4 TPI]]></param>
+<param lang="ua" paramcode="11770" name="Крок зубців"><![CDATA[4 TPI]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Ножовка столярная MASTERTOOL MAX CUT 500 мм 4 TPI зуб 2-D — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ножівка столярна MASTERTOOL MAX CUT 500 мм 4 TPI зуб 2-D — 1 шт.]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножовка столярная; Длина: 500 мм; Шаг зуба: 4 TPI; Зуб: закалённый 2-D]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножівка столярна; Довжина: 500 мм; Крок зуба: 4 TPI; Зуб: загартований 2-D]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 500 мм; Шаг зуба 4 TPI; Закалённый зуб 2-D; Полированное полотно — меньше трения; Для резки дерева]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 500 мм; Крок зуба 4 TPI; Загартований зуб 2-D; Поліроване полотно — менше тертя; Для різання дерева]]></param>
+<weight>396</weight>
+<width>135</width>
+<height>25</height>
+<length>610</length>
+</offer>
+<offer id="4767" available="true">
+<price>279.72</price>
+<price_old>295.78</price_old>
+<availability>in_stock</availability>
+<category code="2619">Ножівки по дереву</category>
+<attribute_set code="2619">Ножівки по дереву</attribute_set>
+<picture>https://images.prom.ua/7910421586_nozhivka-stolyarna-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6384858171_nozhivka-stolyarna-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Ножовка столярная MASTERTOOL Black Alligator 350 мм 9 TPI тефлоновое покрытие</name>
+<name lang="ua">Ножівка столярна MASTERTOOL Black Alligator 350 мм 9 TPI тефлонове покриття</name>
+<description lang="ru"><![CDATA[<p><b>Ножовка столярная MASTERTOOL BLACK ALLIGATOR 350 мм, 9 TPI, MAX CUT</b></p><p>Ножовка для аккуратного распила дерева, ДСП, фанеры и ламината. Шаг 9 TPI (9 зубьев на дюйм) даёт ровный чистый рез без крупных сколов, поэтому её берут для столярных и отделочных работ.</p><p>Зуб с 3-D заточкой каленый и дольше остаётся острым. Полотно с тефлоновым покрытием меньше застревает в древесине, длина полотна 350 мм.</p><p><b>Преимущества</b></p><ul><li>Каленый зуб с 3-D заточкой</li><li>Тефлоновое покрытие полотна</li><li>Чистый рез 9 TPI</li><li>Удобная длина 350 мм</li></ul><p><b>Где пригодится</b></p><ul><li>Столярные работы</li><li>Ламинат и плинтус</li><li>ДСП и фанера</li><li>Сборка мебели</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: ножовка столярная</li><li>Серия: BLACK ALLIGATOR MAX CUT</li><li>Длина полотна: 350 мм</li><li>Шаг зуба: 9 TPI</li><li>Зуб: каленый, 3-D заточка</li><li>Покрытие: тефлон</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-2435</li></ul><p><b>Совет:</b> каленый зуб не перетачивают, когда он затупится, ножовку меняют. Начинайте рез с короткого движения на себя, тогда пила не будет прыгать по заготовке.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Ножівка столярна MASTERTOOL BLACK ALLIGATOR 350 мм, 9 TPI, MAX CUT</b></p><p>Ножівка для акуратного розпилювання дерева, ДСП, фанери й ламінату. Крок 9 TPI (9 зубів на дюйм) дає рівний чистий різ без великих сколів, тому її беруть для столярних і оздоблювальних робіт.</p><p>Зуб із 3-D заточуванням загартований і довше лишається гострим. Полотно з тефлоновим покриттям менше застрягає в деревині, довжина полотна 350 мм.</p><p><b>Переваги</b></p><ul><li>Загартований зуб із 3-D заточуванням</li><li>Тефлонове покриття полотна</li><li>Чистий різ 9 TPI</li><li>Зручна довжина 350 мм</li></ul><p><b>Де знадобиться</b></p><ul><li>Столярні роботи</li><li>Ламінат і плінтус</li><li>ДСП і фанера</li><li>Складання меблів</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: ножівка столярна</li><li>Серія: BLACK ALLIGATOR MAX CUT</li><li>Довжина полотна: 350 мм</li><li>Крок зуба: 9 TPI</li><li>Зуб: загартований, 3-D заточування</li><li>Покриття: тефлон</li><li>Бренд: MASTERTOOL</li><li>Артикул: 14-2435</li></ul><p><b>Порада:</b> загартований зуб не перегострюють, коли він затупиться, ножівку замінюють. Починайте різ із короткого руху на себе, тоді пила не стрибатиме по заготовці.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[14-2435]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="7829" name="Довжина пили"><![CDATA[350]]></param>
+<param paramcode="8783" name="Можливість фіксації заготовки" valuecode="no">ні</param>
+<param paramcode="8785" name="Регулювання глибини пропилу" valuecode="no">ні</param>
+<param paramcode="8786" name="Тип зуба" valuecode="efcb04420d0e0de682f7e82094e08bb5">гартований</param>
+<param paramcode="2481" name="Матеріал" valuecode="8k6pfzvd,cwcwxpvb">сталь, пластик</param>
+<param paramcode="8781" name="Вид" valuecode="118407f6b98c46c76492207185dae96b">пила по дереву</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="11770" name="Крок зубців"><![CDATA[9 TPI]]></param>
+<param lang="ua" paramcode="11770" name="Крок зубців"><![CDATA[9 TPI]]></param>
+<param lang="ru" paramcode="9578" name="Комплектація"><![CDATA[Ножовка столярная MASTERTOOL Black Alligator 350 мм 9 TPI тефлоновое покрытие — 1 шт.]]></param>
+<param lang="ua" paramcode="9578" name="Комплектація"><![CDATA[Ножівка столярна MASTERTOOL Black Alligator 350 мм 9 TPI тефлонове покриття — 1 шт.]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножовка столярная; Серия: BLACK ALLIGATOR; Длина: 350 мм; Зуб: 9 TPI, 3-D, закалённый; Покрытие: тефлоновое]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: ножівка столярна; Серія: BLACK ALLIGATOR; Довжина: 350 мм; Зуб: 9 TPI, 3-D, загартований; Покриття: тефлонове]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Длина 350 мм; 9 TPI — быстрый рез; Закалённый зуб 3-D; Тефлоновое покрытие; MAX CUT]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Довжина 350 мм; 9 TPI — швидкий різ; Загартований зуб 3-D; Тефлонове покриття; MAX CUT]]></param>
+<weight>320</weight>
+<width>120</width>
+<height>25</height>
+<length>450</length>
+</offer>
+</offers>
+</yml_catalog>
