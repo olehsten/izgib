@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 07:32">
+<offers>
+<offer id="5814" available="false">
+<price>331.55</price>
+<price_old>360.7</price_old>
+<availability>out_of_stock</availability>
+<category code="3535">Подовжувачі</category>
+<attribute_set code="3535">Подовжувачі</attribute_set>
+<picture>https://images.prom.ua/7935475232_lampa-elektricheskaya-perenosnaya.jpg</picture>
+<picture>https://images.prom.ua/7045532229_lampa-elektricheskaya-perenosnaya.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Лампа переносная электрическая 10 м ПЕР10С светильник-переноска</name>
+<name lang="ua">Лампа переносна електрична 10 м ПЕР10С світильник-переноска</name>
+<description lang="ru"><![CDATA[<p><b>Лампа переносная электрическая 10 м, ПЕР10С</b></p><p>Переносной светильник даёт свет там, где нет люстры и розетки рядом: под капотом, в смотровой яме, в подвале и на чердаке.</p><p>Провод 10 м позволяет свободно переходить вокруг машины или по комнате. Тип цоколя и допустимую мощность лампочки уточните у менеджера.</p><p><b>Преимущества</b></p><ul><li>Провод 10 м</li><li>Легко перенести и повесить</li><li>Не зависит от батареек</li><li>Простая и ремонтопригодная</li></ul><p><b>Где пригодится</b></p><ul><li>Гараж и СТО</li><li>Подвал, погреб, чердак</li><li>Ремонт в квартире без света</li><li>Сарай и хозблок</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лампа переносная</li><li>Длина провода: 10 м</li><li>Модель: ПЕР10С</li></ul><p><b>Безопасность:</b> берите светодиодную лампочку, она почти не греется. Не используйте переноску в сырости и рядом с бензином, перед включением осмотрите провод.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Лампа переносна електрична 10 м, ПЕР10С</b></p><p>Переносний світильник дає світло там, де немає люстри й розетки поруч: під капотом, в оглядовій ямі, у підвалі та на горищі.</p><p>Провід 10 м дозволяє вільно ходити навколо машини чи кімнатою. Тип цоколя й допустиму потужність лампочки уточніть у менеджера.</p><p><b>Переваги</b></p><ul><li>Провід 10 м</li><li>Легко перенести й повісити</li><li>Не залежить від батарейок</li><li>Проста й придатна до ремонту</li></ul><p><b>Де знадобиться</b></p><ul><li>Гараж і СТО</li><li>Підвал, погріб, горище</li><li>Ремонт у квартирі без світла</li><li>Сарай і господарський блок</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: лампа переносна</li><li>Довжина проводу: 10 м</li><li>Модель: ПЕР10С</li></ul><p><b>Безпека:</b> беріть світлодіодну лампочку, вона майже не гріється. Не користуйтеся переноскою у вологих місцях і поруч із бензином, перед увімкненням огляньте провід.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6351" name="Ступінь захисту" valuecode="9fbf26a5b78a9c4b1fcc8b6215792c66">IP20</param>
+<param paramcode="6274" name="Тип виконання" valuecode="fbc6329b20d9d6987a162006f43e4525">штепсельний</param>
+<param paramcode="11938" name="Сфера застосування" valuecode="ef391fc8b67c544f1795f93b64dad1d4">для підвалу</param>
+<param paramcode="6390" name="Тип товару" valuecode="e10e3245b2b15adb06405488b733e11b">подовжувачі мережеві</param>
+<param paramcode="6014" name="Кількість розеток" valuecode="0d6864791efe5ff3e99926a7b7f0e281">1</param>
+<param paramcode="78" name="Колір виробника" valuecode="ji7xemhv">жовтий</param>
+<param paramcode="6087" name="Наявність заземлення" valuecode="4d09251850b8f149904ad7309bd6477b">без заземлення</param>
+<param paramcode="6370" name="Довжина проводу" valuecode="0a989e170099b55cd25b2fe20ae9e576">10</param>
+<param paramcode="5990" name="Кнопка вимкнення" valuecode="df60c679d15aa7ee3ffcb04a6d77f894">немає</param>
+<param paramcode="3341" name="Тип установки" valuecode="fbbf0b7793d28189937939f1117efb9b">підвісний</param>
+<param paramcode="12097" name="Базовий колір" valuecode="bb2cdbcc657af3ddad8c2eed3c72859c">жовтий</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="29735bb2337d15a4720341f31602e071">без кнопки вимкнення</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Лампа переносная электрическая 10 м ПЕР10С светильник-переноска — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Лампа переносна електрична 10 м ПЕР10С світильник-переноска — 1 шт.]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лампа переносная; Длина шнура: 10 м; Модель: ПЕР10С]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лампа переносна; Довжина шнура: 10 м; Модель: ПЕР10С]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<weight>1300</weight>
+<width>250</width>
+<height>120</height>
+<length>350</length>
+</offer>
+<offer id="5813" available="true">
+<price>240.74</price>
+<price_old>262.03</price_old>
+<availability>in_stock</availability>
+<category code="3535">Подовжувачі</category>
+<attribute_set code="3535">Подовжувачі</attribute_set>
+<picture>https://images.prom.ua/7935474890_lampa-elektricheskaya-perenosnaya.jpg</picture>
+<picture>https://images.prom.ua/7045530960_lampa-elektricheskaya-perenosnaya.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Лампа переносная электрическая 5 м ПЕР5С светильник-переноска</name>
+<name lang="ua">Лампа переносна електрична 5 м ПЕР5С світильник-переноска</name>
+<description lang="ru"><![CDATA[<p><b>Лампа переносная электрическая 5 м, ПЕР5С</b></p><p>Переносной светильник даёт свет там, где нет люстры и розетки рядом: под капотом, в смотровой яме, в подвале и на чердаке.</p><p>Провод 5 м позволяет свободно переходить вокруг машины или по комнате. Тип цоколя и допустимую мощность лампочки уточните у менеджера.</p><p><b>Преимущества</b></p><ul><li>Провод 5 м</li><li>Легко перенести и повесить</li><li>Не зависит от батареек</li><li>Простая и ремонтопригодная</li></ul><p><b>Где пригодится</b></p><ul><li>Гараж и СТО</li><li>Подвал, погреб, чердак</li><li>Ремонт в квартире без света</li><li>Сарай и хозблок</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: лампа переносная</li><li>Длина провода: 5 м</li><li>Модель: ПЕР5С</li></ul><p><b>Безопасность:</b> берите светодиодную лампочку, она почти не греется. Не используйте переноску в сырости и рядом с бензином, перед включением осмотрите провод.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Лампа переносна електрична 5 м, ПЕР5С</b></p><p>Переносний світильник дає світло там, де немає люстри й розетки поруч: під капотом, в оглядовій ямі, у підвалі та на горищі.</p><p>Провід 5 м дозволяє вільно ходити навколо машини чи кімнатою. Тип цоколя й допустиму потужність лампочки уточніть у менеджера.</p><p><b>Переваги</b></p><ul><li>Провід 5 м</li><li>Легко перенести й повісити</li><li>Не залежить від батарейок</li><li>Проста й придатна до ремонту</li></ul><p><b>Де знадобиться</b></p><ul><li>Гараж і СТО</li><li>Підвал, погріб, горище</li><li>Ремонт у квартирі без світла</li><li>Сарай і господарський блок</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: лампа переносна</li><li>Довжина проводу: 5 м</li><li>Модель: ПЕР5С</li></ul><p><b>Безпека:</b> беріть світлодіодну лампочку, вона майже не гріється. Не користуйтеся переноскою у вологих місцях і поруч із бензином, перед увімкненням огляньте провід.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="6351" name="Ступінь захисту" valuecode="9fbf26a5b78a9c4b1fcc8b6215792c66">IP20</param>
+<param paramcode="6274" name="Тип виконання" valuecode="fbc6329b20d9d6987a162006f43e4525">штепсельний</param>
+<param paramcode="11938" name="Сфера застосування" valuecode="ef391fc8b67c544f1795f93b64dad1d4">для підвалу</param>
+<param paramcode="6390" name="Тип товару" valuecode="e10e3245b2b15adb06405488b733e11b">подовжувачі мережеві</param>
+<param paramcode="6014" name="Кількість розеток" valuecode="0d6864791efe5ff3e99926a7b7f0e281">1</param>
+<param paramcode="78" name="Колір виробника" valuecode="lcjfhn4e">помаранчевий</param>
+<param paramcode="6087" name="Наявність заземлення" valuecode="4d09251850b8f149904ad7309bd6477b">без заземлення</param>
+<param paramcode="6370" name="Довжина проводу" valuecode="b742b53eaf8b4f134ca1a6013aaebe45">5</param>
+<param paramcode="5990" name="Кнопка вимкнення" valuecode="df60c679d15aa7ee3ffcb04a6d77f894">немає</param>
+<param paramcode="3341" name="Тип установки" valuecode="fbbf0b7793d28189937939f1117efb9b">підвісний</param>
+<param paramcode="12097" name="Базовий колір" valuecode="0820c9c4601c3f21afd927638b26c101">помаранчевий</param>
+<param paramcode="4685" name="Додаткове оснащення" valuecode="29735bb2337d15a4720341f31602e071">без кнопки вимкнення</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Лампа переносная электрическая 5 м ПЕР5С светильник-переноска — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Лампа переносна електрична 5 м ПЕР5С світильник-переноска — 1 шт.]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лампа переносная; Длина шнура: 5 м; Модель: ПЕР5С]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: лампа переносна; Довжина шнура: 5 м; Модель: ПЕР5С]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<weight>850</weight>
+<width>230</width>
+<height>100</height>
+<length>320</length>
+</offer>
+</offers>
+</yml_catalog>
