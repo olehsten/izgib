@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 09:20">
+<offers>
+<offer id="5826" available="false">
+<price>50.87</price>
+<price_old>54.13</price_old>
+<availability>out_of_stock</availability>
+<category code="144">Метеостанції та термометри побутові</category>
+<attribute_set code="144">Метеостанції та термометри побутові</attribute_set>
+<picture>https://images.prom.ua/7935432195_termometr-okonnyj-kvadrat.jpg</picture>
+<picture>https://images.prom.ua/7051932300_termometr-okonnyj-kvadrat.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Термометр оконный Квадрат уличный наружный на стекло</name>
+<name lang="ua">Термометр віконний Квадрат вуличний зовнішній на скло</name>
+<description lang="ru"><![CDATA[<p><b>Термометр оконный «Квадрат»</b></p><p>Наружный термометр показывает температуру на улице, не выходя из дома. Крепится на стекло снаружи, цифры видно из комнаты.</p><p>Квадратный корпус аккуратно смотрится на окне. Батарейки не нужны.</p><p><b>Преимущества</b></p><ul><li>Крепится прямо на стекло</li><li>Работает без батареек</li><li>Крупная понятная шкала</li><li>Подходит для пластиковых окон</li></ul><p><b>Где пригодится</b></p><ul><li>Окно кухни или спальни</li><li>Балкон и лоджия</li><li>Дача и веранда</li><li>Теплица и парник</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: термометр оконный</li><li>Модель: «Квадрат»</li><li>Крепление: на стекло</li></ul><p><b>Совет:</b> крепите на теневой стороне: прямое солнце завышает показания. Перед монтажом вымойте и насухо вытрите стекло.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Термометр віконний «Квадрат»</b></p><p>Зовнішній термометр показує температуру надворі, не виходячи з дому. Кріпиться на скло зовні, цифри видно з кімнати.</p><p>Квадратний корпус акуратно виглядає на вікні. Батарейки не потрібні.</p><p><b>Переваги</b></p><ul><li>Кріпиться просто на скло</li><li>Працює без батарейок</li><li>Велика зрозуміла шкала</li><li>Підходить для пластикових вікон</li></ul><p><b>Де знадобиться</b></p><ul><li>Вікно кухні чи спальні</li><li>Балкон і лоджія</li><li>Дача та веранда</li><li>Теплиця й парник</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: термометр віконний</li><li>Модель: «Квадрат»</li><li>Кріплення: на скло</li></ul><p><b>Порада:</b> кріпіть з боку тіні: пряме сонце завищує покази. Перед монтажем вимийте та насухо витріть скло.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="jzc98nkm">прозорий</param>
+<param paramcode="557" name="Відображення показань" valuecode="acf2b3721d11bfdb9a474e004c67e94f">температура</param>
+<param paramcode="2412" name="Матеріал" valuecode="d2da214ef8301afb772a23b35284d592">пластик</param>
+<param paramcode="6176" name="Застосування" valuecode="a995dc522eccd4db90aa91df499e482e">на вікно</param>
+<param paramcode="51" name="Вид" valuecode="ed3ed26fa6f117edcf913f6d1e66a7a9">механічний</param>
+<param paramcode="153" name="Особливості" valuecode="tlmaaukt">з термометром</param>
+<param paramcode="152" name="Тип пристрою" valuecode="tuxs7lxu">термометр</param>
+<param paramcode="237" name="Живлення" valuecode="fa44c976c2ac155c11b582631818b120">немає</param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Термометр оконный Квадрат уличный наружный на стекло — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Термометр віконний Квадрат вуличний зовнішній на скло — 1 шт.]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="12251" name="Модель"><![CDATA[Квадрат]]></param>
+<param lang="ua" paramcode="12251" name="Модель"><![CDATA[Квадрат]]></param>
+<param lang="ru" paramcode="9216" name="Технічні особливості"><![CDATA[Тип: термометр оконный; Модель: Квадрат; Крепление: на стекло]]></param>
+<param lang="ua" paramcode="9216" name="Технічні особливості"><![CDATA[Тип: термометр віконний; Модель: Квадрат; Кріплення: на скло]]></param>
+<param lang="ru" paramcode="6641" name="Технічний опис"><![CDATA[Тип: термометр оконный; Модель: Квадрат; Крепление: на стекло]]></param>
+<param lang="ua" paramcode="6641" name="Технічний опис"><![CDATA[Тип: термометр віконний; Модель: Квадрат; Кріплення: на скло]]></param>
+<param paramcode="52" name="Матеріал" valuecode="59474de511ea0">пластик</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="689" name="Відображення інформації" valuecode="3c7fb5f7a56dae2db4dbba6cbd091942">цифри</param>
+<weight>60</weight>
+<width>90</width>
+<height>10</height>
+<length>200</length>
+</offer>
+</offers>
+</yml_catalog>
