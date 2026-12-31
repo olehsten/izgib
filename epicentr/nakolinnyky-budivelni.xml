@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 03:00">
+<offers>
+<offer id="4762" available="false">
+<price>199.32</price>
+<price_old>214.83</price_old>
+<availability>out_of_stock</availability>
+<category code="2676">Наколінники будівельні</category>
+<attribute_set code="2676">Наколінники будівельні</attribute_set>
+<picture>https://images.prom.ua/8015337081_nakolinniki-zahisni-mastertool.jpg</picture>
+<picture>https://images.prom.ua/6384858516_nakolinniki-zahisni-mastertool.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Наколенники защитные MASTERTOOL FOAM EVA EN 14404 тип II</name>
+<name lang="ua">Наколінники захисні MASTERTOOL FOAM EVA EN 14404 тип II</name>
+<description lang="ru"><![CDATA[<p><b>Наколенники защитные MASTERTOOL FOAM EVA, EN 14404 тип II</b></p><p>Наколенники защищают колени при работе на полу и на земле: при укладке плитки и ламината, монтаже, покраске плинтусов, прополке грядок. Мягкий вспененный EVA смягчает давление и холод от бетона.</p><p>Соответствуют стандарту EN 14404, тип II. Количество в комплекте и тип крепления уточните у менеджера.</p><p><b>Преимущества</b></p><ul><li>Мягкий вспененный EVA</li><li>Стандарт EN 14404 тип II</li><li>Защита от давления и холода</li><li>Лёгкие, не стесняют движений</li></ul><p><b>Где пригодится</b></p><ul><li>Укладка плитки и ламината</li><li>Монтаж и ремонт</li><li>Сад и огород</li><li>Ремонт авто</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: наколенники защитные</li><li>Материал: FOAM EVA</li><li>Стандарт: EN 14404, тип II</li><li>Бренд: MASTERTOOL</li><li>Артикул: 82-0163</li></ul><p><b>Совет:</b> подгоните наколенники так, чтобы они плотно сидели на колене, но не пережимали ногу. После работы очистите их от пыли и раствора влажной тряпкой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Наколінники захисні MASTERTOOL FOAM EVA, EN 14404 тип II</b></p><p>Наколінники захищають коліна під час роботи на підлозі та на землі: укладання плитки й ламінату, монтажу, фарбування плінтусів, прополювання грядок. М'який спінений EVA пом'якшує тиск і холод від бетону.</p><p>Відповідають стандарту EN 14404, тип II. Кількість у комплекті й тип кріплення уточніть у менеджера.</p><p><b>Переваги</b></p><ul><li>М'який спінений EVA</li><li>Стандарт EN 14404 тип II</li><li>Захист від тиску й холоду</li><li>Легкі, не сковують рухів</li></ul><p><b>Де знадобиться</b></p><ul><li>Укладання плитки й ламінату</li><li>Монтаж і ремонт</li><li>Сад і город</li><li>Ремонт авто</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: наколінники захисні</li><li>Матеріал: FOAM EVA</li><li>Стандарт: EN 14404, тип II</li><li>Бренд: MASTERTOOL</li><li>Артикул: 82-0163</li></ul><p><b>Порада:</b> припасуйте наколінники так, щоб вони щільно сиділи на коліні, але не перетискали ногу. Після роботи очистьте їх від пилу й розчину вологою ганчіркою.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[82-0163]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="9095" name="Матеріал верху" valuecode="a566ede1bb1e6e9b76e3924c32499ee7">EVA</param>
+<param paramcode="4777" name="Призначення" valuecode="44a3bc57e948c1172c386d303012fd94">захисні</param>
+<param paramcode="8294" name="Матеріал" valuecode="e815f7dc950eca75d46d839b35c80a92">етиленвінілацетат</param>
+<param lang="ru" paramcode="8484" name="Особливості"><![CDATA[Пена EVA — мягкая амортизация; Стандарт EN 14404 тип II; Защита колен; Для плитки и ремонта; Удобны при длительной работе]]></param>
+<param lang="ua" paramcode="8484" name="Особливості"><![CDATA[Піна EVA — м'яка амортизація; Стандарт EN 14404 тип II; Захист колін; Для плитки та ремонту; Зручні при тривалій роботі]]></param>
+<param paramcode="404" name="Країна реєстрації бренду" valuecode="ukr">Україна</param>
+<param paramcode="12097" name="Базовий колір" valuecode="3ec160321d45b95cf3a540ad3a2bf896">чорний</param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<weight>100</weight>
+<width>140</width>
+<height>80</height>
+<length>200</length>
+</offer>
+</offers>
+</yml_catalog>
