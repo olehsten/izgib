@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 09:04">
+<offers>
+<offer id="6656" available="true">
+<price>286.53</price>
+<price_old>303.57</price_old>
+<availability>in_stock</availability>
+<category code="518">Паливо для пікніка</category>
+<attribute_set code="518">Паливо для пікніка</attribute_set>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Брикет древесно-угольный 2,5 кг</name>
+<name lang="ua">Брикет деревно-вугільний 2,5 кг</name>
+<description lang="ru"><![CDATA[<p><b>Брикет древесно-угольный 2,5 кг</b></p><p>Брикеты делают из прессованного древесного угля. Они плотные и одинаковые, поэтому тлеют дольше обычного угля и держат ровную температуру.</p><p>Это удобно, когда мясо готовится долго или гостей много: реже подсыпаете топливо. В пакете 2,5 кг.</p><p><b>Преимущества</b></p><ul><li>Горят дольше обычного угля</li><li>Ровный и стабильный жар</li><li>Одинаковый размер, меньше крошки</li></ul><p><b>Где пригодится</b></p><ul><li>Гриль с крышкой и барбекю</li><li>Крупные куски мяса, рёбра, курица</li><li>Большая компания на даче</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: брикет древесно-угольный</li><li>Вес: 2,5 кг</li><li>Назначение: мангал, барбекю, гриль</li></ul><p><b>Безопасность:</b> разжигайте только на улице: угли выделяют угарный газ. Начинайте готовить, когда брикеты покроются серым пеплом.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Брикет деревно-вугільний 2,5 кг</b></p><p>Брикети роблять із пресованого деревного вугілля. Вони щільні та однакові, тому тліють довше за звичайне вугілля й тримають рівну температуру.</p><p>Це зручно, коли м'ясо готується довго або гостей багато: рідше підсипаєте паливо. У пакеті 2,5 кг.</p><p><b>Переваги</b></p><ul><li>Горять довше за звичайне вугілля</li><li>Рівний і стабільний жар</li><li>Однаковий розмір, менше крихти</li></ul><p><b>Де знадобиться</b></p><ul><li>Гриль із кришкою та барбекю</li><li>Великі шматки м'яса, ребра, курка</li><li>Велика компанія на дачі</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: брикет деревно-вугільний</li><li>Вага: 2,5 кг</li><li>Призначення: мангал, барбекю, гриль</li></ul><p><b>Безпека:</b> розпалюйте лише надворі: вугілля виділяє чадний газ. Починайте готувати, коли брикети вкриються сірим попелом.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11276" name="Вид палива" valuecode="a3fbee2ed7cf93c8c707423a13af4f8b">твердий</param>
+<param paramcode="762" name="Вага"><![CDATA[2.5]]></param>
+<param paramcode="11275" name="Тип" valuecode="3ddfbb4b9a2dda35df8fcef8bee3de92">деревне вугілля</param>
+<param paramcode="3169" name="Призначення" valuecode="pddwk8n5sic6q3rv">для гриля (барбекю)</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: брикет древесноугольный; Вес: 2,5 кг]]></param>
+<param lang="ua" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: брикет деревинно-вугільний; Вага: 2,5 кг]]></param>
+<param paramcode="150" name="Вага"><![CDATA[2500]]></param>
+<weight>2550</weight>
+<width>200</width>
+<height>110</height>
+<length>380</length>
+</offer>
+<offer id="6627" available="true">
+<price>155.51</price>
+<price_old>166.28</price_old>
+<availability>in_stock</availability>
+<category code="518">Паливо для пікніка</category>
+<attribute_set code="518">Паливо для пікніка</attribute_set>
+<picture>https://images.prom.ua/7977082299_vugillya-derevinne-15kg.jpg</picture>
+<picture>https://images.prom.ua/7616952899_vugillya-derevinne-15kg.jpg</picture>
+<vendor code="2d33cfafe4894990bd7395f5fdd558f2">Greenwood</vendor>
+<name lang="ru">Уголь древесный Greenwood 1,5 кг</name>
+<name lang="ua">Вугілля деревне Greenwood 1,5 кг</name>
+<description lang="ru"><![CDATA[<p><b>Уголь древесный Greenwood 1,5 кг</b></p><p>Готовый уголь для мангала: не нужно ждать, пока прогорят дрова. Разожгли, дождались серого налёта, и можно ставить шампуры или решётку.</p><p>Пакета 1,5 кг обычно хватает на одну закладку для небольшой компании. Уголь даёт ровный жар почти без пламени, поэтому мясо пропекается, а не обгорает.</p><p><b>Преимущества</b></p><ul><li>Быстрее, чем дрова</li><li>Ровный жар без открытого пламени</li><li>Удобный пакет 1,5 кг</li><li>Натуральное топливо из дерева</li></ul><p><b>Где пригодится</b></p><ul><li>Шашлык, стейки, колбаски</li><li>Овощи и рыба на решётке</li><li>Пикник, дача, поход</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: уголь древесный</li><li>Вес: 1,5 кг</li><li>Бренд: Greenwood</li><li>Назначение: мангал, барбекю, гриль</li></ul><p><b>Безопасность:</b> разжигайте только на улице: угли выделяют угарный газ. Не лейте розжиг на горячие угли, а после отдыха залейте их водой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Вугілля деревне Greenwood 1,5 кг</b></p><p>Готове вугілля для мангала: не потрібно чекати, доки прогорять дрова. Розпалили, дочекалися сірого нальоту, і можна ставити шампури чи решітку.</p><p>Пакета 1,5 кг зазвичай вистачає на одну закладку для невеликої компанії. Вугілля дає рівний жар майже без полум'я, тому м'ясо пропікається, а не обгорає.</p><p><b>Переваги</b></p><ul><li>Швидше, ніж дрова</li><li>Рівний жар без відкритого полум'я</li><li>Зручний пакет 1,5 кг</li><li>Натуральне паливо з дерева</li></ul><p><b>Де знадобиться</b></p><ul><li>Шашлик, стейки, ковбаски</li><li>Овочі та риба на решітці</li><li>Пікнік, дача, похід</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: вугілля деревне</li><li>Вага: 1,5 кг</li><li>Бренд: Greenwood</li><li>Призначення: мангал, барбекю, гриль</li></ul><p><b>Безпека:</b> розпалюйте лише надворі: вугілля виділяє чадний газ. Не лийте розпалювач на гарячі вуглини, а після відпочинку залийте їх водою.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11276" name="Вид палива" valuecode="a3fbee2ed7cf93c8c707423a13af4f8b">твердий</param>
+<param paramcode="762" name="Вага"><![CDATA[1.5]]></param>
+<param paramcode="11275" name="Тип" valuecode="3ddfbb4b9a2dda35df8fcef8bee3de92">деревне вугілля</param>
+<param paramcode="3169" name="Призначення" valuecode="mvxdxyedupajtzc8,pddwk8n5sic6q3rv">для розпалювання, для гриля (барбекю)</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: уголь древесный; Вес: 1,5 кг]]></param>
+<param lang="ua" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: вугілля деревне; Вага: 1,5 кг]]></param>
+<param paramcode="150" name="Вага"><![CDATA[1500]]></param>
+<weight>1550</weight>
+<width>230</width>
+<height>120</height>
+<length>400</length>
+</offer>
+<offer id="6604" available="true">
+<price>128.23</price>
+<price_old>138.67</price_old>
+<availability>in_stock</availability>
+<category code="518">Паливо для пікніка</category>
+<attribute_set code="518">Паливо для пікніка</attribute_set>
+<picture>https://images.prom.ua/7977104028_vugillya-derevinne-15kg.jpg</picture>
+<picture>https://images.prom.ua/7581782268_vugillya-derevinne-15kg.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Уголь древесный 1,5 кг</name>
+<name lang="ua">Вугілля деревне 1,5 кг</name>
+<description lang="ru"><![CDATA[<p><b>Уголь древесный 1,5 кг</b></p><p>Готовый уголь для мангала: не нужно ждать, пока прогорят дрова. Разожгли, дождались серого налёта, и можно ставить шампуры или решётку.</p><p>Пакета 1,5 кг обычно хватает на одну закладку для небольшой компании. Уголь даёт ровный жар почти без пламени, поэтому мясо пропекается, а не обгорает.</p><p><b>Преимущества</b></p><ul><li>Быстрее, чем дрова</li><li>Ровный жар без открытого пламени</li><li>Удобный пакет 1,5 кг</li><li>Натуральное топливо из дерева</li></ul><p><b>Где пригодится</b></p><ul><li>Шашлык, стейки, колбаски</li><li>Овощи и рыба на решётке</li><li>Пикник, дача, поход</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: уголь древесный</li><li>Вес: 1,5 кг</li><li>Назначение: мангал, барбекю, гриль</li></ul><p><b>Безопасность:</b> разжигайте только на улице: угли выделяют угарный газ. Не лейте розжиг на горячие угли, а после отдыха залейте их водой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Вугілля деревне 1,5 кг</b></p><p>Готове вугілля для мангала: не потрібно чекати, доки прогорять дрова. Розпалили, дочекалися сірого нальоту, і можна ставити шампури чи решітку.</p><p>Пакета 1,5 кг зазвичай вистачає на одну закладку для невеликої компанії. Вугілля дає рівний жар майже без полум'я, тому м'ясо пропікається, а не обгорає.</p><p><b>Переваги</b></p><ul><li>Швидше, ніж дрова</li><li>Рівний жар без відкритого полум'я</li><li>Зручний пакет 1,5 кг</li><li>Натуральне паливо з дерева</li></ul><p><b>Де знадобиться</b></p><ul><li>Шашлик, стейки, ковбаски</li><li>Овочі та риба на решітці</li><li>Пікнік, дача, похід</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: вугілля деревне</li><li>Вага: 1,5 кг</li><li>Призначення: мангал, барбекю, гриль</li></ul><p><b>Безпека:</b> розпалюйте лише надворі: вугілля виділяє чадний газ. Не лийте розпалювач на гарячі вуглини, а після відпочинку залийте їх водою.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11276" name="Вид палива" valuecode="a3fbee2ed7cf93c8c707423a13af4f8b">твердий</param>
+<param paramcode="762" name="Вага"><![CDATA[1.5]]></param>
+<param paramcode="11275" name="Тип" valuecode="3ddfbb4b9a2dda35df8fcef8bee3de92">деревне вугілля</param>
+<param paramcode="3169" name="Призначення" valuecode="mvxdxyedupajtzc8,pddwk8n5sic6q3rv">для розпалювання, для гриля (барбекю)</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: уголь древесный; Вес: 1,5 кг]]></param>
+<param lang="ua" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: вугілля деревне; Вага: 1,5 кг]]></param>
+<param paramcode="150" name="Вага"><![CDATA[1500]]></param>
+<weight>1550</weight>
+<width>230</width>
+<height>120</height>
+<length>400</length>
+</offer>
+<offer id="6660" available="false">
+<price>244.02</price>
+<price_old>266.98</price_old>
+<availability>out_of_stock</availability>
+<category code="518">Паливо для пікніка</category>
+<attribute_set code="518">Паливо для пікніка</attribute_set>
+<picture>https://images.prom.ua/7977192028_vugillya-derevinne-25kg.jpg</picture>
+<picture>https://images.prom.ua/7616953165_vugillya-derevinne-25kg.jpg</picture>
+<vendor code="2d33cfafe4894990bd7395f5fdd558f2">Greenwood</vendor>
+<name lang="ru">Уголь древесный Greenwood 2,5 кг</name>
+<name lang="ua">Вугілля деревне Greenwood 2,5 кг</name>
+<description lang="ru"><![CDATA[<p><b>Уголь древесный Greenwood 2,5 кг</b></p><p>Готовый уголь для мангала: не нужно ждать, пока прогорят дрова. Разожгли, дождались серого налёта, и можно ставить шампуры или решётку.</p><p>Пакета 2,5 кг хватает на большую закладку или на две поменьше. Уголь даёт ровный жар почти без пламени, поэтому мясо пропекается, а не обгорает.</p><p><b>Преимущества</b></p><ul><li>Быстрее, чем дрова</li><li>Ровный жар без открытого пламени</li><li>Удобный пакет 2,5 кг</li><li>Натуральное топливо из дерева</li></ul><p><b>Где пригодится</b></p><ul><li>Шашлык, стейки, колбаски</li><li>Овощи и рыба на решётке</li><li>Пикник, дача, поход</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: уголь древесный</li><li>Вес: 2,5 кг</li><li>Бренд: Greenwood</li><li>Назначение: мангал, барбекю, гриль</li></ul><p><b>Безопасность:</b> разжигайте только на улице: угли выделяют угарный газ. Не лейте розжиг на горячие угли, а после отдыха залейте их водой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Вугілля деревне Greenwood 2,5 кг</b></p><p>Готове вугілля для мангала: не потрібно чекати, доки прогорять дрова. Розпалили, дочекалися сірого нальоту, і можна ставити шампури чи решітку.</p><p>Пакета 2,5 кг вистачає на велику закладку або на дві менші. Вугілля дає рівний жар майже без полум'я, тому м'ясо пропікається, а не обгорає.</p><p><b>Переваги</b></p><ul><li>Швидше, ніж дрова</li><li>Рівний жар без відкритого полум'я</li><li>Зручний пакет 2,5 кг</li><li>Натуральне паливо з дерева</li></ul><p><b>Де знадобиться</b></p><ul><li>Шашлик, стейки, ковбаски</li><li>Овочі та риба на решітці</li><li>Пікнік, дача, похід</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: вугілля деревне</li><li>Вага: 2,5 кг</li><li>Бренд: Greenwood</li><li>Призначення: мангал, барбекю, гриль</li></ul><p><b>Безпека:</b> розпалюйте лише надворі: вугілля виділяє чадний газ. Не лийте розпалювач на гарячі вуглини, а після відпочинку залийте їх водою.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11276" name="Вид палива" valuecode="a3fbee2ed7cf93c8c707423a13af4f8b">твердий</param>
+<param paramcode="762" name="Вага"><![CDATA[2.5]]></param>
+<param paramcode="11275" name="Тип" valuecode="3ddfbb4b9a2dda35df8fcef8bee3de92">деревне вугілля</param>
+<param paramcode="3169" name="Призначення" valuecode="mvxdxyedupajtzc8,pddwk8n5sic6q3rv">для розпалювання, для гриля (барбекю)</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: уголь древесный; Вес: 2,5 кг]]></param>
+<param lang="ua" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: вугілля деревне; Вага: 2,5 кг]]></param>
+<param paramcode="150" name="Вага"><![CDATA[2500]]></param>
+<weight>2560</weight>
+<width>270</width>
+<height>150</height>
+<length>480</length>
+</offer>
+<offer id="6651" available="true">
+<price>193.59</price>
+<price_old>207.44</price_old>
+<availability>in_stock</availability>
+<category code="518">Паливо для пікніка</category>
+<attribute_set code="518">Паливо для пікніка</attribute_set>
+<picture>https://images.prom.ua/7977203977_vugillya-derevinne-25kg.jpg</picture>
+<picture>https://images.prom.ua/7581789069_vugillya-derevinne-25kg.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Уголь древесный 2,5 кг</name>
+<name lang="ua">Вугілля деревне 2,5 кг</name>
+<description lang="ru"><![CDATA[<p><b>Уголь древесный 2,5 кг</b></p><p>Готовый уголь для мангала: не нужно ждать, пока прогорят дрова. Разожгли, дождались серого налёта, и можно ставить шампуры или решётку.</p><p>Пакета 2,5 кг хватает на большую закладку или на две поменьше. Уголь даёт ровный жар почти без пламени, поэтому мясо пропекается, а не обгорает.</p><p><b>Преимущества</b></p><ul><li>Быстрее, чем дрова</li><li>Ровный жар без открытого пламени</li><li>Удобный пакет 2,5 кг</li><li>Натуральное топливо из дерева</li></ul><p><b>Где пригодится</b></p><ul><li>Шашлык, стейки, колбаски</li><li>Овощи и рыба на решётке</li><li>Пикник, дача, поход</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: уголь древесный</li><li>Вес: 2,5 кг</li><li>Назначение: мангал, барбекю, гриль</li></ul><p><b>Безопасность:</b> разжигайте только на улице: угли выделяют угарный газ. Не лейте розжиг на горячие угли, а после отдыха залейте их водой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Вугілля деревне 2,5 кг</b></p><p>Готове вугілля для мангала: не потрібно чекати, доки прогорять дрова. Розпалили, дочекалися сірого нальоту, і можна ставити шампури чи решітку.</p><p>Пакета 2,5 кг вистачає на велику закладку або на дві менші. Вугілля дає рівний жар майже без полум'я, тому м'ясо пропікається, а не обгорає.</p><p><b>Переваги</b></p><ul><li>Швидше, ніж дрова</li><li>Рівний жар без відкритого полум'я</li><li>Зручний пакет 2,5 кг</li><li>Натуральне паливо з дерева</li></ul><p><b>Де знадобиться</b></p><ul><li>Шашлик, стейки, ковбаски</li><li>Овочі та риба на решітці</li><li>Пікнік, дача, похід</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: вугілля деревне</li><li>Вага: 2,5 кг</li><li>Призначення: мангал, барбекю, гриль</li></ul><p><b>Безпека:</b> розпалюйте лише надворі: вугілля виділяє чадний газ. Не лийте розпалювач на гарячі вуглини, а після відпочинку залийте їх водою.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11276" name="Вид палива" valuecode="a3fbee2ed7cf93c8c707423a13af4f8b">твердий</param>
+<param paramcode="762" name="Вага"><![CDATA[2.5]]></param>
+<param paramcode="11275" name="Тип" valuecode="3ddfbb4b9a2dda35df8fcef8bee3de92">деревне вугілля</param>
+<param paramcode="3169" name="Призначення" valuecode="mvxdxyedupajtzc8,pddwk8n5sic6q3rv">для розпалювання, для гриля (барбекю)</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: уголь древесный; Вес: 2,5 кг]]></param>
+<param lang="ua" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: вугілля деревне; Вага: 2,5 кг]]></param>
+<param paramcode="150" name="Вага"><![CDATA[2500]]></param>
+<weight>2560</weight>
+<width>270</width>
+<height>150</height>
+<length>480</length>
+</offer>
+<offer id="6471" available="true">
+<price>17.19</price>
+<price_old>18.24</price_old>
+<availability>in_stock</availability>
+<category code="518">Паливо для пікніка</category>
+<attribute_set code="518">Паливо для пікніка</attribute_set>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Мешок для древесного угля 2,5 кг чёрный полиэтиленовый упаковочный</name>
+<name lang="ua">Мішок для деревного вугілля 2,5 кг чорний поліетиленовий пакувальний</name>
+<description lang="ru"><![CDATA[<p><b>Мешок для древесного угля 2,5 кг, чёрная упаковка</b></p><p>Чёрный полиэтиленовый мешок рассчитан на 2,5 кг древесного угля. Такая порция удобна для одного-двух приготовлений на мангале, поэтому мешок берут для розничной фасовки.</p><p>Полиэтилен защищает уголь от влаги, а угольная пыль остаётся внутри и не пачкает машину и кладовую.</p><p><b>Преимущества</b></p><ul><li>Удобный объём под 2,5 кг угля</li><li>Защита от влаги</li><li>Пыль не высыпается наружу</li><li>На чёрном цвете не видно следов угля</li></ul><p><b>Где пригодится</b></p><ul><li>Фасовка древесного угля на продажу</li><li>Хранение угля дома и на даче</li><li>Поездка на пикник</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: мешок для древесного угля</li><li>Вместимость: 2,5 кг угля</li><li>Материал: полиэтилен</li><li>Цвет: чёрный</li></ul><p><b>Безопасность:</b> засыпайте в мешок только сухой и полностью остывший уголь. Храните подальше от открытого огня.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Мішок для деревного вугілля 2,5 кг, чорна упаковка</b></p><p>Чорний поліетиленовий мішок розрахований на 2,5 кг деревного вугілля. Така порція зручна для одного-двох приготувань на мангалі, тому мішок беруть для роздрібного фасування.</p><p>Поліетилен захищає вугілля від вологи, а вугільний пил лишається всередині й не бруднить машину та комору.</p><p><b>Переваги</b></p><ul><li>Зручний об'єм під 2,5 кг вугілля</li><li>Захист від вологи</li><li>Пил не висипається назовні</li><li>На чорному кольорі не видно слідів вугілля</li></ul><p><b>Де знадобиться</b></p><ul><li>Фасування деревного вугілля на продаж</li><li>Зберігання вугілля вдома та на дачі</li><li>Поїздка на пікнік</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: мішок для деревного вугілля</li><li>Місткість: 2,5 кг вугілля</li><li>Матеріал: поліетилен</li><li>Колір: чорний</li></ul><p><b>Безпека:</b> засипайте в мішок лише сухе й повністю охололе вугілля. Зберігайте подалі від відкритого вогню.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11276" name="Вид палива" valuecode="a3fbee2ed7cf93c8c707423a13af4f8b">твердий</param>
+<param paramcode="762" name="Вага"><![CDATA[2.5]]></param>
+<param paramcode="11275" name="Тип" valuecode="3ddfbb4b9a2dda35df8fcef8bee3de92">деревне вугілля</param>
+<param paramcode="3169" name="Призначення" valuecode="mvxdxyedupajtzc8,pddwk8n5sic6q3rv">для розпалювання, для гриля (барбекю)</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: уголь древесный; Вес: 2,5 кг; Упаковка: чёрная]]></param>
+<param lang="ua" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: вугілля деревне; Вага: 2,5 кг; Упаковка: чорна]]></param>
+<param paramcode="150" name="Вага"><![CDATA[2500]]></param>
+<weight>2560</weight>
+<width>270</width>
+<height>150</height>
+<length>480</length>
+</offer>
+<offer id="6837" available="false">
+<price>508.93</price>
+<price_old>541.99</price_old>
+<availability>out_of_stock</availability>
+<category code="518">Паливо для пікніка</category>
+<attribute_set code="518">Паливо для пікніка</attribute_set>
+<picture>https://images.prom.ua/7978281441_ugol-drevesnyj-50.jpg</picture>
+<picture>https://images.prom.ua/7822339983_ugol-drevesnyj-50.jpg</picture>
+<vendor code="2d33cfafe4894990bd7395f5fdd558f2">Greenwood</vendor>
+<name lang="ru">Уголь древесный 5 кг Greenwood</name>
+<name lang="ua">Вугілля деревне 5 кг Greenwood</name>
+<description lang="ru"><![CDATA[<p><b>Уголь древесный 5 кг Greenwood</b></p><p>Готовый уголь для мангала: не нужно ждать, пока прогорят дрова. Разожгли, дождались серого налёта, и можно ставить шампуры или решётку.</p><p>Пакета 5 кг хватает на несколько закладок или на большую компанию. Уголь даёт ровный жар почти без пламени, поэтому мясо пропекается, а не обгорает.</p><p><b>Преимущества</b></p><ul><li>Быстрее, чем дрова</li><li>Ровный жар без открытого пламени</li><li>Удобный пакет 5 кг</li><li>Натуральное топливо из дерева</li></ul><p><b>Где пригодится</b></p><ul><li>Шашлык, стейки, колбаски</li><li>Овощи и рыба на решётке</li><li>Пикник, дача, поход</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: уголь древесный</li><li>Вес: 5 кг</li><li>Бренд: Greenwood. Назначение: мангал, барбекю, гриль</li></ul><p><b>Безопасность:</b> разжигайте только на улице: угли выделяют угарный газ. Не лейте розжиг на горячие угли, а после отдыха залейте их водой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Вугілля деревне 5 кг Greenwood</b></p><p>Готове вугілля для мангала: не потрібно чекати, доки прогорять дрова. Розпалили, дочекалися сірого нальоту, і можна ставити шампури чи решітку.</p><p>Пакета 5 кг вистачає на кілька закладок або на велику компанію. Вугілля дає рівний жар майже без полум'я, тому м'ясо пропікається, а не обгорає.</p><p><b>Переваги</b></p><ul><li>Швидше, ніж дрова</li><li>Рівний жар без відкритого полум'я</li><li>Зручний пакет 5 кг</li><li>Натуральне паливо з дерева</li></ul><p><b>Де знадобиться</b></p><ul><li>Шашлик, стейки, ковбаски</li><li>Овочі та риба на решітці</li><li>Пікнік, дача, похід</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: вугілля деревне</li><li>Вага: 5 кг</li><li>Бренд: Greenwood. Призначення: мангал, барбекю, гриль</li></ul><p><b>Безпека:</b> розпалюйте лише надворі: вугілля виділяє чадний газ. Не лийте розпалювач на гарячі вуглини, а після відпочинку залийте їх водою.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11276" name="Вид палива" valuecode="a3fbee2ed7cf93c8c707423a13af4f8b">твердий</param>
+<param paramcode="762" name="Вага"><![CDATA[5]]></param>
+<param paramcode="11275" name="Тип" valuecode="3ddfbb4b9a2dda35df8fcef8bee3de92">деревне вугілля</param>
+<param paramcode="3169" name="Призначення" valuecode="mvxdxyedupajtzc8,pddwk8n5sic6q3rv">для розпалювання, для гриля (барбекю)</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: уголь древесный; Вес: 5 кг]]></param>
+<param lang="ua" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: вугілля деревне; Вага: 5 кг]]></param>
+<param paramcode="150" name="Вага"><![CDATA[5000]]></param>
+<weight>5080</weight>
+<width>330</width>
+<height>190</height>
+<length>600</length>
+</offer>
+<offer id="6704" available="true">
+<price>448.95</price>
+<price_old>482.49</price_old>
+<availability>in_stock</availability>
+<category code="518">Паливо для пікніка</category>
+<attribute_set code="518">Паливо для пікніка</attribute_set>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Уголь древесный 5 кг</name>
+<name lang="ua">Вугілля деревне 5 кг</name>
+<description lang="ru"><![CDATA[<p><b>Уголь древесный 5 кг</b></p><p>Готовый уголь для мангала: не нужно ждать, пока прогорят дрова. Разожгли, дождались серого налёта, и можно ставить шампуры или решётку.</p><p>Пакета 5 кг хватает на несколько закладок или на большую компанию. Уголь даёт ровный жар почти без пламени, поэтому мясо пропекается, а не обгорает.</p><p><b>Преимущества</b></p><ul><li>Быстрее, чем дрова</li><li>Ровный жар без открытого пламени</li><li>Удобный пакет 5 кг</li><li>Натуральное топливо из дерева</li></ul><p><b>Где пригодится</b></p><ul><li>Шашлык, стейки, колбаски</li><li>Овощи и рыба на решётке</li><li>Пикник, дача, поход</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: уголь древесный</li><li>Вес: 5 кг</li><li>Назначение: мангал, барбекю, гриль</li></ul><p><b>Безопасность:</b> разжигайте только на улице: угли выделяют угарный газ. Не лейте розжиг на горячие угли, а после отдыха залейте их водой.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Вугілля деревне 5 кг</b></p><p>Готове вугілля для мангала: не потрібно чекати, доки прогорять дрова. Розпалили, дочекалися сірого нальоту, і можна ставити шампури чи решітку.</p><p>Пакета 5 кг вистачає на кілька закладок або на велику компанію. Вугілля дає рівний жар майже без полум'я, тому м'ясо пропікається, а не обгорає.</p><p><b>Переваги</b></p><ul><li>Швидше, ніж дрова</li><li>Рівний жар без відкритого полум'я</li><li>Зручний пакет 5 кг</li><li>Натуральне паливо з дерева</li></ul><p><b>Де знадобиться</b></p><ul><li>Шашлик, стейки, ковбаски</li><li>Овочі та риба на решітці</li><li>Пікнік, дача, похід</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: вугілля деревне</li><li>Вага: 5 кг</li><li>Призначення: мангал, барбекю, гриль</li></ul><p><b>Безпека:</b> розпалюйте лише надворі: вугілля виділяє чадний газ. Не лийте розпалювач на гарячі вуглини, а після відпочинку залийте їх водою.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11276" name="Вид палива" valuecode="a3fbee2ed7cf93c8c707423a13af4f8b">твердий</param>
+<param paramcode="762" name="Вага"><![CDATA[5]]></param>
+<param paramcode="11275" name="Тип" valuecode="3ddfbb4b9a2dda35df8fcef8bee3de92">деревне вугілля</param>
+<param paramcode="3169" name="Призначення" valuecode="mvxdxyedupajtzc8,pddwk8n5sic6q3rv">для розпалювання, для гриля (барбекю)</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: уголь древесный; Вес: 5 кг]]></param>
+<param lang="ua" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: вугілля деревне; Вага: 5 кг]]></param>
+<param paramcode="150" name="Вага"><![CDATA[5000]]></param>
+<weight>5080</weight>
+<width>330</width>
+<height>190</height>
+<length>600</length>
+</offer>
+<offer id="6960" available="false">
+<price>58.2</price>
+<price_old>61.56</price_old>
+<availability>out_of_stock</availability>
+<category code="518">Паливо для пікніка</category>
+<attribute_set code="518">Паливо для пікніка</attribute_set>
+<picture>https://images.prom.ua/7979772803_rozzhig-ognya-zhidkij.jpg</picture>
+<picture>https://images.prom.ua/7926476708_rozzhig-ognya-zhidkij.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Жидкость для розжига 500 мл разжигатель огня</name>
+<name lang="ua">Рідина для розпалювання 500 мл розпалювач вогню</name>
+<description lang="ru"><![CDATA[<p><b>Жидкость для розжига огня 500 мл</b></p><p>Помогает быстро разжечь уголь и дрова, даже если они немного отсырели. Не нужны газеты и щепки: полили, подождали минуту и поднесли длинную спичку.</p><p>Бутылки 500 мл хватает на несколько пикников. Перед тем как класть мясо, дождитесь, пока жидкость полностью выгорит и угли покроются серым пеплом.</p><p><b>Преимущества</b></p><ul><li>Быстрый розжиг угля и дров</li><li>Экономит время на пикнике</li><li>Удобная бутылка 500 мл</li><li>Подходит для мангала и костра</li></ul><p><b>Где пригодится</b></p><ul><li>Мангал, барбекю, гриль</li><li>Костёр на природе</li><li>Печь и камин с хорошей тягой</li><li>Дача и кемпинг</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: жидкость для розжига</li><li>Объём: 500 мл</li><li>Назначение: уголь, дрова</li></ul><p><b>Безопасность:</b> никогда не лейте жидкость на огонь и горячие угли. Держите бутылку подальше от пламени и детей, закрывайте крышку сразу после использования.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Рідина для розпалювання вогню 500 мл</b></p><p>Допомагає швидко розпалити вугілля та дрова, навіть якщо вони трохи відсиріли. Не потрібні газети й тріски: полили, зачекали хвилину й піднесли довгий сірник.</p><p>Пляшки 500 мл вистачає на кілька пікніків. Перш ніж класти м'ясо, дочекайтеся, поки рідина повністю вигорить і вуглини вкриються сірим попелом.</p><p><b>Переваги</b></p><ul><li>Швидке розпалювання вугілля й дров</li><li>Економить час на пікніку</li><li>Зручна пляшка 500 мл</li><li>Підходить для мангала та багаття</li></ul><p><b>Де знадобиться</b></p><ul><li>Мангал, барбекю, гриль</li><li>Багаття на природі</li><li>Піч і камін із доброю тягою</li><li>Дача та кемпінг</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рідина для розпалювання</li><li>Об'єм: 500 мл</li><li>Призначення: вугілля, дрова</li></ul><p><b>Безпека:</b> ніколи не лийте рідину на вогонь і гарячі вуглини. Тримайте пляшку подалі від полум'я та дітей, закривайте кришку одразу після використання.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11276" name="Вид палива" valuecode="a2961b06b3066b5d19ad0723783dece3">рідкий</param>
+<param paramcode="762" name="Вага"><![CDATA[0.4]]></param>
+<param paramcode="11275" name="Тип" valuecode="b425af073528cbd2c79d2ac857c26e56">розпалювач</param>
+<param paramcode="3169" name="Призначення" valuecode="mvxdxyedupajtzc8">для розпалювання</param>
+<param paramcode="104" name="Об'єм"><![CDATA[0.5]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: розжиг огня; Форма: жидкость; Объём: 500 мл]]></param>
+<param lang="ua" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: розпалювач вогню; Форма: рідина; Об'єм: 500 мл]]></param>
+<param paramcode="150" name="Вага"><![CDATA[400]]></param>
+<weight>470</weight>
+<width>60</width>
+<height>220</height>
+<length>80</length>
+</offer>
+<offer id="4654" available="false">
+<price>40.01</price>
+<price_old>43.67</price_old>
+<availability>out_of_stock</availability>
+<category code="518">Паливо для пікніка</category>
+<attribute_set code="518">Паливо для пікніка</attribute_set>
+<picture>https://images.prom.ua/8015364886_rozpalyuvach-vognyu-ridkij.jpg</picture>
+<picture>https://images.prom.ua/6403807095_rozpalyuvach-vognyu-ridkij.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Разжигатель огня жидкий KING LINE 200 мл</name>
+<name lang="ua">Розпалювач вогню рідкий KING LINE 200 мл</name>
+<description lang="ru"><![CDATA[<p><b>Жидкость для розжига KING LINE 200 мл</b></p><p>Жидкость для розжига огня KING LINE, 200 мл. Помогает быстро разжечь древесный уголь и дрова в мангале, барбекю, гриле или камине без долгого разжигания. Подходит для отдыха на природе, дачи и пикников.</p><p><b>Преимущества</b></p><ul><li>Объём 200 мл</li><li>Быстрый розжиг</li><li>Для угля и дров</li><li>Для мангалов, грилей, каминов</li><li>Удобная бутылка</li><li>Бренд KING LINE</li></ul><p><b>Где пригодится</b></p><ul><li>Мангал и барбекю</li><li>Гриль на даче</li><li>Камин и печь</li><li>Пикник на природе</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: жидкость для розжига</li><li>Объём: 200 мл</li><li>Бренд: KING LINE</li></ul><p><b>Безопасность:</b> не лейте на открытое пламя и горячие угли, храните вдали от огня и детей.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Розпалювач вогню рідкий KING LINE 200 мл</b></p><p>Рідина для розпалювання вогню KING LINE, 200 мл. Допомагає швидко розпалити деревне вугілля й дрова в мангалі, барбекю, грилі чи каміні без довгого розпалювання. Підходить для відпочинку на природі, дачі та пікніків.</p><p><b>Переваги</b></p><ul><li>Об'єм 200 мл</li><li>Швидкий розпал</li><li>Для вугілля та дров</li><li>Для мангалів, грилів, камінів</li><li>Зручна пляшка</li><li>Бренд KING LINE</li></ul><p><b>Де знадобиться</b></p><ul><li>Мангал і барбекю</li><li>Гриль на дачі</li><li>Камін і піч</li><li>Пікнік на природі</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рідина для розпалювання</li><li>Об'єм: 200 мл</li><li>Бренд: KING LINE</li></ul><p><b>Безпека:</b> не лийте на відкрите полум'я та гарячі вугілля, зберігайте подалі від вогню й дітей.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11276" name="Вид палива" valuecode="a2961b06b3066b5d19ad0723783dece3">рідкий</param>
+<param paramcode="762" name="Вага"><![CDATA[0.16]]></param>
+<param paramcode="11275" name="Тип" valuecode="b425af073528cbd2c79d2ac857c26e56">розпалювач</param>
+<param paramcode="3169" name="Призначення" valuecode="mvxdxyedupajtzc8">для розпалювання</param>
+<param paramcode="104" name="Об'єм"><![CDATA[0.2]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: жидкость для розжига; Объём: 200 мл]]></param>
+<param lang="ua" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: рідина для розпалювання; Об'єм: 200 мл]]></param>
+<param paramcode="150" name="Вага"><![CDATA[160]]></param>
+<weight>200</weight>
+<width>60</width>
+<height>180</height>
+<length>40</length>
+</offer>
+<offer id="4653" available="false">
+<price>53.66</price>
+<price_old>58.87</price_old>
+<availability>out_of_stock</availability>
+<category code="518">Паливо для пікніка</category>
+<attribute_set code="518">Паливо для пікніка</attribute_set>
+<picture>https://images.prom.ua/8015368092_rozpalyuvach-vognyu-ridkij.jpg</picture>
+<picture>https://images.prom.ua/6403780406_rozpalyuvach-vognyu-ridkij.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Разжигатель огня жидкий KING LINE 400 мл</name>
+<name lang="ua">Розпалювач вогню рідкий KING LINE 400 мл</name>
+<description lang="ru"><![CDATA[<p><b>Жидкость для розжига KING LINE 400 мл</b></p><p>Жидкость для розжига огня KING LINE, 400 мл. Помогает быстро разжечь древесный уголь и дрова в мангале, барбекю, гриле или камине без долгого разжигания. Подходит для отдыха на природе, дачи и пикников.</p><p><b>Преимущества</b></p><ul><li>Объём 400 мл</li><li>Быстрый розжиг</li><li>Для угля и дров</li><li>Для мангалов, грилей, каминов</li><li>Удобная бутылка</li><li>Бренд KING LINE</li></ul><p><b>Где пригодится</b></p><ul><li>Мангал и барбекю</li><li>Гриль на даче</li><li>Камин и печь</li><li>Пикник на природе</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: жидкость для розжига</li><li>Объём: 400 мл</li><li>Бренд: KING LINE</li></ul><p><b>Безопасность:</b> не лейте на открытое пламя и горячие угли, храните вдали от огня и детей.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Розпалювач вогню рідкий KING LINE 400 мл</b></p><p>Рідина для розпалювання вогню KING LINE, 400 мл. Допомагає швидко розпалити деревне вугілля й дрова в мангалі, барбекю, грилі чи каміні без довгого розпалювання. Підходить для відпочинку на природі, дачі та пікніків.</p><p><b>Переваги</b></p><ul><li>Об'єм 400 мл</li><li>Швидкий розпал</li><li>Для вугілля та дров</li><li>Для мангалів, грилів, камінів</li><li>Зручна пляшка</li><li>Бренд KING LINE</li></ul><p><b>Де знадобиться</b></p><ul><li>Мангал і барбекю</li><li>Гриль на дачі</li><li>Камін і піч</li><li>Пікнік на природі</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: рідина для розпалювання</li><li>Об'єм: 400 мл</li><li>Бренд: KING LINE</li></ul><p><b>Безпека:</b> не лийте на відкрите полум'я та гарячі вугілля, зберігайте подалі від вогню й дітей.</p>]]></description>
+<country_of_origin code="ukr">Україна</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11276" name="Вид палива" valuecode="a2961b06b3066b5d19ad0723783dece3">рідкий</param>
+<param paramcode="762" name="Вага"><![CDATA[0.32]]></param>
+<param paramcode="11275" name="Тип" valuecode="b425af073528cbd2c79d2ac857c26e56">розпалювач</param>
+<param paramcode="3169" name="Призначення" valuecode="mvxdxyedupajtzc8">для розпалювання</param>
+<param paramcode="104" name="Об'єм"><![CDATA[0.4]]></param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: жидкость для розжига; Объём: 400 мл]]></param>
+<param lang="ua" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: рідина для розпалювання; Об'єм: 400 мл]]></param>
+<param paramcode="150" name="Вага"><![CDATA[320]]></param>
+<weight>370</weight>
+<width>60</width>
+<height>210</height>
+<length>60</length>
+</offer>
+<offer id="5837" available="true">
+<price>50.61</price>
+<price_old>54.33</price_old>
+<availability>in_stock</availability>
+<category code="518">Паливо для пікніка</category>
+<attribute_set code="518">Паливо для пікніка</attribute_set>
+<picture>https://images.prom.ua/7935423956_suhoe-toplivo-8.jpg</picture>
+<picture>https://images.prom.ua/7051932315_suhoe-toplivo-8.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Сухое горючее 8 таблеток</name>
+<name lang="ua">Сухе пальне 8 таблеток</name>
+<description lang="ru"><![CDATA[<p><b>Сухое горючее, 8 таблеток</b></p><p>Таблетки быстро загораются от спички или зажигалки и горят ровным пламенем. Ими разжигают дрова и уголь, а в походе греют воду и еду на складной подставке.</p><p>Упаковка маленькая, поместится в карман рюкзака или бардачок. В ней 8 таблеток,</p><p><b>Преимущества</b></p><ul><li>Легко зажечь одной спичкой</li><li>Не проливается, в отличие от жидкости</li><li>Лёгкая компактная упаковка</li><li>Горит без дров и щепок</li></ul><p><b>Где пригодится</b></p><ul><li>Поход, рыбалка, охота</li><li>Мангал, печь, камин</li><li>Дача и кемпинг</li><li>Запас на случай отключения света</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: сухое горючее</li><li>Форма: таблетки</li><li>Количество: 8 шт.</li></ul><p><b>Безопасность:</b> не используйте в закрытой палатке и комнате без вентиляции. Держите подальше от детей и продуктов, не вдыхайте дым, после работы мойте руки.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Сухе пальне, 8 таблеток</b></p><p>Таблетки швидко загоряються від сірника чи запальнички й горять рівним полум'ям. Ними розпалюють дрова та вугілля, а в поході гріють воду й їжу на складаній підставці.</p><p>Упаковка маленька, поміститься в кишеню рюкзака або бардачок. У ній 8 таблеток,</p><p><b>Переваги</b></p><ul><li>Легко запалити одним сірником</li><li>Не проливається, на відміну від рідини</li><li>Легка компактна упаковка</li><li>Горить без дров і трісок</li></ul><p><b>Де знадобиться</b></p><ul><li>Похід, риболовля, полювання</li><li>Мангал, піч, камін</li><li>Дача та кемпінг</li><li>Запас на випадок вимкнення світла</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: сухе пальне</li><li>Форма: таблетки</li><li>Кількість: 8 шт.</li></ul><p><b>Безпека:</b> не використовуйте в закритому наметі та кімнаті без вентиляції. Тримайте подалі від дітей і продуктів, не вдихайте дим, після роботи мийте руки.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="11276" name="Вид палива" valuecode="a3fbee2ed7cf93c8c707423a13af4f8b">твердий</param>
+<param paramcode="762" name="Вага"><![CDATA[0.08]]></param>
+<param paramcode="11275" name="Тип" valuecode="c8b0b1b0e42c246243d065a81ec54cf3">пальне</param>
+<param paramcode="3169" name="Призначення" valuecode="mvxdxyedupajtzc8">для розпалювання</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param lang="ru" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: сухое топливо; Количество: 8 таблеток]]></param>
+<param lang="ua" paramcode="12697" name="Додаткові характеристики"><![CDATA[Тип: сухе пальне; Кількість: 8 таблеток]]></param>
+<param paramcode="2847" name="Кількість в упаковці"><![CDATA[8]]></param>
+<param paramcode="150" name="Вага"><![CDATA[80]]></param>
+<weight>80</weight>
+<width>60</width>
+<height>20</height>
+<length>100</length>
+</offer>
+</offers>
+</yml_catalog>
