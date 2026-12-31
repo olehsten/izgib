@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 08:24">
+<offers>
+<offer id="5097" available="true">
+<price>2036.5</price>
+<price_old>2152.27</price_old>
+<availability>in_stock</availability>
+<category code="6655">Технічні шланги</category>
+<attribute_set code="6655">Технічні шланги</attribute_set>
+<picture>https://images.prom.ua/7983889056_trubka-pvh-prozrachnaya.jpg</picture>
+<picture>https://images.prom.ua/6432581236_trubka-pvh-prozrachnaya.jpg</picture>
+<vendor code="bbdf2a9442bc45ab84893605a68b8cba">Khayner Garden</vendor>
+<name lang="ru">Трубка ПВХ прозрачная 12х1,5 мм бухта 100 м Hayner Garden шланг прозрачный</name>
+<name lang="ua">Трубка ПВХ прозора 12х1,5 мм бухта 100 м Hayner Garden шланг прозорий</name>
+<description lang="ru"><![CDATA[<p><b>Трубка ПВХ прозрачная 12×1,5 мм, 100 м, Hayner Garden</b></p><p>Гибкая прозрачная трубка для воды. Сквозь стенку видно, идет ли жидкость и нет ли внутри грязи или воздуха.</p><p>В бухте 100 м, трубку легко отрезать ножом нужной длины. Подходит и для дома, и для мастерской или магазина на отрез.</p><p><b>Преимущества</b></p><ul><li>Прозрачная, видно жидкость</li><li>Гибкая, легко сгибается</li><li>Режется обычным ножом</li><li>Бухта 100 м, Польша</li></ul><p><b>Где пригодится</b></p><ul><li>Подача и слив воды</li><li>Полив и капельные системы</li><li>Перекачивание жидкостей</li><li>Бытовые и технические нужды</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: трубка ПВХ прозрачная</li><li>Размер: 12×1,5 мм</li><li>Длина бухты: 100 м</li><li>Материал: ПВХ</li><li>Бренд: Hayner Garden, Польша</li></ul><p><b>Совет:</b> перед покупкой сверьте диаметр со штуцером. Если трубка садится туго, опустите конец в теплую воду, а соединение затяните хомутом. Для горячей воды и давления такая трубка не предназначена.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Трубка ПВХ прозора 12×1,5 мм, 100 м, Hayner Garden</b></p><p>Гнучка прозора трубка для води. Крізь стінку видно, чи йде рідина й чи немає всередині бруду або повітря.</p><p>У бухті 100 м, трубку легко відрізати ножем потрібної довжини. Підходить і для дому, і для майстерні чи магазину на відріз.</p><p><b>Переваги</b></p><ul><li>Прозора, видно рідину</li><li>Гнучка, легко згинається</li><li>Ріжеться звичайним ножем</li><li>Бухта 100 м, Польща</li></ul><p><b>Де знадобиться</b></p><ul><li>Подача та злив води</li><li>Полив і крапельні системи</li><li>Перекачування рідин</li><li>Побутові та технічні потреби</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: трубка ПВХ прозора</li><li>Розмір: 12×1,5 мм</li><li>Довжина бухти: 100 м</li><li>Матеріал: ПВХ</li><li>Бренд: Hayner Garden, Польща</li></ul><p><b>Порада:</b> перед купівлею звірте діаметр зі штуцером. Якщо трубка сідає туго, опустіть кінець у теплу воду, а з'єднання затягніть хомутом. Для гарячої води й тиску така трубка не призначена.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="13203" name="Призначення" valuecode="828e3a625c212287fdef8638422f0d53">універсальна</param>
+<param paramcode="52" name="Матеріал" valuecode="59474de513e66">ПВХ</param>
+<param paramcode="3968" name="Діаметр"><![CDATA[12]]></param>
+<param paramcode="7243" name="Довжина бухти"><![CDATA[100]]></param>
+<param paramcode="11933" name="Діаметр шланга внутрішній" valuecode="ce17f4dba62b8da0da376dc209b5c71d">12 мм</param>
+<param paramcode="2791" name="Робочий тиск"><![CDATA[3]]></param>
+<param paramcode="2129" name="Особливості" valuecode="e628af3f8708ea800db331d18930867c">гнучкий</param>
+<param paramcode="4153" name="Кількість шарів"><![CDATA[1]]></param>
+<param paramcode="9765" name="Кратність" valuecode="46138bb97e267a7cac46050e1133a553">бухти</param>
+<param paramcode="11151" name="Діаметр шланга зовнішній"><![CDATA[15]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[100]]></param>
+<param lang="ru" paramcode="10792" name="Розмір"><![CDATA[1.2×0.15]]></param>
+<param lang="ua" paramcode="10792" name="Розмір"><![CDATA[1.2×0.15]]></param>
+<param paramcode="2797" name="Товщина стінки"><![CDATA[1.5]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: трубка ПВХ прозрачная; Размер: 12×1,5 мм; Длина: 100 м]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: трубка ПВХ прозора; Розмір: 12×1,5 мм; Довжина: 100 м]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Трубка ПВХ прозрачная 12х1,5 мм бухта 100 м Hayner Garden шланг прозрачный — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Трубка ПВХ прозора 12х1,5 мм бухта 100 м Hayner Garden шланг прозорий — 1 шт.]]></param>
+<weight>9050</weight>
+<width>530</width>
+<height>530</height>
+<length>180</length>
+</offer>
+<offer id="5098" available="true">
+<price>1351.5</price>
+<price_old>1425.63</price_old>
+<availability>in_stock</availability>
+<category code="6655">Технічні шланги</category>
+<attribute_set code="6655">Технічні шланги</attribute_set>
+<picture>https://images.prom.ua/7983887433_trubka-pvh-prozrachnaya.jpg</picture>
+<picture>https://images.prom.ua/6432581236_trubka-pvh-prozrachnaya.jpg</picture>
+<vendor code="bbdf2a9442bc45ab84893605a68b8cba">Khayner Garden</vendor>
+<name lang="ru">Трубка ПВХ прозрачная 12х1 мм бухта 100 м Hayner Garden шланг прозрачный</name>
+<name lang="ua">Трубка ПВХ прозора 12х1 мм бухта 100 м Hayner Garden шланг прозорий</name>
+<description lang="ru"><![CDATA[<p><b>Трубка ПВХ прозрачная 12×1 мм, 100 м, Hayner Garden</b></p><p>Гибкая прозрачная трубка для воды. Сквозь стенку видно, идет ли жидкость и нет ли внутри грязи или воздуха.</p><p>В бухте 100 м, трубку легко отрезать ножом нужной длины. Подходит и для дома, и для мастерской или магазина на отрез.</p><p><b>Преимущества</b></p><ul><li>Прозрачная, видно жидкость</li><li>Гибкая, легко сгибается</li><li>Режется обычным ножом</li><li>Бухта 100 м, Польша</li></ul><p><b>Где пригодится</b></p><ul><li>Подача и слив воды</li><li>Полив и капельные системы</li><li>Перекачивание жидкостей</li><li>Бытовые и технические нужды</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: трубка ПВХ прозрачная</li><li>Размер: 12×1 мм</li><li>Длина бухты: 100 м</li><li>Материал: ПВХ</li><li>Бренд: Hayner Garden, Польша</li></ul><p><b>Совет:</b> перед покупкой сверьте диаметр со штуцером. Если трубка садится туго, опустите конец в теплую воду, а соединение затяните хомутом. Для горячей воды и давления такая трубка не предназначена.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Трубка ПВХ прозора 12×1 мм, 100 м, Hayner Garden</b></p><p>Гнучка прозора трубка для води. Крізь стінку видно, чи йде рідина й чи немає всередині бруду або повітря.</p><p>У бухті 100 м, трубку легко відрізати ножем потрібної довжини. Підходить і для дому, і для майстерні чи магазину на відріз.</p><p><b>Переваги</b></p><ul><li>Прозора, видно рідину</li><li>Гнучка, легко згинається</li><li>Ріжеться звичайним ножем</li><li>Бухта 100 м, Польща</li></ul><p><b>Де знадобиться</b></p><ul><li>Подача та злив води</li><li>Полив і крапельні системи</li><li>Перекачування рідин</li><li>Побутові та технічні потреби</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: трубка ПВХ прозора</li><li>Розмір: 12×1 мм</li><li>Довжина бухти: 100 м</li><li>Матеріал: ПВХ</li><li>Бренд: Hayner Garden, Польща</li></ul><p><b>Порада:</b> перед купівлею звірте діаметр зі штуцером. Якщо трубка сідає туго, опустіть кінець у теплу воду, а з'єднання затягніть хомутом. Для гарячої води й тиску така трубка не призначена.</p>]]></description>
+<country_of_origin code="pol">Польща</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="13203" name="Призначення" valuecode="828e3a625c212287fdef8638422f0d53">універсальна</param>
+<param paramcode="52" name="Матеріал" valuecode="59474de513e66">ПВХ</param>
+<param paramcode="3968" name="Діаметр"><![CDATA[12]]></param>
+<param paramcode="7243" name="Довжина бухти"><![CDATA[100]]></param>
+<param paramcode="11933" name="Діаметр шланга внутрішній" valuecode="ce17f4dba62b8da0da376dc209b5c71d">12 мм</param>
+<param paramcode="2791" name="Робочий тиск"><![CDATA[2]]></param>
+<param paramcode="2129" name="Особливості" valuecode="e628af3f8708ea800db331d18930867c">гнучкий</param>
+<param paramcode="4153" name="Кількість шарів"><![CDATA[1]]></param>
+<param paramcode="9765" name="Кратність" valuecode="46138bb97e267a7cac46050e1133a553">бухти</param>
+<param paramcode="11151" name="Діаметр шланга зовнішній"><![CDATA[14]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[100]]></param>
+<param lang="ru" paramcode="10792" name="Розмір"><![CDATA[1.2×0.1]]></param>
+<param lang="ua" paramcode="10792" name="Розмір"><![CDATA[1.2×0.1]]></param>
+<param paramcode="2797" name="Товщина стінки"><![CDATA[1]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: трубка ПВХ прозрачная; Размер: 12×1 мм; Длина: 100 м]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: трубка ПВХ прозора; Розмір: 12×1 мм; Довжина: 100 м]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Трубка ПВХ прозрачная 12х1 мм бухта 100 м Hayner Garden шланг прозрачный — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Трубка ПВХ прозора 12х1 мм бухта 100 м Hayner Garden шланг прозорий — 1 шт.]]></param>
+<weight>4400</weight>
+<width>400</width>
+<height>250</height>
+<length>400</length>
+</offer>
+<offer id="4211" available="true">
+<price>95.81</price>
+<price_old>100.69</price_old>
+<availability>in_stock</availability>
+<category code="6655">Технічні шланги</category>
+<attribute_set code="6655">Технічні шланги</attribute_set>
+<picture>https://images.prom.ua/6384846710_shlang-gnuchkij-dlya.jpg</picture>
+<vendor code="04vrgwi4eo0bv8ys">MasterTool</vendor>
+<name lang="ru">Шланг для шприца для смазки MASTERTOOL 300 мм гибкий</name>
+<name lang="ua">Шланг для мастильного шприца MASTERTOOL 300 мм гнучкий</name>
+<description lang="ru"><![CDATA[<p><b>Шланг гибкий для шприца для смазки MASTERTOOL 300 мм</b></p><p>Гибкий шланг MASTERTOOL длиной 300 мм для шприца для смазки (плунжерного шприца для смазывания). Шланг помогает подводить наконечник шприца к маслёнкам и пресс-маслёнкам в труднодоступных местах, где прямой шприц не достаёт. Нужен для обслуживания техники, авто и садового оборудования.</p><p>Гибкий шланг накручивается на плунжерный шприц для смазки и подаёт солидол и другую консистентную смазку к пресс-маслёнкам в тесных и труднодоступных местах: в узлах авто, сельхозтехники и садового оборудования.</p><p><b>Преимущества</b></p><ul><li>Длина 300 мм</li><li>Гибкий — доступ к труднодоступным местам</li><li>Для шприцев для смазки</li><li>Для маслёнок и пресс-маслёнок</li><li>Для авто, техники, садового оборудования</li><li>Бренд MASTERTOOL</li></ul><p><b>Где пригодится</b></p><ul><li>Смазка узлов авто в тесных местах</li><li>Обслуживание сельхозтехники</li><li>Смазка садового оборудования</li><li>Автосервис и гараж</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: шланг гибкий для шприца для смазки</li><li>Бренд: MASTERTOOL</li><li>Длина: 300 мм</li></ul><p><b>Уход:</b> после использования протрите от смазки, храните в сухом месте.</p><p><b>Совет:</b> перед покупкой сверьте резьбу шланга с резьбой вашего шприца, а после работы протрите наконечник от смазки.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Шланг гнучкий для мастильного шприца MASTERTOOL 300 мм</b></p><p>Гнучкий шланг MASTERTOOL довжиною 300 мм для мастильного шприца (плунжерного шприца для змащування). Шланг допомагає підводити наконечник шприца до маслянок і пресмасленок у важкодоступних місцях, де прямий шприц не дістає. Потрібен для обслуговування техніки, авто та садового обладнання.</p><p>Гнучкий шланг накручується на плунжерний шприц для змащування й подає солідол та інше консистентне мастило до прес-маслянок у тісних і важкодоступних місцях: у вузлах авто, сільгосптехніки та садового обладнання.</p><p><b>Переваги</b></p><ul><li>Довжина 300 мм</li><li>Гнучкий — доступ до важкодоступних місць</li><li>Для мастильних шприців</li><li>Для маслянок і пресмасленок</li><li>Для авто, техніки, садового обладнання</li><li>Бренд MASTERTOOL</li></ul><p><b>Де знадобиться</b></p><ul><li>Змащування вузлів авто в тісних місцях</li><li>Обслуговування сільгосптехніки</li><li>Змащування садового обладнання</li><li>Автосервіс і гараж</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: шланг гнучкий для мастильного шприца</li><li>Бренд: MASTERTOOL</li><li>Довжина: 300 мм</li></ul><p><b>Догляд:</b> після використання протріть від мастила, зберігайте в сухому місці.</p><p><b>Порада:</b> перед покупкою звірте різьбу шланга з різьбою вашого шприца, а після роботи протріть наконечник від мастила.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="producer_code" name="Модель виробника (референцiя)"><![CDATA[81-8802]]></param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="13203" name="Призначення" valuecode="f082d484930e74c50fd6378427ae5e7e">для саду</param>
+<param paramcode="52" name="Матеріал" valuecode="59474de513e66">ПВХ</param>
+<param paramcode="3968" name="Діаметр"><![CDATA[13]]></param>
+<param paramcode="7243" name="Довжина бухти"><![CDATA[0.3]]></param>
+<param paramcode="11933" name="Діаметр шланга внутрішній" valuecode="fbc6ba07439cdc017f03de0d4a8c48e2">4 мм</param>
+<param paramcode="2791" name="Робочий тиск"><![CDATA[300]]></param>
+<param paramcode="2129" name="Особливості" valuecode="e628af3f8708ea800db331d18930867c">гнучкий</param>
+<param paramcode="4153" name="Кількість шарів"><![CDATA[1]]></param>
+<param paramcode="9765" name="Кратність" valuecode="caf71534eba670e0693ebf938ff1ba63">на метраж</param>
+<param paramcode="11151" name="Діаметр шланга зовнішній"><![CDATA[13]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param paramcode="1172" name="Довжина"><![CDATA[0.3]]></param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: шланг гибкий для шприца для смазки; Длина: 300 мм]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: шланг гнучкий для мастильного шприца; Довжина: 300 мм]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Шланг для шприца для смазки MASTERTOOL 300 мм гибкий — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Шланг для мастильного шприца MASTERTOOL 300 мм гнучкий — 1 шт.]]></param>
+<weight>130</weight>
+<width>40</width>
+<height>20</height>
+<length>360</length>
+</offer>
+</offers>
+</yml_catalog>
