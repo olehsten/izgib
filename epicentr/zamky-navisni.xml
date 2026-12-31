@@ -1,0 +1,577 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-31 08:04">
+<offers>
+<offer id="5268" available="false">
+<price>47.36</price>
+<price_old>51.14</price_old>
+<availability>out_of_stock</availability>
+<category code="6728">Замки навісні</category>
+<attribute_set code="6728">Замки навісні</attribute_set>
+<picture>https://images.prom.ua/7982042281_zamok-navisnij-gusami.jpg</picture>
+<picture>https://images.prom.ua/6448590736_zamok-navisnij-gusami.jpg</picture>
+<vendor code="oh5mv8xc4dbkiabm">Gusami</vendor>
+<name lang="ru">Замок навесной Gusami 32 мм цвет латунь</name>
+<name lang="ua">Замок навісний Gusami 32 мм колір латунь</name>
+<description lang="ru"><![CDATA[<p><b>Замок навесной Gusami 32 мм</b></p><p>Навесной замок для хозяйственных построек, калиток и ящиков. Повесил на петли или цепь, защелкнул, и дверь закрыта, врезать ничего не нужно.</p><p>Ширина корпуса 32 мм. Замок защелкивается без ключа: достаточно прижать дужку.</p><p><b>Преимущества</b></p><ul><li>Быстрая установка без врезки</li><li>Защелкивается без ключа</li><li>Корпус цвета матовой латуни</li><li>Можно перевесить в другое место</li></ul><p><b>Где пригодится</b></p><ul><li>Калитка, ворота, забор</li><li>Сарай, погреб, подвал</li><li>Гараж и мастерская</li><li>Ящики, шкафчики, цепи</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: замок навесной</li><li>Ширина корпуса: 32 мм</li><li>Цвет: матовая латунь</li><li>Закрывание: автоматическое, без ключа</li><li>Бренд: Gusami</li></ul><p><b>Совет:</b> перед покупкой измерьте проушины, чтобы дужка в них прошла. Раз в сезон смазывайте механизм и держите запасной ключ дома: замок защелкнется, даже если ключ остался внутри.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Замок навісний Gusami 32 мм</b></p><p>Навісний замок для господарських будівель, хвірток і скриньок. Повісив на петлі або ланцюг, заклацнув, і двері зачинені, врізати нічого не треба.</p><p>Ширина корпусу 32 мм. Замок заклацується без ключа: досить притиснути дужку.</p><p><b>Переваги</b></p><ul><li>Швидке встановлення без врізання</li><li>Заклацується без ключа</li><li>Корпус кольору матової латуні</li><li>Можна перевісити в інше місце</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртка, ворота, паркан</li><li>Сарай, погріб, підвал</li><li>Гараж і майстерня</li><li>Скриньки, шафки, ланцюги</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: замок навісний</li><li>Ширина корпусу: 32 мм</li><li>Колір: матова латунь</li><li>Замикання: автоматичне, без ключа</li><li>Бренд: Gusami</li></ul><p><b>Порада:</b> перед купівлею виміряйте вушка, щоб дужка в них пройшла. Раз на сезон змащуйте механізм і тримайте запасний ключ удома: замок заклацнеться, навіть якщо ключ лишився всередині.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10693" name="Тип дуги" valuecode="ed438ccefc530a8b8c02b6a13b0d4d82">напівкругла</param>
+<param paramcode="1121" name="Вид" valuecode="04e59b1dbba7ca9d173c3efd5a0398cd">відкритий (амбарний)</param>
+<param paramcode="10701" name="Тип ключа" valuecode="2cf332cb53eeb7e7b3662711d4a19bfe">англійський</param>
+<param paramcode="10698" name="Тип замикання" valuecode="3ebb7345a023e11a8338d8c325599199">циліндровий</param>
+<param paramcode="10776" name="Тип" valuecode="njwtm1tb">замок навісний</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навесной; Ширина: 32 мм; Серия: «Gusami»]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навісний; Ширина: 32 мм; Серія: «Gusami»]]></param>
+<param lang="ru" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навесной; Ширина: 32 мм; Серия: «Gusami»]]></param>
+<param lang="ua" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навісний; Ширина: 32 мм; Серія: «Gusami»]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="78" name="Колір виробника" valuecode="e85qbv6e2uvsmmgk">матова латунь</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Замок навесной Gusami 32 мм цвет латунь — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Замок навісний Gusami 32 мм колір латунь — 1 шт.]]></param>
+<weight>87</weight>
+<width>40</width>
+<height>20</height>
+<length>60</length>
+</offer>
+<offer id="5269" available="true">
+<price>49.25</price>
+<price_old>53.08</price_old>
+<availability>in_stock</availability>
+<category code="6728">Замки навісні</category>
+<attribute_set code="6728">Замки навісні</attribute_set>
+<picture>https://images.prom.ua/7982039461_zamok-navisnij-gusami.jpg</picture>
+<picture>https://images.prom.ua/6448590736_zamok-navisnij-gusami.jpg</picture>
+<vendor code="oh5mv8xc4dbkiabm">Gusami</vendor>
+<name lang="ru">Замок навесной Gusami 38 мм цвет латунь</name>
+<name lang="ua">Замок навісний Gusami 38 мм колір латунь</name>
+<description lang="ru"><![CDATA[<p><b>Замок навесной Gusami 38 мм</b></p><p>Навесной замок для хозяйственных построек, калиток и ящиков. Повесил на петли или цепь, защелкнул, и дверь закрыта, врезать ничего не нужно.</p><p>Ширина корпуса 38 мм. Замок защелкивается без ключа: достаточно прижать дужку.</p><p><b>Преимущества</b></p><ul><li>Быстрая установка без врезки</li><li>Защелкивается без ключа</li><li>Корпус цвета матовой латуни</li><li>Можно перевесить в другое место</li></ul><p><b>Где пригодится</b></p><ul><li>Калитка, ворота, забор</li><li>Сарай, погреб, подвал</li><li>Гараж и мастерская</li><li>Ящики, шкафчики, цепи</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: замок навесной</li><li>Ширина корпуса: 38 мм</li><li>Цвет: матовая латунь</li><li>Закрывание: автоматическое, без ключа</li><li>Бренд: Gusami</li></ul><p><b>Совет:</b> перед покупкой измерьте проушины, чтобы дужка в них прошла. Раз в сезон смазывайте механизм и держите запасной ключ дома: замок защелкнется, даже если ключ остался внутри.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Замок навісний Gusami 38 мм</b></p><p>Навісний замок для господарських будівель, хвірток і скриньок. Повісив на петлі або ланцюг, заклацнув, і двері зачинені, врізати нічого не треба.</p><p>Ширина корпусу 38 мм. Замок заклацується без ключа: досить притиснути дужку.</p><p><b>Переваги</b></p><ul><li>Швидке встановлення без врізання</li><li>Заклацується без ключа</li><li>Корпус кольору матової латуні</li><li>Можна перевісити в інше місце</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртка, ворота, паркан</li><li>Сарай, погріб, підвал</li><li>Гараж і майстерня</li><li>Скриньки, шафки, ланцюги</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: замок навісний</li><li>Ширина корпусу: 38 мм</li><li>Колір: матова латунь</li><li>Замикання: автоматичне, без ключа</li><li>Бренд: Gusami</li></ul><p><b>Порада:</b> перед купівлею виміряйте вушка, щоб дужка в них пройшла. Раз на сезон змащуйте механізм і тримайте запасний ключ удома: замок заклацнеться, навіть якщо ключ лишився всередині.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10693" name="Тип дуги" valuecode="ed438ccefc530a8b8c02b6a13b0d4d82">напівкругла</param>
+<param paramcode="1121" name="Вид" valuecode="04e59b1dbba7ca9d173c3efd5a0398cd">відкритий (амбарний)</param>
+<param paramcode="10701" name="Тип ключа" valuecode="2cf332cb53eeb7e7b3662711d4a19bfe">англійський</param>
+<param paramcode="10698" name="Тип замикання" valuecode="3ebb7345a023e11a8338d8c325599199">циліндровий</param>
+<param paramcode="10776" name="Тип" valuecode="njwtm1tb">замок навісний</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навесной; Ширина: 38 мм; Серия: «Gusami»]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навісний; Ширина: 38 мм; Серія: «Gusami»]]></param>
+<param lang="ru" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навесной; Ширина: 38 мм; Серия: «Gusami»]]></param>
+<param lang="ua" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навісний; Ширина: 38 мм; Серія: «Gusami»]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="78" name="Колір виробника" valuecode="e85qbv6e2uvsmmgk">матова латунь</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Замок навесной Gusami 38 мм цвет латунь — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Замок навісний Gusami 38 мм колір латунь — 1 шт.]]></param>
+<weight>111</weight>
+<width>40</width>
+<height>20</height>
+<length>70</length>
+</offer>
+<offer id="5270" available="true">
+<price>77.79</price>
+<price_old>85.28</price_old>
+<availability>in_stock</availability>
+<category code="6728">Замки навісні</category>
+<attribute_set code="6728">Замки навісні</attribute_set>
+<picture>https://images.prom.ua/7982036089_zamok-navisnij-gusami.jpg</picture>
+<picture>https://images.prom.ua/6448590736_zamok-navisnij-gusami.jpg</picture>
+<vendor code="oh5mv8xc4dbkiabm">Gusami</vendor>
+<name lang="ru">Замок навесной Gusami 50 мм цвет латунь</name>
+<name lang="ua">Замок навісний Gusami 50 мм колір латунь</name>
+<description lang="ru"><![CDATA[<p><b>Замок навесной Gusami 50 мм</b></p><p>Навесной замок для хозяйственных построек, калиток и ящиков. Повесил на петли или цепь, защелкнул, и дверь закрыта, врезать ничего не нужно.</p><p>Ширина корпуса 50 мм. Замок защелкивается без ключа: достаточно прижать дужку.</p><p><b>Преимущества</b></p><ul><li>Быстрая установка без врезки</li><li>Защелкивается без ключа</li><li>Корпус цвета матовой латуни</li><li>Можно перевесить в другое место</li></ul><p><b>Где пригодится</b></p><ul><li>Калитка, ворота, забор</li><li>Сарай, погреб, подвал</li><li>Гараж и мастерская</li><li>Ящики, шкафчики, цепи</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: замок навесной</li><li>Ширина корпуса: 50 мм</li><li>Цвет: матовая латунь</li><li>Закрывание: автоматическое, без ключа</li><li>Бренд: Gusami</li></ul><p><b>Совет:</b> перед покупкой измерьте проушины, чтобы дужка в них прошла. Раз в сезон смазывайте механизм и держите запасной ключ дома: замок защелкнется, даже если ключ остался внутри.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Замок навісний Gusami 50 мм</b></p><p>Навісний замок для господарських будівель, хвірток і скриньок. Повісив на петлі або ланцюг, заклацнув, і двері зачинені, врізати нічого не треба.</p><p>Ширина корпусу 50 мм. Замок заклацується без ключа: досить притиснути дужку.</p><p><b>Переваги</b></p><ul><li>Швидке встановлення без врізання</li><li>Заклацується без ключа</li><li>Корпус кольору матової латуні</li><li>Можна перевісити в інше місце</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртка, ворота, паркан</li><li>Сарай, погріб, підвал</li><li>Гараж і майстерня</li><li>Скриньки, шафки, ланцюги</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: замок навісний</li><li>Ширина корпусу: 50 мм</li><li>Колір: матова латунь</li><li>Замикання: автоматичне, без ключа</li><li>Бренд: Gusami</li></ul><p><b>Порада:</b> перед купівлею виміряйте вушка, щоб дужка в них пройшла. Раз на сезон змащуйте механізм і тримайте запасний ключ удома: замок заклацнеться, навіть якщо ключ лишився всередині.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10693" name="Тип дуги" valuecode="ed438ccefc530a8b8c02b6a13b0d4d82">напівкругла</param>
+<param paramcode="1121" name="Вид" valuecode="04e59b1dbba7ca9d173c3efd5a0398cd">відкритий (амбарний)</param>
+<param paramcode="10701" name="Тип ключа" valuecode="2cf332cb53eeb7e7b3662711d4a19bfe">англійський</param>
+<param paramcode="10698" name="Тип замикання" valuecode="3ebb7345a023e11a8338d8c325599199">циліндровий</param>
+<param paramcode="10776" name="Тип" valuecode="njwtm1tb">замок навісний</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навесной; Ширина: 50 мм; Серия: «Gusami»]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навісний; Ширина: 50 мм; Серія: «Gusami»]]></param>
+<param lang="ru" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навесной; Ширина: 50 мм; Серия: «Gusami»]]></param>
+<param lang="ua" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навісний; Ширина: 50 мм; Серія: «Gusami»]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="78" name="Колір виробника" valuecode="e85qbv6e2uvsmmgk">матова латунь</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Замок навесной Gusami 50 мм цвет латунь — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Замок навісний Gusami 50 мм колір латунь — 1 шт.]]></param>
+<weight>216</weight>
+<width>60</width>
+<height>30</height>
+<length>80</length>
+</offer>
+<offer id="5271" available="true">
+<price>106.21</price>
+<price_old>115.11</price_old>
+<availability>in_stock</availability>
+<category code="6728">Замки навісні</category>
+<attribute_set code="6728">Замки навісні</attribute_set>
+<picture>https://images.prom.ua/7982030043_zamok-navisnij-gusami.jpg</picture>
+<picture>https://images.prom.ua/6448590736_zamok-navisnij-gusami.jpg</picture>
+<vendor code="oh5mv8xc4dbkiabm">Gusami</vendor>
+<name lang="ru">Замок навесной Gusami 63 мм цвет латунь</name>
+<name lang="ua">Замок навісний Gusami 63 мм колір латунь</name>
+<description lang="ru"><![CDATA[<p><b>Замок навесной Gusami 63 мм</b></p><p>Навесной замок для хозяйственных построек, калиток и ящиков. Повесил на петли или цепь, защелкнул, и дверь закрыта, врезать ничего не нужно.</p><p>Ширина корпуса 63 мм. Замок защелкивается без ключа: достаточно прижать дужку.</p><p><b>Преимущества</b></p><ul><li>Быстрая установка без врезки</li><li>Защелкивается без ключа</li><li>Корпус цвета матовой латуни</li><li>Можно перевесить в другое место</li></ul><p><b>Где пригодится</b></p><ul><li>Калитка, ворота, забор</li><li>Сарай, погреб, подвал</li><li>Гараж и мастерская</li><li>Ящики, шкафчики, цепи</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: замок навесной</li><li>Ширина корпуса: 63 мм</li><li>Цвет: матовая латунь</li><li>Закрывание: автоматическое, без ключа</li><li>Бренд: Gusami</li></ul><p><b>Совет:</b> перед покупкой измерьте проушины, чтобы дужка в них прошла. Раз в сезон смазывайте механизм и держите запасной ключ дома: замок защелкнется, даже если ключ остался внутри.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Замок навісний Gusami 63 мм</b></p><p>Навісний замок для господарських будівель, хвірток і скриньок. Повісив на петлі або ланцюг, заклацнув, і двері зачинені, врізати нічого не треба.</p><p>Ширина корпусу 63 мм. Замок заклацується без ключа: досить притиснути дужку.</p><p><b>Переваги</b></p><ul><li>Швидке встановлення без врізання</li><li>Заклацується без ключа</li><li>Корпус кольору матової латуні</li><li>Можна перевісити в інше місце</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртка, ворота, паркан</li><li>Сарай, погріб, підвал</li><li>Гараж і майстерня</li><li>Скриньки, шафки, ланцюги</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: замок навісний</li><li>Ширина корпусу: 63 мм</li><li>Колір: матова латунь</li><li>Замикання: автоматичне, без ключа</li><li>Бренд: Gusami</li></ul><p><b>Порада:</b> перед купівлею виміряйте вушка, щоб дужка в них пройшла. Раз на сезон змащуйте механізм і тримайте запасний ключ удома: замок заклацнеться, навіть якщо ключ лишився всередині.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10693" name="Тип дуги" valuecode="ed438ccefc530a8b8c02b6a13b0d4d82">напівкругла</param>
+<param paramcode="1121" name="Вид" valuecode="04e59b1dbba7ca9d173c3efd5a0398cd">відкритий (амбарний)</param>
+<param paramcode="10701" name="Тип ключа" valuecode="2cf332cb53eeb7e7b3662711d4a19bfe">англійський</param>
+<param paramcode="10698" name="Тип замикання" valuecode="3ebb7345a023e11a8338d8c325599199">циліндровий</param>
+<param paramcode="10776" name="Тип" valuecode="njwtm1tb">замок навісний</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навесной; Ширина: 63 мм; Серия: «Gusami»]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навісний; Ширина: 63 мм; Серія: «Gusami»]]></param>
+<param lang="ru" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навесной; Ширина: 63 мм; Серия: «Gusami»]]></param>
+<param lang="ua" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навісний; Ширина: 63 мм; Серія: «Gusami»]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="78" name="Колір виробника" valuecode="e85qbv6e2uvsmmgk">матова латунь</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Замок навесной Gusami 63 мм цвет латунь — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Замок навісний Gusami 63 мм колір латунь — 1 шт.]]></param>
+<weight>372</weight>
+<width>70</width>
+<height>30</height>
+<length>100</length>
+</offer>
+<offer id="5272" available="true">
+<price>160.95</price>
+<price_old>176.67</price_old>
+<availability>in_stock</availability>
+<category code="6728">Замки навісні</category>
+<attribute_set code="6728">Замки навісні</attribute_set>
+<picture>https://images.prom.ua/7982026649_zamok-navisnij-gusami.jpg</picture>
+<picture>https://images.prom.ua/6448590736_zamok-navisnij-gusami.jpg</picture>
+<vendor code="oh5mv8xc4dbkiabm">Gusami</vendor>
+<name lang="ru">Замок навесной Gusami 75 мм цвет латунь</name>
+<name lang="ua">Замок навісний Gusami 75 мм колір латунь</name>
+<description lang="ru"><![CDATA[<p><b>Замок навесной Gusami 75 мм</b></p><p>Навесной замок для хозяйственных построек, калиток и ящиков. Повесил на петли или цепь, защелкнул, и дверь закрыта, врезать ничего не нужно.</p><p>Ширина корпуса 75 мм. Замок защелкивается без ключа: достаточно прижать дужку.</p><p><b>Преимущества</b></p><ul><li>Быстрая установка без врезки</li><li>Защелкивается без ключа</li><li>Корпус цвета матовой латуни</li><li>Можно перевесить в другое место</li></ul><p><b>Где пригодится</b></p><ul><li>Калитка, ворота, забор</li><li>Сарай, погреб, подвал</li><li>Гараж и мастерская</li><li>Ящики, шкафчики, цепи</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: замок навесной</li><li>Ширина корпуса: 75 мм</li><li>Цвет: матовая латунь</li><li>Закрывание: автоматическое, без ключа</li><li>Бренд: Gusami</li></ul><p><b>Совет:</b> перед покупкой измерьте проушины, чтобы дужка в них прошла. Раз в сезон смазывайте механизм и держите запасной ключ дома: замок защелкнется, даже если ключ остался внутри.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Замок навісний Gusami 75 мм</b></p><p>Навісний замок для господарських будівель, хвірток і скриньок. Повісив на петлі або ланцюг, заклацнув, і двері зачинені, врізати нічого не треба.</p><p>Ширина корпусу 75 мм. Замок заклацується без ключа: досить притиснути дужку.</p><p><b>Переваги</b></p><ul><li>Швидке встановлення без врізання</li><li>Заклацується без ключа</li><li>Корпус кольору матової латуні</li><li>Можна перевісити в інше місце</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртка, ворота, паркан</li><li>Сарай, погріб, підвал</li><li>Гараж і майстерня</li><li>Скриньки, шафки, ланцюги</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: замок навісний</li><li>Ширина корпусу: 75 мм</li><li>Колір: матова латунь</li><li>Замикання: автоматичне, без ключа</li><li>Бренд: Gusami</li></ul><p><b>Порада:</b> перед купівлею виміряйте вушка, щоб дужка в них пройшла. Раз на сезон змащуйте механізм і тримайте запасний ключ удома: замок заклацнеться, навіть якщо ключ лишився всередині.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10693" name="Тип дуги" valuecode="ed438ccefc530a8b8c02b6a13b0d4d82">напівкругла</param>
+<param paramcode="1121" name="Вид" valuecode="04e59b1dbba7ca9d173c3efd5a0398cd">відкритий (амбарний)</param>
+<param paramcode="10701" name="Тип ключа" valuecode="2cf332cb53eeb7e7b3662711d4a19bfe">англійський</param>
+<param paramcode="10698" name="Тип замикання" valuecode="3ebb7345a023e11a8338d8c325599199">циліндровий</param>
+<param paramcode="10776" name="Тип" valuecode="njwtm1tb">замок навісний</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навесной; Ширина: 75 мм; Серия: «Gusami»]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навісний; Ширина: 75 мм; Серія: «Gusami»]]></param>
+<param lang="ru" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навесной; Ширина: 75 мм; Серия: «Gusami»]]></param>
+<param lang="ua" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навісний; Ширина: 75 мм; Серія: «Gusami»]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="78" name="Колір виробника" valuecode="e85qbv6e2uvsmmgk">матова латунь</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Замок навесной Gusami 75 мм цвет латунь — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Замок навісний Gusami 75 мм колір латунь — 1 шт.]]></param>
+<weight>532</weight>
+<width>70</width>
+<height>30</height>
+<length>110</length>
+</offer>
+<offer id="5274" available="true">
+<price>48.35</price>
+<price_old>51.19</price_old>
+<availability>in_stock</availability>
+<category code="6728">Замки навісні</category>
+<attribute_set code="6728">Замки навісні</attribute_set>
+<picture>https://images.prom.ua/7982023661_zamok-navisnij-ekstra.jpg</picture>
+<picture>https://images.prom.ua/6448741450_zamok-navisnij-ekstra.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Замок навесной Экстра 40 мм полированное серебро</name>
+<name lang="ua">Замок навісний Екстра 40 мм поліроване срібло</name>
+<description lang="ru"><![CDATA[<p><b>Замок навесной «Экстра» 40 мм</b></p><p>Навесной замок для калитки, сарая, гаража и погреба. Дверь не нужно сверлить под механизм: достаточно двух проушин или цепи.</p><p>Ширина корпуса 40 мм, цвет полированное серебро. Замок закрывается ключом, поэтому не защёлкнется случайно, пока ключ лежит внутри.</p><p><b>Преимущества</b></p><ul><li>Быстрая установка без врезки</li><li>Закрывается только ключом</li><li>Корпус цвета полированного серебра</li><li>Можно перевесить в другое место</li></ul><p><b>Где пригодится</b></p><ul><li>Калитка, ворота, забор</li><li>Сарай, погреб, подвал</li><li>Гараж и мастерская</li><li>Ящики, шкафчики, цепи</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: замок навесной</li><li>Ширина корпуса: 40 мм</li><li>Цвет: полированное серебро</li><li>Автоматическое закрывание: нет</li><li>Модель: «Экстра»</li></ul><p><b>Совет:</b> перед покупкой измерьте проушины, чтобы дужка в них прошла. На улице прикройте замок от дождя и раз в сезон смазывайте механизм.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Замок навісний «Екстра» 40 мм</b></p><p>Навісний замок для хвіртки, сараю, гаража та погреба. Двері не треба свердлити під механізм: досить двох вушок або ланцюга.</p><p>Ширина корпусу 40 мм, колір поліроване срібло. Замок замикається ключем, тому не заклацнеться випадково, поки ключ лежить усередині.</p><p><b>Переваги</b></p><ul><li>Швидке встановлення без врізання</li><li>Замикається лише ключем</li><li>Корпус кольору полірованого срібла</li><li>Можна перевісити в інше місце</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртка, ворота, паркан</li><li>Сарай, погріб, підвал</li><li>Гараж і майстерня</li><li>Скриньки, шафки, ланцюги</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: замок навісний</li><li>Ширина корпусу: 40 мм</li><li>Колір: поліроване срібло</li><li>Автоматичне замикання: ні</li><li>Модель: «Екстра»</li></ul><p><b>Порада:</b> перед купівлею виміряйте вушка, щоб дужка в них пройшла. На вулиці прикрийте замок від дощу й раз на сезон змащуйте механізм.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10693" name="Тип дуги" valuecode="ed438ccefc530a8b8c02b6a13b0d4d82">напівкругла</param>
+<param paramcode="1121" name="Вид" valuecode="04e59b1dbba7ca9d173c3efd5a0398cd">відкритий (амбарний)</param>
+<param paramcode="10701" name="Тип ключа" valuecode="2cf332cb53eeb7e7b3662711d4a19bfe">англійський</param>
+<param paramcode="10698" name="Тип замикання" valuecode="3ebb7345a023e11a8338d8c325599199">циліндровий</param>
+<param paramcode="10776" name="Тип" valuecode="njwtm1tb">замок навісний</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навесной; Ширина: 40 мм; Серия: «Экстра»]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навісний; Ширина: 40 мм; Серія: «Екстра»]]></param>
+<param lang="ru" paramcode="4351" name="Модель"><![CDATA[«Экстра»]]></param>
+<param lang="ua" paramcode="4351" name="Модель"><![CDATA[«Екстра»]]></param>
+<param lang="ru" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навесной; Ширина: 40 мм; Серия: «Экстра»]]></param>
+<param lang="ua" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навісний; Ширина: 40 мм; Серія: «Екстра»]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="78" name="Колір виробника" valuecode="33rus78qhh7xpfdb">срібло</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Замок навесной Экстра 40 мм полированное серебро — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Замок навісний Екстра 40 мм поліроване срібло — 1 шт.]]></param>
+<weight>106</weight>
+<width>40</width>
+<height>20</height>
+<length>60</length>
+</offer>
+<offer id="5275" available="true">
+<price>78.83</price>
+<price_old>85.99</price_old>
+<availability>in_stock</availability>
+<category code="6728">Замки навісні</category>
+<attribute_set code="6728">Замки навісні</attribute_set>
+<picture>https://images.prom.ua/7982020088_zamok-navisnij-ekstra.jpg</picture>
+<picture>https://images.prom.ua/6448741450_zamok-navisnij-ekstra.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Замок навесной Экстра 50 мм полированное серебро</name>
+<name lang="ua">Замок навісний Екстра 50 мм поліроване срібло</name>
+<description lang="ru"><![CDATA[<p><b>Замок навесной «Экстра» 50 мм</b></p><p>Навесной замок для калитки, сарая, гаража и погреба. Дверь не нужно сверлить под механизм: достаточно двух проушин или цепи.</p><p>Ширина корпуса 50 мм, цвет полированное серебро. Замок закрывается ключом, поэтому не защёлкнется случайно, пока ключ лежит внутри.</p><p><b>Преимущества</b></p><ul><li>Быстрая установка без врезки</li><li>Закрывается только ключом</li><li>Корпус цвета полированного серебра</li><li>Можно перевесить в другое место</li></ul><p><b>Где пригодится</b></p><ul><li>Калитка, ворота, забор</li><li>Сарай, погреб, подвал</li><li>Гараж и мастерская</li><li>Ящики, шкафчики, цепи</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: замок навесной</li><li>Ширина корпуса: 50 мм</li><li>Цвет: полированное серебро</li><li>Автоматическое закрывание: нет</li><li>Модель: «Экстра»</li></ul><p><b>Совет:</b> перед покупкой измерьте проушины, чтобы дужка в них прошла. На улице прикройте замок от дождя и раз в сезон смазывайте механизм.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Замок навісний «Екстра» 50 мм</b></p><p>Навісний замок для хвіртки, сараю, гаража та погреба. Двері не треба свердлити під механізм: досить двох вушок або ланцюга.</p><p>Ширина корпусу 50 мм, колір поліроване срібло. Замок замикається ключем, тому не заклацнеться випадково, поки ключ лежить усередині.</p><p><b>Переваги</b></p><ul><li>Швидке встановлення без врізання</li><li>Замикається лише ключем</li><li>Корпус кольору полірованого срібла</li><li>Можна перевісити в інше місце</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртка, ворота, паркан</li><li>Сарай, погріб, підвал</li><li>Гараж і майстерня</li><li>Скриньки, шафки, ланцюги</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: замок навісний</li><li>Ширина корпусу: 50 мм</li><li>Колір: поліроване срібло</li><li>Автоматичне замикання: ні</li><li>Модель: «Екстра»</li></ul><p><b>Порада:</b> перед купівлею виміряйте вушка, щоб дужка в них пройшла. На вулиці прикрийте замок від дощу й раз на сезон змащуйте механізм.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10693" name="Тип дуги" valuecode="ed438ccefc530a8b8c02b6a13b0d4d82">напівкругла</param>
+<param paramcode="1121" name="Вид" valuecode="04e59b1dbba7ca9d173c3efd5a0398cd">відкритий (амбарний)</param>
+<param paramcode="10701" name="Тип ключа" valuecode="2cf332cb53eeb7e7b3662711d4a19bfe">англійський</param>
+<param paramcode="10698" name="Тип замикання" valuecode="3ebb7345a023e11a8338d8c325599199">циліндровий</param>
+<param paramcode="10776" name="Тип" valuecode="njwtm1tb">замок навісний</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навесной; Ширина: 50 мм; Серия: «Экстра»]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навісний; Ширина: 50 мм; Серія: «Екстра»]]></param>
+<param lang="ru" paramcode="4351" name="Модель"><![CDATA[«Экстра»]]></param>
+<param lang="ua" paramcode="4351" name="Модель"><![CDATA[«Екстра»]]></param>
+<param lang="ru" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навесной; Ширина: 50 мм; Серия: «Экстра»]]></param>
+<param lang="ua" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навісний; Ширина: 50 мм; Серія: «Екстра»]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="78" name="Колір виробника" valuecode="33rus78qhh7xpfdb">срібло</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Замок навесной Экстра 50 мм полированное серебро — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Замок навісний Екстра 50 мм поліроване срібло — 1 шт.]]></param>
+<weight>176</weight>
+<width>50</width>
+<height>30</height>
+<length>70</length>
+</offer>
+<offer id="5276" available="true">
+<price>90.9</price>
+<price_old>98.48</price_old>
+<availability>in_stock</availability>
+<category code="6728">Замки навісні</category>
+<attribute_set code="6728">Замки навісні</attribute_set>
+<picture>https://images.prom.ua/7982016318_zamok-navisnij-ekstra.jpg</picture>
+<picture>https://images.prom.ua/6448741450_zamok-navisnij-ekstra.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Замок навесной Экстра 60 мм полированное серебро</name>
+<name lang="ua">Замок навісний Екстра 60 мм поліроване срібло</name>
+<description lang="ru"><![CDATA[<p><b>Замок навесной «Экстра» 60 мм</b></p><p>Навесной замок для калитки, сарая, гаража и погреба. Дверь не нужно сверлить под механизм: достаточно двух проушин или цепи.</p><p>Ширина корпуса 60 мм, цвет полированное серебро. Замок закрывается ключом, поэтому не защёлкнется случайно, пока ключ лежит внутри.</p><p><b>Преимущества</b></p><ul><li>Быстрая установка без врезки</li><li>Закрывается только ключом</li><li>Корпус цвета полированного серебра</li><li>Можно перевесить в другое место</li></ul><p><b>Где пригодится</b></p><ul><li>Калитка, ворота, забор</li><li>Сарай, погреб, подвал</li><li>Гараж и мастерская</li><li>Ящики, шкафчики, цепи</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: замок навесной</li><li>Ширина корпуса: 60 мм</li><li>Цвет: полированное серебро</li><li>Автоматическое закрывание: нет</li><li>Модель: «Экстра»</li></ul><p><b>Совет:</b> перед покупкой измерьте проушины, чтобы дужка в них прошла. На улице прикройте замок от дождя и раз в сезон смазывайте механизм.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Замок навісний «Екстра» 60 мм</b></p><p>Навісний замок для хвіртки, сараю, гаража та погреба. Двері не треба свердлити під механізм: досить двох вушок або ланцюга.</p><p>Ширина корпусу 60 мм, колір поліроване срібло. Замок замикається ключем, тому не заклацнеться випадково, поки ключ лежить усередині.</p><p><b>Переваги</b></p><ul><li>Швидке встановлення без врізання</li><li>Замикається лише ключем</li><li>Корпус кольору полірованого срібла</li><li>Можна перевісити в інше місце</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртка, ворота, паркан</li><li>Сарай, погріб, підвал</li><li>Гараж і майстерня</li><li>Скриньки, шафки, ланцюги</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: замок навісний</li><li>Ширина корпусу: 60 мм</li><li>Колір: поліроване срібло</li><li>Автоматичне замикання: ні</li><li>Модель: «Екстра»</li></ul><p><b>Порада:</b> перед купівлею виміряйте вушка, щоб дужка в них пройшла. На вулиці прикрийте замок від дощу й раз на сезон змащуйте механізм.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10693" name="Тип дуги" valuecode="ed438ccefc530a8b8c02b6a13b0d4d82">напівкругла</param>
+<param paramcode="1121" name="Вид" valuecode="04e59b1dbba7ca9d173c3efd5a0398cd">відкритий (амбарний)</param>
+<param paramcode="10701" name="Тип ключа" valuecode="2cf332cb53eeb7e7b3662711d4a19bfe">англійський</param>
+<param paramcode="10698" name="Тип замикання" valuecode="3ebb7345a023e11a8338d8c325599199">циліндровий</param>
+<param paramcode="10776" name="Тип" valuecode="njwtm1tb">замок навісний</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навесной; Ширина: 60 мм; Серия: «Экстра»]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навісний; Ширина: 60 мм; Серія: «Екстра»]]></param>
+<param lang="ru" paramcode="4351" name="Модель"><![CDATA[«Экстра»]]></param>
+<param lang="ua" paramcode="4351" name="Модель"><![CDATA[«Екстра»]]></param>
+<param lang="ru" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навесной; Ширина: 60 мм; Серия: «Экстра»]]></param>
+<param lang="ua" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навісний; Ширина: 60 мм; Серія: «Екстра»]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="78" name="Колір виробника" valuecode="33rus78qhh7xpfdb">срібло</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Замок навесной Экстра 60 мм полированное серебро — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Замок навісний Екстра 60 мм поліроване срібло — 1 шт.]]></param>
+<weight>233</weight>
+<width>60</width>
+<height>20</height>
+<length>80</length>
+</offer>
+<offer id="5277" available="true">
+<price>116.87</price>
+<price_old>124.11</price_old>
+<availability>in_stock</availability>
+<category code="6728">Замки навісні</category>
+<attribute_set code="6728">Замки навісні</attribute_set>
+<picture>https://images.prom.ua/7982013083_zamok-navisnij-ekstra.jpg</picture>
+<picture>https://images.prom.ua/6448741450_zamok-navisnij-ekstra.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Замок навесной Экстра 70 мм полированное серебро</name>
+<name lang="ua">Замок навісний Екстра 70 мм поліроване срібло</name>
+<description lang="ru"><![CDATA[<p><b>Замок навесной «Экстра» 70 мм</b></p><p>Навесной замок для калитки, сарая, гаража и погреба. Дверь не нужно сверлить под механизм: достаточно двух проушин или цепи.</p><p>Ширина корпуса 70 мм, цвет полированное серебро. Замок закрывается ключом, поэтому не защёлкнется случайно, пока ключ лежит внутри.</p><p><b>Преимущества</b></p><ul><li>Быстрая установка без врезки</li><li>Закрывается только ключом</li><li>Корпус цвета полированного серебра</li><li>Можно перевесить в другое место</li></ul><p><b>Где пригодится</b></p><ul><li>Калитка, ворота, забор</li><li>Сарай, погреб, подвал</li><li>Гараж и мастерская</li><li>Ящики, шкафчики, цепи</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: замок навесной</li><li>Ширина корпуса: 70 мм</li><li>Цвет: полированное серебро</li><li>Автоматическое закрывание: нет</li><li>Модель: «Экстра»</li></ul><p><b>Совет:</b> перед покупкой измерьте проушины, чтобы дужка в них прошла. На улице прикройте замок от дождя и раз в сезон смазывайте механизм.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Замок навісний «Екстра» 70 мм</b></p><p>Навісний замок для хвіртки, сараю, гаража та погреба. Двері не треба свердлити під механізм: досить двох вушок або ланцюга.</p><p>Ширина корпусу 70 мм, колір поліроване срібло. Замок замикається ключем, тому не заклацнеться випадково, поки ключ лежить усередині.</p><p><b>Переваги</b></p><ul><li>Швидке встановлення без врізання</li><li>Замикається лише ключем</li><li>Корпус кольору полірованого срібла</li><li>Можна перевісити в інше місце</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртка, ворота, паркан</li><li>Сарай, погріб, підвал</li><li>Гараж і майстерня</li><li>Скриньки, шафки, ланцюги</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: замок навісний</li><li>Ширина корпусу: 70 мм</li><li>Колір: поліроване срібло</li><li>Автоматичне замикання: ні</li><li>Модель: «Екстра»</li></ul><p><b>Порада:</b> перед купівлею виміряйте вушка, щоб дужка в них пройшла. На вулиці прикрийте замок від дощу й раз на сезон змащуйте механізм.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10693" name="Тип дуги" valuecode="ed438ccefc530a8b8c02b6a13b0d4d82">напівкругла</param>
+<param paramcode="1121" name="Вид" valuecode="04e59b1dbba7ca9d173c3efd5a0398cd">відкритий (амбарний)</param>
+<param paramcode="10701" name="Тип ключа" valuecode="2cf332cb53eeb7e7b3662711d4a19bfe">англійський</param>
+<param paramcode="10698" name="Тип замикання" valuecode="3ebb7345a023e11a8338d8c325599199">циліндровий</param>
+<param paramcode="10776" name="Тип" valuecode="njwtm1tb">замок навісний</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навесной; Ширина: 70 мм; Серия: «Экстра»]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навісний; Ширина: 70 мм; Серія: «Екстра»]]></param>
+<param lang="ru" paramcode="4351" name="Модель"><![CDATA[«Экстра»]]></param>
+<param lang="ua" paramcode="4351" name="Модель"><![CDATA[«Екстра»]]></param>
+<param lang="ru" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навесной; Ширина: 70 мм; Серия: «Экстра»]]></param>
+<param lang="ua" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навісний; Ширина: 70 мм; Серія: «Екстра»]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="78" name="Колір виробника" valuecode="33rus78qhh7xpfdb">срібло</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Замок навесной Экстра 70 мм полированное серебро — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Замок навісний Екстра 70 мм поліроване срібло — 1 шт.]]></param>
+<weight>306</weight>
+<width>90</width>
+<height>20</height>
+<length>70</length>
+</offer>
+<offer id="5279" available="true">
+<price>153.69</price>
+<price_old>161.69</price_old>
+<availability>in_stock</availability>
+<category code="6728">Замки навісні</category>
+<attribute_set code="6728">Замки навісні</attribute_set>
+<picture>https://images.prom.ua/7982010531_zamok-navisnij-ekstra.jpg</picture>
+<picture>https://images.prom.ua/6448739438_zamok-navisnij-ekstra.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Замок навесной Экстра 90 мм полированное серебро</name>
+<name lang="ua">Замок навісний Екстра 90 мм поліроване срібло</name>
+<description lang="ru"><![CDATA[<p><b>Замок навесной «Экстра» 90 мм</b></p><p>Навесной замок для калитки, сарая, гаража и погреба. Дверь не нужно сверлить под механизм: достаточно двух проушин или цепи.</p><p>Ширина корпуса 90 мм, цвет полированное серебро. Замок закрывается ключом, поэтому не защёлкнется случайно, пока ключ лежит внутри.</p><p><b>Преимущества</b></p><ul><li>Быстрая установка без врезки</li><li>Закрывается только ключом</li><li>Корпус цвета полированного серебра</li><li>Можно перевесить в другое место</li></ul><p><b>Где пригодится</b></p><ul><li>Калитка, ворота, забор</li><li>Сарай, погреб, подвал</li><li>Гараж и мастерская</li><li>Ящики, шкафчики, цепи</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: замок навесной</li><li>Ширина корпуса: 90 мм</li><li>Цвет: полированное серебро</li><li>Автоматическое закрывание: нет</li><li>Модель: «Экстра»</li></ul><p><b>Совет:</b> перед покупкой измерьте проушины, чтобы дужка в них прошла. На улице прикройте замок от дождя и раз в сезон смазывайте механизм.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Замок навісний «Екстра» 90 мм</b></p><p>Навісний замок для хвіртки, сараю, гаража та погреба. Двері не треба свердлити під механізм: досить двох вушок або ланцюга.</p><p>Ширина корпусу 90 мм, колір поліроване срібло. Замок замикається ключем, тому не заклацнеться випадково, поки ключ лежить усередині.</p><p><b>Переваги</b></p><ul><li>Швидке встановлення без врізання</li><li>Замикається лише ключем</li><li>Корпус кольору полірованого срібла</li><li>Можна перевісити в інше місце</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртка, ворота, паркан</li><li>Сарай, погріб, підвал</li><li>Гараж і майстерня</li><li>Скриньки, шафки, ланцюги</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: замок навісний</li><li>Ширина корпусу: 90 мм</li><li>Колір: поліроване срібло</li><li>Автоматичне замикання: ні</li><li>Модель: «Екстра»</li></ul><p><b>Порада:</b> перед купівлею виміряйте вушка, щоб дужка в них пройшла. На вулиці прикрийте замок від дощу й раз на сезон змащуйте механізм.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10693" name="Тип дуги" valuecode="ed438ccefc530a8b8c02b6a13b0d4d82">напівкругла</param>
+<param paramcode="1121" name="Вид" valuecode="04e59b1dbba7ca9d173c3efd5a0398cd">відкритий (амбарний)</param>
+<param paramcode="10701" name="Тип ключа" valuecode="2cf332cb53eeb7e7b3662711d4a19bfe">англійський</param>
+<param paramcode="10698" name="Тип замикання" valuecode="3ebb7345a023e11a8338d8c325599199">циліндровий</param>
+<param paramcode="10776" name="Тип" valuecode="njwtm1tb">замок навісний</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навесной; Ширина: 90 мм; Серия: «Экстра»]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навісний; Ширина: 90 мм; Серія: «Екстра»]]></param>
+<param lang="ru" paramcode="4351" name="Модель"><![CDATA[«Экстра»]]></param>
+<param lang="ua" paramcode="4351" name="Модель"><![CDATA[«Екстра»]]></param>
+<param lang="ru" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навесной; Ширина: 90 мм; Серия: «Экстра»]]></param>
+<param lang="ua" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навісний; Ширина: 90 мм; Серія: «Екстра»]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="78" name="Колір виробника" valuecode="33rus78qhh7xpfdb">срібло</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Замок навесной Экстра 90 мм полированное серебро — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Замок навісний Екстра 90 мм поліроване срібло — 1 шт.]]></param>
+<weight>425</weight>
+<width>90</width>
+<height>30</height>
+<length>100</length>
+</offer>
+<offer id="6690" available="false">
+<price>383.39</price>
+<price_old>411.35</price_old>
+<availability>out_of_stock</availability>
+<category code="6728">Замки навісні</category>
+<attribute_set code="6728">Замки навісні</attribute_set>
+<picture>https://images.prom.ua/7977171997_zamok-navesnoj-krab.jpg</picture>
+<picture>https://images.prom.ua/7582002442_zamok-navesnoj-krab.jpg</picture>
+<vendor code="n8fywx4z">Aurora</vendor>
+<name lang="ru">Замок навесной Краб AURORA 83х78х35 мм с дисковым финским ключом</name>
+<name lang="ua">Замок навісний Краб AURORA 83х78х35 мм із дисковим фінським ключем</name>
+<description lang="ru"><![CDATA[<p><b>Замок навесной «Краб» AURORA, 83×78×35 мм</b></p><p>Массивный навесной замок для мест, где нужна защита от взлома. Форма «краб» прикрывает дужку корпусом, поэтому её трудно перекусить или подцепить ломом.</p><p>Дисковый механизм с финским ключом устойчив к грязи и сложнее для отмычки, чем простой английский. Замок вешают на проушины ворот и дверей.</p><p><b>Преимущества</b></p><ul><li>Дужка спрятана в корпусе</li><li>Дисковый секрет с финским ключом</li><li>Не нужно врезать в дверь</li><li>Подходит для улицы и хозяйственных построек</li></ul><p><b>Где пригодится</b></p><ul><li>Гараж и ворота</li><li>Сарай, подвал, кладовая</li><li>Контейнер и склад</li><li>Дача и хозблок</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: замок навесной</li><li>Модель: «Краб»</li><li>Размер: 83×78×35 мм</li><li>Ключ: дисковый (финский)</li><li>Бренд: AURORA</li></ul><p><b>Совет:</b> проверьте, чтобы диаметр и расстояние между проушинами подходили под размер замка. Раз в сезон смазывайте механизм.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Замок навісний «Краб» AURORA, 83×78×35 мм</b></p><p>Масивний навісний замок для місць, де потрібен захист від злому. Форма «краб» прикриває дужку корпусом, тому її важко перекусити або підчепити ломом.</p><p>Дисковий механізм із фінським ключем стійкий до бруду й складніший для відмички, ніж простий англійський. Замок вішають на вушка воріт і дверей.</p><p><b>Переваги</b></p><ul><li>Дужка схована в корпусі</li><li>Дисковий секрет із фінським ключем</li><li>Не треба врізати у двері</li><li>Підходить для вулиці та господарських будівель</li></ul><p><b>Де знадобиться</b></p><ul><li>Гараж і ворота</li><li>Сарай, підвал, комора</li><li>Контейнер і склад</li><li>Дача та госпблок</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: замок навісний</li><li>Модель: «Краб»</li><li>Розмір: 83×78×35 мм</li><li>Ключ: дисковий (фінський)</li><li>Бренд: AURORA</li></ul><p><b>Порада:</b> перевірте, щоб діаметр і відстань між вушками підходили під розмір замка. Раз на сезон змащуйте механізм.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10693" name="Тип дуги" valuecode="8137bad7a9b5accd7067e3834527bbe9">прихована</param>
+<param paramcode="1121" name="Вид" valuecode="50fe5ac190beba72067b7fa34ea1cf0f">краб (накладний)</param>
+<param paramcode="10701" name="Тип ключа" valuecode="641c200feea922f8f8f9f7089264c4f7">дисковий</param>
+<param paramcode="10698" name="Тип замикання" valuecode="642f538890a20dda1cbbbf90645340fa">дисковий</param>
+<param paramcode="10776" name="Тип" valuecode="njwtm1tb">замок навісний</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навесной; Модель: Краб; Размер: 83×78×35 мм; Ключ: дисковый (финский)]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навісний; Модель: Краб; Розмір: 83×78×35 мм; Ключ: дисковий (фінський)]]></param>
+<param paramcode="2854" name="Призначення" valuecode="ee64c944e5483e37338ec75dd4618339">для гаража</param>
+<param lang="ru" paramcode="4351" name="Модель"><![CDATA[Краб]]></param>
+<param lang="ua" paramcode="4351" name="Модель"><![CDATA[Краб]]></param>
+<param lang="ru" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навесной; Модель: Краб; Размер: 83×78×35 мм; Ключ: дисковый (финский)]]></param>
+<param lang="ua" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навісний; Модель: Краб; Розмір: 83×78×35 мм; Ключ: дисковий (фінський)]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Замок навесной Краб AURORA 83х78х35 мм с дисковым финским ключом — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Замок навісний Краб AURORA 83х78х35 мм із дисковим фінським ключем — 1 шт.]]></param>
+<weight>420</weight>
+<width>85</width>
+<height>35</height>
+<length>95</length>
+</offer>
+<offer id="5280" available="true">
+<price>139.68</price>
+<price_old>152.99</price_old>
+<availability>in_stock</availability>
+<category code="6728">Замки навісні</category>
+<attribute_set code="6728">Замки навісні</attribute_set>
+<picture>https://images.prom.ua/7982007745_zamok-navisnij-vsepogodni.jpg</picture>
+<picture>https://images.prom.ua/6448589047_zamok-navisnij-vsepogodni.jpg</picture>
+<vendor code="oh5mv8xc4dbkiabm">Gusami</vendor>
+<name lang="ru">Замок навесной всепогодный 55 мм Gusami с удлинённой дужкой уличный</name>
+<name lang="ua">Замок навісний всепогодний 55 мм Gusami з подовженою дужкою вуличний</name>
+<description lang="ru"><![CDATA[<p><b>Замок навесной всепогодный Gusami 55 мм с удлинённой дужкой</b></p><p>Навесной замок для улицы. Корпус защищен от дождя и пыли, поэтому механизм меньше ржавеет и замерзает, чем у обычного замка.</p><p>Удлиненная дужка проходит через толстые проушины, засов или цепь, куда короткая не достает. Ширина корпуса 55 мм.</p><p><b>Преимущества</b></p><ul><li>Защита от дождя и пыли</li><li>Удлинённая дужка</li><li>Защелкивается без ключа</li><li>Чёрный корпус, меньше заметна грязь</li></ul><p><b>Где пригодится</b></p><ul><li>Ворота и калитки</li><li>Гараж и сарай</li><li>Цепи, засовы, ограды</li><li>Контейнер, склад, дача</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: замок навесной всепогодный</li><li>Ширина корпуса: 55 мм</li><li>Дужка: удлинённая</li><li>Цвет: чёрный</li><li>Закрывание: автоматическое, без ключа</li><li>Бренд: Gusami</li></ul><p><b>Совет:</b> вешайте замок скважиной вниз и дважды в год смазывайте его, особенно перед зимой. Чем меньше свободного места остается в дужке, тем труднее поддеть замок ломом.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Замок навісний всепогодний Gusami 55 мм із подовженою дужкою</b></p><p>Навісний замок для вулиці. Корпус захищений від дощу й пилу, тому механізм менше іржавіє та замерзає, ніж у звичайного замка.</p><p>Подовжена дужка проходить крізь товсті вушка, засув або ланцюг, куди коротка не дістає. Ширина корпусу 55 мм.</p><p><b>Переваги</b></p><ul><li>Захист від дощу й пилу</li><li>Подовжена дужка</li><li>Заклацується без ключа</li><li>Чорний корпус, менше помітний бруд</li></ul><p><b>Де знадобиться</b></p><ul><li>Ворота та хвіртки</li><li>Гараж і сарай</li><li>Ланцюги, засуви, огорожі</li><li>Контейнер, склад, дача</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: замок навісний всепогодний</li><li>Ширина корпусу: 55 мм</li><li>Дужка: подовжена</li><li>Колір: чорний</li><li>Замикання: автоматичне, без ключа</li><li>Бренд: Gusami</li></ul><p><b>Порада:</b> вішайте замок шпариною донизу й двічі на рік змащуйте його, особливо перед зимою. Що менше вільного місця лишається в дужці, то важче підважити замок ломом.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10693" name="Тип дуги" valuecode="c7933e06cb9945d63798400dbb4ce6b8">подовжена</param>
+<param paramcode="1121" name="Вид" valuecode="04e59b1dbba7ca9d173c3efd5a0398cd">відкритий (амбарний)</param>
+<param paramcode="10701" name="Тип ключа" valuecode="2cf332cb53eeb7e7b3662711d4a19bfe">англійський</param>
+<param paramcode="10698" name="Тип замикання" valuecode="3ebb7345a023e11a8338d8c325599199">циліндровий</param>
+<param paramcode="10776" name="Тип" valuecode="njwtm1tb">замок навісний</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навесной всепогодный; Ширина: 55 мм; Дужка: удлинённая]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навісний всепогодний; Ширина: 55 мм; Дужка: подовжена]]></param>
+<param lang="ru" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навесной всепогодный; Ширина: 55 мм; Дужка: удлинённая]]></param>
+<param lang="ua" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навісний всепогодний; Ширина: 55 мм; Дужка: подовжена]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Замок навесной всепогодный 55 мм Gusami с удлинённой дужкой уличный — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Замок навісний всепогодний 55 мм Gusami з подовженою дужкою вуличний — 1 шт.]]></param>
+<weight>290</weight>
+<width>100</width>
+<height>30</height>
+<length>150</length>
+</offer>
+<offer id="5281" available="false">
+<price>168.64</price>
+<price_old>178.23</price_old>
+<availability>out_of_stock</availability>
+<category code="6728">Замки навісні</category>
+<attribute_set code="6728">Замки навісні</attribute_set>
+<picture>https://images.prom.ua/7982005603_zamok-navisnij-vsepogodni.jpg</picture>
+<picture>https://images.prom.ua/6448589047_zamok-navisnij-vsepogodni.jpg</picture>
+<vendor code="oh5mv8xc4dbkiabm">Gusami</vendor>
+<name lang="ru">Замок навесной всепогодный 65 мм Gusami с удлинённой дужкой уличный</name>
+<name lang="ua">Замок навісний всепогодний 65 мм Gusami з подовженою дужкою вуличний</name>
+<description lang="ru"><![CDATA[<p><b>Замок навесной всепогодный Gusami 65 мм с удлинённой дужкой</b></p><p>Навесной замок для улицы. Корпус защищен от дождя и пыли, поэтому механизм меньше ржавеет и замерзает, чем у обычного замка.</p><p>Удлиненная дужка проходит через толстые проушины, засов или цепь, куда короткая не достает. Ширина корпуса 65 мм.</p><p><b>Преимущества</b></p><ul><li>Защита от дождя и пыли</li><li>Удлинённая дужка</li><li>Защелкивается без ключа</li><li>Чёрный корпус, меньше заметна грязь</li></ul><p><b>Где пригодится</b></p><ul><li>Ворота и калитки</li><li>Гараж и сарай</li><li>Цепи, засовы, ограды</li><li>Контейнер, склад, дача</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: замок навесной всепогодный</li><li>Ширина корпуса: 65 мм</li><li>Дужка: удлинённая</li><li>Цвет: чёрный</li><li>Закрывание: автоматическое, без ключа</li><li>Бренд: Gusami</li></ul><p><b>Совет:</b> вешайте замок скважиной вниз и дважды в год смазывайте его, особенно перед зимой. Чем меньше свободного места остается в дужке, тем труднее поддеть замок ломом.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Замок навісний всепогодний Gusami 65 мм із подовженою дужкою</b></p><p>Навісний замок для вулиці. Корпус захищений від дощу й пилу, тому механізм менше іржавіє та замерзає, ніж у звичайного замка.</p><p>Подовжена дужка проходить крізь товсті вушка, засув або ланцюг, куди коротка не дістає. Ширина корпусу 65 мм.</p><p><b>Переваги</b></p><ul><li>Захист від дощу й пилу</li><li>Подовжена дужка</li><li>Заклацується без ключа</li><li>Чорний корпус, менше помітний бруд</li></ul><p><b>Де знадобиться</b></p><ul><li>Ворота та хвіртки</li><li>Гараж і сарай</li><li>Ланцюги, засуви, огорожі</li><li>Контейнер, склад, дача</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: замок навісний всепогодний</li><li>Ширина корпусу: 65 мм</li><li>Дужка: подовжена</li><li>Колір: чорний</li><li>Замикання: автоматичне, без ключа</li><li>Бренд: Gusami</li></ul><p><b>Порада:</b> вішайте замок шпариною донизу й двічі на рік змащуйте його, особливо перед зимою. Що менше вільного місця лишається в дужці, то важче підважити замок ломом.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10693" name="Тип дуги" valuecode="c7933e06cb9945d63798400dbb4ce6b8">подовжена</param>
+<param paramcode="1121" name="Вид" valuecode="04e59b1dbba7ca9d173c3efd5a0398cd">відкритий (амбарний)</param>
+<param paramcode="10701" name="Тип ключа" valuecode="2cf332cb53eeb7e7b3662711d4a19bfe">англійський</param>
+<param paramcode="10698" name="Тип замикання" valuecode="3ebb7345a023e11a8338d8c325599199">циліндровий</param>
+<param paramcode="10776" name="Тип" valuecode="njwtm1tb">замок навісний</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навесной всепогодный; Ширина: 65 мм; Дужка: удлинённая]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навісний всепогодний; Ширина: 65 мм; Дужка: подовжена]]></param>
+<param lang="ru" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навесной всепогодный; Ширина: 65 мм; Дужка: удлинённая]]></param>
+<param lang="ua" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навісний всепогодний; Ширина: 65 мм; Дужка: подовжена]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Замок навесной всепогодный 65 мм Gusami с удлинённой дужкой уличный — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Замок навісний всепогодний 65 мм Gusami з подовженою дужкою вуличний — 1 шт.]]></param>
+<weight>380</weight>
+<width>130</width>
+<height>30</height>
+<length>170</length>
+</offer>
+<offer id="5282" available="false">
+<price>195.84</price>
+<price_old>212.23</price_old>
+<availability>out_of_stock</availability>
+<category code="6728">Замки навісні</category>
+<attribute_set code="6728">Замки навісні</attribute_set>
+<picture>https://images.prom.ua/7982003561_zamok-navisnij-vsepogodni.jpg</picture>
+<picture>https://images.prom.ua/6448589047_zamok-navisnij-vsepogodni.jpg</picture>
+<vendor code="oh5mv8xc4dbkiabm">Gusami</vendor>
+<name lang="ru">Замок навесной всепогодный 75 мм Gusami с удлинённой дужкой уличный</name>
+<name lang="ua">Замок навісний всепогодний 75 мм Gusami з подовженою дужкою вуличний</name>
+<description lang="ru"><![CDATA[<p><b>Замок навесной всепогодный Gusami 75 мм с удлинённой дужкой</b></p><p>Навесной замок для улицы. Корпус защищен от дождя и пыли, поэтому механизм меньше ржавеет и замерзает, чем у обычного замка.</p><p>Удлиненная дужка проходит через толстые проушины, засов или цепь, куда короткая не достает. Ширина корпуса 75 мм.</p><p><b>Преимущества</b></p><ul><li>Защита от дождя и пыли</li><li>Удлинённая дужка</li><li>Защелкивается без ключа</li><li>Чёрный корпус, меньше заметна грязь</li></ul><p><b>Где пригодится</b></p><ul><li>Ворота и калитки</li><li>Гараж и сарай</li><li>Цепи, засовы, ограды</li><li>Контейнер, склад, дача</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: замок навесной всепогодный</li><li>Ширина корпуса: 75 мм</li><li>Дужка: удлинённая</li><li>Цвет: чёрный</li><li>Закрывание: автоматическое, без ключа</li><li>Бренд: Gusami</li></ul><p><b>Совет:</b> вешайте замок скважиной вниз и дважды в год смазывайте его, особенно перед зимой. Чем меньше свободного места остается в дужке, тем труднее поддеть замок ломом.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Замок навісний всепогодний Gusami 75 мм із подовженою дужкою</b></p><p>Навісний замок для вулиці. Корпус захищений від дощу й пилу, тому механізм менше іржавіє та замерзає, ніж у звичайного замка.</p><p>Подовжена дужка проходить крізь товсті вушка, засув або ланцюг, куди коротка не дістає. Ширина корпусу 75 мм.</p><p><b>Переваги</b></p><ul><li>Захист від дощу й пилу</li><li>Подовжена дужка</li><li>Заклацується без ключа</li><li>Чорний корпус, менше помітний бруд</li></ul><p><b>Де знадобиться</b></p><ul><li>Ворота та хвіртки</li><li>Гараж і сарай</li><li>Ланцюги, засуви, огорожі</li><li>Контейнер, склад, дача</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: замок навісний всепогодний</li><li>Ширина корпусу: 75 мм</li><li>Дужка: подовжена</li><li>Колір: чорний</li><li>Замикання: автоматичне, без ключа</li><li>Бренд: Gusami</li></ul><p><b>Порада:</b> вішайте замок шпариною донизу й двічі на рік змащуйте його, особливо перед зимою. Що менше вільного місця лишається в дужці, то важче підважити замок ломом.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10693" name="Тип дуги" valuecode="c7933e06cb9945d63798400dbb4ce6b8">подовжена</param>
+<param paramcode="1121" name="Вид" valuecode="04e59b1dbba7ca9d173c3efd5a0398cd">відкритий (амбарний)</param>
+<param paramcode="10701" name="Тип ключа" valuecode="2cf332cb53eeb7e7b3662711d4a19bfe">англійський</param>
+<param paramcode="10698" name="Тип замикання" valuecode="3ebb7345a023e11a8338d8c325599199">циліндровий</param>
+<param paramcode="10776" name="Тип" valuecode="njwtm1tb">замок навісний</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навесной всепогодный; Ширина: 75 мм; Дужка: удлинённая]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навісний всепогодний; Ширина: 75 мм; Дужка: подовжена]]></param>
+<param lang="ru" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навесной всепогодный; Ширина: 75 мм; Дужка: удлинённая]]></param>
+<param lang="ua" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навісний всепогодний; Ширина: 75 мм; Дужка: подовжена]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="78" name="Колір виробника" valuecode="ff8cwdpi">чорний</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Замок навесной всепогодный 75 мм Gusami с удлинённой дужкой уличный — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Замок навісний всепогодний 75 мм Gusami з подовженою дужкою вуличний — 1 шт.]]></param>
+<weight>550</weight>
+<width>130</width>
+<height>40</height>
+<length>180</length>
+</offer>
+<offer id="5283" available="true">
+<price>36.92</price>
+<price_old>39.94</price_old>
+<availability>in_stock</availability>
+<category code="6728">Замки навісні</category>
+<attribute_set code="6728">Замки навісні</attribute_set>
+<picture>https://images.prom.ua/7982000469_zamok-navisnij-sirij.jpg</picture>
+<picture>https://images.prom.ua/6448589662_zamok-navisnij-sirij.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Замок навесной 38 мм тёмно-серый</name>
+<name lang="ua">Замок навісний 38 мм темно-сірий</name>
+<description lang="ru"><![CDATA[<p><b>Замок навесной 38 мм</b></p><p>Навесной замок для хозяйственных построек, калиток и ящиков. Повесил на петли или цепь, защелкнул, и дверь закрыта, врезать ничего не нужно.</p><p>Ширина корпуса 38 мм. Замок защелкивается без ключа: достаточно прижать дужку.</p><p><b>Преимущества</b></p><ul><li>Быстрая установка без врезки</li><li>Защелкивается без ключа</li><li>Тёмно-серый корпус, меньше заметна грязь</li><li>Можно перевесить в другое место</li></ul><p><b>Где пригодится</b></p><ul><li>Калитка, ворота, забор</li><li>Сарай, погреб, подвал</li><li>Гараж и мастерская</li><li>Ящики, шкафчики, цепи</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: замок навесной</li><li>Ширина корпуса: 38 мм</li><li>Цвет: тёмно-серый</li><li>Закрывание: автоматическое, без ключа</li></ul><p><b>Совет:</b> перед покупкой измерьте проушины, чтобы дужка в них прошла. Раз в сезон смазывайте механизм и держите запасной ключ дома: замок защелкнется, даже если ключ остался внутри.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Замок навісний 38 мм</b></p><p>Навісний замок для господарських будівель, хвірток і скриньок. Повісив на петлі або ланцюг, заклацнув, і двері зачинені, врізати нічого не треба.</p><p>Ширина корпусу 38 мм. Замок заклацується без ключа: досить притиснути дужку.</p><p><b>Переваги</b></p><ul><li>Швидке встановлення без врізання</li><li>Заклацується без ключа</li><li>Темно-сірий корпус, менше помітний бруд</li><li>Можна перевісити в інше місце</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртка, ворота, паркан</li><li>Сарай, погріб, підвал</li><li>Гараж і майстерня</li><li>Скриньки, шафки, ланцюги</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: замок навісний</li><li>Ширина корпусу: 38 мм</li><li>Колір: темно-сірий</li><li>Замикання: автоматичне, без ключа</li></ul><p><b>Порада:</b> перед купівлею виміряйте вушка, щоб дужка в них пройшла. Раз на сезон змащуйте механізм і тримайте запасний ключ удома: замок заклацнеться, навіть якщо ключ лишився всередині.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10693" name="Тип дуги" valuecode="ed438ccefc530a8b8c02b6a13b0d4d82">напівкругла</param>
+<param paramcode="1121" name="Вид" valuecode="04e59b1dbba7ca9d173c3efd5a0398cd">відкритий (амбарний)</param>
+<param paramcode="10701" name="Тип ключа" valuecode="2cf332cb53eeb7e7b3662711d4a19bfe">англійський</param>
+<param paramcode="10698" name="Тип замикання" valuecode="3ebb7345a023e11a8338d8c325599199">циліндровий</param>
+<param paramcode="10776" name="Тип" valuecode="njwtm1tb">замок навісний</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навесной; Ширина: 38 мм; Цвет: серый]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навісний; Ширина: 38 мм; Колір: сірий]]></param>
+<param lang="ru" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навесной; Ширина: 38 мм; Цвет: серый]]></param>
+<param lang="ua" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навісний; Ширина: 38 мм; Колір: сірий]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Замок навесной 38 мм тёмно-серый — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Замок навісний 38 мм темно-сірий — 1 шт.]]></param>
+<weight>90</weight>
+<width>45</width>
+<height>20</height>
+<length>70</length>
+</offer>
+<offer id="5284" available="true">
+<price>81.2</price>
+<price_old>85.72</price_old>
+<availability>in_stock</availability>
+<category code="6728">Замки навісні</category>
+<attribute_set code="6728">Замки навісні</attribute_set>
+<picture>https://images.prom.ua/7981998793_zamok-navisnij-sirij.jpg</picture>
+<picture>https://images.prom.ua/6448589662_zamok-navisnij-sirij.jpg</picture>
+<vendor code="755b97b05db04c338a1d7eeaaca523ad">No Name</vendor>
+<name lang="ru">Замок навесной 63 мм тёмно-серый</name>
+<name lang="ua">Замок навісний 63 мм темно-сірий</name>
+<description lang="ru"><![CDATA[<p><b>Замок навесной 63 мм</b></p><p>Навесной замок для хозяйственных построек, калиток и ящиков. Повесил на петли или цепь, защелкнул, и дверь закрыта, врезать ничего не нужно.</p><p>Ширина корпуса 63 мм. Замок защелкивается без ключа: достаточно прижать дужку.</p><p><b>Преимущества</b></p><ul><li>Быстрая установка без врезки</li><li>Защелкивается без ключа</li><li>Тёмно-серый корпус, меньше заметна грязь</li><li>Можно перевесить в другое место</li></ul><p><b>Где пригодится</b></p><ul><li>Калитка, ворота, забор</li><li>Сарай, погреб, подвал</li><li>Гараж и мастерская</li><li>Ящики, шкафчики, цепи</li></ul><p><b>Основные характеристики</b></p><ul><li>Тип: замок навесной</li><li>Ширина корпуса: 63 мм</li><li>Цвет: тёмно-серый</li><li>Закрывание: автоматическое, без ключа</li></ul><p><b>Совет:</b> перед покупкой измерьте проушины, чтобы дужка в них прошла. Раз в сезон смазывайте механизм и держите запасной ключ дома: замок защелкнется, даже если ключ остался внутри.</p>]]></description>
+<description lang="ua"><![CDATA[<p><b>Замок навісний 63 мм</b></p><p>Навісний замок для господарських будівель, хвірток і скриньок. Повісив на петлі або ланцюг, заклацнув, і двері зачинені, врізати нічого не треба.</p><p>Ширина корпусу 63 мм. Замок заклацується без ключа: досить притиснути дужку.</p><p><b>Переваги</b></p><ul><li>Швидке встановлення без врізання</li><li>Заклацується без ключа</li><li>Темно-сірий корпус, менше помітний бруд</li><li>Можна перевісити в інше місце</li></ul><p><b>Де знадобиться</b></p><ul><li>Хвіртка, ворота, паркан</li><li>Сарай, погріб, підвал</li><li>Гараж і майстерня</li><li>Скриньки, шафки, ланцюги</li></ul><p><b>Основні характеристики</b></p><ul><li>Тип: замок навісний</li><li>Ширина корпусу: 63 мм</li><li>Колір: темно-сірий</li><li>Замикання: автоматичне, без ключа</li></ul><p><b>Порада:</b> перед купівлею виміряйте вушка, щоб дужка в них пройшла. Раз на сезон змащуйте механізм і тримайте запасний ключ удома: замок заклацнеться, навіть якщо ключ лишився всередині.</p>]]></description>
+<country_of_origin code="chn">Китай</country_of_origin>
+<param paramcode="measure" name="Одиниця виміру та кількість" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="10693" name="Тип дуги" valuecode="ed438ccefc530a8b8c02b6a13b0d4d82">напівкругла</param>
+<param paramcode="1121" name="Вид" valuecode="04e59b1dbba7ca9d173c3efd5a0398cd">відкритий (амбарний)</param>
+<param paramcode="10701" name="Тип ключа" valuecode="2cf332cb53eeb7e7b3662711d4a19bfe">англійський</param>
+<param paramcode="10698" name="Тип замикання" valuecode="3ebb7345a023e11a8338d8c325599199">циліндровий</param>
+<param paramcode="10776" name="Тип" valuecode="njwtm1tb">замок навісний</param>
+<param lang="ru" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навесной; Ширина: 63 мм; Цвет: серый]]></param>
+<param lang="ua" paramcode="2771" name="Додаткові характеристики"><![CDATA[Тип: замок навісний; Ширина: 63 мм; Колір: сірий]]></param>
+<param lang="ru" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навесной; Ширина: 63 мм; Цвет: серый]]></param>
+<param lang="ua" paramcode="6641" name="Технічний опис"><![CDATA[Тип: замок навісний; Ширина: 63 мм; Колір: сірий]]></param>
+<param paramcode="14195" name="Обмін та повернення" valuecode="0e28a481b4511ac498d0061d0f702bd5">14 днів з дня покупки</param>
+<param paramcode="78" name="Колір виробника" valuecode="gsyiryzw">сірий</param>
+<param paramcode="113" name="Гарантія"><![CDATA[1]]></param>
+<param lang="ru" paramcode="767" name="Комплектація"><![CDATA[Замок навесной 63 мм тёмно-серый — 1 шт.]]></param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Замок навісний 63 мм темно-сірий — 1 шт.]]></param>
+<weight>277</weight>
+<width>60</width>
+<height>20</height>
+<length>90</length>
+</offer>
+</offers>
+</yml_catalog>
